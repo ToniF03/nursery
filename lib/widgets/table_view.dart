@@ -2,7 +2,6 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
-import 'package:nursery/core/app_layout_state.dart' as AppLayout;
 import 'package:nursery/l10n/app_localizations.dart';
 
 typedef TableCellBuilder<T> = Widget Function(BuildContext context, T row);
