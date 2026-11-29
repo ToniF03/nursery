@@ -7,8 +7,6 @@ import 'package:nursery/l10n/app_localizations.dart';
 typedef TableCellBuilder<T> = Widget Function(BuildContext context, T row);
 typedef TableRowComparator<T> = int Function(T first, T second);
 
-// TODO: Pagination for long tables, with a "View All" button to show the full list.
-
 class TableViewColumn<T> {
   const TableViewColumn({
     required this.label,
