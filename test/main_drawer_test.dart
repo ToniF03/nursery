@@ -16,8 +16,9 @@ void main() {
         ),
       );
 
-      expect(find.byType(Pill), findsOneWidget);
+      expect(find.byType(Pill), findsNWidgets(2));
       expect(find.text('0'), findsOneWidget);
+      expect(find.text('32'), findsOneWidget);
 
       await tester.tap(find.byIcon(Icons.chevron_left));
       await tester.pumpAndSettle();

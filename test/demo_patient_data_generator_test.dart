@@ -34,6 +34,12 @@ void main() {
           expect(patient.spo2, inInclusiveRange(96, 100));
           expect(patient.pulse, inInclusiveRange(60, 100));
           expect(patient.temp, inInclusiveRange(36.0, 37.4));
+        case 'Hospitalized':
+          expect(patient.statusPriority, 0);
+          expect(patient.statusColor, Colors.blue);
+          expect(patient.spo2, inInclusiveRange(100, 100));
+          expect(patient.pulse, inInclusiveRange(60, 60));
+          expect(patient.temp, inInclusiveRange(36.5, 36.5));
         default:
           fail('Unexpected status: ${patient.status}');
       }
@@ -88,6 +94,14 @@ void main() {
         Colors.green,
       ], contains(note.color));
     }
+  });
+
+  test('generates more than the original nine handover note variations', () {
+    final notes = DemoPatientDataGenerator(
+      seed: 789,
+    ).generateShiftHandoverNotes(100);
+
+    expect(notes.map((note) => note.note).toSet().length, greaterThan(9));
   });
 
   test('rejects a negative patient count', () {

@@ -1,5 +1,8 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
+import 'package:nursery/core/app_layout_state.dart' as AppLayout;
 import 'package:nursery/l10n/app_localizations.dart';
 
 typedef TableCellBuilder<T> = Widget Function(BuildContext context, T row);
@@ -35,6 +38,8 @@ class TableView<T> extends StatefulWidget {
     this.onViewAll,
     this.onRowTap,
     this.emptyState,
+    this.showPagination = true,
+    this.itemsPerPage = 5,
   });
 
   final String title;
@@ -44,6 +49,8 @@ class TableView<T> extends StatefulWidget {
   final VoidCallback? onViewAll;
   final ValueChanged<T>? onRowTap;
   final Widget? emptyState;
+  final bool showPagination;
+  final int itemsPerPage;
 
   @override
   State<TableView<T>> createState() => _TableViewState<T>();
@@ -52,6 +59,18 @@ class TableView<T> extends StatefulWidget {
 class _TableViewState<T> extends State<TableView<T>> {
   int? _sortColumnIndex;
   bool _ascending = true;
+
+  int pageCount = 1;
+  int currentPage = 1;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.showPagination) {
+      pageCount = (_displayRows.length / widget.itemsPerPage).ceil();
+      currentPage = 1;
+    }
+  }
 
   void _onSort(int columnIndex) {
     setState(() {
@@ -238,7 +257,21 @@ class _TableViewState<T> extends State<TableView<T>> {
                               : Column(
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
-                                    for (var i = 0; i < rows.length; i++) ...[
+                                    for (
+                                      var i = (widget.showPagination
+                                          ? (currentPage - 1) *
+                                                widget.itemsPerPage
+                                          : 0);
+                                      i <
+                                          (widget.showPagination
+                                              ? min(
+                                                  currentPage *
+                                                      widget.itemsPerPage,
+                                                  rows.length,
+                                                )
+                                              : rows.length);
+                                      i++
+                                    ) ...[
                                       if (i > 0)
                                         const Divider(
                                           height: 1,
@@ -257,6 +290,96 @@ class _TableViewState<T> extends State<TableView<T>> {
               );
             },
           ),
+        ),
+        Align(
+          child: widget.showPagination && pageCount > 1
+              ? Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      IconButton(
+                        onPressed: currentPage > 1
+                            ? () {
+                                setState(() {
+                                  currentPage--;
+                                });
+                              }
+                            : null,
+                        icon: const Icon(Icons.chevron_left),
+                      ),
+                      if (isDesktop) ...{
+                        if (currentPage > 3) ...{
+                          TextButton(
+                            onPressed: () {
+                              setState(() {
+                                currentPage = 1;
+                              });
+                            },
+                            child: const Text(
+                              '1',
+                              style: TextStyle(fontWeight: FontWeight.normal),
+                            ),
+                          ),
+                        },
+
+                        if (currentPage >= 5) ...{const Text('...')},
+
+                        for (
+                          int i = max(currentPage - 2, 1);
+                          i <= min(currentPage + 2, pageCount);
+                          i++
+                        ) ...{
+                          TextButton(
+                            onPressed: () {
+                              setState(() {
+                                currentPage = i;
+                              });
+                            },
+                            child: Text(
+                              '$i',
+                              style: TextStyle(
+                                fontWeight: currentPage == i
+                                    ? FontWeight.bold
+                                    : FontWeight.normal,
+                              ),
+                            ),
+                          ),
+                        },
+
+                        
+
+                        if (currentPage < pageCount - 3) ...{const Text('...')},
+
+                        if (currentPage < pageCount - 2) ...{
+                          TextButton(
+                            onPressed: () {
+                              setState(() {
+                                currentPage = pageCount;
+                              });
+                            },
+                            child: Text(
+                              '$pageCount',
+                              style: const TextStyle(fontWeight: FontWeight.normal),
+                            ),
+                          ),
+                        },
+                      } else
+                        Text('$currentPage / $pageCount'),
+                      IconButton(
+                        onPressed: currentPage < pageCount
+                            ? () {
+                                setState(() {
+                                  currentPage++;
+                                });
+                              }
+                            : null,
+                        icon: const Icon(Icons.chevron_right),
+                      ),
+                    ],
+                  ),
+                )
+              : null,
         ),
       ],
     );

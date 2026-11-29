@@ -135,6 +135,78 @@ class DemoPatientDataGenerator {
           'follow up when the plan is available.',
       color: Colors.blue,
     ),
+    _HandoverProfile(
+      note:
+          'Patient needed additional support when transferring to the chair. '
+          'Follow the documented mobility plan and keep the walking aid nearby.',
+      color: Colors.orange,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient reported nausea after breakfast and ate very little. '
+          'Offer a small meal later and record intake.',
+      color: Colors.orange,
+    ),
+    _HandoverProfile(
+      note:
+          'A small skin tear was dressed this morning. Please check that the '
+          'dressing remains secure during the next round.',
+      color: Colors.orange,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient appeared more unsettled than usual this evening. Offer '
+          'reassurance and report any further change to the nurse in charge.',
+      color: Colors.orange,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient slept poorly overnight and asked for a quieter environment '
+          'during the next rest period.',
+      color: Colors.blue,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient prefers written instructions. Please provide a short '
+          'written reminder after discussing the care plan.',
+      color: Colors.blue,
+    ),
+    _HandoverProfile(
+      note:
+          'Hearing aids are stored in the bedside case. Please help the '
+          'patient put them in before the morning discussion.',
+      color: Colors.blue,
+    ),
+    _HandoverProfile(
+      note:
+          'Interpreter support was requested for a discussion later today. '
+          'Please check availability with the coordinator.',
+      color: Colors.blue,
+    ),
+    _HandoverProfile(
+      note:
+          'Transport for the planned discharge is not yet confirmed. Please '
+          'follow up with the discharge coordinator.',
+      color: Colors.blue,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient completed the morning wash with minimal assistance and '
+          'reported feeling comfortable.',
+      color: Colors.green,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient walked to the dining room and tolerated the activity well. '
+          'Continue the usual level of assistance.',
+      color: Colors.green,
+    ),
+    _HandoverProfile(
+      note:
+          'Patient ate most of lunch and drank fluids when offered. Continue '
+          'to offer drinks during routine checks.',
+      color: Colors.green,
+    ),
   ];
 
   List<PriorityPatientRow> generatePriorityPatients(int count) {
@@ -142,11 +214,23 @@ class DemoPatientDataGenerator {
 
     return List<PriorityPatientRow>.generate(count, (index) {
       final status = switch (_random.nextInt(10)) {
+        < 1 => _PatientStatus.hospitalized,
         < 2 => _PatientStatus.critical,
         < 5 => _PatientStatus.warning,
         _ => _PatientStatus.stable,
       };
       final profile = switch (status) {
+        _PatientStatus.hospitalized => const _PatientStatusProfile(
+          label: 'Hospitalized',
+          priority: 0,
+          color: Colors.blue,
+          minSpo2: 100,
+          maxSpo2: 100,
+          minPulse: 60,
+          maxPulse: 60,
+          minTemperatureTenths: 365,
+          maxTemperatureTenths: 365,
+        ),
         _PatientStatus.critical => const _PatientStatusProfile(
           label: 'Critical',
           priority: 3,
@@ -251,7 +335,7 @@ class _HandoverProfile {
   final Color color;
 }
 
-enum _PatientStatus { critical, warning, stable }
+enum _PatientStatus { critical, warning, stable, hospitalized }
 
 class _PatientStatusProfile {
   const _PatientStatusProfile({

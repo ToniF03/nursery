@@ -63,6 +63,7 @@ class _DashboardPriorityPatientsTableState
       padding: EdgeInsets.all(layoutPadding),
       child: TableView<PriorityPatientRow>(
         title: localizations.priorityPatients,
+        itemsPerPage: 7,  
         onViewAll: () {
           showDialog<void>(
             context: context,
