@@ -81,35 +81,57 @@ This application runs seamlessly on multiple platforms:
 ```
 lib/
 ├── main.dart                       # Application entry point
-├── app_layout_state.dart           # Application layout and state management
 ├── l10n.yaml                       # Localization configuration
+├── core/
+│   ├── app_layout_state.dart       # Application layout and state management
+│   ├── app_locale.dart             # Localization helper functions
+│   ├── auth_gate.dart              # Authentication state management
+│   └── globals.dart                # Global application state
+├── data/
+│   ├── demo_employee_data_generator.dart # Generates demo employee profiles
+│   └── demo_patient_data_generator.dart  # Generates demo patient and handover data
 ├── l10n/
 │   ├── app_en.arb                  # English translations
 │   ├── app_de.arb                  # German translations
 │   ├── app_localizations_de.dart   # Generated localization delegate for German
 │   ├── app_localizations_en.dart   # Generated localization delegate for English
 │   └── app_localizations.dart      # Generated localization delegate
+├── models/
+│   ├── demo_employee.dart          # Demo employee profile
+│   ├── priority_patient_row.dart   # Priority patient table row
+│   └── shift_handover_note.dart    # Shift handover note
 ├── screens/
 │   ├── dashboard.dart              # Main dashboard with real-time updates
 │   ├── user_menu.dart              # User profile and settings menu
 │   └── login/
 │       └── login_screen.dart       # Secure authentication screen
 │       └── register_screen.dart    # Secure registration screen
-├── core/
-│   ├── app_locale.dart             # Localization helper functions
-│   ├── auth_gate.dart              # Authentication state management
-│   └── globals.dart                # Global application state
 └── widgets/
+    ├── dashboard/
+    │   ├── dashboard_info_bar.dart
+    │   ├── dashboard_priority_patients_table.dart
+    │   ├── dashboard_quick_actions.dart
+    │   ├── dashboard_shift_handover.dart
+    │   └── dashboard_top_bar.dart
+    ├── main/
+    │   └── main_drawer.dart
     ├── alert_card.dart             # Alert notification component
-    ├── horizontal_fade_list.dart   # Horizontal list with fade effect
     ├── dashboard_info_card.dart    # Patient information display cards
+    ├── horizontal_fade_list.dart   # Horizontal list with fade effect
     ├── not_implemented_dialog.dart # Placeholder for future features
-    ├── pill.dart                   # Reusable pill-shaped UI component
+    ├── pill.dart                  # Reusable pill-shaped UI component
+    ├── quick_action_button.dart
+    ├── table_view.dart
     ├── timeline.dart               # Timeline visualization for schedules
     └── user_button.dart            # User profile button
 
 test/
-└── widget_test.dart                # Unit and widget tests
+├── demo_employee_data_generator_test.dart # Employee generator tests
+├── demo_patient_data_generator_test.dart  # Patient generator tests
+├── dashboard_info_bar_test.dart
+├── main_drawer_test.dart
+├── pill_test.dart
+└── table_view_test.dart
 
 tool/
 ├── generate_database_architecture.dart  # Script to generate database architecture diagram
@@ -173,6 +195,22 @@ This project follows Flutter and Dart best practices with analysis enabled via `
 ```bash
 flutter analyze
 ```
+
+### Demo Employee Data
+
+`DemoEmployeeDataGenerator` creates local demo profiles using the employee fields
+from the `userData` schema: first name, last name, role, company, and birthday.
+Pass a seed to get repeatable data:
+
+```dart
+import 'package:nursery/data/demo_employee_data_generator.dart';
+
+final employees = DemoEmployeeDataGenerator(seed: 42).generateEmployees(20);
+```
+
+The generator is implemented in
+[`lib/data/demo_employee_data_generator.dart`](lib/data/demo_employee_data_generator.dart);
+the returned profiles use [`lib/models/demo_employee.dart`](lib/models/demo_employee.dart).
 
 ## 🏗️ Architecture
 

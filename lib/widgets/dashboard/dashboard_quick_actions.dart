@@ -30,6 +30,16 @@ class DashboardQuickActions extends StatelessWidget {
           HorizontalFadeList(
             children: [
               QuickActionButton(
+                icon: Icons.emergency_rounded,
+                label: AppLocalizations.of(context)!.codeBlue,
+                onPressed: () {
+                  showDialog(
+                    context: context,
+                    builder: (context) => const NotImplementedDialog(),
+                  );
+                },
+              ),
+              QuickActionButton(
                 icon: Icons.medication,
                 label: AppLocalizations.of(context)!.logMeds,
                 onPressed: () {
@@ -82,16 +92,6 @@ class DashboardQuickActions extends StatelessWidget {
               QuickActionButton(
                 icon: Icons.message_outlined,
                 label: AppLocalizations.of(context)!.contactPhysician,
-                onPressed: () {
-                  showDialog(
-                    context: context,
-                    builder: (context) => const NotImplementedDialog(),
-                  );
-                },
-              ),
-              QuickActionButton(
-                icon: Icons.emergency_rounded,
-                label: AppLocalizations.of(context)!.codeBlue,
                 onPressed: () {
                   showDialog(
                     context: context,

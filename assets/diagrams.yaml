@@ -142,6 +142,22 @@ classes:
     methods:
       - generatePriorityPatients(count) List<PriorityPatientRow>
       - generateShiftHandoverNotes(count) List<ShiftHandoverNote>
+  - name: DemoEmployee
+    group: Demo Data
+    fields:
+      - firstName String
+      - lastName String
+      - role String
+      - company String
+      - birthday DateTime
+    methods:
+      - fullName String
+  - name: DemoEmployeeDataGenerator
+    group: Demo Data
+    fields:
+      - _random Random
+    methods:
+      - generateEmployees(count) List<DemoEmployee>
   - name: TableView
     group: Dashboard
     fields:
@@ -323,6 +339,9 @@ class_relationships:
     label: displays
   - from: DemoPatientDataGenerator
     to: ShiftHandoverNote
+    label: generates
+  - from: DemoEmployeeDataGenerator
+    to: DemoEmployee
     label: generates
   - from: TableView
     to: TableViewColumn
