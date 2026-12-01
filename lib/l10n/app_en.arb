@@ -108,6 +108,11 @@
     "cameraStartFailed": "The camera could not be started.",
     "cameraCaptureFailed": "The photo could not be captured.",
     "takePhoto": "Take photo",
+    "turnFlashOn": "Use flash when taking photo",
+    "turnTorchOn": "Turn continuous light on",
+    "turnFlashOff": "Turn flash off",
+    "flashUnavailable": "The camera flash is not available on this device.",
+    "torchUnavailable": "Continuous light is not available on this device.",
     "retakePhoto": "Retake",
     "usePhoto": "Use photo",
     "retry": "Try again"

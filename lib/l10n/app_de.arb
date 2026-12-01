@@ -108,6 +108,11 @@
     "cameraStartFailed": "Die Kamera konnte nicht gestartet werden.",
     "cameraCaptureFailed": "Das Foto konnte nicht aufgenommen werden.",
     "takePhoto": "Foto aufnehmen",
+    "turnFlashOn": "Blitz beim Auslösen einschalten",
+    "turnTorchOn": "Dauerlicht einschalten",
+    "turnFlashOff": "Blitz ausschalten",
+    "flashUnavailable": "Der Kamerablitz ist auf diesem Gerät nicht verfügbar.",
+    "torchUnavailable": "Dauerlicht ist auf diesem Gerät nicht verfügbar.",
     "retakePhoto": "Erneut aufnehmen",
     "usePhoto": "Foto verwenden",
     "retry": "Erneut versuchen"

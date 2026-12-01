@@ -11,6 +11,8 @@ import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/models/document_corners.dart';
 import 'package:nursery/screens/scanner/camera_screen_widgets.dart';
 
+enum _ScannerFlashMode { off, capture, torch }
+
 class CameraScreen extends StatefulWidget {
   const CameraScreen({super.key});
 
@@ -28,6 +30,9 @@ class _CameraScreenState extends State<CameraScreen>
   Future<Uint8List>? _capturedPhotoBytes;
   String? _processingError;
   bool _isCapturing = false;
+  bool _isChangingFlash = false;
+  _ScannerFlashMode _flashMode = _ScannerFlashMode.off;
+  bool _isFlashAvailable = false;
   bool _isInitializing = true;
   bool _isProcessingFrame = false;
   DocumentCorners? _documentCorners;
@@ -106,6 +111,7 @@ class _CameraScreenState extends State<CameraScreen>
       );
       _initializingController = controller;
       await controller.initialize();
+      final isFlashAvailable = await _probeFlashAvailability(controller);
 
       if (!mounted || request != _initializationRequest) {
         if (identical(_initializingController, controller)) {
@@ -130,6 +136,9 @@ class _CameraScreenState extends State<CameraScreen>
       _initializingController = null;
       setState(() {
         _controller = controller;
+        _isFlashAvailable = isFlashAvailable;
+        _flashMode = _ScannerFlashMode.off;
+        _isChangingFlash = false;
         _isInitializing = false;
       });
     } on CameraException catch (error) {
@@ -160,6 +169,23 @@ class _CameraScreenState extends State<CameraScreen>
         _errorDetails = error.message;
         _isInitializing = false;
       });
+    }
+  }
+
+  Future<bool> _probeFlashAvailability(CameraController controller) async {
+    try {
+      // Configuring always does not fire the flash until a photo is taken.
+      // Requiring this mode to succeed avoids treating desktop plugins that
+      // accept off as a no-op as flash-capable.
+      await controller.setFlashMode(FlashMode.always);
+      await controller.setFlashMode(FlashMode.off);
+      return true;
+    } catch (_) {
+      // Leave supported cameras in the safe default mode after a partial probe.
+      try {
+        await controller.setFlashMode(FlashMode.off);
+      } catch (_) {}
+      return false;
     }
   }
 
@@ -228,6 +254,65 @@ class _CameraScreenState extends State<CameraScreen>
         });
       }
     }
+  }
+
+  Future<void> _toggleFlash() async {
+    final controller = _controller;
+    if (controller == null ||
+        !controller.value.isInitialized ||
+        _isCapturing ||
+        _isChangingFlash) {
+      return;
+    }
+    final nextMode = switch (_flashMode) {
+      _ScannerFlashMode.off => _ScannerFlashMode.capture,
+      _ScannerFlashMode.capture => _ScannerFlashMode.torch,
+      _ScannerFlashMode.torch => _ScannerFlashMode.off,
+    };
+    final cameraFlashMode = switch (nextMode) {
+      _ScannerFlashMode.off => FlashMode.off,
+      _ScannerFlashMode.capture => FlashMode.always,
+      _ScannerFlashMode.torch => FlashMode.torch,
+    };
+
+    setState(() {
+      _isChangingFlash = true;
+    });
+    try {
+      await controller.setFlashMode(cameraFlashMode);
+      if (!mounted) return;
+      setState(() {
+        _flashMode = nextMode;
+      });
+    } on CameraException {
+      if (!mounted) return;
+      _handleFlashModeFailure(nextMode);
+    } catch (_) {
+      if (!mounted) return;
+      _handleFlashModeFailure(nextMode);
+    } finally {
+      if (mounted) {
+        setState(() {
+          _isChangingFlash = false;
+        });
+      }
+    }
+  }
+
+  void _handleFlashModeFailure(_ScannerFlashMode requestedMode) {
+    final localizations = AppLocalizations.of(context)!;
+    final message = requestedMode == _ScannerFlashMode.torch
+        ? localizations.torchUnavailable
+        : localizations.flashUnavailable;
+    setState(() {
+      if (requestedMode == _ScannerFlashMode.capture) {
+        _isFlashAvailable = false;
+        _flashMode = _ScannerFlashMode.off;
+      }
+    });
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text(message)));
   }
 
   void _retakePhoto() {
@@ -423,18 +508,60 @@ class _CameraScreenState extends State<CameraScreen>
                 right: 0,
                 bottom: 24,
                 child: Center(
-                  child: Tooltip(
-                    message: localizations.takePhoto,
-                    child: FloatingActionButton(
-                      onPressed: _isCapturing ? null : _capturePhoto,
-                      child: _isCapturing
-                          ? const SizedBox(
-                              width: 24,
-                              height: 24,
-                              child: CircularProgressIndicator(strokeWidth: 2),
-                            )
-                          : const Icon(Icons.camera_alt),
-                    ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      if (_isFlashAvailable) ...[
+                        Tooltip(
+                          message: switch (_flashMode) {
+                            _ScannerFlashMode.off => localizations.turnFlashOn,
+                            _ScannerFlashMode.capture =>
+                              localizations.turnTorchOn,
+                            _ScannerFlashMode.torch =>
+                              localizations.turnFlashOff,
+                          },
+                          child: FloatingActionButton.small(
+                            heroTag: 'documentScannerFlash',
+                            onPressed: _isCapturing || _isChangingFlash
+                                ? null
+                                : _toggleFlash,
+                            child: _isChangingFlash
+                                ? const SizedBox(
+                                    width: 18,
+                                    height: 18,
+                                    child: CircularProgressIndicator(
+                                      strokeWidth: 2,
+                                    ),
+                                  )
+                                : Icon(switch (_flashMode) {
+                                    _ScannerFlashMode.off => Icons.flash_off,
+                                    _ScannerFlashMode.capture => Icons.flash_on,
+                                    _ScannerFlashMode.torch =>
+                                      Icons.flashlight_on,
+                                  }),
+                          ),
+                        ),
+                        const SizedBox(width: 16),
+                      ],
+                      Tooltip(
+                        message: localizations.takePhoto,
+                        child: FloatingActionButton(
+                          heroTag: 'documentScannerCapture',
+                          onPressed: _isCapturing || _isChangingFlash
+                              ? null
+                              : _capturePhoto,
+                          child: _isCapturing
+                              ? const SizedBox(
+                                  width: 24,
+                                  height: 24,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 2,
+                                  ),
+                                )
+                              : const Icon(Icons.camera_alt),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ),

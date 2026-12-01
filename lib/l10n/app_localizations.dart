@@ -569,6 +569,21 @@ abstract class AppLocalizations {
   /// **'Take photo'**
   String get takePhoto;
 
+  /// Tooltip for enabling flash when taking a photo.
+  String get turnFlashOn;
+
+  /// Tooltip for enabling continuous camera light.
+  String get turnTorchOn;
+
+  /// Tooltip for disabling the camera flash.
+  String get turnFlashOff;
+
+  /// Message shown when the camera does not support flash.
+  String get flashUnavailable;
+
+  /// Message shown when continuous camera light is not supported.
+  String get torchUnavailable;
+
   /// No description provided for @retakePhoto.
   ///
   /// In en, this message translates to:

@@ -254,6 +254,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get takePhoto => 'Take photo';
 
   @override
+  String get turnFlashOn => 'Use flash when taking photo';
+
+  @override
+  String get turnTorchOn => 'Turn continuous light on';
+
+  @override
+  String get turnFlashOff => 'Turn flash off';
+
+  @override
+  String get flashUnavailable => 'The camera flash is not available on this device.';
+
+  @override
+  String get torchUnavailable => 'Continuous light is not available on this device.';
+
+  @override
   String get retakePhoto => 'Retake';
 
   @override

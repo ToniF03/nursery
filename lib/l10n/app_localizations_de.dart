@@ -254,6 +254,21 @@ class AppLocalizationsDe extends AppLocalizations {
   String get takePhoto => 'Foto aufnehmen';
 
   @override
+  String get turnFlashOn => 'Blitz beim Auslösen einschalten';
+
+  @override
+  String get turnTorchOn => 'Dauerlicht einschalten';
+
+  @override
+  String get turnFlashOff => 'Blitz ausschalten';
+
+  @override
+  String get flashUnavailable => 'Der Kamerablitz ist auf diesem Gerät nicht verfügbar.';
+
+  @override
+  String get torchUnavailable => 'Dauerlicht ist auf diesem Gerät nicht verfügbar.';
+
+  @override
   String get retakePhoto => 'Erneut aufnehmen';
 
   @override
