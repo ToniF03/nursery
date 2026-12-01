@@ -6,6 +6,7 @@ on:
         paths:
             - 'assets/implementation.typ'
             - 'assets/template.typ'
+            - '.github/workflows/build_implementation_document.yml'
     workflow_dispatch:
 
 

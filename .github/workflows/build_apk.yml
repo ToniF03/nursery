@@ -8,8 +8,8 @@ on:
     paths-ignore:
       - 'releases/**'
       - 'debug/**'
-      - 'assets/**.typ'
-      - 'assets/**.pdf'
+      - 'assets/*.typ'
+      - 'assets/*.pdf'
       - '**.md'
   workflow_dispatch:
 
