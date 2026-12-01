@@ -1,0 +1,36 @@
+name: Build Implementation Document
+description: Build a Typst document from the implementation
+
+on:
+    push:
+        paths:
+            - 'assets/implementation.typ'
+            - 'assets/template.typ'
+    workflow_dispatch:
+
+
+permissions:
+    contents: write
+
+jobs:
+    build_implementation_document:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v6
+              with:
+                  fetch-depth: 0
+
+            - name: Typst
+              uses: lvignoli/typst-action@main
+              env:
+                  TYPST_FONT_PATHS: fonts/
+              with:
+                  source_file: assets/implementation.typ
+                  options: --root=.
+
+            - name: Commit generated PDF
+              uses: stefanzweifel/git-auto-commit-action@v7
+              with:
+                  commit_message: "docs: generated implementation PDF"
