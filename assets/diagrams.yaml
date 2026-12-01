@@ -18,6 +18,12 @@ use_cases:
     - Use quick action
     - Display not-implemented dialog
     - Use localized interface
+    - Open document scanner
+    - View live document outline
+    - Capture and crop document
+    - Review cropped image
+    - Retake document photo
+    - Return processed image
   actor_links:
     - Healthcare professional -> Register account
     - Healthcare professional -> Sign in
@@ -26,6 +32,12 @@ use_cases:
     - Healthcare professional -> Open account menu
     - Healthcare professional -> Sign out
     - Healthcare professional -> Use quick action
+    - Healthcare professional -> Open document scanner
+    - Healthcare professional -> View live document outline
+    - Healthcare professional -> Capture and crop document
+    - Healthcare professional -> Review cropped image
+    - Healthcare professional -> Retake document photo
+    - Healthcare professional -> Return processed image
     - Device locale -> Use localized interface
   external_links:
     - Sign in -> Supabase Authentication
@@ -49,7 +61,7 @@ classes:
     group: Application
     methods:
       - build(context) Widget
-  - name: MyHomePage
+  - name: NurseryHomePage
     group: Application
     fields:
       - title String
@@ -220,23 +232,6 @@ classes:
       - onTap VoidCallback?
     methods:
       - build(context) Widget
-  - name: Timeline
-    group: Widgets
-    fields:
-      - children List<TimelineItem>
-      - title String?
-      - accentColor Color
-    methods:
-      - build(context) Widget
-  - name: TimelineItem
-    group: Widgets
-    fields:
-      - child Widget
-      - color Color
-      - isFirst bool
-      - isLast bool
-    methods:
-      - build(context) Widget
   - name: Pill
     group: Widgets
     fields:
@@ -284,12 +279,76 @@ classes:
       - auth GoTrueClient
     methods:
       - from(table) PostgrestQueryBuilder
+  - name: CameraScreen
+    group: Scanner
+    fields:
+      - _controller CameraController?
+      - _documentCorners DocumentCorners?
+      - _isCapturing bool
+    methods:
+      - _initializeCamera() Future<void>
+      - _processCameraFrame(CameraImage) Future<void>
+      - _capturePhoto() Future<void>
+      - _retakePhoto() void
+      - _useCapturedPhoto() Future<void>
+  - name: DocumentScannerPipeline
+    group: Scanner
+    fields:
+      - minimumComponentArea int
+    methods:
+      - process(CameraImage) DocumentCorners?
+      - detect(grayscale, width, height) DocumentCorners?
+  - name: DocumentCornersOverlay
+    group: Scanner
+    fields:
+      - corners DocumentCorners?
+      - imageWidth int
+      - imageHeight int
+      - rotationDegrees int
+      - mirrored bool
+    methods:
+      - build(context) Widget
+  - name: CameraGrayscaleFrame
+    group: Scanner
+    fields:
+      - pixels Uint8List
+      - width int
+      - height int
+      - sourceWidth int
+      - sourceHeight int
+  - name: DocumentCorners
+    group: Scanner
+    fields:
+      - topLeft Point<double>
+      - topRight Point<double>
+      - bottomRight Point<double>
+      - bottomLeft Point<double>
+    methods:
+      - points List<Point<double>>
+  - name: Contour
+    group: Scanner
+    fields:
+      - points List<Point<int>>
+      - area int
+      - minX int
+      - minY int
+      - maxX int
+      - maxY int
+    methods:
+      - width int
+      - height int
+  - name: SobelResult
+    group: Scanner
+    fields:
+      - gx Int16List
+      - gy Int16List
+      - magnitude Uint16List
 
 class_relationships:
   - from: Nursery
-    to: MyHomePage
+    to: NurseryHomePage
     label: starts
-  - from: MyHomePage
+  - from: NurseryHomePage
     to: AuthGate
     label: contains
   - from: AuthGate
@@ -388,3 +447,24 @@ class_relationships:
   - from: AppLocalizationsDe
     to: AppLocalizations
     label: implements
+  - from: CameraScreen
+    to: DocumentScannerPipeline
+    label: analyzes camera frames
+  - from: CameraScreen
+    to: DocumentCornersOverlay
+    label: displays live corners
+  - from: DocumentScannerPipeline
+    to: CameraGrayscaleFrame
+    label: samples frame
+  - from: DocumentScannerPipeline
+    to: SobelResult
+    label: detects gradients
+  - from: DocumentScannerPipeline
+    to: Contour
+    label: finds candidates
+  - from: DocumentScannerPipeline
+    to: DocumentCorners
+    label: selects quadrilateral
+  - from: DocumentCornersOverlay
+    to: DocumentCorners
+    label: paints points
