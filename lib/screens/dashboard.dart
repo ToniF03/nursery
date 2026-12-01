@@ -4,6 +4,7 @@ import 'package:nursery/widgets/dashboard/dashboard_info_bar.dart';
 import 'package:nursery/widgets/dashboard/dashboard_priority_patients_table.dart';
 import 'package:nursery/widgets/dashboard/dashboard_quick_actions.dart';
 import 'package:nursery/widgets/dashboard/dashboard_shift_handover.dart';
+import 'package:nursery/widgets/dashboard/dashboard_timeline.dart';
 import 'package:nursery/widgets/dashboard/dashboard_top_bar.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -24,7 +25,7 @@ class _DashboardState extends State<Dashboard> {
     return Padding(
       padding: EdgeInsets.fromLTRB(
         isSmall ? 12 : 24,
-        isSmall ? 8 : 10,
+        isSmall ? 16 : 12,
         isSmall ? 12 : 24,
         isSmall ? 8 : 10,
       ),
@@ -32,7 +33,7 @@ class _DashboardState extends State<Dashboard> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            SizedBox(height: isSmall ? 12 : 20),
+            SizedBox(height: layoutPadding),
 
             // Search and account actions.
             const DashboardTopBar(),
@@ -40,10 +41,14 @@ class _DashboardState extends State<Dashboard> {
             // Info bar with greeting and clock.
             const DashboardInfoBar(),
 
-            const DashboardShiftHandover(),
+            // Timeline of upcoming events.
+            const Timeline(),
 
             // Quick action buttons for common tasks.
             const DashboardQuickActions(),
+
+            // Shift handover notes.
+            const DashboardShiftHandover(),
 
             // Table of priority patients.
             const DashboardPriorityPatientsTable(),

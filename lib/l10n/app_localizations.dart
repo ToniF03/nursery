@@ -634,6 +634,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Rotate photo counter-clockwise'**
   String get rotatePhotoCounterClockwise;
+
+  /// No description provided for @round.
+  ///
+  /// In en, this message translates to:
+  /// **'Round'**
+  String get round;
+
+  /// No description provided for @medPass.
+  ///
+  /// In en, this message translates to:
+  /// **'Med Pass'**
+  String get medPass;
+
+  /// No description provided for @now.
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get now;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

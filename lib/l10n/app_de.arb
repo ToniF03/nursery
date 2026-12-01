@@ -118,5 +118,8 @@
     "retry": "Erneut versuchen",
     "flipPhoto": "Foto spiegeln",
     "rotatePhotoClockwise": "Foto im Uhrzeigersinn drehen",
-    "rotatePhotoCounterClockwise": "Foto gegen den Uhrzeigersinn drehen"
+    "rotatePhotoCounterClockwise": "Foto gegen den Uhrzeigersinn drehen",
+    "round": "Visite",
+    "medPass": "Medi-Gabe",
+    "now": "Jetzt"
 }

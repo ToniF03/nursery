@@ -118,5 +118,8 @@
     "retry": "Try again",
     "flipPhoto": "Flip photo",
     "rotatePhotoClockwise": "Rotate photo clockwise",
-    "rotatePhotoCounterClockwise": "Rotate photo counter-clockwise"
+    "rotatePhotoCounterClockwise": "Rotate photo counter-clockwise",
+    "round": "Round",
+    "medPass": "Med Pass",
+    "now": "Now"
 }

@@ -285,4 +285,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rotatePhotoCounterClockwise => 'Rotate photo counter-clockwise';
+
+  @override
+  String get round => 'Round';
+
+  @override
+  String get medPass => 'Med Pass';
+
+  @override
+  String get now => 'Now';
 }

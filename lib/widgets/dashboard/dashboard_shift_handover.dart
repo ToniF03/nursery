@@ -71,115 +71,124 @@ class _DashboardShiftHandoverState extends State<DashboardShiftHandover> {
 
   @override
   Widget build(BuildContext context) {
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(12),
-      ),
-      child: Padding(
-        padding: EdgeInsets.all(layoutPadding),
-        child: Column(
-          children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Expanded(
-                  child: Text(
-                    '${AppLocalizations.of(context)!.shiftHandover} ${AppLocalizations.of(context)!.notes} (${AppLocalizations.of(context)!.early} → ${AppLocalizations.of(context)!.late})',
-                    style: Theme.of(context).textTheme.titleLarge,
-                  ),
-                ),
-                Pill(text: '${AppLocalizations.of(context)!.today}, 12:41 PM'),
-              ],
-            ),
-
-            Divider(color: Colors.grey[100], thickness: .75),
-
-            ConstrainedBox(
-              constraints: const BoxConstraints(maxHeight: 220),
-              child: NotificationListener<ScrollMetricsNotification>(
-                onNotification: (_) {
-                  _updateFadeStops();
-                  return false;
-                },
-                child: ShaderMask(
-                  shaderCallback: (bounds) => LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: const [
-                      Colors.transparent,
-                      Colors.white,
-                      Colors.white,
-                      Colors.transparent,
-                    ],
-                    stops: [0, _topFadeStop, _bottomFadeStop, 1],
-                  ).createShader(bounds),
-                  blendMode: BlendMode.dstIn,
-                  child: SingleChildScrollView(
-                    controller: _scrollController,
-                    physics: const BouncingScrollPhysics(
-                      parent: AlwaysScrollableScrollPhysics(),
+    return Padding(
+      padding: EdgeInsets.all(layoutPadding),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Padding(
+          padding: EdgeInsets.all(layoutPadding),
+          child: Column(
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Expanded(
+                    child: Text(
+                      '${AppLocalizations.of(context)!.shiftHandover} ${AppLocalizations.of(context)!.notes} (${AppLocalizations.of(context)!.early} → ${AppLocalizations.of(context)!.late})',
+                      style: Theme.of(context).textTheme.titleLarge,
                     ),
-                    child: Column(
-                      children: [
-                        for (final handoverNote in _handoverNotes)
-                          _buildShiftHandoverNote(
-                            context,
-                            '${handoverNote.patientName} '
-                            '(${handoverNote.room})',
-                            handoverNote.note,
-                            handoverNote.color,
-                          ),
-                        SizedBox(height: layoutPadding),
+                  ),
+                  Pill(
+                    text: '${AppLocalizations.of(context)!.today}, 12:41 PM',
+                  ),
+                ],
+              ),
+
+              Divider(color: Colors.grey[100], thickness: .75),
+
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxHeight: 220),
+                child: NotificationListener<ScrollMetricsNotification>(
+                  onNotification: (_) {
+                    _updateFadeStops();
+                    return false;
+                  },
+                  child: ShaderMask(
+                    shaderCallback: (bounds) => LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: const [
+                        Colors.transparent,
+                        Colors.white,
+                        Colors.white,
+                        Colors.transparent,
                       ],
+                      stops: [0, _topFadeStop, _bottomFadeStop, 1],
+                    ).createShader(bounds),
+                    blendMode: BlendMode.dstIn,
+                    child: SingleChildScrollView(
+                      controller: _scrollController,
+                      physics: const BouncingScrollPhysics(
+                        parent: AlwaysScrollableScrollPhysics(),
+                      ),
+                      child: Column(
+                        children: [
+                          for (final handoverNote in _handoverNotes)
+                            _buildShiftHandoverNote(
+                              context,
+                              '${handoverNote.patientName} '
+                              '(${handoverNote.room})',
+                              handoverNote.note,
+                              handoverNote.color,
+                            ),
+                          SizedBox(height: layoutPadding),
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
 
-            Divider(color: Colors.grey[100], thickness: .75),
-            Row(
-              children: [
-                Expanded(
-                  child: TextField(
-                    enabled: true,
-                    style: const TextStyle(color: Colors.black),
-                    cursorColor: Colors.indigo,
-                    textAlignVertical: TextAlignVertical.center,
-                    decoration: InputDecoration(
-                      isDense: true,
-                      contentPadding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 10,
-                      ),
-                      filled: true,
-                      fillColor: const Color(0xFFF1F1F1),
-                      hintText: AppLocalizations.of(context)!.addANewNote,
-                      focusedBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(color: Colors.transparent),
-                        borderRadius: BorderRadius.circular(25.7),
-                      ),
-                      enabledBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(color: Colors.transparent),
-                        borderRadius: BorderRadius.circular(25.7),
+              Divider(color: Colors.grey[100], thickness: .75),
+              Row(
+                children: [
+                  Expanded(
+                    child: TextField(
+                      enabled: true,
+                      style: const TextStyle(color: Colors.black),
+                      cursorColor: Colors.indigo,
+                      textAlignVertical: TextAlignVertical.center,
+                      decoration: InputDecoration(
+                        isDense: true,
+                        contentPadding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 10,
+                        ),
+                        filled: true,
+                        fillColor: const Color(0xFFF1F1F1),
+                        hintText: AppLocalizations.of(context)!.addANewNote,
+                        focusedBorder: OutlineInputBorder(
+                          borderSide: const BorderSide(
+                            color: Colors.transparent,
+                          ),
+                          borderRadius: BorderRadius.circular(25.7),
+                        ),
+                        enabledBorder: OutlineInputBorder(
+                          borderSide: const BorderSide(
+                            color: Colors.transparent,
+                          ),
+                          borderRadius: BorderRadius.circular(25.7),
+                        ),
                       ),
                     ),
                   ),
-                ),
-                const SizedBox(width: 12),
-                ElevatedButton(
-                  child: Text(AppLocalizations.of(context)!.save),
-                  onPressed: () {
-                    showDialog(
-                      context: context,
-                      builder: (context) => const NotImplementedDialog(),
-                    );
-                  },
-                ),
-              ],
-            ),
-          ],
+                  const SizedBox(width: 12),
+                  ElevatedButton(
+                    child: Text(AppLocalizations.of(context)!.save),
+                    onPressed: () {
+                      showDialog(
+                        context: context,
+                        builder: (context) => const NotImplementedDialog(),
+                      );
+                    },
+                  ),
+                ],
+              ),
+            ],
+          ),
         ),
       ),
     );
