@@ -121,5 +121,9 @@
     "rotatePhotoCounterClockwise": "Foto gegen den Uhrzeigersinn drehen",
     "round": "Visite",
     "medPass": "Medi-Gabe",
-    "now": "Jetzt"
+    "now": "Jetzt",
+    "team": "Team",
+    "onCallDuty": "Rufbereitschaft",
+    "online": "Online",
+    "offline": "Offline"
 }

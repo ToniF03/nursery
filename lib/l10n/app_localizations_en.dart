@@ -294,4 +294,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get now => 'Now';
+
+  @override
+  String get team => 'Team';
+
+  @override
+  String get onCallDuty => 'On Call Duty';
+
+  @override
+  String get online => 'Online';
+
+  @override
+  String get offline => 'Offline';
 }

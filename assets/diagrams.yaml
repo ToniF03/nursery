@@ -12,6 +12,8 @@ use_cases:
     - View current time and staff ratio
     - View alerts and shift timeline
     - View shift handover notes
+    - View active staff cards
+    - Tap staff card
     - Open account menu
     - View profile information
     - Sign out
@@ -29,6 +31,8 @@ use_cases:
     - Healthcare professional -> Sign in
     - Healthcare professional -> View dashboard overview
     - Healthcare professional -> View shift handover notes
+    - Healthcare professional -> View active staff cards
+    - Healthcare professional -> Tap staff card
     - Healthcare professional -> Open account menu
     - Healthcare professional -> Sign out
     - Healthcare professional -> Use quick action
@@ -53,6 +57,8 @@ use_cases:
     - View dashboard overview -> View current time and staff ratio
     - View dashboard overview -> View alerts and shift timeline
     - View dashboard overview -> View shift handover notes
+    - View dashboard overview -> View active staff cards
+    - Tap staff card -> Display not-implemented dialog
     - Open account menu -> View profile information
     - Use quick action -> Display not-implemented dialog
 
@@ -90,6 +96,10 @@ classes:
       - signUpWithEmail(...) Future<void>
       - build(context) Widget
   - name: Dashboard
+    group: Dashboard
+    methods:
+      - build(context) Widget
+  - name: DashboardActiveStaffSection
     group: Dashboard
     methods:
       - build(context) Widget
@@ -162,14 +172,25 @@ classes:
       - role String
       - company String
       - birthday DateTime
+      - avatarUrl String?
     methods:
       - fullName String
   - name: DemoEmployeeDataGenerator
     group: Demo Data
     fields:
       - _random Random
+      - includeAvatars bool
     methods:
       - generateEmployees(count) List<DemoEmployee>
+      - _generateAvatarUrl(isFemale, number) String
+      - _generateBirthday(today) DateTime
+  - name: StaffCard
+    group: Widgets
+    fields:
+      - employee DemoEmployee
+      - onTap VoidCallback?
+    methods:
+      - build(context) Widget
   - name: TableView
     group: Dashboard
     fields:
@@ -364,6 +385,9 @@ class_relationships:
     to: DashboardTopBar
     label: contains
   - from: Dashboard
+    to: DashboardActiveStaffSection
+    label: contains
+  - from: Dashboard
     to: DashboardInfoBar
     label: contains
   - from: Dashboard
@@ -402,6 +426,21 @@ class_relationships:
   - from: DemoEmployeeDataGenerator
     to: DemoEmployee
     label: generates
+  - from: DashboardActiveStaffSection
+    to: DemoEmployeeDataGenerator
+    label: uses
+  - from: DashboardActiveStaffSection
+    to: HorizontalFadeList
+    label: uses
+  - from: DashboardActiveStaffSection
+    to: StaffCard
+    label: displays
+  - from: StaffCard
+    to: DemoEmployee
+    label: displays
+  - from: DashboardActiveStaffSection
+    to: NotImplementedDialog
+    label: opens on tap
   - from: TableView
     to: TableViewColumn
     label: contains

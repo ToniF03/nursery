@@ -5,14 +5,14 @@ import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 
-class Timeline extends StatefulWidget {
-  const Timeline({super.key});
+class DashboardTimeline extends StatefulWidget {
+  const DashboardTimeline({super.key});
 
   @override
-  State<Timeline> createState() => _TimelineState();
+  State<DashboardTimeline> createState() => _DashboardTimelineState();
 }
 
-class _TimelineState extends State<Timeline> {
+class _DashboardTimelineState extends State<DashboardTimeline> {
   final ScrollController _scrollController = ScrollController();
   final GlobalKey _currentItemKey = GlobalKey();
   bool _hasUserScrolled = false;

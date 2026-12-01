@@ -23,15 +23,19 @@
   <rect class="background" x="0" y="0" width="900" height="1050" rx="8"/>
   <rect class="system" x="170" y="50" width="560" height="950" rx="12"/>
   <ellipse class="use-case" cx="325.0" cy="186.0" rx="110.0" ry="31.0"/>
-  <text class="use-case-text" x="325.0" y="191.0" text-anchor="middle">View live document outline</text>
+  <text class="use-case-text" x="325.0" y="191.0" text-anchor="middle">Use localized interface</text>
   <ellipse class="use-case" cx="585.0" cy="186.0" rx="110.0" ry="31.0"/>
-  <text class="use-case-text" x="585.0" y="191.0" text-anchor="middle">Capture and crop document</text>
+  <text class="use-case-text" x="585.0" y="191.0" text-anchor="middle">Open document scanner</text>
   <ellipse class="use-case" cx="325.0" cy="311.0" rx="110.0" ry="31.0"/>
-  <text class="use-case-text" x="325.0" y="316.0" text-anchor="middle">Review cropped image</text>
+  <text class="use-case-text" x="325.0" y="316.0" text-anchor="middle">View live document outline</text>
   <ellipse class="use-case" cx="585.0" cy="311.0" rx="110.0" ry="31.0"/>
-  <text class="use-case-text" x="585.0" y="316.0" text-anchor="middle">Retake document photo</text>
+  <text class="use-case-text" x="585.0" y="316.0" text-anchor="middle">Capture and crop document</text>
   <ellipse class="use-case" cx="325.0" cy="436.0" rx="110.0" ry="31.0"/>
-  <text class="use-case-text" x="325.0" y="441.0" text-anchor="middle">Return processed image</text>
+  <text class="use-case-text" x="325.0" y="441.0" text-anchor="middle">Review cropped image</text>
+  <ellipse class="use-case" cx="585.0" cy="436.0" rx="110.0" ry="31.0"/>
+  <text class="use-case-text" x="585.0" y="441.0" text-anchor="middle">Retake document photo</text>
+  <ellipse class="use-case" cx="325.0" cy="561.0" rx="110.0" ry="31.0"/>
+  <text class="use-case-text" x="325.0" y="566.0" text-anchor="middle">Return processed image</text>
   <circle class="actor" cx="45" cy="375" r="18"/>
   <line class="actor" x1="45" y1="393" x2="45" y2="450"/>
   <line class="actor" x1="17" y1="412" x2="73" y2="412"/>
@@ -60,9 +64,11 @@
   <line class="actor" x1="810" y1="820" x2="830" y2="848"/>
   <text class="actor-text" x="810" y="872" text-anchor="middle">Device locale</text>
 
-  <path class="actor-line" d="M73 430 H120 V186 H215"/>
   <path class="actor-line" d="M73 430 H120 V186 H475"/>
   <path class="actor-line" d="M73 430 H120 V311 H215"/>
   <path class="actor-line" d="M73 430 H120 V311 H475"/>
   <path class="actor-line" d="M73 430 H120 V436 H215"/>
+  <path class="actor-line" d="M73 430 H120 V436 H475"/>
+  <path class="actor-line" d="M73 430 H120 V561 H215"/>
+  <path class="actor-line" d="M73 430 H120 V186 H215"/>
 </svg>

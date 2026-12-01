@@ -121,5 +121,9 @@
     "rotatePhotoCounterClockwise": "Rotate photo counter-clockwise",
     "round": "Round",
     "medPass": "Med Pass",
-    "now": "Now"
+    "now": "Now",
+    "team": "Team",
+    "onCallDuty": "On Call Duty",
+    "online": "Online",
+    "offline": "Offline"
 }

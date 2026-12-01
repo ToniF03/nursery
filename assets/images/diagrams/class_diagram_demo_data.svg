@@ -21,7 +21,7 @@
   </style>
 
   <rect class="background" x="0" y="0" width="900" height="1050" rx="8"/>
-  <rect class="class-card" x="50" y="80" width="260" height="206"/>
+  <rect class="class-card" x="50" y="80" width="260" height="228"/>
   <rect class="class-header" x="50" y="80" width="260" height="48"/>
   <text class="class-title" x="180.0" y="110" text-anchor="middle">DemoEmployee</text>
   <text class="class-field" x="64" y="150">+ firstName String</text>
@@ -29,14 +29,18 @@
   <text class="class-field" x="64" y="194">+ role String</text>
   <text class="class-field" x="64" y="216">+ company String</text>
   <text class="class-field" x="64" y="238">+ birthday DateTime</text>
-  <line class="class-divider" x1="50" y1="260" x2="310" y2="260"/>
-  <text class="class-method" x="64" y="272">+ fullName String</text>
-  <rect class="class-card" x="320" y="80" width="260" height="118"/>
+  <text class="class-field" x="64" y="260">+ avatarUrl String?</text>
+  <line class="class-divider" x1="50" y1="282" x2="310" y2="282"/>
+  <text class="class-method" x="64" y="294">+ fullName String</text>
+  <rect class="class-card" x="320" y="80" width="260" height="184"/>
   <rect class="class-header" x="320" y="80" width="260" height="48"/>
   <text class="class-title" x="450.0" y="110" text-anchor="middle">DemoEmployeeDataGenerator</text>
   <text class="class-field" x="334" y="150">+ _random Random</text>
-  <line class="class-divider" x1="320" y1="172" x2="580" y2="172"/>
-  <text class="class-method" x="334" y="184">+ generateEmployees(count) List&lt;DemoEmployee&gt;</text>
+  <text class="class-field" x="334" y="172">+ includeAvatars bool</text>
+  <line class="class-divider" x1="320" y1="194" x2="580" y2="194"/>
+  <text class="class-method" x="334" y="206">+ generateEmployees(count) List&lt;DemoEmployee&gt;</text>
+  <text class="class-method" x="334" y="228">+ _generateAvatarUrl(isFemale, number) String</text>
+  <text class="class-method" x="334" y="250">+ _generateBirthday(today) DateTime</text>
   <path class="relation" d="M450 80 V60 H180 V80"/>
   <text class="relation-label" x="315" y="52">generates</text>
 </svg>

@@ -1,0 +1,25 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:nursery/data/demo_employee_data_generator.dart';
+import 'package:nursery/widgets/horizontal_fade_list.dart';
+import 'package:nursery/widgets/not_implemented_dialog.dart';
+import 'package:nursery/widgets/staff_card.dart';
+
+final employees = DemoEmployeeDataGenerator(
+  includeAvatars: true,
+).generateEmployees(4);
+
+class DashboardActiveStaffSection extends StatelessWidget {
+  const DashboardActiveStaffSection({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return HorizontalFadeList(
+      children: [
+        for (final employee in employees)
+          StaffCard(employee: employee, onTap: () {
+            showDialog(builder: (context) => const NotImplementedDialog(), context: context);
+          }),
+      ],
+    );
+  }
+}

@@ -5,6 +5,7 @@ class DemoEmployee {
     required this.role,
     required this.company,
     required this.birthday,
+    this.avatarUrl,
   });
 
   final String firstName;
@@ -12,6 +13,7 @@ class DemoEmployee {
   final String role;
   final String company;
   final DateTime birthday;
+  final String? avatarUrl;
 
   String get fullName => '$firstName $lastName';
 }

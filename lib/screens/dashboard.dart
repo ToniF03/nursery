@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
+import 'package:nursery/widgets/dashboard/dashboard_active_staff_section.dart';
 import 'package:nursery/widgets/dashboard/dashboard_info_bar.dart';
 import 'package:nursery/widgets/dashboard/dashboard_priority_patients_table.dart';
 import 'package:nursery/widgets/dashboard/dashboard_quick_actions.dart';
@@ -42,7 +43,9 @@ class _DashboardState extends State<Dashboard> {
             const DashboardInfoBar(),
 
             // Timeline of upcoming events.
-            const Timeline(),
+            const DashboardTimeline(),
+
+            const DashboardActiveStaffSection(),
 
             // Quick action buttons for common tasks.
             const DashboardQuickActions(),

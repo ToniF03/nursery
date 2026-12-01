@@ -16,7 +16,7 @@ void main() {
       const MaterialApp(
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
-        home: Scaffold(body: Timeline()),
+        home: Scaffold(body: DashboardTimeline()),
       ),
     );
     await tester.pump();
