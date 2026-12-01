@@ -276,4 +276,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get retry => 'Erneut versuchen';
+
+  @override
+  String get flipPhoto => 'Foto spiegeln';
+
+  @override
+  String get rotatePhotoClockwise => 'Foto im Uhrzeigersinn drehen';
+
+  @override
+  String get rotatePhotoCounterClockwise => 'Foto gegen den Uhrzeigersinn drehen';
 }

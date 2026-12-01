@@ -115,5 +115,8 @@
     "torchUnavailable": "Continuous light is not available on this device.",
     "retakePhoto": "Retake",
     "usePhoto": "Use photo",
-    "retry": "Try again"
+    "retry": "Try again",
+    "flipPhoto": "Flip photo",
+    "rotatePhotoClockwise": "Rotate photo clockwise",
+    "rotatePhotoCounterClockwise": "Rotate photo counter-clockwise"
 }

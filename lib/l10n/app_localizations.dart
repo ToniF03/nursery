@@ -569,19 +569,34 @@ abstract class AppLocalizations {
   /// **'Take photo'**
   String get takePhoto;
 
-  /// Tooltip for enabling flash when taking a photo.
+  /// No description provided for @turnFlashOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Use flash when taking photo'**
   String get turnFlashOn;
 
-  /// Tooltip for enabling continuous camera light.
+  /// No description provided for @turnTorchOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn continuous light on'**
   String get turnTorchOn;
 
-  /// Tooltip for disabling the camera flash.
+  /// No description provided for @turnFlashOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn flash off'**
   String get turnFlashOff;
 
-  /// Message shown when the camera does not support flash.
+  /// No description provided for @flashUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera flash is not available on this device.'**
   String get flashUnavailable;
 
-  /// Message shown when continuous camera light is not supported.
+  /// No description provided for @torchUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Continuous light is not available on this device.'**
   String get torchUnavailable;
 
   /// No description provided for @retakePhoto.
@@ -601,6 +616,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Try again'**
   String get retry;
+
+  /// No description provided for @flipPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Flip photo'**
+  String get flipPhoto;
+
+  /// No description provided for @rotatePhotoClockwise.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate photo clockwise'**
+  String get rotatePhotoClockwise;
+
+  /// No description provided for @rotatePhotoCounterClockwise.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate photo counter-clockwise'**
+  String get rotatePhotoCounterClockwise;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

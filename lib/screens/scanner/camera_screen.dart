@@ -46,6 +46,8 @@ class _CameraScreenState extends State<CameraScreen>
   Future<void>? _cameraDisposal;
   XFile? _capturedPhoto;
   Future<Uint8List>? _capturedPhotoBytes;
+  bool _isCapturedPhotoMirrored = false;
+  int _capturedPhotoQuarterTurns = 0;
   String? _processingError;
   bool _isCapturing = false;
   bool _isChangingFlash = false;
@@ -237,6 +239,8 @@ class _CameraScreenState extends State<CameraScreen>
         _capturedPhoto = photo;
         // Bytes funktionieren für die Vorschau plattformübergreifend, auch im Web.
         _capturedPhotoBytes = Future.value(processedBytes);
+        _isCapturedPhotoMirrored = false;
+        _capturedPhotoQuarterTurns = 0;
       });
       await _releaseCamera();
     } on CameraException {
@@ -339,6 +343,8 @@ class _CameraScreenState extends State<CameraScreen>
     setState(() {
       _capturedPhoto = null;
       _capturedPhotoBytes = null;
+      _isCapturedPhotoMirrored = false;
+      _capturedPhotoQuarterTurns = 0;
       _processingError = null;
       _documentCorners = null;
       _lastCornersDetectedAt = null;
@@ -349,17 +355,36 @@ class _CameraScreenState extends State<CameraScreen>
   }
 
   void _mirrorCapturedPhoto() {
-    final photoBytes = _capturedPhotoBytes;
-    if (photoBytes == null) return;
-
     setState(() {
-      _capturedPhotoBytes = photoBytes.then(mirrorImage);
+      _isCapturedPhotoMirrored = !_isCapturedPhotoMirrored;
+    });
+  }
+
+  void _rotateCapturedPhotoClockwise() {
+    setState(() {
+      _capturedPhotoQuarterTurns = (_capturedPhotoQuarterTurns + 1) % 4;
+    });
+  }
+
+  void _rotateCapturedPhotoCounterClockwise() {
+    setState(() {
+      _capturedPhotoQuarterTurns = (_capturedPhotoQuarterTurns + 3) % 4;
     });
   }
 
   Future<void> _useCapturedPhoto() async {
-    final bytes = await _capturedPhotoBytes;
-    if (bytes == null || !mounted) return;
+    final shouldMirror = _isCapturedPhotoMirrored;
+    final quarterTurns = _capturedPhotoQuarterTurns;
+    final originalBytes = await _capturedPhotoBytes;
+    if (originalBytes == null || !mounted) return;
+    final bytes = shouldMirror || quarterTurns != 0
+        ? await compute(transformImage, (
+            imageBytes: originalBytes,
+            flipHorizontal: shouldMirror,
+            quarterTurns: quarterTurns,
+          ))
+        : originalBytes;
+    if (!mounted) return;
     Navigator.of(context).pop<XFile>(
       XFile.fromData(
         bytes,
@@ -438,7 +463,11 @@ class _CameraScreenState extends State<CameraScreen>
         body: SafeArea(
           child: CapturedPhotoView(
             photoBytes: _capturedPhotoBytes,
+            mirrored: _isCapturedPhotoMirrored,
+            rotationQuarterTurns: _capturedPhotoQuarterTurns,
             onFlip: _mirrorCapturedPhoto,
+            onRotateClockwise: _rotateCapturedPhotoClockwise,
+            onRotateCounterClockwise: _rotateCapturedPhotoCounterClockwise,
             onRetake: _retakePhoto,
             onUse: () => unawaited(_useCapturedPhoto()),
           ),

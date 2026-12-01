@@ -115,5 +115,8 @@
     "torchUnavailable": "Dauerlicht ist auf diesem Gerät nicht verfügbar.",
     "retakePhoto": "Erneut aufnehmen",
     "usePhoto": "Foto verwenden",
-    "retry": "Erneut versuchen"
+    "retry": "Erneut versuchen",
+    "flipPhoto": "Foto spiegeln",
+    "rotatePhotoClockwise": "Foto im Uhrzeigersinn drehen",
+    "rotatePhotoCounterClockwise": "Foto gegen den Uhrzeigersinn drehen"
 }

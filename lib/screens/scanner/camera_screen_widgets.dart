@@ -8,14 +8,22 @@ import 'package:nursery/models/document_corners.dart';
 class CapturedPhotoView extends StatelessWidget {
   const CapturedPhotoView({
     required this.photoBytes,
+    required this.mirrored,
+    required this.rotationQuarterTurns,
     required this.onFlip,
+    required this.onRotateClockwise,
+    required this.onRotateCounterClockwise,
     required this.onRetake,
     required this.onUse,
     super.key,
   });
 
   final Future<Uint8List>? photoBytes;
+  final bool mirrored;
+  final int rotationQuarterTurns;
   final VoidCallback onFlip;
+  final VoidCallback onRotateClockwise;
+  final VoidCallback onRotateCounterClockwise;
   final VoidCallback onRetake;
   final VoidCallback onUse;
 
@@ -24,12 +32,22 @@ class CapturedPhotoView extends StatelessWidget {
     final localizations = AppLocalizations.of(context)!;
     return Column(
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        Wrap(
           children: [
             IconButton(
               icon: const Icon(Icons.flip_outlined),
               onPressed: photoBytes == null ? null : onFlip,
+              tooltip: localizations.flipPhoto,
+            ),
+            IconButton(
+              icon: const Icon(Icons.rotate_90_degrees_ccw_outlined),
+              onPressed: photoBytes == null ? null : onRotateCounterClockwise,
+              tooltip: localizations.rotatePhotoCounterClockwise,
+            ),
+            IconButton(
+              icon: const Icon(Icons.rotate_90_degrees_cw_outlined),
+              onPressed: photoBytes == null ? null : onRotateClockwise,
+              tooltip: localizations.rotatePhotoClockwise,
             ),
           ],
         ),
@@ -41,7 +59,16 @@ class CapturedPhotoView extends StatelessWidget {
                 future: photoBytes,
                 builder: (context, snapshot) {
                   if (snapshot.hasData) {
-                    return Image.memory(snapshot.data!, fit: BoxFit.contain);
+                    return Transform.flip(
+                      flipX: mirrored,
+                      child: RotatedBox(
+                        quarterTurns: rotationQuarterTurns,
+                        child: Image.memory(
+                          snapshot.data!,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+                    );
                   }
                   if (snapshot.hasError) {
                     return Center(
