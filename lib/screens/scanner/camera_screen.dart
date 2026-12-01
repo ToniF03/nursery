@@ -8,6 +8,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/document_scanner/document_scanner_pipeline.dart';
 import 'package:nursery/core/document_scanner/processing/captured_image_processor.dart';
 import 'package:nursery/core/document_scanner/processing/image_helper.dart';
+import 'package:nursery/core/document_scanner/processing/image_transformer.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/models/document_corners.dart';
 import 'package:nursery/screens/scanner/camera_screen_widgets.dart';
@@ -347,6 +348,15 @@ class _CameraScreenState extends State<CameraScreen>
     }
   }
 
+  void _mirrorCapturedPhoto() {
+    final photoBytes = _capturedPhotoBytes;
+    if (photoBytes == null) return;
+
+    setState(() {
+      _capturedPhotoBytes = photoBytes.then(mirrorImage);
+    });
+  }
+
   Future<void> _useCapturedPhoto() async {
     final bytes = await _capturedPhotoBytes;
     if (bytes == null || !mounted) return;
@@ -428,6 +438,7 @@ class _CameraScreenState extends State<CameraScreen>
         body: SafeArea(
           child: CapturedPhotoView(
             photoBytes: _capturedPhotoBytes,
+            onFlip: _mirrorCapturedPhoto,
             onRetake: _retakePhoto,
             onUse: () => unawaited(_useCapturedPhoto()),
           ),

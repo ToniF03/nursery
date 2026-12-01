@@ -8,52 +8,71 @@ import 'package:nursery/models/document_corners.dart';
 class CapturedPhotoView extends StatelessWidget {
   const CapturedPhotoView({
     required this.photoBytes,
+    required this.onFlip,
     required this.onRetake,
     required this.onUse,
     super.key,
   });
 
   final Future<Uint8List>? photoBytes;
+  final VoidCallback onFlip;
   final VoidCallback onRetake;
   final VoidCallback onUse;
 
   @override
   Widget build(BuildContext context) {
     final localizations = AppLocalizations.of(context)!;
-    return Stack(
-      fit: StackFit.expand,
+    return Column(
       children: [
-        FutureBuilder<Uint8List>(
-          future: photoBytes,
-          builder: (context, snapshot) {
-            if (snapshot.hasData) {
-              return Image.memory(snapshot.data!, fit: BoxFit.contain);
-            }
-            if (snapshot.hasError) {
-              return Center(child: Text(localizations.cameraCaptureFailed));
-            }
-            return const Center(child: CircularProgressIndicator());
-          },
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            IconButton(
+              icon: const Icon(Icons.flip_outlined),
+              onPressed: photoBytes == null ? null : onFlip,
+            ),
+          ],
         ),
-        Positioned(
-          left: 16,
-          right: 16,
-          bottom: 24,
-          child: Row(
+        Expanded(
+          child: Stack(
+            fit: StackFit.expand,
             children: [
-              Expanded(
-                child: OutlinedButton.icon(
-                  onPressed: onRetake,
-                  icon: const Icon(Icons.refresh),
-                  label: Text(localizations.retakePhoto),
-                ),
+              FutureBuilder<Uint8List>(
+                future: photoBytes,
+                builder: (context, snapshot) {
+                  if (snapshot.hasData) {
+                    return Image.memory(snapshot.data!, fit: BoxFit.contain);
+                  }
+                  if (snapshot.hasError) {
+                    return Center(
+                      child: Text(localizations.cameraCaptureFailed),
+                    );
+                  }
+                  return const Center(child: CircularProgressIndicator());
+                },
               ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: ElevatedButton.icon(
-                  onPressed: onUse,
-                  icon: const Icon(Icons.check),
-                  label: Text(localizations.usePhoto),
+              Positioned(
+                left: 16,
+                right: 16,
+                bottom: 24,
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: OutlinedButton.icon(
+                        onPressed: onRetake,
+                        icon: const Icon(Icons.refresh),
+                        label: Text(localizations.retakePhoto),
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: ElevatedButton.icon(
+                        onPressed: onUse,
+                        icon: const Icon(Icons.check),
+                        label: Text(localizations.usePhoto),
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ],

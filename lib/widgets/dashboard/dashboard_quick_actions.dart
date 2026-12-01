@@ -61,7 +61,7 @@ class DashboardQuickActions extends StatelessWidget {
                 },
               ),
               QuickActionButton(
-                icon: Icons.scanner_outlined,
+                icon: Icons.document_scanner_outlined,
                 label: AppLocalizations.of(context)!.scanDocument,
                 onPressed: () {
                   Navigator.of(context).push(
