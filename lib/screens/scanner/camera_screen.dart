@@ -7,11 +7,28 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/document_scanner/document_scanner_pipeline.dart';
 import 'package:nursery/core/document_scanner/processing/captured_image_processor.dart';
+import 'package:nursery/core/document_scanner/processing/image_helper.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/models/document_corners.dart';
 import 'package:nursery/screens/scanner/camera_screen_widgets.dart';
 
 enum _ScannerFlashMode { off, capture, torch }
+
+class _CameraOverlayState {
+  const _CameraOverlayState({
+    required this.corners,
+    required this.imageWidth,
+    required this.imageHeight,
+    required this.rotationDegrees,
+    required this.mirrored,
+  });
+
+  final DocumentCorners? corners;
+  final int imageWidth;
+  final int imageHeight;
+  final int rotationDegrees;
+  final bool mirrored;
+}
 
 class CameraScreen extends StatefulWidget {
   const CameraScreen({super.key});
@@ -46,6 +63,7 @@ class _CameraScreenState extends State<CameraScreen>
   // Prevents delayed results from a previous initialization from
   // overwriting the state after a lifecycle change or a retry.
   int _initializationRequest = 0;
+  final ValueNotifier<_CameraOverlayState?> _overlayState = ValueNotifier(null);
 
   bool get _isCameraSupported =>
       kIsWeb ||
@@ -141,6 +159,7 @@ class _CameraScreenState extends State<CameraScreen>
         _isChangingFlash = false;
         _isInitializing = false;
       });
+      _publishOverlay(controller);
     } on CameraException catch (error) {
       if (controller != null) {
         if (identical(_initializingController, controller)) {
@@ -391,6 +410,7 @@ class _CameraScreenState extends State<CameraScreen>
     WidgetsBinding.instance.removeObserver(this);
     _initializationRequest++;
     unawaited(_releaseCamera());
+    _overlayState.dispose();
     super.dispose();
   }
 
@@ -437,18 +457,18 @@ class _CameraScreenState extends State<CameraScreen>
     } else if (controller != null && controller.value.isInitialized) {
       final cameraPreview = CameraPreview(
         controller,
-        child: IgnorePointer(
-          child: DocumentCornersOverlay(
-            corners: _documentCorners,
-            imageWidth: _frameWidth,
-            imageHeight: _frameHeight,
-            rotationDegrees: _previewRotationDegrees(controller),
-            mirrored:
-                defaultTargetPlatform == TargetPlatform.windows ||
-                (controller.description.lensDirection ==
-                        CameraLensDirection.front &&
-                    defaultTargetPlatform != TargetPlatform.linux &&
-                    defaultTargetPlatform != TargetPlatform.macOS),
+        child: ValueListenableBuilder<_CameraOverlayState?>(
+          valueListenable: _overlayState,
+          builder: (context, overlay, child) => IgnorePointer(
+            child: DocumentCornersOverlay(
+              corners: overlay?.corners,
+              imageWidth: overlay?.imageWidth ?? 0,
+              imageHeight: overlay?.imageHeight ?? 0,
+              rotationDegrees:
+                  overlay?.rotationDegrees ??
+                  _previewRotationDegrees(controller),
+              mirrored: overlay?.mirrored ?? _previewIsMirrored(controller),
+            ),
           ),
         ),
       );
@@ -594,7 +614,7 @@ class _CameraScreenState extends State<CameraScreen>
         _processingError != null ||
         (_lastProcessedFrameAt != null &&
             now.difference(_lastProcessedFrameAt!) <
-                const Duration(milliseconds: 150))) {
+                const Duration(milliseconds: 200))) {
       return;
     }
 
@@ -603,7 +623,14 @@ class _CameraScreenState extends State<CameraScreen>
     final generation = _frameProcessingGeneration;
 
     try {
-      final corners = const DocumentScannerPipeline().process(frame);
+      final sampled = cameraImageToGrayscaleFrame(frame, maxDimension: 360);
+      final corners = await compute(detectSampledDocumentFrame, {
+        'pixels': sampled.pixels,
+        'width': sampled.width,
+        'height': sampled.height,
+        'sourceWidth': sampled.sourceWidth,
+        'sourceHeight': sampled.sourceHeight,
+      });
       if (mounted && generation == _frameProcessingGeneration) {
         final now = DateTime.now();
         final heldCorners =
@@ -611,21 +638,21 @@ class _CameraScreenState extends State<CameraScreen>
             _lastCornersDetectedAt != null &&
             now.difference(_lastCornersDetectedAt!) <
                 const Duration(milliseconds: 1500);
-        setState(() {
-          if (corners != null) {
-            _documentCorners = _stabilizeCorners(
-              _documentCorners,
-              corners,
-              frame.width,
-              frame.height,
-            );
-            _lastCornersDetectedAt = now;
-          } else if (!heldCorners) {
-            _documentCorners = null;
-          }
-          _frameWidth = frame.width;
-          _frameHeight = frame.height;
-        });
+        if (corners != null) {
+          _documentCorners = _stabilizeCorners(
+            _documentCorners,
+            corners,
+            frame.width,
+            frame.height,
+          );
+          _lastCornersDetectedAt = now;
+        } else if (!heldCorners) {
+          _documentCorners = null;
+        }
+        _frameWidth = frame.width;
+        _frameHeight = frame.height;
+        final controller = _controller;
+        if (controller != null) _publishOverlay(controller);
       }
     } on FormatException catch (error) {
       _reportProcessingError(error.message);
@@ -633,6 +660,22 @@ class _CameraScreenState extends State<CameraScreen>
       _isProcessingFrame = false;
     }
   }
+
+  void _publishOverlay(CameraController controller) {
+    _overlayState.value = _CameraOverlayState(
+      corners: _documentCorners,
+      imageWidth: _frameWidth,
+      imageHeight: _frameHeight,
+      rotationDegrees: _previewRotationDegrees(controller),
+      mirrored: _previewIsMirrored(controller),
+    );
+  }
+
+  bool _previewIsMirrored(CameraController controller) =>
+      defaultTargetPlatform == TargetPlatform.windows ||
+      (controller.description.lensDirection == CameraLensDirection.front &&
+          defaultTargetPlatform != TargetPlatform.linux &&
+          defaultTargetPlatform != TargetPlatform.macOS);
 
   int _previewRotationDegrees(CameraController controller) {
     if (defaultTargetPlatform == TargetPlatform.windows ||

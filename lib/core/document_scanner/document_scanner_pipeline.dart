@@ -15,6 +15,10 @@ class DocumentScannerPipeline {
 
   DocumentCorners? process(CameraImage frame) {
     final sampled = cameraImageToGrayscaleFrame(frame, maxDimension: 480);
+    return processSampled(sampled);
+  }
+
+  DocumentCorners? processSampled(CameraGrayscaleFrame sampled) {
     final corners = detect(sampled.pixels, sampled.width, sampled.height);
     if (corners == null) return null;
     return _scaleCorners(
@@ -119,4 +123,16 @@ class DocumentScannerPipeline {
       bottomLeft: scale(corners.bottomLeft),
     );
   }
+}
+
+/// Isolate entry point for analyzing a sampled grayscale camera frame.
+DocumentCorners? detectSampledDocumentFrame(Map<String, Object?> request) {
+  final frame = CameraGrayscaleFrame(
+    pixels: request['pixels']! as Uint8List,
+    width: request['width']! as int,
+    height: request['height']! as int,
+    sourceWidth: request['sourceWidth']! as int,
+    sourceHeight: request['sourceHeight']! as int,
+  );
+  return const DocumentScannerPipeline().processSampled(frame);
 }
