@@ -5,9 +5,14 @@ import 'package:nursery/widgets/not_implemented_dialog.dart';
 import 'package:nursery/widgets/pill.dart';
 
 class MainDrawer extends StatefulWidget {
-  const MainDrawer({super.key, required this.onSelectedMobileIndex});
+  const MainDrawer({
+    super.key,
+    required this.onSelectedMobileIndex,
+    required this.onDashboardTap,
+  });
 
   final ValueChanged<int> onSelectedMobileIndex;
+  final VoidCallback onDashboardTap;
 
   @override
   State<MainDrawer> createState() => MainDrawerState();
@@ -74,9 +79,7 @@ class MainDrawerState extends State<MainDrawer> {
                       label: l10n.dashboard,
                       onTap: () {
                         widget.onSelectedMobileIndex(0);
-                        Navigator.of(
-                          context,
-                        ).popUntil((route) => route.isFirst);
+                        widget.onDashboardTap();
                       },
                     ),
                     _buildDrawerTile(

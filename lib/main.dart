@@ -19,6 +19,10 @@ Future<void> main() async {
 class Nursery extends StatelessWidget {
   const Nursery({super.key});
   static const Color primaryColor = Color(0xFF4A9B9B);
+  static const localizationsDelegates = <LocalizationsDelegate<dynamic>>[
+    ...AppLocalizations.localizationsDelegates,
+    ...GlobalMaterialLocalizations.delegates,
+  ];
 
   // This widget is the root of your application.
   @override
@@ -48,7 +52,7 @@ class Nursery extends StatelessWidget {
               ),
             ),
           ),
-          home: const MyHomePage(),
+          home: const NurseryHomePage(),
           locale: locale,
           // If the device locale is not supported, always fall back to English.
           localeResolutionCallback: (deviceLocale, supportedLocales) {
@@ -61,7 +65,7 @@ class Nursery extends StatelessWidget {
             }
             return const Locale('en');
           },
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          localizationsDelegates: Nursery.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
         );
       },
@@ -69,17 +73,18 @@ class Nursery extends StatelessWidget {
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key});
+class NurseryHomePage extends StatefulWidget {
+  const NurseryHomePage({super.key});
 
   @override
-  State<MyHomePage> createState() => _MyHomePageState();
+  State<NurseryHomePage> createState() => _NurseryHomePageState();
 }
 
-class _MyHomePageState extends State<MyHomePage> {
+class _NurseryHomePageState extends State<NurseryHomePage> {
   // Tracks the mobile tab, login status, and auth stream subscription.
   int _selectedMobileIndex = 0;
   bool _isLoggedIn = false;
+  final _contentNavigatorKey = GlobalKey<NavigatorState>();
   StreamSubscription<AuthState>? _authSubscription;
 
   @override
@@ -126,16 +131,28 @@ class _MyHomePageState extends State<MyHomePage> {
                       _selectedMobileIndex = index;
                     });
                   },
+                  onDashboardTap: () {
+                    _contentNavigatorKey.currentState!.popUntil(
+                      (route) => route.isFirst,
+                    );
+                  },
                 ),
 
               Expanded(
-                child: AuthGate(
-                  onAuthStateChanged: (value) {
-                    if (_isLoggedIn == value) return;
-                    setState(() {
-                      _isLoggedIn = value;
-                    });
-                  },
+                // Keep pushed pages inside the content area, beside the sidebar.
+                child: Navigator(
+                  key: _contentNavigatorKey,
+                  onGenerateRoute: (settings) => MaterialPageRoute<void>(
+                    settings: settings,
+                    builder: (context) => AuthGate(
+                      onAuthStateChanged: (value) {
+                        if (_isLoggedIn == value) return;
+                        setState(() {
+                          _isLoggedIn = value;
+                        });
+                      },
+                    ),
+                  ),
                 ),
               ),
             ],

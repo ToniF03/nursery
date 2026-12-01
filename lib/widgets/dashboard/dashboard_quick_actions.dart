@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
 import 'package:nursery/l10n/app_localizations.dart';
+import 'package:nursery/screens/scanner/camera_screen.dart';
 import 'package:nursery/widgets/horizontal_fade_list.dart';
 import 'package:nursery/widgets/not_implemented_dialog.dart';
 import 'package:nursery/widgets/quick_action_button.dart';
@@ -63,9 +64,10 @@ class DashboardQuickActions extends StatelessWidget {
                 icon: Icons.scanner_outlined,
                 label: AppLocalizations.of(context)!.scanDocument,
                 onPressed: () {
-                  showDialog(
-                    context: context,
-                    builder: (context) => const NotImplementedDialog(),
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (context) => const CameraScreen(),
+                    ),
                   );
                 },
               ),

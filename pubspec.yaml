@@ -28,6 +28,8 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
+  camera: ^0.12.2
+  camera_desktop: ^2.0.0
   cupertino_icons: ^2.0.0
   flutter:
     sdk: flutter
@@ -37,8 +39,11 @@ dependencies:
     sdk: flutter
     
   flutter_svg: ^2.0.7
+  image: ^4.13.1
   intl: any
   material_ui: ^1.11.1
+  path: ^1.9.1
+  path_provider: ^2.1.6
   supabase_flutter: ^2.16.0
 
 

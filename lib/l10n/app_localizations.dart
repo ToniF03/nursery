@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_de.dart';
@@ -76,14 +76,17 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegates.
+  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
+  /// and GlobalWidgetsLocalizations.delegate.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
     delegate,
-    ...GlobalMaterialLocalizations.delegates,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
   ];
 
   /// A list of this localizations delegate's supported locales.
@@ -470,17 +473,35 @@ abstract class AppLocalizations {
   /// **'Early'**
   String get early;
 
+  /// No description provided for @earlyShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Early Shift'**
+  String get earlyShift;
+
   /// No description provided for @late.
   ///
   /// In en, this message translates to:
   /// **'Late'**
   String get late;
 
+  /// No description provided for @lateShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Late Shift'**
+  String get lateShift;
+
   /// No description provided for @night.
   ///
   /// In en, this message translates to:
   /// **'Night'**
   String get night;
+
+  /// No description provided for @nightShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Night Shift'**
+  String get nightShift;
 
   /// No description provided for @notes.
   ///
@@ -511,6 +532,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Scan Document'**
   String get scanDocument;
+
+  /// No description provided for @cameraUnsupported.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is not available on this platform.'**
+  String get cameraUnsupported;
+
+  /// No description provided for @cameraUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No camera was found on this device.'**
+  String get cameraUnavailable;
+
+  /// No description provided for @cameraAccessDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access was denied. Allow access in your device settings.'**
+  String get cameraAccessDenied;
+
+  /// No description provided for @cameraStartFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera could not be started.'**
+  String get cameraStartFailed;
+
+  /// No description provided for @cameraCaptureFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The photo could not be captured.'**
+  String get cameraCaptureFailed;
+
+  /// No description provided for @takePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photo'**
+  String get takePhoto;
+
+  /// No description provided for @retakePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Retake'**
+  String get retakePhoto;
+
+  /// No description provided for @usePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Use photo'**
+  String get usePhoto;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get retry;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

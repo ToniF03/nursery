@@ -206,10 +206,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get early => 'Early';
 
   @override
+  String get earlyShift => 'Early Shift';
+
+  @override
   String get late => 'Late';
 
   @override
+  String get lateShift => 'Late Shift';
+
+  @override
   String get night => 'Night';
+
+  @override
+  String get nightShift => 'Night Shift';
 
   @override
   String get notes => 'Notes';
@@ -225,4 +234,31 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scanDocument => 'Scan Document';
+
+  @override
+  String get cameraUnsupported => 'Camera access is not available on this platform.';
+
+  @override
+  String get cameraUnavailable => 'No camera was found on this device.';
+
+  @override
+  String get cameraAccessDenied => 'Camera access was denied. Allow access in your device settings.';
+
+  @override
+  String get cameraStartFailed => 'The camera could not be started.';
+
+  @override
+  String get cameraCaptureFailed => 'The photo could not be captured.';
+
+  @override
+  String get takePhoto => 'Take photo';
+
+  @override
+  String get retakePhoto => 'Retake';
+
+  @override
+  String get usePhoto => 'Use photo';
+
+  @override
+  String get retry => 'Try again';
 }

@@ -206,10 +206,19 @@ class AppLocalizationsDe extends AppLocalizations {
   String get early => 'Früh';
 
   @override
+  String get earlyShift => 'Frühschicht';
+
+  @override
   String get late => 'Spät';
 
   @override
+  String get lateShift => 'Spätschicht';
+
+  @override
   String get night => 'Nacht';
+
+  @override
+  String get nightShift => 'Nachtschicht';
 
   @override
   String get notes => 'Notizen';
@@ -225,4 +234,31 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get scanDocument => 'Dokument scannen';
+
+  @override
+  String get cameraUnsupported => 'Die Kamerafunktion ist auf dieser Plattform nicht verfügbar.';
+
+  @override
+  String get cameraUnavailable => 'Auf diesem Gerät wurde keine Kamera gefunden.';
+
+  @override
+  String get cameraAccessDenied => 'Der Kamerazugriff wurde verweigert. Erlaube den Zugriff in den Geräteeinstellungen.';
+
+  @override
+  String get cameraStartFailed => 'Die Kamera konnte nicht gestartet werden.';
+
+  @override
+  String get cameraCaptureFailed => 'Das Foto konnte nicht aufgenommen werden.';
+
+  @override
+  String get takePhoto => 'Foto aufnehmen';
+
+  @override
+  String get retakePhoto => 'Erneut aufnehmen';
+
+  @override
+  String get usePhoto => 'Foto verwenden';
+
+  @override
+  String get retry => 'Erneut versuchen';
 }
