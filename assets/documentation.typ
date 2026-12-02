@@ -710,6 +710,12 @@ A test account has already been set up for the application. It can be accessed u
   "The login page allows registered users to access their user accounts. To do so, they enter their username and password. New companies can join the Nursery family by clicking the \"Request Access as an Organization\" button. \nAfter successfully logging in, the user is redirected to the app's dashboard."
 )
 
+#wireframe-box(
+  title: "Dashboard",
+  img-path: "images/wireframes/dashboard.png",
+  "The dashboard provides an overview of the current time, staff ratio, alerts, and timeline entries. Quick-action controls are already visible, but their underlying workflows currently display a not-implemented dialog. The dashboard is designed to be responsive and adapts to different screen sizes and orientations. The layout is optimized for both mobile and desktop devices, ensuring a consistent user experience across platforms. The dashboard is the central hub of the application, providing users with quick access to essential information and actions. It serves as the starting point for navigating to other features and functionalities within the app."
+)
+
 = Tools
 == Programming language and used Version
 The application was developed using the Flutter framework in the Dart programming language. Flutter enables the development of cross-platform applications from a single codebase for Android, iOS, the web, and desktop systems.
