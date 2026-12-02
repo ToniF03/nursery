@@ -1,3 +1,9 @@
+"""
+Test the OCR CNN model.
+This script loads a batch of images from the training dataset 
+and passes them through the OCR CNN model
+"""
+
 from pathlib import Path
 
 import torch
@@ -16,9 +22,11 @@ IMAGES = BASE_DIR / "dataset"
 def main():
     """
     Test the OCR CNN model.
-    This script loads a batch of images from the training dataset and passes them through the OCR CNN model. It prints the input and output shapes, as well as the number of trainable parameters in the model.
+    This script loads a batch of images from the training dataset 
+    and passes them through the OCR CNN model. 
+    It prints the input and output shapes, 
+    as well as the number of trainable parameters in the model.
     """
-    
     # Load a real training batch.
     loader = create_dataloader(
         labels_path=LABELS,
