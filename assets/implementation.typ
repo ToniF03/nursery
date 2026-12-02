@@ -322,3 +322,26 @@ The pipeline is CPU-based and intentionally analyzes reduced live frames. Detect
 - `lib/models/contour.dart`, `document_corners.dart`, and `sobel_result.dart` — typed contour, corner and gradient data.
 - `test/core/` scanner tests — detector, edge closing, image helpers and captured-image processor.
 - `test/camera_screen_test.dart` — camera screen behavior.
+
+= OCR (Optical Character Recognition)
+
+== Goal and User-Visible Behavior
+
+The goal of the OCR component is to extract text from images of documents, such as scanned pages or photos of text. The user-visible behavior includes the ability to recognize and extract text from various sources, including printed materials, handwritten notes, and digital images.
+
+== Live Detection and Recognition Pipeline
+
+The live detection and recognition pipeline integrates the document scanner with the OCR component to provide real-time text extraction from live camera feeds.
+
+```
+Stabilized image corners from document scanner
+  -> sample grayscale image
+  -> Gaussian blur
+  -> Tresholding
+  -> Deskewing
+  -> Morphological Operations
+  -> Contrast Enhancement
+```
+
+== Source Files and Tests
+- 'ml/ocr/ocr/config/charset.py' - Character set configuration for OCR

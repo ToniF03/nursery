@@ -162,6 +162,11 @@ lib/
 ├── main.dart                       # Application entry point
 └── l10n.yaml                       # Localization configuration
 
+ml/
+└── ocr/
+    └── config/
+        └── charset.py
+
 test/
 ├── demo_employee_data_generator_test.dart # Employee generator tests
 ├── demo_patient_data_generator_test.dart  # Patient generator tests

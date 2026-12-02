@@ -1,0 +1,400 @@
+{"image": "generated/images/000686.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000686"}
+{"image": "generated/augmented/images/0002058.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000686"}
+{"image": "generated/augmented/images/0002059.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000686"}
+{"image": "generated/augmented/images/0002060.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000686"}
+{"image": "generated/images/000214.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000214"}
+{"image": "generated/augmented/images/0000642.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000214"}
+{"image": "generated/augmented/images/0000643.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000214"}
+{"image": "generated/augmented/images/0000644.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000214"}
+{"image": "generated/images/000363.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000363"}
+{"image": "generated/augmented/images/0001089.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000363"}
+{"image": "generated/augmented/images/0001090.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000363"}
+{"image": "generated/augmented/images/0001091.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000363"}
+{"image": "generated/images/000379.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000379"}
+{"image": "generated/augmented/images/0001137.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000379"}
+{"image": "generated/augmented/images/0001138.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000379"}
+{"image": "generated/augmented/images/0001139.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000379"}
+{"image": "generated/images/000166.png", "text": "Patient: Max Mustermann", "group_id": "sample_000166"}
+{"image": "generated/augmented/images/0000498.png", "text": "Patient: Max Mustermann", "group_id": "sample_000166"}
+{"image": "generated/augmented/images/0000499.png", "text": "Patient: Max Mustermann", "group_id": "sample_000166"}
+{"image": "generated/augmented/images/0000500.png", "text": "Patient: Max Mustermann", "group_id": "sample_000166"}
+{"image": "generated/images/000373.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000373"}
+{"image": "generated/augmented/images/0001119.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000373"}
+{"image": "generated/augmented/images/0001120.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000373"}
+{"image": "generated/augmented/images/0001121.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000373"}
+{"image": "generated/images/000854.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000854"}
+{"image": "generated/augmented/images/0002562.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000854"}
+{"image": "generated/augmented/images/0002563.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000854"}
+{"image": "generated/augmented/images/0002564.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000854"}
+{"image": "generated/images/000650.png", "text": "CRP: 12 mg/l", "group_id": "sample_000650"}
+{"image": "generated/augmented/images/0001950.png", "text": "CRP: 12 mg/l", "group_id": "sample_000650"}
+{"image": "generated/augmented/images/0001951.png", "text": "CRP: 12 mg/l", "group_id": "sample_000650"}
+{"image": "generated/augmented/images/0001952.png", "text": "CRP: 12 mg/l", "group_id": "sample_000650"}
+{"image": "generated/images/000464.png", "text": "CRP: 12 mg/l", "group_id": "sample_000464"}
+{"image": "generated/augmented/images/0001392.png", "text": "CRP: 12 mg/l", "group_id": "sample_000464"}
+{"image": "generated/augmented/images/0001393.png", "text": "CRP: 12 mg/l", "group_id": "sample_000464"}
+{"image": "generated/augmented/images/0001394.png", "text": "CRP: 12 mg/l", "group_id": "sample_000464"}
+{"image": "generated/images/000954.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000954"}
+{"image": "generated/augmented/images/0002862.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000954"}
+{"image": "generated/augmented/images/0002863.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000954"}
+{"image": "generated/augmented/images/0002864.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000954"}
+{"image": "generated/images/000947.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000947"}
+{"image": "generated/augmented/images/0002841.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000947"}
+{"image": "generated/augmented/images/0002842.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000947"}
+{"image": "generated/augmented/images/0002843.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000947"}
+{"image": "generated/images/000103.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000103"}
+{"image": "generated/augmented/images/0000309.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000103"}
+{"image": "generated/augmented/images/0000310.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000103"}
+{"image": "generated/augmented/images/0000311.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000103"}
+{"image": "generated/images/000887.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000887"}
+{"image": "generated/augmented/images/0002661.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000887"}
+{"image": "generated/augmented/images/0002662.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000887"}
+{"image": "generated/augmented/images/0002663.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000887"}
+{"image": "generated/images/000978.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000978"}
+{"image": "generated/augmented/images/0002934.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000978"}
+{"image": "generated/augmented/images/0002935.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000978"}
+{"image": "generated/augmented/images/0002936.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000978"}
+{"image": "generated/images/000875.png", "text": "CRP: 12 mg/l", "group_id": "sample_000875"}
+{"image": "generated/augmented/images/0002625.png", "text": "CRP: 12 mg/l", "group_id": "sample_000875"}
+{"image": "generated/augmented/images/0002626.png", "text": "CRP: 12 mg/l", "group_id": "sample_000875"}
+{"image": "generated/augmented/images/0002627.png", "text": "CRP: 12 mg/l", "group_id": "sample_000875"}
+{"image": "generated/images/000081.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000081"}
+{"image": "generated/augmented/images/0000243.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000081"}
+{"image": "generated/augmented/images/0000244.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000081"}
+{"image": "generated/augmented/images/0000245.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000081"}
+{"image": "generated/images/000296.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000296"}
+{"image": "generated/augmented/images/0000888.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000296"}
+{"image": "generated/augmented/images/0000889.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000296"}
+{"image": "generated/augmented/images/0000890.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000296"}
+{"image": "generated/images/000791.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000791"}
+{"image": "generated/augmented/images/0002373.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000791"}
+{"image": "generated/augmented/images/0002374.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000791"}
+{"image": "generated/augmented/images/0002375.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000791"}
+{"image": "generated/images/000233.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000233"}
+{"image": "generated/augmented/images/0000699.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000233"}
+{"image": "generated/augmented/images/0000700.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000233"}
+{"image": "generated/augmented/images/0000701.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000233"}
+{"image": "generated/images/000677.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000677"}
+{"image": "generated/augmented/images/0002031.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000677"}
+{"image": "generated/augmented/images/0002032.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000677"}
+{"image": "generated/augmented/images/0002033.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000677"}
+{"image": "generated/images/000046.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000046"}
+{"image": "generated/augmented/images/0000138.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000046"}
+{"image": "generated/augmented/images/0000139.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000046"}
+{"image": "generated/augmented/images/0000140.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000046"}
+{"image": "generated/images/000071.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000071"}
+{"image": "generated/augmented/images/0000213.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000071"}
+{"image": "generated/augmented/images/0000214.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000071"}
+{"image": "generated/augmented/images/0000215.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000071"}
+{"image": "generated/images/000721.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000721"}
+{"image": "generated/augmented/images/0002163.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000721"}
+{"image": "generated/augmented/images/0002164.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000721"}
+{"image": "generated/augmented/images/0002165.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000721"}
+{"image": "generated/images/000196.png", "text": "CRP: 12 mg/l", "group_id": "sample_000196"}
+{"image": "generated/augmented/images/0000588.png", "text": "CRP: 12 mg/l", "group_id": "sample_000196"}
+{"image": "generated/augmented/images/0000589.png", "text": "CRP: 12 mg/l", "group_id": "sample_000196"}
+{"image": "generated/augmented/images/0000590.png", "text": "CRP: 12 mg/l", "group_id": "sample_000196"}
+{"image": "generated/images/000591.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000591"}
+{"image": "generated/augmented/images/0001773.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000591"}
+{"image": "generated/augmented/images/0001774.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000591"}
+{"image": "generated/augmented/images/0001775.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000591"}
+{"image": "generated/images/000370.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000370"}
+{"image": "generated/augmented/images/0001110.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000370"}
+{"image": "generated/augmented/images/0001111.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000370"}
+{"image": "generated/augmented/images/0001112.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000370"}
+{"image": "generated/images/000882.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000882"}
+{"image": "generated/augmented/images/0002646.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000882"}
+{"image": "generated/augmented/images/0002647.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000882"}
+{"image": "generated/augmented/images/0002648.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000882"}
+{"image": "generated/images/000906.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000906"}
+{"image": "generated/augmented/images/0002718.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000906"}
+{"image": "generated/augmented/images/0002719.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000906"}
+{"image": "generated/augmented/images/0002720.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000906"}
+{"image": "generated/images/000633.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000633"}
+{"image": "generated/augmented/images/0001899.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000633"}
+{"image": "generated/augmented/images/0001900.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000633"}
+{"image": "generated/augmented/images/0001901.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000633"}
+{"image": "generated/images/000643.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000643"}
+{"image": "generated/augmented/images/0001929.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000643"}
+{"image": "generated/augmented/images/0001930.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000643"}
+{"image": "generated/augmented/images/0001931.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000643"}
+{"image": "generated/images/000849.png", "text": "Patient: Max Mustermann", "group_id": "sample_000849"}
+{"image": "generated/augmented/images/0002547.png", "text": "Patient: Max Mustermann", "group_id": "sample_000849"}
+{"image": "generated/augmented/images/0002548.png", "text": "Patient: Max Mustermann", "group_id": "sample_000849"}
+{"image": "generated/augmented/images/0002549.png", "text": "Patient: Max Mustermann", "group_id": "sample_000849"}
+{"image": "generated/images/000300.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000300"}
+{"image": "generated/augmented/images/0000900.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000300"}
+{"image": "generated/augmented/images/0000901.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000300"}
+{"image": "generated/augmented/images/0000902.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000300"}
+{"image": "generated/images/000565.png", "text": "CRP: 12 mg/l", "group_id": "sample_000565"}
+{"image": "generated/augmented/images/0001695.png", "text": "CRP: 12 mg/l", "group_id": "sample_000565"}
+{"image": "generated/augmented/images/0001696.png", "text": "CRP: 12 mg/l", "group_id": "sample_000565"}
+{"image": "generated/augmented/images/0001697.png", "text": "CRP: 12 mg/l", "group_id": "sample_000565"}
+{"image": "generated/images/000080.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000080"}
+{"image": "generated/augmented/images/0000240.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000080"}
+{"image": "generated/augmented/images/0000241.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000080"}
+{"image": "generated/augmented/images/0000242.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000080"}
+{"image": "generated/images/000387.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000387"}
+{"image": "generated/augmented/images/0001161.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000387"}
+{"image": "generated/augmented/images/0001162.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000387"}
+{"image": "generated/augmented/images/0001163.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000387"}
+{"image": "generated/images/000127.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000127"}
+{"image": "generated/augmented/images/0000381.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000127"}
+{"image": "generated/augmented/images/0000382.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000127"}
+{"image": "generated/augmented/images/0000383.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000127"}
+{"image": "generated/images/000549.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000549"}
+{"image": "generated/augmented/images/0001647.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000549"}
+{"image": "generated/augmented/images/0001648.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000549"}
+{"image": "generated/augmented/images/0001649.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000549"}
+{"image": "generated/images/000470.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000470"}
+{"image": "generated/augmented/images/0001410.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000470"}
+{"image": "generated/augmented/images/0001411.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000470"}
+{"image": "generated/augmented/images/0001412.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000470"}
+{"image": "generated/images/000747.png", "text": "Patient: Max Mustermann", "group_id": "sample_000747"}
+{"image": "generated/augmented/images/0002241.png", "text": "Patient: Max Mustermann", "group_id": "sample_000747"}
+{"image": "generated/augmented/images/0002242.png", "text": "Patient: Max Mustermann", "group_id": "sample_000747"}
+{"image": "generated/augmented/images/0002243.png", "text": "Patient: Max Mustermann", "group_id": "sample_000747"}
+{"image": "generated/images/000044.png", "text": "Patient: Max Mustermann", "group_id": "sample_000044"}
+{"image": "generated/augmented/images/0000132.png", "text": "Patient: Max Mustermann", "group_id": "sample_000044"}
+{"image": "generated/augmented/images/0000133.png", "text": "Patient: Max Mustermann", "group_id": "sample_000044"}
+{"image": "generated/augmented/images/0000134.png", "text": "Patient: Max Mustermann", "group_id": "sample_000044"}
+{"image": "generated/images/000826.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000826"}
+{"image": "generated/augmented/images/0002478.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000826"}
+{"image": "generated/augmented/images/0002479.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000826"}
+{"image": "generated/augmented/images/0002480.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000826"}
+{"image": "generated/images/000270.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000270"}
+{"image": "generated/augmented/images/0000810.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000270"}
+{"image": "generated/augmented/images/0000811.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000270"}
+{"image": "generated/augmented/images/0000812.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000270"}
+{"image": "generated/images/000618.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000618"}
+{"image": "generated/augmented/images/0001854.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000618"}
+{"image": "generated/augmented/images/0001855.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000618"}
+{"image": "generated/augmented/images/0001856.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000618"}
+{"image": "generated/images/000352.png", "text": "Patient: Max Mustermann", "group_id": "sample_000352"}
+{"image": "generated/augmented/images/0001056.png", "text": "Patient: Max Mustermann", "group_id": "sample_000352"}
+{"image": "generated/augmented/images/0001057.png", "text": "Patient: Max Mustermann", "group_id": "sample_000352"}
+{"image": "generated/augmented/images/0001058.png", "text": "Patient: Max Mustermann", "group_id": "sample_000352"}
+{"image": "generated/images/000867.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000867"}
+{"image": "generated/augmented/images/0002601.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000867"}
+{"image": "generated/augmented/images/0002602.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000867"}
+{"image": "generated/augmented/images/0002603.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000867"}
+{"image": "generated/images/000367.png", "text": "Patient: Max Mustermann", "group_id": "sample_000367"}
+{"image": "generated/augmented/images/0001101.png", "text": "Patient: Max Mustermann", "group_id": "sample_000367"}
+{"image": "generated/augmented/images/0001102.png", "text": "Patient: Max Mustermann", "group_id": "sample_000367"}
+{"image": "generated/augmented/images/0001103.png", "text": "Patient: Max Mustermann", "group_id": "sample_000367"}
+{"image": "generated/images/000099.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000099"}
+{"image": "generated/augmented/images/0000297.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000099"}
+{"image": "generated/augmented/images/0000298.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000099"}
+{"image": "generated/augmented/images/0000299.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000099"}
+{"image": "generated/images/000389.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000389"}
+{"image": "generated/augmented/images/0001167.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000389"}
+{"image": "generated/augmented/images/0001168.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000389"}
+{"image": "generated/augmented/images/0001169.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000389"}
+{"image": "generated/images/000094.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000094"}
+{"image": "generated/augmented/images/0000282.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000094"}
+{"image": "generated/augmented/images/0000283.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000094"}
+{"image": "generated/augmented/images/0000284.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000094"}
+{"image": "generated/images/000990.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000990"}
+{"image": "generated/augmented/images/0002970.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000990"}
+{"image": "generated/augmented/images/0002971.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000990"}
+{"image": "generated/augmented/images/0002972.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000990"}
+{"image": "generated/images/000344.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000344"}
+{"image": "generated/augmented/images/0001032.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000344"}
+{"image": "generated/augmented/images/0001033.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000344"}
+{"image": "generated/augmented/images/0001034.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000344"}
+{"image": "generated/images/000781.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000781"}
+{"image": "generated/augmented/images/0002343.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000781"}
+{"image": "generated/augmented/images/0002344.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000781"}
+{"image": "generated/augmented/images/0002345.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000781"}
+{"image": "generated/images/000220.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000220"}
+{"image": "generated/augmented/images/0000660.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000220"}
+{"image": "generated/augmented/images/0000661.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000220"}
+{"image": "generated/augmented/images/0000662.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000220"}
+{"image": "generated/images/000159.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000159"}
+{"image": "generated/augmented/images/0000477.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000159"}
+{"image": "generated/augmented/images/0000478.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000159"}
+{"image": "generated/augmented/images/0000479.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000159"}
+{"image": "generated/images/000964.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000964"}
+{"image": "generated/augmented/images/0002892.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000964"}
+{"image": "generated/augmented/images/0002893.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000964"}
+{"image": "generated/augmented/images/0002894.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000964"}
+{"image": "generated/images/000348.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000348"}
+{"image": "generated/augmented/images/0001044.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000348"}
+{"image": "generated/augmented/images/0001045.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000348"}
+{"image": "generated/augmented/images/0001046.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000348"}
+{"image": "generated/images/000983.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000983"}
+{"image": "generated/augmented/images/0002949.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000983"}
+{"image": "generated/augmented/images/0002950.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000983"}
+{"image": "generated/augmented/images/0002951.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000983"}
+{"image": "generated/images/000714.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000714"}
+{"image": "generated/augmented/images/0002142.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000714"}
+{"image": "generated/augmented/images/0002143.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000714"}
+{"image": "generated/augmented/images/0002144.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000714"}
+{"image": "generated/images/000163.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000163"}
+{"image": "generated/augmented/images/0000489.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000163"}
+{"image": "generated/augmented/images/0000490.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000163"}
+{"image": "generated/augmented/images/0000491.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000163"}
+{"image": "generated/images/000825.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000825"}
+{"image": "generated/augmented/images/0002475.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000825"}
+{"image": "generated/augmented/images/0002476.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000825"}
+{"image": "generated/augmented/images/0002477.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000825"}
+{"image": "generated/images/000777.png", "text": "Patient: Max Mustermann", "group_id": "sample_000777"}
+{"image": "generated/augmented/images/0002331.png", "text": "Patient: Max Mustermann", "group_id": "sample_000777"}
+{"image": "generated/augmented/images/0002332.png", "text": "Patient: Max Mustermann", "group_id": "sample_000777"}
+{"image": "generated/augmented/images/0002333.png", "text": "Patient: Max Mustermann", "group_id": "sample_000777"}
+{"image": "generated/images/000006.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000006"}
+{"image": "generated/augmented/images/0000018.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000006"}
+{"image": "generated/augmented/images/0000019.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000006"}
+{"image": "generated/augmented/images/0000020.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000006"}
+{"image": "generated/images/000890.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000890"}
+{"image": "generated/augmented/images/0002670.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000890"}
+{"image": "generated/augmented/images/0002671.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000890"}
+{"image": "generated/augmented/images/0002672.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000890"}
+{"image": "generated/images/000828.png", "text": "Patient: Max Mustermann", "group_id": "sample_000828"}
+{"image": "generated/augmented/images/0002484.png", "text": "Patient: Max Mustermann", "group_id": "sample_000828"}
+{"image": "generated/augmented/images/0002485.png", "text": "Patient: Max Mustermann", "group_id": "sample_000828"}
+{"image": "generated/augmented/images/0002486.png", "text": "Patient: Max Mustermann", "group_id": "sample_000828"}
+{"image": "generated/images/000284.png", "text": "Patient: Max Mustermann", "group_id": "sample_000284"}
+{"image": "generated/augmented/images/0000852.png", "text": "Patient: Max Mustermann", "group_id": "sample_000284"}
+{"image": "generated/augmented/images/0000853.png", "text": "Patient: Max Mustermann", "group_id": "sample_000284"}
+{"image": "generated/augmented/images/0000854.png", "text": "Patient: Max Mustermann", "group_id": "sample_000284"}
+{"image": "generated/images/000603.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000603"}
+{"image": "generated/augmented/images/0001809.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000603"}
+{"image": "generated/augmented/images/0001810.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000603"}
+{"image": "generated/augmented/images/0001811.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000603"}
+{"image": "generated/images/000459.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000459"}
+{"image": "generated/augmented/images/0001377.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000459"}
+{"image": "generated/augmented/images/0001378.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000459"}
+{"image": "generated/augmented/images/0001379.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000459"}
+{"image": "generated/images/000225.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000225"}
+{"image": "generated/augmented/images/0000675.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000225"}
+{"image": "generated/augmented/images/0000676.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000225"}
+{"image": "generated/augmented/images/0000677.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000225"}
+{"image": "generated/images/000429.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000429"}
+{"image": "generated/augmented/images/0001287.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000429"}
+{"image": "generated/augmented/images/0001288.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000429"}
+{"image": "generated/augmented/images/0001289.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000429"}
+{"image": "generated/images/000986.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000986"}
+{"image": "generated/augmented/images/0002958.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000986"}
+{"image": "generated/augmented/images/0002959.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000986"}
+{"image": "generated/augmented/images/0002960.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000986"}
+{"image": "generated/images/000718.png", "text": "CRP: 12 mg/l", "group_id": "sample_000718"}
+{"image": "generated/augmented/images/0002154.png", "text": "CRP: 12 mg/l", "group_id": "sample_000718"}
+{"image": "generated/augmented/images/0002155.png", "text": "CRP: 12 mg/l", "group_id": "sample_000718"}
+{"image": "generated/augmented/images/0002156.png", "text": "CRP: 12 mg/l", "group_id": "sample_000718"}
+{"image": "generated/images/000665.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000665"}
+{"image": "generated/augmented/images/0001995.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000665"}
+{"image": "generated/augmented/images/0001996.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000665"}
+{"image": "generated/augmented/images/0001997.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000665"}
+{"image": "generated/images/000733.png", "text": "CRP: 12 mg/l", "group_id": "sample_000733"}
+{"image": "generated/augmented/images/0002199.png", "text": "CRP: 12 mg/l", "group_id": "sample_000733"}
+{"image": "generated/augmented/images/0002200.png", "text": "CRP: 12 mg/l", "group_id": "sample_000733"}
+{"image": "generated/augmented/images/0002201.png", "text": "CRP: 12 mg/l", "group_id": "sample_000733"}
+{"image": "generated/images/000203.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000203"}
+{"image": "generated/augmented/images/0000609.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000203"}
+{"image": "generated/augmented/images/0000610.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000203"}
+{"image": "generated/augmented/images/0000611.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000203"}
+{"image": "generated/images/000574.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000574"}
+{"image": "generated/augmented/images/0001722.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000574"}
+{"image": "generated/augmented/images/0001723.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000574"}
+{"image": "generated/augmented/images/0001724.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000574"}
+{"image": "generated/images/000027.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000027"}
+{"image": "generated/augmented/images/0000081.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000027"}
+{"image": "generated/augmented/images/0000082.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000027"}
+{"image": "generated/augmented/images/0000083.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000027"}
+{"image": "generated/images/000616.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000616"}
+{"image": "generated/augmented/images/0001848.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000616"}
+{"image": "generated/augmented/images/0001849.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000616"}
+{"image": "generated/augmented/images/0001850.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000616"}
+{"image": "generated/images/000517.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000517"}
+{"image": "generated/augmented/images/0001551.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000517"}
+{"image": "generated/augmented/images/0001552.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000517"}
+{"image": "generated/augmented/images/0001553.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000517"}
+{"image": "generated/images/000238.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000238"}
+{"image": "generated/augmented/images/0000714.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000238"}
+{"image": "generated/augmented/images/0000715.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000238"}
+{"image": "generated/augmented/images/0000716.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000238"}
+{"image": "generated/images/000223.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000223"}
+{"image": "generated/augmented/images/0000669.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000223"}
+{"image": "generated/augmented/images/0000670.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000223"}
+{"image": "generated/augmented/images/0000671.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000223"}
+{"image": "generated/images/000095.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000095"}
+{"image": "generated/augmented/images/0000285.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000095"}
+{"image": "generated/augmented/images/0000286.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000095"}
+{"image": "generated/augmented/images/0000287.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000095"}
+{"image": "generated/images/000030.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000030"}
+{"image": "generated/augmented/images/0000090.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000030"}
+{"image": "generated/augmented/images/0000091.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000030"}
+{"image": "generated/augmented/images/0000092.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000030"}
+{"image": "generated/images/000032.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000032"}
+{"image": "generated/augmented/images/0000096.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000032"}
+{"image": "generated/augmented/images/0000097.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000032"}
+{"image": "generated/augmented/images/0000098.png", "text": "Leukozyten: 8400 /µl", "group_id": "sample_000032"}
+{"image": "generated/images/000432.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000432"}
+{"image": "generated/augmented/images/0001296.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000432"}
+{"image": "generated/augmented/images/0001297.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000432"}
+{"image": "generated/augmented/images/0001298.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000432"}
+{"image": "generated/images/000604.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000604"}
+{"image": "generated/augmented/images/0001812.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000604"}
+{"image": "generated/augmented/images/0001813.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000604"}
+{"image": "generated/augmented/images/0001814.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000604"}
+{"image": "generated/images/000089.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000089"}
+{"image": "generated/augmented/images/0000267.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000089"}
+{"image": "generated/augmented/images/0000268.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000089"}
+{"image": "generated/augmented/images/0000269.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000089"}
+{"image": "generated/images/000558.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000558"}
+{"image": "generated/augmented/images/0001674.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000558"}
+{"image": "generated/augmented/images/0001675.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000558"}
+{"image": "generated/augmented/images/0001676.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000558"}
+{"image": "generated/images/000913.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000913"}
+{"image": "generated/augmented/images/0002739.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000913"}
+{"image": "generated/augmented/images/0002740.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000913"}
+{"image": "generated/augmented/images/0002741.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000913"}
+{"image": "generated/images/000758.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000758"}
+{"image": "generated/augmented/images/0002274.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000758"}
+{"image": "generated/augmented/images/0002275.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000758"}
+{"image": "generated/augmented/images/0002276.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000758"}
+{"image": "generated/images/000692.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000692"}
+{"image": "generated/augmented/images/0002076.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000692"}
+{"image": "generated/augmented/images/0002077.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000692"}
+{"image": "generated/augmented/images/0002078.png", "text": "Hämoglobin: 12,5 g/dl", "group_id": "sample_000692"}
+{"image": "generated/images/000104.png", "text": "CRP: 12 mg/l", "group_id": "sample_000104"}
+{"image": "generated/augmented/images/0000312.png", "text": "CRP: 12 mg/l", "group_id": "sample_000104"}
+{"image": "generated/augmented/images/0000313.png", "text": "CRP: 12 mg/l", "group_id": "sample_000104"}
+{"image": "generated/augmented/images/0000314.png", "text": "CRP: 12 mg/l", "group_id": "sample_000104"}
+{"image": "generated/images/000754.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000754"}
+{"image": "generated/augmented/images/0002262.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000754"}
+{"image": "generated/augmented/images/0002263.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000754"}
+{"image": "generated/augmented/images/0002264.png", "text": "Blutdruck: 120/80 mmHg", "group_id": "sample_000754"}
+{"image": "generated/images/000142.png", "text": "CRP: 12 mg/l", "group_id": "sample_000142"}
+{"image": "generated/augmented/images/0000426.png", "text": "CRP: 12 mg/l", "group_id": "sample_000142"}
+{"image": "generated/augmented/images/0000427.png", "text": "CRP: 12 mg/l", "group_id": "sample_000142"}
+{"image": "generated/augmented/images/0000428.png", "text": "CRP: 12 mg/l", "group_id": "sample_000142"}
+{"image": "generated/images/000228.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000228"}
+{"image": "generated/augmented/images/0000684.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000228"}
+{"image": "generated/augmented/images/0000685.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000228"}
+{"image": "generated/augmented/images/0000686.png", "text": "Temperatur: 38,5 °C", "group_id": "sample_000228"}
+{"image": "generated/images/000250.png", "text": "Patient: Max Mustermann", "group_id": "sample_000250"}
+{"image": "generated/augmented/images/0000750.png", "text": "Patient: Max Mustermann", "group_id": "sample_000250"}
+{"image": "generated/augmented/images/0000751.png", "text": "Patient: Max Mustermann", "group_id": "sample_000250"}
+{"image": "generated/augmented/images/0000752.png", "text": "Patient: Max Mustermann", "group_id": "sample_000250"}
+{"image": "generated/images/000281.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000281"}
+{"image": "generated/augmented/images/0000843.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000281"}
+{"image": "generated/augmented/images/0000844.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000281"}
+{"image": "generated/augmented/images/0000845.png", "text": "Geburtsdatum: 12.05.1965", "group_id": "sample_000281"}
+{"image": "generated/images/000759.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000759"}
+{"image": "generated/augmented/images/0002277.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000759"}
+{"image": "generated/augmented/images/0002278.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000759"}
+{"image": "generated/augmented/images/0002279.png", "text": "Medikament: Metformin 500 mg", "group_id": "sample_000759"}
+{"image": "generated/images/000025.png", "text": "CRP: 12 mg/l", "group_id": "sample_000025"}
+{"image": "generated/augmented/images/0000075.png", "text": "CRP: 12 mg/l", "group_id": "sample_000025"}
+{"image": "generated/augmented/images/0000076.png", "text": "CRP: 12 mg/l", "group_id": "sample_000025"}
+{"image": "generated/augmented/images/0000077.png", "text": "CRP: 12 mg/l", "group_id": "sample_000025"}
+{"image": "generated/images/000114.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000114"}
+{"image": "generated/augmented/images/0000342.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000114"}
+{"image": "generated/augmented/images/0000343.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000114"}
+{"image": "generated/augmented/images/0000344.png", "text": "Glukose: 5,6 mmol/L", "group_id": "sample_000114"}
+{"image": "generated/images/000654.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000654"}
+{"image": "generated/augmented/images/0001962.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000654"}
+{"image": "generated/augmented/images/0001963.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000654"}
+{"image": "generated/augmented/images/0001964.png", "text": "Dosierung: 1-0-1", "group_id": "sample_000654"}
