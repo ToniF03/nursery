@@ -81,50 +81,86 @@ This application runs seamlessly on multiple platforms:
 
 ```
 lib/
-├── main.dart                       # Application entry point
-├── l10n.yaml                       # Localization configuration
 ├── core/
+│   ├── document_scanner/
+│   │   ├── processing/
+│   │   │   ├── captured_image_processor.dart  # Image processing for document scanning
+│   │   │   ├── contour_detector.dart            # Contour detection
+│   │   │   ├── contour_simplifier.dart          # Contour simplification
+│   │   │   ├── edge_detection.dart              # Edge detection
+│   │   │   ├── gaussian_blur.dart               # Gaussian blur
+│   │   │   ├── image_helper.dart                # Image helper functions
+│   │   │   ├── image_transformer.dart           # Image transformation functions
+│   │   │   ├── perspective_transform.dart       # Perspective transformation
+│   │   │   ├── quadrilateral_detector.dart      # Quadrilateral detection
+│   │   │   └── tresholding.dart                 # Image thresholding
+│   │   │
+│   │   ├── document_scanner_pipeline.dart   # Document scanning functionality
+│   │   └── document_scanner.dart   # Document scanning functionality
+│   │
 │   ├── app_layout_state.dart       # Application layout and state management
 │   ├── app_locale.dart             # Localization helper functions
 │   ├── auth_gate.dart              # Authentication state management
-│   └── globals.dart                # Global application state
+│   ├── auth_service.dart           # Authentication service for user login and registration
+│   ├── globals.dart                # Global application state
+│   └── logout_helper.dart          # Helper functions for user logout
+│
 ├── data/
 │   ├── demo_employee_data_generator.dart # Generates demo employee profiles
 │   └── demo_patient_data_generator.dart  # Generates demo patient and handover data
+│
 ├── l10n/
 │   ├── app_en.arb                  # English translations
 │   ├── app_de.arb                  # German translations
 │   ├── app_localizations_de.dart   # Generated localization delegate for German
 │   ├── app_localizations_en.dart   # Generated localization delegate for English
 │   └── app_localizations.dart      # Generated localization delegate
+│
 ├── models/
+│   ├── contour.dart                # Contour model
 │   ├── demo_employee.dart          # Demo employee profile
+│   ├── document_corners.dart       # Document corners model
 │   ├── priority_patient_row.dart   # Priority patient table row
-│   └── shift_handover_note.dart    # Shift handover note
+│   ├── shift_handover_note.dart    # Shift handover note
+│   └── sobel_result.dart           # Sobel edge detection result
+│
 ├── screens/
+│   ├── login/
+│   │   ├── login_screen.dart       # Secure authentication screen
+│   │   └── register_screen.dart    # Secure registration screen
+│   │
+│   ├── scanner/
+│   │   ├── camera_screen_widgets.dart       # Camera screen widgets for document scanning
+│   │   └── camera_screen.dart                # Camera screen for document scanning
+│   │
 │   ├── dashboard.dart              # Main dashboard with real-time updates
-│   ├── user_menu.dart              # User profile and settings menu
-│   └── login/
-│       └── login_screen.dart       # Secure authentication screen
-│       └── register_screen.dart    # Secure registration screen
-└── widgets/
-    ├── dashboard/
-    │   ├── dashboard_info_bar.dart
-    │   ├── dashboard_priority_patients_table.dart
-    │   ├── dashboard_quick_actions.dart
-    │   ├── dashboard_shift_handover.dart
-    │   └── dashboard_top_bar.dart
-    ├── main/
-    │   └── main_drawer.dart
-    ├── alert_card.dart             # Alert notification component
-    ├── dashboard_info_card.dart    # Patient information display cards
-    ├── horizontal_fade_list.dart   # Horizontal list with fade effect
-    ├── not_implemented_dialog.dart # Placeholder for future features
-    ├── pill.dart                  # Reusable pill-shaped UI component
-    ├── quick_action_button.dart
-    ├── table_view.dart
-    ├── timeline.dart               # Timeline visualization for schedules
-    └── user_button.dart            # User profile button
+│   └── user_menu.dart              # User profile and settings menu
+│
+├── widgets/
+│   ├── dashboard/
+│   │   ├── dashboard_active_staff_section.dart       # Active staff section on the dashboard
+│   │   ├── dashboard_info_bar.dart                   # Information bar with real-time clock and staff ratio
+│   │   ├── dashboard_info_card.dart                  # Information card for displaying key metrics
+│   │   ├── dashboard_priority_patients_table.dart    # Priority patients table on the dashboard
+│   │   ├── dashboard_quick_actions.dart              # Quick action buttons for common tasks
+│   │   ├── dashboard_shift_handover.dart             # Shift handover information
+│   │   ├── dashboard_timeline.dart                   # Timeline for displaying events
+│   │   └── dashboard_top_bar.dart                    # Top bar with navigation and user menu
+│   │
+│   ├── main/
+│   │   └── main_drawer.dart        # Navigation drawer for main application
+│   │
+│   ├── alert_card.dart             # Alert notification component
+│   ├── horizontal_fade_list.dart   # Horizontal list with fade effect
+│   ├── not_implemented_dialog.dart # Placeholder for future features
+│   ├── pill.dart                   # Reusable pill-shaped UI component
+│   ├── quick_action_button.dart    # Quick action button component
+│   ├── staff_card.dart             # Staff member information card
+│   ├── table_view.dart             # Reusable table view component
+│   └── user_button.dart            # User profile button
+│
+├── main.dart                       # Application entry point
+└── l10n.yaml                       # Localization configuration
 
 test/
 ├── demo_employee_data_generator_test.dart # Employee generator tests

@@ -99,6 +99,17 @@ classes:
     group: Dashboard
     methods:
       - build(context) Widget
+  - name: DashboardTimeline
+    group: Dashboard
+    fields:
+      - _scrollController ScrollController
+      - _currentItemKey GlobalKey
+      - _hasUserScrolled bool
+    methods:
+      - initState() void
+      - _focusCurrentItem() void
+      - dispose() void
+      - build(context) Widget
   - name: DashboardActiveStaffSection
     group: Dashboard
     methods:
@@ -457,11 +468,8 @@ class_relationships:
     to: AlertCard
     label: displays
   - from: Dashboard
-    to: Timeline
+    to: DashboardTimeline
     label: displays
-  - from: Timeline
-    to: TimelineItem
-    label: contains
   - from: DashboardTopBar
     to: UserButton
     label: contains

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1474" viewBox="0 0 900 1474">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1672" viewBox="0 0 900 1672">
   <style>
     .background { fill: #f7f9fc; }
     .system { fill: #ffffff; stroke: #4a9b9b; stroke-width: 3; }
@@ -20,134 +20,147 @@
     .relation-label { fill: #66757a; font: 11px Arial, sans-serif; }
   </style>
 
-  <rect class="background" x="0" y="0" width="900" height="1474" rx="8"/>
+  <rect class="background" x="0" y="0" width="900" height="1672" rx="8"/>
   <rect class="class-card" x="50" y="80" width="260" height="96"/>
   <rect class="class-header" x="50" y="80" width="260" height="48"/>
   <text class="class-title" x="180.0" y="110" text-anchor="middle">Dashboard</text>
   <text class="class-method" x="64" y="150">+ build(context) Widget</text>
-  <rect class="class-card" x="320" y="80" width="260" height="96"/>
+  <rect class="class-card" x="320" y="80" width="260" height="228"/>
   <rect class="class-header" x="320" y="80" width="260" height="48"/>
-  <text class="class-title" x="450.0" y="110" text-anchor="middle">DashboardActiveStaffSection</text>
-  <text class="class-method" x="334" y="150">+ build(context) Widget</text>
+  <text class="class-title" x="450.0" y="110" text-anchor="middle">DashboardTimeline</text>
+  <text class="class-field" x="334" y="150">+ _scrollController ScrollController</text>
+  <text class="class-field" x="334" y="172">+ _currentItemKey GlobalKey</text>
+  <text class="class-field" x="334" y="194">+ _hasUserScrolled bool</text>
+  <line class="class-divider" x1="320" y1="216" x2="580" y2="216"/>
+  <text class="class-method" x="334" y="228">+ initState() void</text>
+  <text class="class-method" x="334" y="250">+ _focusCurrentItem() void</text>
+  <text class="class-method" x="334" y="272">+ dispose() void</text>
+  <text class="class-method" x="334" y="294">+ build(context) Widget</text>
   <rect class="class-card" x="590" y="80" width="260" height="96"/>
   <rect class="class-header" x="590" y="80" width="260" height="48"/>
-  <text class="class-title" x="720.0" y="110" text-anchor="middle">DashboardTopBar</text>
+  <text class="class-title" x="720.0" y="110" text-anchor="middle">DashboardActiveStaffSection</text>
   <text class="class-method" x="604" y="150">+ build(context) Widget</text>
-  <rect class="class-card" x="50" y="236" width="260" height="140"/>
-  <rect class="class-header" x="50" y="236" width="260" height="48"/>
-  <text class="class-title" x="180.0" y="266" text-anchor="middle">DashboardInfoBar</text>
-  <text class="class-method" x="64" y="306">+ initState() void</text>
-  <text class="class-method" x="64" y="328">+ dispose() void</text>
-  <text class="class-method" x="64" y="350">+ build(context) Widget</text>
-  <rect class="class-card" x="320" y="236" width="260" height="272"/>
-  <rect class="class-header" x="320" y="236" width="260" height="48"/>
-  <text class="class-title" x="450.0" y="266" text-anchor="middle">DashboardShiftHandover</text>
-  <text class="class-field" x="334" y="306">+ _scrollController ScrollController</text>
-  <text class="class-field" x="334" y="328">+ _handoverNotes List&lt;ShiftHandoverNote&gt;</text>
-  <text class="class-field" x="334" y="350">+ _topFadeStop double</text>
-  <text class="class-field" x="334" y="372">+ _bottomFadeStop double</text>
-  <line class="class-divider" x1="320" y1="394" x2="580" y2="394"/>
-  <text class="class-method" x="334" y="406">+ initState() void</text>
-  <text class="class-method" x="334" y="428">+ dispose() void</text>
-  <text class="class-method" x="334" y="450">+ _updateFadeStops() void</text>
-  <text class="class-method" x="334" y="472">+ build(context) Widget</text>
-  <text class="class-method" x="334" y="494">+ _buildShiftHandoverNote(context, header, note, color) Widget</text>
-  <rect class="class-card" x="590" y="236" width="260" height="96"/>
-  <rect class="class-header" x="590" y="236" width="260" height="48"/>
-  <text class="class-title" x="720.0" y="266" text-anchor="middle">DashboardQuickActions</text>
-  <text class="class-method" x="604" y="306">+ build(context) Widget</text>
-  <rect class="class-card" x="50" y="568" width="260" height="140"/>
-  <rect class="class-header" x="50" y="568" width="260" height="48"/>
-  <text class="class-title" x="180.0" y="598" text-anchor="middle">DashboardPriorityPatientsTable</text>
-  <text class="class-field" x="64" y="638">+ patients List&lt;PriorityPatientRow&gt;?</text>
-  <text class="class-field" x="64" y="660">+ demoPatientCount int</text>
-  <line class="class-divider" x1="50" y1="682" x2="310" y2="682"/>
-  <text class="class-method" x="64" y="694">+ build(context) Widget</text>
-  <rect class="class-card" x="320" y="568" width="260" height="294"/>
-  <rect class="class-header" x="320" y="568" width="260" height="48"/>
-  <text class="class-title" x="450.0" y="598" text-anchor="middle">PriorityPatientRow</text>
-  <text class="class-field" x="334" y="638">+ name String</text>
-  <text class="class-field" x="334" y="660">+ room String</text>
-  <text class="class-field" x="334" y="682">+ status String</text>
-  <text class="class-field" x="334" y="704">+ statusPriority int</text>
-  <text class="class-field" x="334" y="726">+ statusColor Color</text>
-  <text class="class-field" x="334" y="748">+ spo2 int</text>
-  <text class="class-field" x="334" y="770">+ pulse int</text>
-  <text class="class-field" x="334" y="792">+ temp double</text>
-  <text class="class-field" x="334" y="814">+ lastSyncMinutes int</text>
-  <text class="class-field" x="334" y="836">+ lastSyncLabel String</text>
-  <rect class="class-card" x="590" y="568" width="260" height="162"/>
-  <rect class="class-header" x="590" y="568" width="260" height="48"/>
-  <text class="class-title" x="720.0" y="598" text-anchor="middle">ShiftHandoverNote</text>
-  <text class="class-field" x="604" y="638">+ patientName String</text>
-  <text class="class-field" x="604" y="660">+ room String</text>
-  <text class="class-field" x="604" y="682">+ note String</text>
-  <text class="class-field" x="604" y="704">+ color Color</text>
-  <rect class="class-card" x="50" y="922" width="260" height="140"/>
-  <rect class="class-header" x="50" y="922" width="260" height="48"/>
-  <text class="class-title" x="180.0" y="952" text-anchor="middle">DemoPatientDataGenerator</text>
-  <text class="class-field" x="64" y="992">+ _random Random</text>
-  <line class="class-divider" x1="50" y1="1014" x2="310" y2="1014"/>
-  <text class="class-method" x="64" y="1026">+ generatePriorityPatients(count) List&lt;PriorityPatientRow&gt;</text>
-  <text class="class-method" x="64" y="1048">+ generateShiftHandoverNotes(count) List&lt;ShiftHandoverNote&gt;</text>
-  <rect class="class-card" x="320" y="922" width="260" height="272"/>
-  <rect class="class-header" x="320" y="922" width="260" height="48"/>
-  <text class="class-title" x="450.0" y="952" text-anchor="middle">TableView</text>
-  <text class="class-field" x="334" y="992">+ title String</text>
-  <text class="class-field" x="334" y="1014">+ showAllButton bool</text>
-  <text class="class-field" x="334" y="1036">+ columns List&lt;TableViewColumn&lt;T&gt;&gt;</text>
-  <text class="class-field" x="334" y="1058">+ rows List&lt;T&gt;</text>
-  <text class="class-field" x="334" y="1080">+ onViewAll VoidCallback?</text>
-  <text class="class-field" x="334" y="1102">+ onRowTap ValueChanged&lt;T&gt;?</text>
-  <text class="class-field" x="334" y="1124">+ emptyState Widget?</text>
+  <rect class="class-card" x="50" y="368" width="260" height="96"/>
+  <rect class="class-header" x="50" y="368" width="260" height="48"/>
+  <text class="class-title" x="180.0" y="398" text-anchor="middle">DashboardTopBar</text>
+  <text class="class-method" x="64" y="438">+ build(context) Widget</text>
+  <rect class="class-card" x="320" y="368" width="260" height="140"/>
+  <rect class="class-header" x="320" y="368" width="260" height="48"/>
+  <text class="class-title" x="450.0" y="398" text-anchor="middle">DashboardInfoBar</text>
+  <text class="class-method" x="334" y="438">+ initState() void</text>
+  <text class="class-method" x="334" y="460">+ dispose() void</text>
+  <text class="class-method" x="334" y="482">+ build(context) Widget</text>
+  <rect class="class-card" x="590" y="368" width="260" height="272"/>
+  <rect class="class-header" x="590" y="368" width="260" height="48"/>
+  <text class="class-title" x="720.0" y="398" text-anchor="middle">DashboardShiftHandover</text>
+  <text class="class-field" x="604" y="438">+ _scrollController ScrollController</text>
+  <text class="class-field" x="604" y="460">+ _handoverNotes List&lt;ShiftHandoverNote&gt;</text>
+  <text class="class-field" x="604" y="482">+ _topFadeStop double</text>
+  <text class="class-field" x="604" y="504">+ _bottomFadeStop double</text>
+  <line class="class-divider" x1="590" y1="526" x2="850" y2="526"/>
+  <text class="class-method" x="604" y="538">+ initState() void</text>
+  <text class="class-method" x="604" y="560">+ dispose() void</text>
+  <text class="class-method" x="604" y="582">+ _updateFadeStops() void</text>
+  <text class="class-method" x="604" y="604">+ build(context) Widget</text>
+  <text class="class-method" x="604" y="626">+ _buildShiftHandoverNote(context, header, note, color) Widget</text>
+  <rect class="class-card" x="50" y="700" width="260" height="96"/>
+  <rect class="class-header" x="50" y="700" width="260" height="48"/>
+  <text class="class-title" x="180.0" y="730" text-anchor="middle">DashboardQuickActions</text>
+  <text class="class-method" x="64" y="770">+ build(context) Widget</text>
+  <rect class="class-card" x="320" y="700" width="260" height="140"/>
+  <rect class="class-header" x="320" y="700" width="260" height="48"/>
+  <text class="class-title" x="450.0" y="730" text-anchor="middle">DashboardPriorityPatientsTable</text>
+  <text class="class-field" x="334" y="770">+ patients List&lt;PriorityPatientRow&gt;?</text>
+  <text class="class-field" x="334" y="792">+ demoPatientCount int</text>
+  <line class="class-divider" x1="320" y1="814" x2="580" y2="814"/>
+  <text class="class-method" x="334" y="826">+ build(context) Widget</text>
+  <rect class="class-card" x="590" y="700" width="260" height="294"/>
+  <rect class="class-header" x="590" y="700" width="260" height="48"/>
+  <text class="class-title" x="720.0" y="730" text-anchor="middle">PriorityPatientRow</text>
+  <text class="class-field" x="604" y="770">+ name String</text>
+  <text class="class-field" x="604" y="792">+ room String</text>
+  <text class="class-field" x="604" y="814">+ status String</text>
+  <text class="class-field" x="604" y="836">+ statusPriority int</text>
+  <text class="class-field" x="604" y="858">+ statusColor Color</text>
+  <text class="class-field" x="604" y="880">+ spo2 int</text>
+  <text class="class-field" x="604" y="902">+ pulse int</text>
+  <text class="class-field" x="604" y="924">+ temp double</text>
+  <text class="class-field" x="604" y="946">+ lastSyncMinutes int</text>
+  <text class="class-field" x="604" y="968">+ lastSyncLabel String</text>
+  <rect class="class-card" x="50" y="1054" width="260" height="162"/>
+  <rect class="class-header" x="50" y="1054" width="260" height="48"/>
+  <text class="class-title" x="180.0" y="1084" text-anchor="middle">ShiftHandoverNote</text>
+  <text class="class-field" x="64" y="1124">+ patientName String</text>
+  <text class="class-field" x="64" y="1146">+ room String</text>
+  <text class="class-field" x="64" y="1168">+ note String</text>
+  <text class="class-field" x="64" y="1190">+ color Color</text>
+  <rect class="class-card" x="320" y="1054" width="260" height="140"/>
+  <rect class="class-header" x="320" y="1054" width="260" height="48"/>
+  <text class="class-title" x="450.0" y="1084" text-anchor="middle">DemoPatientDataGenerator</text>
+  <text class="class-field" x="334" y="1124">+ _random Random</text>
   <line class="class-divider" x1="320" y1="1146" x2="580" y2="1146"/>
-  <text class="class-method" x="334" y="1158">+ build(context) Widget</text>
-  <text class="class-method" x="334" y="1180">+ createState() State&lt;TableView&lt;T&gt;&gt;</text>
-  <rect class="class-card" x="590" y="922" width="260" height="206"/>
-  <rect class="class-header" x="590" y="922" width="260" height="48"/>
-  <text class="class-title" x="720.0" y="952" text-anchor="middle">TableViewColumn</text>
-  <text class="class-field" x="604" y="992">+ label String</text>
-  <text class="class-field" x="604" y="1014">+ cellBuilder TableCellBuilder&lt;T&gt;</text>
-  <text class="class-field" x="604" y="1036">+ compare TableRowComparator&lt;T&gt;</text>
-  <text class="class-field" x="604" y="1058">+ minWidth double</text>
-  <text class="class-field" x="604" y="1080">+ flex int</text>
-  <text class="class-field" x="604" y="1102">+ alignRight bool</text>
-  <rect class="class-card" x="50" y="1254" width="260" height="140"/>
-  <rect class="class-header" x="50" y="1254" width="260" height="48"/>
-  <text class="class-title" x="180.0" y="1284" text-anchor="middle">UserMenuPage</text>
-  <text class="class-method" x="64" y="1324">+ getUserName() Future&lt;void&gt;</text>
-  <text class="class-method" x="64" y="1346">+ navigateToFirst() void</text>
-  <text class="class-method" x="64" y="1368">+ build(context) Widget</text>
+  <text class="class-method" x="334" y="1158">+ generatePriorityPatients(count) List&lt;PriorityPatientRow&gt;</text>
+  <text class="class-method" x="334" y="1180">+ generateShiftHandoverNotes(count) List&lt;ShiftHandoverNote&gt;</text>
+  <rect class="class-card" x="590" y="1054" width="260" height="272"/>
+  <rect class="class-header" x="590" y="1054" width="260" height="48"/>
+  <text class="class-title" x="720.0" y="1084" text-anchor="middle">TableView</text>
+  <text class="class-field" x="604" y="1124">+ title String</text>
+  <text class="class-field" x="604" y="1146">+ showAllButton bool</text>
+  <text class="class-field" x="604" y="1168">+ columns List&lt;TableViewColumn&lt;T&gt;&gt;</text>
+  <text class="class-field" x="604" y="1190">+ rows List&lt;T&gt;</text>
+  <text class="class-field" x="604" y="1212">+ onViewAll VoidCallback?</text>
+  <text class="class-field" x="604" y="1234">+ onRowTap ValueChanged&lt;T&gt;?</text>
+  <text class="class-field" x="604" y="1256">+ emptyState Widget?</text>
+  <line class="class-divider" x1="590" y1="1278" x2="850" y2="1278"/>
+  <text class="class-method" x="604" y="1290">+ build(context) Widget</text>
+  <text class="class-method" x="604" y="1312">+ createState() State&lt;TableView&lt;T&gt;&gt;</text>
+  <rect class="class-card" x="50" y="1386" width="260" height="206"/>
+  <rect class="class-header" x="50" y="1386" width="260" height="48"/>
+  <text class="class-title" x="180.0" y="1416" text-anchor="middle">TableViewColumn</text>
+  <text class="class-field" x="64" y="1456">+ label String</text>
+  <text class="class-field" x="64" y="1478">+ cellBuilder TableCellBuilder&lt;T&gt;</text>
+  <text class="class-field" x="64" y="1500">+ compare TableRowComparator&lt;T&gt;</text>
+  <text class="class-field" x="64" y="1522">+ minWidth double</text>
+  <text class="class-field" x="64" y="1544">+ flex int</text>
+  <text class="class-field" x="64" y="1566">+ alignRight bool</text>
+  <rect class="class-card" x="320" y="1386" width="260" height="140"/>
+  <rect class="class-header" x="320" y="1386" width="260" height="48"/>
+  <text class="class-title" x="450.0" y="1416" text-anchor="middle">UserMenuPage</text>
+  <text class="class-method" x="334" y="1456">+ getUserName() Future&lt;void&gt;</text>
+  <text class="class-method" x="334" y="1478">+ navigateToFirst() void</text>
+  <text class="class-method" x="334" y="1500">+ build(context) Widget</text>
+  <path class="relation" d="M180 176 V368"/>
+  <text class="relation-label" x="188" y="272">contains</text>
   <path class="relation" d="M180 80 V60 H720 V80"/>
   <text class="relation-label" x="450" y="52">contains</text>
-  <path class="relation" d="M310 128 H320"/>
-  <text class="relation-label" x="315" y="120">contains</text>
-  <path class="relation" d="M180 176 V236"/>
-  <text class="relation-label" x="188" y="206">contains</text>
-  <path class="relation" d="M180 176 V196 H450 V236"/>
-  <text class="relation-label" x="315" y="188">contains</text>
-  <path class="relation" d="M180 176 V196 H720 V236"/>
-  <text class="relation-label" x="450" y="188">contains</text>
-  <path class="relation" d="M50 128 H30 V638 H50"/>
-  <text class="relation-label" x="38" y="383">contains</text>
-  <path class="relation" d="M50 128 H30 V882 H450 V922"/>
-  <text class="relation-label" x="38" y="505">contains</text>
-  <path class="relation" d="M180 708 V882 H450 V922"/>
-  <text class="relation-label" x="315" y="874">uses</text>
-  <path class="relation" d="M180 708 V715 H320"/>
-  <text class="relation-label" x="250" y="707">displays</text>
-  <path class="relation" d="M180 708 V922"/>
-  <text class="relation-label" x="188" y="815">uses</text>
-  <path class="relation" d="M180 922 V715 H320"/>
-  <text class="relation-label" x="188" y="819">generates</text>
-  <path class="relation" d="M450 508 V528 H30 V992 H50"/>
-  <text class="relation-label" x="38" y="760">uses</text>
-  <path class="relation" d="M580 372 H720 V568"/>
-  <text class="relation-label" x="728" y="470">displays</text>
-  <path class="relation" d="M180 922 V902 H720 V730"/>
-  <text class="relation-label" x="450" y="894">generates</text>
-  <path class="relation" d="M450 922 V902 H720 V922"/>
-  <text class="relation-label" x="585" y="894">contains</text>
-  <path class="relation" d="M450 922 V862"/>
-  <text class="relation-label" x="458" y="892">renders</text>
+  <path class="relation" d="M180 176 V328 H450 V368"/>
+  <text class="relation-label" x="315" y="320">contains</text>
+  <path class="relation" d="M180 176 V328 H720 V368"/>
+  <text class="relation-label" x="450" y="320">contains</text>
+  <path class="relation" d="M50 128 H30 V748 H50"/>
+  <text class="relation-label" x="38" y="438">contains</text>
+  <path class="relation" d="M50 128 H30 V528 H450 V700"/>
+  <text class="relation-label" x="240" y="520">contains</text>
+  <path class="relation" d="M50 128 H30 V1014 H720 V1054"/>
+  <text class="relation-label" x="38" y="571">contains</text>
+  <path class="relation" d="M450 840 V1014 H720 V1054"/>
+  <text class="relation-label" x="585" y="1006">uses</text>
+  <path class="relation" d="M450 840 V847 H590"/>
+  <text class="relation-label" x="520" y="839">displays</text>
+  <path class="relation" d="M450 840 V1054"/>
+  <text class="relation-label" x="458" y="947">uses</text>
+  <path class="relation" d="M450 1054 V847 H590"/>
+  <text class="relation-label" x="458" y="951">generates</text>
+  <path class="relation" d="M850 504 H870 V1014 H450 V1054"/>
+  <text class="relation-label" x="878" y="759">uses</text>
+  <path class="relation" d="M720 640 V660 H30 V1135 H50"/>
+  <text class="relation-label" x="375" y="652">displays</text>
+  <path class="relation" d="M450 1054 V1034 H180 V1054"/>
+  <text class="relation-label" x="315" y="1026">generates</text>
+  <path class="relation" d="M720 1326 V1346 H180 V1386"/>
+  <text class="relation-label" x="450" y="1338">contains</text>
+  <path class="relation" d="M720 1054 V994"/>
+  <text class="relation-label" x="728" y="1024">renders</text>
+  <path class="relation" d="M180 176 V194 H320"/>
+  <text class="relation-label" x="250" y="186">displays</text>
 </svg>
