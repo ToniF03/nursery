@@ -1,9 +1,11 @@
-
+"""
+Convolutional Neural Network for OCR.
+"""
 import torch
 import torch.nn as nn
 
 
-class OCR_CNN(nn.Module):
+class OcrCnn(nn.Module):
     """
     Convolutional feature extractor for OCR.
 
