@@ -22,7 +22,7 @@ from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR
 #   validation -> Validation dataset
 #   test       -> Test dataset
 
-DATASET_SPLIT = "test"
+DATASET_SPLIT = "train"
 
 DATASET_PATHS = {
     "train": "ml/ocr/dataset/splits/train.jsonl",

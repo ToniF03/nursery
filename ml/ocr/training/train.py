@@ -14,7 +14,7 @@ from ml.ocr.models.crnn import CRNN
 # --------------------------------------------------
 
 BATCH_SIZE = 16
-EPOCHS = 5
+EPOCHS = 30
 LEARNING_RATE = 0.001
 
 TRAIN_LABELS = "ml/ocr/dataset/splits/train.jsonl"
