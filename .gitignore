@@ -47,3 +47,4 @@ app.*.map.json
 # Generated images and fonts
 /ml/ocr/dataset/generated/
 /ml/ocr/dataset/fonts/
+/ml/ocr/dataset/v2/

@@ -33,37 +33,63 @@ random.seed(42)
 def rotate_image(image: Image.Image) -> Image.Image:
     """Rotate the image slightly without clipping its content."""
 
-    angle = random.uniform(-3.0, 3.0)
+    angle = random.uniform(-1.5, 1.5)
 
     return image.rotate(
         angle,
         resample=Image.Resampling.BICUBIC,
-        expand=True,
+        expand=False,
         fillcolor=255,
     )
-
-
-def translate_image(image: Image.Image) -> Image.Image:
-    """Translate the image horizontally and vertically."""
-
-    padding = 8
-
-    image = ImageOps.expand(
-        image,
-        border=padding,
-        fill=255,
-    )
-
-    tx = random.randint(-5, 5)
-    ty = random.randint(-3, 3)
+    
+    
+def translate_image(image):
+    tx = random.randint(-3, 3)
+    ty = random.randint(-2, 2)
 
     return image.transform(
         image.size,
         Image.Transform.AFFINE,
         (1, 0, -tx, 0, 1, -ty),
         resample=Image.Resampling.BICUBIC,
-        fillcolor=255,
+        fillcolor=255
     )
+
+
+def augment_image(image):
+    original_size = image.size
+
+    transformations = [
+        rotate_image,
+        translate_image,
+        blur_image,
+        change_brightness,
+        change_contrast,
+        add_gaussian_noise
+    ]
+
+    count = random.randint(1, 4)
+    selected = random.sample(transformations, count)
+
+    print(
+        f"Original size: {original_size}"
+    )
+
+    print(
+        "Selected transformations:",
+        [func.__name__ for func in selected]
+    )
+
+    for transformation in selected:
+        image = transformation(image)
+
+    if image.size != original_size:
+        raise ValueError(
+            f"Image dimensions changed: "
+            f"{original_size} -> {image.size}"
+        )
+
+    return image
 
 
 def blur_image(image: Image.Image) -> Image.Image:
@@ -117,33 +143,11 @@ def add_gaussian_noise(image: Image.Image) -> Image.Image:
     return Image.fromarray(noisy_pixels, mode="L")
 
 
-def augment_image(image: Image.Image) -> Image.Image:
-    """Apply a random combination of augmentations."""
-
-    transformations = [
-        rotate_image,
-        translate_image,
-        blur_image,
-        change_brightness,
-        change_contrast,
-        add_gaussian_noise,
-    ]
-
-    # Select between 1 and 4 transformations.
-    count = random.randint(1, 4)
-
-    selected = random.sample(
-        transformations,
-        count
-    )
-
-    for transformation in selected:
-        image = transformation(image)
-
-    return image
-
-
 def main():
+    """
+    Generate augmented images from the source dataset.
+    """
+    
     OUTPUT_IMAGES.mkdir(
         parents=True,
         exist_ok=True

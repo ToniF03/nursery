@@ -22,7 +22,7 @@ from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR
 #   validation -> Validation dataset
 #   test       -> Test dataset
 
-DATASET_SPLIT = "train"
+DATASET_SPLIT = "test"
 
 DATASET_PATHS = {
     "train": "ml/ocr/dataset/splits/train.jsonl",
@@ -34,7 +34,7 @@ IMAGES_DIR = "ml/ocr/dataset"
 
 # Path to our trained model
 CHECKPOINT_PATH = Path(
-    "ml/ocr/checkpoints/best_model.pt"
+    "ml/ocr/checkpoints/baseline_model.pt"
 )
 
 BATCH_SIZE = 16
