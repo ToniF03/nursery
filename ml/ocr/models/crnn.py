@@ -2,6 +2,7 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 
 from ml.ocr.config.charset import NUM_CLASSES
 from ml.ocr.models.cnn import OcrCnn
@@ -13,6 +14,7 @@ class CRNN(nn.Module):
 
     Input:
         images: [batch, 1, 64, width]
+        widths: [batch]
 
     Output:
         log_probs: [time_steps, batch, num_classes]
@@ -55,7 +57,11 @@ class CRNN(nn.Module):
             out_features=num_classes,
         )
 
-    def forward(self, images: torch.Tensor) -> torch.Tensor:
+    def forward(
+    self,
+    images: torch.Tensor,
+    widths: torch.Tensor | None = None,
+) -> torch.Tensor:
 
         if images.ndim != 4:
             raise ValueError(
@@ -84,6 +90,26 @@ class CRNN(nn.Module):
         # Rearrange for LSTM:
         # [B, 256, T] -> [B, T, 256]
         sequence = features.permute(0, 2, 1)
+
+        if widths is not None:
+            sequence_lengths = self.output_lengths(widths)
+
+            packed_sequence = pack_padded_sequence(
+                sequence,
+                sequence_lengths.cpu(),
+                batch_first=True,
+                enforce_sorted=False,
+            )
+
+            packed_output, _ = self.lstm(packed_sequence)
+
+            sequence, _ = pad_packed_sequence(
+                packed_output,
+                batch_first=True,
+                total_length=sequence.size(1),
+            )
+        else:
+            sequence, _ = self.lstm(sequence)
 
         # Bidirectional LSTM:
         # [B, T, 256] -> [B, T, hidden_size * 2]
