@@ -1,9 +1,9 @@
-
 import torch
 
+from ml.ocr.config.charset import encode_text, decode_text
 from ml.ocr.data_loader import create_dataloader
-from ml.ocr.models.crnn import CRNN
 from ml.ocr.loss import OCRCTCLoss
+from ml.ocr.models.crnn import CRNN
 
 
 def main():
@@ -21,6 +21,17 @@ def main():
     )
 
     batch = next(iter(loader))
+    
+    print("\n--- Charset Roundtrip ---")
+
+    for text in batch["texts"]:
+        encoded = encode_text(text)
+        decoded = decode_text(encoded)
+
+        print(f"Original: {text}")
+        print(f"Decoded:  {decoded}")
+
+        assert text == decoded
 
     images = batch["images"].to(device)
     targets = batch["targets"].to(device)
