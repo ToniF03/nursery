@@ -29,7 +29,7 @@ def main():
     model.eval()
 
     with torch.no_grad():
-        log_probs = model(images)
+        log_probs = model(images, widths)
 
     output_lengths = model.output_lengths(widths)
 
