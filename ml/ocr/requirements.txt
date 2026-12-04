@@ -2,3 +2,4 @@ Pillow
 numpy
 torch
 matplotlib
+fonttools

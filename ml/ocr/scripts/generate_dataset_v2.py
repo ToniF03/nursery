@@ -6,6 +6,7 @@ import unicodedata
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
+from fontTools.ttLib import TTFont
 
 from ml.ocr.config.charset import encode_text
 
@@ -181,12 +182,43 @@ def load_fonts():
     return font_files
 
 
+def get_font_characters(font_path):
+    font = TTFont(font_path)
+
+    characters = set()
+
+    for table in font["cmap"].tables:
+        if table.isUnicode():
+            characters.update(
+                chr(codepoint)
+                for codepoint in table.cmap
+                if codepoint <= 0x10FFFF
+            )
+
+    font.close()
+
+    return characters
+
+
 # --------------------------------------------------
 # Image generation
 # --------------------------------------------------
 
-def render_text(text, font_files):
-    font_path = random.choice(font_files)
+def render_text(text, font_coverage):
+    required_characters = set(text)
+
+    compatible_fonts = [
+        font_path
+        for font_path, supported in font_coverage.items()
+        if required_characters.issubset(supported)
+    ]
+
+    if not compatible_fonts:
+        raise ValueError(
+            f"No compatible font found for text: {text}"
+        )
+
+    font_path = random.choice(compatible_fonts)
 
     font_size = random.randint(
         MIN_FONT_SIZE,
@@ -198,20 +230,16 @@ def render_text(text, font_files):
         font_size
     )
 
-    # Determine the actual text dimensions.
     temporary_image = Image.new("L", (1, 1))
     draw = ImageDraw.Draw(temporary_image)
-
     bbox = draw.textbbox((0, 0), text, font=font)
 
     text_width = bbox[2] - bbox[0]
     text_height = bbox[3] - bbox[1]
 
-    image_width = text_width + 2 * PADDING_X
-
     image = Image.new(
         "L",
-        (image_width, IMAGE_HEIGHT),
+        (text_width + 2 * PADDING_X, IMAGE_HEIGHT),
         color=255
     )
 
@@ -220,14 +248,16 @@ def render_text(text, font_files):
     x = PADDING_X - bbox[0]
     y = (IMAGE_HEIGHT - text_height) // 2 - bbox[1]
 
-    draw.text(
-        (x, y),
-        text,
-        font=font,
-        fill=0
-    )
+    draw.text((x, y), text, font=font, fill=0)
 
     return image
+
+
+def load_font_coverage(font_files):
+    return {
+        font_path: get_font_characters(font_path)
+        for font_path in font_files
+    }
 
 
 # --------------------------------------------------
@@ -248,6 +278,7 @@ def main():
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
     font_files = load_fonts()
+    font_coverage = load_font_coverage(font_files)
 
     print(f"Found {len(font_files)} fonts.")
     print(f"Generating {SAMPLES} unique text samples...")
@@ -285,7 +316,7 @@ def main():
         index = len(labels)
         filename = f"sample_{index:06d}.png"
 
-        image = render_text(text, font_files)
+        image = render_text(text, font_coverage)
 
         image.save(IMAGE_DIR / filename)
 

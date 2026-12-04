@@ -22,6 +22,20 @@ from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR
 #   validation -> Validation dataset
 #   test       -> Test dataset
 
+ROOT_DIR = Path(__file__).resolve().parents[3]
+
+DATASET_DIR = ROOT_DIR / "ml" / "ocr" / "dataset" / "v2"
+SPLITS_DIR = DATASET_DIR / "splits"
+
+CHECKPOINT_PATH = (
+    ROOT_DIR
+    / "ml"
+    / "ocr"
+    / "checkpoints"
+    / "v2"
+    / "best_model.pt"
+)
+
 DATASET_SPLIT = "test"
 
 DATASET_PATHS = {
@@ -34,7 +48,7 @@ IMAGES_DIR = "ml/ocr/dataset"
 
 # Path to our trained model
 CHECKPOINT_PATH = Path(
-    "ml/ocr/checkpoints/baseline_model.pt"
+    "ml/ocr/checkpoints/v2/best_model_before_font_fix.pt"
 )
 
 BATCH_SIZE = 16
@@ -396,11 +410,11 @@ def main():
     # --------------------------------------------------
 
     loader = create_dataloader(
-        labels_path=labels_path,
-        images_dir=IMAGES_DIR,
-        batch_size=BATCH_SIZE,
-        shuffle=False,
-    )
+    labels_path=SPLITS_DIR / f"{DATASET_SPLIT}.jsonl",
+    images_dir=DATASET_DIR,
+    batch_size=16,
+    shuffle=False,
+)
 
     print(f"\nDataset split: {DATASET_SPLIT}")
     print(f"Dataset size: {len(loader.dataset)}")
