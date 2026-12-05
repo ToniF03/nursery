@@ -17,11 +17,16 @@ BATCH_SIZE = 16
 EPOCHS = 30
 LEARNING_RATE = 0.001
 
-TRAIN_LABELS = "ml/ocr/dataset/splits/train.jsonl"
-VALIDATION_LABELS = "ml/ocr/dataset/splits/validation.jsonl"
-IMAGES_DIR = "ml/ocr/dataset"
+DATASET_DIR = Path("ml/ocr/dataset/v2")
 
-CHECKPOINT_DIR = Path("ml/ocr/checkpoints")
+SPLITS_DIR = DATASET_DIR / "splits"
+
+TRAIN_LABELS = SPLITS_DIR / "train.jsonl"
+VALIDATION_LABELS = SPLITS_DIR / "validation.jsonl"
+
+IMAGES_DIR = DATASET_DIR
+
+CHECKPOINT_DIR = Path("ml/ocr/checkpoints/v2")
 
 
 # --------------------------------------------------
@@ -84,7 +89,7 @@ def train_one_epoch(
         total_loss += loss.item() * batch_size
         total_samples += batch_size
 
-        if (batch_index + 1) % 20 == 0:
+        if (batch_index + 1) % 100 == 0:
             print(
                 f"  Batch {batch_index + 1}/{len(loader)} "
                 f"| Loss: {loss.item():.4f}"

@@ -1,14 +1,13 @@
 import hashlib
 import json
 import random
-import unicodedata
 
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
 
-from ml.ocr.config.charset import encode_text
+from ml.ocr.config.charset import encode_text, normalize_ocr_text
 
 
 # --------------------------------------------------
@@ -161,7 +160,7 @@ def generate_text():
 
     text = random.choice(templates)()
 
-    return unicodedata.normalize("NFC", text)
+    return normalize_ocr_text(text)
 
 
 # --------------------------------------------------
@@ -297,7 +296,8 @@ def main():
                 "Could not generate enough unique texts."
             )
 
-        text = generate_text()
+        # Normalize before duplicate detection, validation and rendering.
+        text = normalize_ocr_text(generate_text())
 
         # Do not generate duplicate text samples.
         if text in used_texts:

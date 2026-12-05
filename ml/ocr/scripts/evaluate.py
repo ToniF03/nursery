@@ -8,7 +8,7 @@ from ml.ocr.data_loader import create_dataloader
 from ml.ocr.models.decoder import ctc_greedy_decode
 from ml.ocr.models.crnn import CRNN
 
-from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR
+from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR, NUM_CLASSES
 
 
 # ==================================================
@@ -36,7 +36,7 @@ CHECKPOINT_PATH = (
     / "best_model.pt"
 )
 
-DATASET_SPLIT = "test"
+DATASET_SPLIT = "validation"
 
 DATASET_PATHS = {
     "train": "ml/ocr/dataset/splits/train.jsonl",
@@ -45,11 +45,6 @@ DATASET_PATHS = {
 }
 
 IMAGES_DIR = "ml/ocr/dataset"
-
-# Path to our trained model
-CHECKPOINT_PATH = Path(
-    "ml/ocr/checkpoints/v2/best_model_before_font_fix.pt"
-)
 
 BATCH_SIZE = 16
 
@@ -393,9 +388,9 @@ def main():
             f"Unknown dataset split: {DATASET_SPLIT}"
         )
 
-    labels_path = DATASET_PATHS[DATASET_SPLIT]
+    labels_path = Path(DATASET_PATHS[DATASET_SPLIT])
 
-    if not Path(labels_path).exists():
+    if not labels_path.exists():
         raise FileNotFoundError(
             f"Dataset labels not found: {labels_path}"
         )
@@ -412,7 +407,7 @@ def main():
     loader = create_dataloader(
     labels_path=SPLITS_DIR / f"{DATASET_SPLIT}.jsonl",
     images_dir=DATASET_DIR,
-    batch_size=16,
+    batch_size=BATCH_SIZE,
     shuffle=False,
 )
 
@@ -431,6 +426,24 @@ def main():
         CHECKPOINT_PATH,
         map_location=device,
     )
+    
+    checkpoint = torch.load(
+        CHECKPOINT_PATH,
+        map_location=device,
+        weights_only=False,
+    )
+
+    print("\n--- Checkpoint Diagnostics ---")
+
+    print("Checkpoint keys:")
+    for key in checkpoint.keys():
+        print(f"  {key}")
+
+    print("\nModel state dict:")
+    for name, tensor in checkpoint["model_state_dict"].items():
+        print(f"{name}: {tuple(tensor.shape)}")
+
+    print("\nCurrent number of classes:", NUM_CLASSES)
 
     model.load_state_dict(
         checkpoint["model_state_dict"]

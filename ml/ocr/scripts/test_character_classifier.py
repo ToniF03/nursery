@@ -402,29 +402,30 @@ def train_classifier(
 
             total += labels.size(0)
 
-        train_accuracy = correct / total
-
+        # Measure both train and test accuracy in eval mode.
+        # This disables dropout and makes the metrics comparable.
         classifier.eval()
 
-        test_correct = 0
-        test_total = 0
-
         with torch.no_grad():
+            train_logits = classifier(
+                train_features.to(DEVICE)
+            )
+            train_predictions = train_logits.argmax(dim=1)
+
+            train_accuracy = (
+                train_predictions
+                == train_labels.to(DEVICE)
+            ).float().mean().item()
 
             test_logits = classifier(
                 test_features.to(DEVICE)
             )
-
             test_predictions = test_logits.argmax(dim=1)
 
-            test_correct = (
+            test_accuracy = (
                 test_predictions
                 == test_labels.to(DEVICE)
-            ).sum().item()
-
-            test_total = len(test_labels)
-
-        test_accuracy = test_correct / test_total
+            ).float().mean().item()
 
         print(
             f"Epoch {epoch + 1:02d}/{EPOCHS} | "
