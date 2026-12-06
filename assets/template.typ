@@ -116,11 +116,13 @@
     paper: "a4",
     margin: (top: 2.5cm, bottom: 2.5cm, left: 2.2cm, right: 2.2cm),
     header: context {
+      let headings = query(selector(heading.where(level: 1, outlined: true)).before(here()))
+      let current_heading = if headings.len() > 0 { headings.last().body } else { "" }
       if counter(page).get().first() > 1 and counter(page).get().first() < counter(page).final().first() [
         #set text(size: 8.5pt, fill: gray)
         #grid(
           columns: (1fr, 1fr),
-          align(left)[#title],
+          align(left)[#title#if headings.len() > 0 [#h(0.35em)#text("-")#h(0.35em)#current_heading]],
           align(right)[#author]
         )
         #v(-0.6em)
