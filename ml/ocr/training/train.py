@@ -7,6 +7,8 @@ import torch.nn as nn
 from ml.ocr.data_loader import create_dataloader
 from ml.ocr.loss import OCRCTCLoss
 from ml.ocr.models.crnn import CRNN
+from ml.ocr.config.charset import CHARACTERS
+from ml.ocr.models.decoder import ctc_greedy_decode
 
 
 # --------------------------------------------------
@@ -27,6 +29,34 @@ VALIDATION_LABELS = SPLITS_DIR / "validation.jsonl"
 IMAGES_DIR = DATASET_DIR
 
 CHECKPOINT_DIR = Path("ml/ocr/checkpoints/v2")
+
+
+def edit_distance(reference: str, hypothesis: str) -> int:
+    """
+    Calculate Levenshtein distance between two strings.
+    """
+
+    previous_row = list(range(len(hypothesis) + 1))
+
+    for i, ref_char in enumerate(reference, start=1):
+        current_row = [i]
+
+        for j, hyp_char in enumerate(hypothesis, start=1):
+            substitution = (
+                previous_row[j - 1]
+                + (ref_char != hyp_char)
+            )
+
+            deletion = previous_row[j] + 1
+            insertion = current_row[j - 1] + 1
+
+            current_row.append(
+                min(substitution, deletion, insertion)
+            )
+
+        previous_row = current_row
+
+    return previous_row[-1]
 
 
 # --------------------------------------------------
@@ -101,7 +131,6 @@ def train_one_epoch(
 # --------------------------------------------------
 # Validation
 # --------------------------------------------------
-
 def validate(
     model,
     loader,
@@ -113,6 +142,9 @@ def validate(
     total_loss = 0.0
     total_samples = 0
 
+    total_errors = 0
+    total_characters = 0
+
     with torch.no_grad():
 
         for batch in loader:
@@ -122,9 +154,12 @@ def validate(
 
             widths = batch["widths"]
             target_lengths = batch["target_lengths"]
+            texts = batch["texts"]
 
+            # Forward pass
             log_probs = model(images, widths)
 
+            # CTC loss
             loss = criterion(
                 log_probs,
                 targets,
@@ -137,7 +172,31 @@ def validate(
             total_loss += loss.item() * batch_size
             total_samples += batch_size
 
-    return total_loss / total_samples
+            # Decode predictions
+            input_lengths = model.output_lengths(widths)
+
+            predictions = ctc_greedy_decode(
+                log_probs,
+                input_lengths,
+            )
+
+            # Calculate CER
+            for prediction, target in zip(predictions, texts):
+
+                errors = edit_distance(target, prediction)
+
+                total_errors += errors
+                total_characters += len(target)
+
+    average_loss = total_loss / total_samples
+
+    cer = (
+        total_errors / total_characters
+        if total_characters > 0
+        else 0.0
+    )
+
+    return average_loss, cer
 
 
 # --------------------------------------------------
@@ -201,7 +260,7 @@ def main():
             device,
         )
 
-        validation_loss = validate(
+        validation_loss, validation_cer = validate(
             model,
             validation_loader,
             criterion,
@@ -210,6 +269,7 @@ def main():
 
         print(f"\nTraining Loss:   {train_loss:.4f}")
         print(f"Validation Loss: {validation_loss:.4f}")
+        print(f"Validation CER:  {validation_cer:.2%}")
 
         # Save best model
         if validation_loss < best_validation_loss:
@@ -224,6 +284,8 @@ def main():
                     "model_state_dict": model.state_dict(),
                     "optimizer_state_dict": optimizer.state_dict(),
                     "validation_loss": validation_loss,
+                    "validation_cer": validation_cer,
+                    "characters": CHARACTERS,
                 },
                 checkpoint_path,
             )

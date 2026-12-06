@@ -58,10 +58,10 @@ class CRNN(nn.Module):
         )
 
     def forward(
-    self,
-    images: torch.Tensor,
-    widths: torch.Tensor | None = None,
-) -> torch.Tensor:
+        self,
+        images: torch.Tensor,
+        widths: torch.Tensor | None = None,
+    ) -> torch.Tensor:
 
         if images.ndim != 4:
             raise ValueError(
@@ -74,24 +74,22 @@ class CRNN(nn.Module):
                 f"Expected 1 input channel, got {images.shape[1]}"
             )
 
-        # CNN:
-        # [B, 1, 64, W] -> [B, 128, 16, W/4]
+        # 1. CNN feature extraction
         features = self.cnn(images)
 
-        # Projection:
-        # [B, 128, 16, W/4] -> [B, 256, 1, W/4]
+        # 2. Reduce feature-map height from 16 to 1
         features = self.projection(features)
         features = self.projection_activation(features)
 
-        # Remove the height dimension:
-        # [B, 256, 1, T] -> [B, 256, T]
+        # 3. Remove height dimension
         features = features.squeeze(2)
 
-        # Rearrange for LSTM:
-        # [B, 256, T] -> [B, T, 256]
+        # 4. Rearrange for LSTM
         sequence = features.permute(0, 2, 1)
 
+        # 5. Bidirectional LSTM
         if widths is not None:
+
             sequence_lengths = self.output_lengths(widths)
 
             packed_sequence = pack_padded_sequence(
@@ -108,24 +106,21 @@ class CRNN(nn.Module):
                 batch_first=True,
                 total_length=sequence.size(1),
             )
+
         else:
             sequence, _ = self.lstm(sequence)
 
-        # Bidirectional LSTM:
-        # [B, T, 256] -> [B, T, hidden_size * 2]
-        sequence, _ = self.lstm(sequence)
-
-        # Classification:
-        # [B, T, hidden_size * 2] -> [B, T, num_classes]
+        # 6. Classification
         logits = self.classifier(sequence)
 
-        # CTC expects [T, B, C]
+        # 7. CTC format: [T, B, C]
         logits = logits.permute(1, 0, 2)
 
-        # Convert logits into log probabilities
+        # 8. Log probabilities
         log_probs = F.log_softmax(logits, dim=2)
 
         return log_probs
+
 
     @staticmethod
     def output_lengths(widths: torch.Tensor) -> torch.Tensor:

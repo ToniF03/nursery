@@ -36,7 +36,7 @@ CHECKPOINT_PATH = (
     / "best_model.pt"
 )
 
-DATASET_SPLIT = "validation"
+DATASET_SPLIT = "test"
 
 DATASET_PATHS = {
     "train": "ml/ocr/dataset/splits/train.jsonl",
@@ -420,12 +420,6 @@ def main():
     # --------------------------------------------------
 
     model = CRNN().to(device)
-
-    # Load trained weights
-    checkpoint = torch.load(
-        CHECKPOINT_PATH,
-        map_location=device,
-    )
     
     checkpoint = torch.load(
         CHECKPOINT_PATH,
