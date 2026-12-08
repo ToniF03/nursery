@@ -57,7 +57,8 @@ class MedicationRenderer:
             "body": ImageFont.truetype(str(font_path), 19),
             "small": ImageFont.truetype(str(font_path), 15),
             "table": ImageFont.truetype(str(font_path), 16),
-            "table_bold": ImageFont.truetype(str(font_path), 16),
+            "table_bold": ImageFont.truetype(str(font_path), 14),
+            "table_compact": ImageFont.truetype(str(font_path), 13),
         }
 
         self.image = image
@@ -76,6 +77,9 @@ class MedicationRenderer:
 
         elif layout == "overview":
             self._draw_overview(document)
+
+        elif layout == "structured_medication_plan":
+            self._draw_structured_medication_plan(document)
 
         else:
             raise ValueError(f"Unknown layout: {layout}")
@@ -101,8 +105,10 @@ class MedicationRenderer:
         for medication in document["medications"]:
             texts.extend([
                 medication["name"],
+                medication.get("brand_name", medication["name"]),
                 medication["strength"],
                 medication["form"],
+                medication.get("unit", "Tbl."),
                 medication["indication"],
                 medication["instructions"],
             ])
@@ -642,6 +648,203 @@ class MedicationRenderer:
             )
 
             y += 175
+
+
+    # --------------------------------------------------
+    # Layout D: Structured patient medication plan
+    # --------------------------------------------------
+
+    def _draw_structured_medication_plan(self, document):
+        """
+        Compact tabular medication plan inspired by common German
+        patient medication overviews. All text is synthetic test data.
+        """
+
+        # Header area with compact metadata, similar to the reference.
+        self._text(
+            "Patientenbezogener Medikationsplan",
+            MARGIN,
+            275,
+            "section",
+            "section",
+        )
+
+        headers = [
+            "Wirkstoff",
+            "Handelsname",
+            "Stärke",
+            "Form",
+            "Mo",
+            "Mi",
+            "Ab",
+            "ZN",
+            "Einheit",
+            "Hinweise",
+            "Grund",
+        ]
+
+        widths = [140, 155, 78, 82, 42, 42, 42, 42, 68, 205, 132]
+        x = MARGIN
+        y = 330
+        header_height = 54
+        row_height = 112
+        total_width = sum(widths)
+
+        if total_width > PAGE_WIDTH - 2 * MARGIN:
+            raise ValueError(
+                f"Structured medication table is too wide: {total_width}px"
+            )
+
+        # Header background and border.
+        self._rectangle(
+            x, y, x + total_width, y + header_height,
+            fill=(238, 240, 242),
+            outline=GRAY,
+        )
+
+        current_x = x
+        for column_index, header in enumerate(headers):
+            self._draw_cell_text(
+                header,
+                current_x + 5,
+                y + 8,
+                widths[column_index] - 10,
+                header_height - 12,
+                style="table_bold",
+                role="table_header",
+                cell_id=f"structured_header_{column_index}",
+            )
+            current_x += widths[column_index]
+
+        medications = document["medications"]
+        current_y = y + header_height
+
+        for row_index, medication in enumerate(medications):
+            row_fill = (250, 250, 250) if row_index % 2 == 0 else WHITE
+            self._rectangle(
+                x,
+                current_y,
+                x + total_width,
+                current_y + row_height,
+                fill=row_fill,
+                outline=GRAY,
+            )
+
+            dosage = medication.get("dosage_display")
+            if not dosage:
+                dosage = [str(value) for value in medication["dosage"]]
+
+            # Zero doses are represented by empty cells, as on many plans.
+            dosage_cells = (
+                ["", "", "", ""]
+                if medication.get("is_prn")
+                else [
+                    "" if value in ("0", "0.0", "0,0") else str(value)
+                    for value in dosage
+                ]
+            )
+
+            instruction = medication["instructions"]
+            if medication.get("is_prn"):
+                instruction = (
+                    f"Bei Bedarf (max. {medication.get('prn_max')} Gaben): "
+                    f"{instruction}"
+                )
+
+            values = [
+                medication["name"],
+                medication.get("brand_name", medication["name"]),
+                medication["strength"],
+                medication["form"],
+                *dosage_cells,
+                medication.get("unit", "Tbl."),
+                instruction,
+                medication["indication"],
+            ]
+
+            current_x = x
+            for column_index, value in enumerate(values):
+                if value:
+                    self._draw_cell_text(
+                        value,
+                        current_x + 5,
+                        current_y + 8,
+                        widths[column_index] - 10,
+                        row_height - 16,
+                        style="table_compact",
+                        role="table_cell",
+                        cell_id=f"structured_row_{row_index}_col_{column_index}",
+                    )
+                current_x += widths[column_index]
+
+            current_y += row_height
+
+        # Draw complete vertical and horizontal grid lines.
+        current_x = x
+        self._line(x, y, x + total_width, y, color=GRAY)
+        self._line(x, current_y, x + total_width, current_y, color=GRAY)
+        for width in widths:
+            current_x += width
+            self._line(current_x, y, current_x, current_y, color=GRAY)
+
+        # Footer note specific to the synthetic form.
+        note_y = current_y + 24
+        self._text(
+            "Einnahmezeiten: Mo = morgens, Mi = mittags, Ab = abends, ZN = zur Nacht",
+            MARGIN,
+            note_y,
+            "small",
+            "legend",
+        )
+    def _draw_cell_text(
+        self,
+        text,
+        x,
+        y,
+        max_width,
+        max_height,
+        style="table_compact",
+        role="table_cell",
+        cell_id=None,
+    ):
+        """Wrap text inside a table cell and annotate each rendered line."""
+
+        text = normalize_ocr_text(str(text)).strip()
+        if not text:
+            return
+
+        font = self.fonts[style]
+        words = text.split()
+        lines = []
+        current = ""
+
+        for word in words:
+            candidate = word if not current else f"{current} {word}"
+            if self.draw.textlength(candidate, font=font) <= max_width:
+                current = candidate
+            else:
+                if current:
+                    lines.append(current)
+                current = word
+
+        if current:
+            lines.append(current)
+
+        # Preserve legibility; unusually long content is clipped to cell capacity.
+        line_height = max(15, font.size + 3)
+        max_lines = max(1, max_height // line_height)
+        lines = lines[:max_lines]
+
+        for line_index, line in enumerate(lines):
+            self._text(
+                line,
+                x,
+                y + line_index * line_height,
+                style,
+                role,
+                f"{cell_id}_line_{line_index}" if cell_id else None,
+                block_id="structured_medication_table",
+            )
 
     # --------------------------------------------------
     # Footer

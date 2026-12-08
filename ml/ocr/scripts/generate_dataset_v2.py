@@ -156,6 +156,21 @@ def generate_text():
             f"Dosierung: "
             f"{random.choice(DOSAGES)}"
         ),
+        
+        lambda: (
+            f"BZ: "
+            f"{random.randint(1, 400)} mg/dl"
+        ),
+        
+        lambda: (
+            f"Cholesterin: "
+            f"{random.randint(30, 300)} mg/dl"
+        ),
+        
+        lambda: (
+            f"Blutzucker: "
+            f"{random.randint(30, 300)} mg/dl"
+        ),
     ]
 
     text = random.choice(templates)()

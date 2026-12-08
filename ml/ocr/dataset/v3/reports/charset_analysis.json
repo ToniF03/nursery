@@ -1,0 +1,2921 @@
+{
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3\\generated\\texts.jsonl",
+  "total_samples": 10000,
+  "unique_template_families": 120,
+  "charset_size": 112,
+  "unique_characters_in_dataset": 94,
+  "unused_charset_characters": [
+    {
+      "character": "!",
+      "unicode": "U+0021",
+      "unicode_name": "EXCLAMATION MARK"
+    },
+    {
+      "character": "#",
+      "unicode": "U+0023",
+      "unicode_name": "NUMBER SIGN"
+    },
+    {
+      "character": "&",
+      "unicode": "U+0026",
+      "unicode_name": "AMPERSAND"
+    },
+    {
+      "character": "'",
+      "unicode": "U+0027",
+      "unicode_name": "APOSTROPHE"
+    },
+    {
+      "character": "*",
+      "unicode": "U+002A",
+      "unicode_name": "ASTERISK"
+    },
+    {
+      "character": "<",
+      "unicode": "U+003C",
+      "unicode_name": "LESS-THAN SIGN"
+    },
+    {
+      "character": "=",
+      "unicode": "U+003D",
+      "unicode_name": "EQUALS SIGN"
+    },
+    {
+      "character": ">",
+      "unicode": "U+003E",
+      "unicode_name": "GREATER-THAN SIGN"
+    },
+    {
+      "character": "?",
+      "unicode": "U+003F",
+      "unicode_name": "QUESTION MARK"
+    },
+    {
+      "character": "@",
+      "unicode": "U+0040",
+      "unicode_name": "COMMERCIAL AT"
+    },
+    {
+      "character": "[",
+      "unicode": "U+005B",
+      "unicode_name": "LEFT SQUARE BRACKET"
+    },
+    {
+      "character": "\\",
+      "unicode": "U+005C",
+      "unicode_name": "REVERSE SOLIDUS"
+    },
+    {
+      "character": "]",
+      "unicode": "U+005D",
+      "unicode_name": "RIGHT SQUARE BRACKET"
+    },
+    {
+      "character": "_",
+      "unicode": "U+005F",
+      "unicode_name": "LOW LINE"
+    },
+    {
+      "character": "{",
+      "unicode": "U+007B",
+      "unicode_name": "LEFT CURLY BRACKET"
+    },
+    {
+      "character": "}",
+      "unicode": "U+007D",
+      "unicode_name": "RIGHT CURLY BRACKET"
+    },
+    {
+      "character": "·",
+      "unicode": "U+00B7",
+      "unicode_name": "MIDDLE DOT"
+    },
+    {
+      "character": "÷",
+      "unicode": "U+00F7",
+      "unicode_name": "DIVISION SIGN"
+    }
+  ],
+  "rare_charset_characters_max_10_samples": [],
+  "characters_not_in_charset": [],
+  "category_sample_counts": {
+    "laboratory": 1667,
+    "medical_narrative": 1667,
+    "medication": 1667,
+    "nursing": 1666,
+    "patient_data": 1667,
+    "short_fields": 1666
+  },
+  "family_sample_counts": {
+    "fragment_01": 84,
+    "fragment_02": 84,
+    "fragment_03": 84,
+    "fragment_04": 84,
+    "fragment_05": 84,
+    "fragment_06": 84,
+    "fragment_07": 83,
+    "fragment_08": 83,
+    "fragment_09": 83,
+    "fragment_10": 83,
+    "fragment_11": 83,
+    "fragment_12": 83,
+    "fragment_13": 83,
+    "fragment_14": 83,
+    "fragment_15": 83,
+    "fragment_16": 83,
+    "fragment_17": 83,
+    "fragment_18": 83,
+    "fragment_19": 83,
+    "fragment_20": 83,
+    "laboratory_01": 84,
+    "laboratory_02": 84,
+    "laboratory_03": 84,
+    "laboratory_04": 84,
+    "laboratory_05": 84,
+    "laboratory_06": 84,
+    "laboratory_07": 84,
+    "laboratory_08": 83,
+    "laboratory_09": 83,
+    "laboratory_10": 83,
+    "laboratory_11": 83,
+    "laboratory_12": 83,
+    "laboratory_13": 83,
+    "laboratory_14": 83,
+    "laboratory_15": 83,
+    "laboratory_16": 83,
+    "laboratory_17": 83,
+    "laboratory_18": 83,
+    "laboratory_19": 83,
+    "laboratory_20": 83,
+    "medication_01": 84,
+    "medication_02": 84,
+    "medication_03": 84,
+    "medication_04": 84,
+    "medication_05": 84,
+    "medication_06": 84,
+    "medication_07": 84,
+    "medication_08": 83,
+    "medication_09": 83,
+    "medication_10": 83,
+    "medication_11": 83,
+    "medication_12": 83,
+    "medication_13": 83,
+    "medication_14": 83,
+    "medication_15": 83,
+    "medication_16": 83,
+    "medication_17": 83,
+    "medication_18": 83,
+    "medication_19": 83,
+    "medication_20": 83,
+    "narrative_01": 84,
+    "narrative_02": 84,
+    "narrative_03": 84,
+    "narrative_04": 84,
+    "narrative_05": 84,
+    "narrative_06": 84,
+    "narrative_07": 84,
+    "narrative_08": 83,
+    "narrative_09": 83,
+    "narrative_10": 83,
+    "narrative_11": 83,
+    "narrative_12": 83,
+    "narrative_13": 83,
+    "narrative_14": 83,
+    "narrative_15": 83,
+    "narrative_16": 83,
+    "narrative_17": 83,
+    "narrative_18": 83,
+    "narrative_19": 83,
+    "narrative_20": 83,
+    "nursing_01": 84,
+    "nursing_02": 84,
+    "nursing_03": 84,
+    "nursing_04": 84,
+    "nursing_05": 84,
+    "nursing_06": 84,
+    "nursing_07": 83,
+    "nursing_08": 83,
+    "nursing_09": 83,
+    "nursing_10": 83,
+    "nursing_11": 83,
+    "nursing_12": 83,
+    "nursing_13": 83,
+    "nursing_14": 83,
+    "nursing_15": 83,
+    "nursing_16": 83,
+    "nursing_17": 83,
+    "nursing_18": 83,
+    "nursing_19": 83,
+    "nursing_20": 83,
+    "patient_01": 84,
+    "patient_02": 84,
+    "patient_03": 84,
+    "patient_04": 84,
+    "patient_05": 84,
+    "patient_06": 84,
+    "patient_07": 84,
+    "patient_08": 83,
+    "patient_09": 83,
+    "patient_10": 83,
+    "patient_11": 83,
+    "patient_12": 83,
+    "patient_13": 83,
+    "patient_14": 83,
+    "patient_15": 83,
+    "patient_16": 83,
+    "patient_17": 83,
+    "patient_18": 83,
+    "patient_19": 83,
+    "patient_20": 83
+  },
+  "characters": [
+    {
+      "character": "!",
+      "unicode": "U+0021",
+      "unicode_name": "EXCLAMATION MARK",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "#",
+      "unicode": "U+0023",
+      "unicode_name": "NUMBER SIGN",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "&",
+      "unicode": "U+0026",
+      "unicode_name": "AMPERSAND",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "'",
+      "unicode": "U+0027",
+      "unicode_name": "APOSTROPHE",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "*",
+      "unicode": "U+002A",
+      "unicode_name": "ASTERISK",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "<",
+      "unicode": "U+003C",
+      "unicode_name": "LESS-THAN SIGN",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "=",
+      "unicode": "U+003D",
+      "unicode_name": "EQUALS SIGN",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": ">",
+      "unicode": "U+003E",
+      "unicode_name": "GREATER-THAN SIGN",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "?",
+      "unicode": "U+003F",
+      "unicode_name": "QUESTION MARK",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "@",
+      "unicode": "U+0040",
+      "unicode_name": "COMMERCIAL AT",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "[",
+      "unicode": "U+005B",
+      "unicode_name": "LEFT SQUARE BRACKET",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "\\",
+      "unicode": "U+005C",
+      "unicode_name": "REVERSE SOLIDUS",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "]",
+      "unicode": "U+005D",
+      "unicode_name": "RIGHT SQUARE BRACKET",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "_",
+      "unicode": "U+005F",
+      "unicode_name": "LOW LINE",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "{",
+      "unicode": "U+007B",
+      "unicode_name": "LEFT CURLY BRACKET",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "}",
+      "unicode": "U+007D",
+      "unicode_name": "RIGHT CURLY BRACKET",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "·",
+      "unicode": "U+00B7",
+      "unicode_name": "MIDDLE DOT",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "÷",
+      "unicode": "U+00F7",
+      "unicode_name": "DIVISION SIGN",
+      "total_occurrences": 0,
+      "sample_count": 0,
+      "sample_percentage": 0.0,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "Y",
+      "unicode": "U+0059",
+      "unicode_name": "LATIN CAPITAL LETTER Y",
+      "total_occurrences": 33,
+      "sample_count": 33,
+      "sample_percentage": 0.33,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 3,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 30,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 3,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 30,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "X",
+      "unicode": "U+0058",
+      "unicode_name": "LATIN CAPITAL LETTER X",
+      "total_occurrences": 35,
+      "sample_count": 35,
+      "sample_percentage": 0.35,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 6,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 29,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 6,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 29,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "Ä",
+      "unicode": "U+00C4",
+      "unicode_name": "LATIN CAPITAL LETTER A WITH DIAERESIS",
+      "total_occurrences": 36,
+      "sample_count": 36,
+      "sample_percentage": 0.36,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 7,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 29,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 7,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 29,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "Ö",
+      "unicode": "U+00D6",
+      "unicode_name": "LATIN CAPITAL LETTER O WITH DIAERESIS",
+      "total_occurrences": 59,
+      "sample_count": 58,
+      "sample_percentage": 0.58,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 9,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 50,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 9,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 49,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "j",
+      "unicode": "U+006A",
+      "unicode_name": "LATIN SMALL LETTER J",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "q",
+      "unicode": "U+0071",
+      "unicode_name": "LATIN SMALL LETTER Q",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "§",
+      "unicode": "U+00A7",
+      "unicode_name": "SECTION SIGN",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "±",
+      "unicode": "U+00B1",
+      "unicode_name": "PLUS-MINUS SIGN",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "²",
+      "unicode": "U+00B2",
+      "unicode_name": "SUPERSCRIPT TWO",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "³",
+      "unicode": "U+00B3",
+      "unicode_name": "SUPERSCRIPT THREE",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "×",
+      "unicode": "U+00D7",
+      "unicode_name": "MULTIPLICATION SIGN",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "•",
+      "unicode": "U+2022",
+      "unicode_name": "BULLET",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "‰",
+      "unicode": "U+2030",
+      "unicode_name": "PER MILLE SIGN",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "€",
+      "unicode": "U+20AC",
+      "unicode_name": "EURO SIGN",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "→",
+      "unicode": "U+2192",
+      "unicode_name": "RIGHTWARDS ARROW",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "≤",
+      "unicode": "U+2264",
+      "unicode_name": "LESS-THAN OR EQUAL TO",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "≥",
+      "unicode": "U+2265",
+      "unicode_name": "GREATER-THAN OR EQUAL TO",
+      "total_occurrences": 83,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "(",
+      "unicode": "U+0028",
+      "unicode_name": "LEFT PARENTHESIS",
+      "total_occurrences": 84,
+      "sample_count": 84,
+      "sample_percentage": 0.84,
+      "category_occurrences": {
+        "laboratory": 84,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 84,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": ")",
+      "unicode": "U+0029",
+      "unicode_name": "RIGHT PARENTHESIS",
+      "total_occurrences": 84,
+      "sample_count": 84,
+      "sample_percentage": 0.84,
+      "category_occurrences": {
+        "laboratory": 84,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 84,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "μ",
+      "unicode": "U+03BC",
+      "unicode_name": "GREEK SMALL LETTER MU",
+      "total_occurrences": 95,
+      "sample_count": 95,
+      "sample_percentage": 0.95,
+      "category_occurrences": {
+        "laboratory": 95,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 95,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "J",
+      "unicode": "U+004A",
+      "unicode_name": "LATIN CAPITAL LETTER J",
+      "total_occurrences": 120,
+      "sample_count": 118,
+      "sample_percentage": 1.18,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 18,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 102,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 17,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 101,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "Q",
+      "unicode": "U+0051",
+      "unicode_name": "LATIN CAPITAL LETTER Q",
+      "total_occurrences": 122,
+      "sample_count": 122,
+      "sample_percentage": 1.22,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 3,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 36,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 3,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 36,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "°",
+      "unicode": "U+00B0",
+      "unicode_name": "DEGREE SIGN",
+      "total_occurrences": 159,
+      "sample_count": 159,
+      "sample_percentage": 1.59,
+      "category_occurrences": {
+        "laboratory": 75,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 84
+      },
+      "category_samples": {
+        "laboratory": 75,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 84
+      }
+    },
+    {
+      "character": "+",
+      "unicode": "U+002B",
+      "unicode_name": "PLUS SIGN",
+      "total_occurrences": 165,
+      "sample_count": 71,
+      "sample_percentage": 0.71,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 165
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 71
+      }
+    },
+    {
+      "character": "\"",
+      "unicode": "U+0022",
+      "unicode_name": "QUOTATION MARK",
+      "total_occurrences": 166,
+      "sample_count": 83,
+      "sample_percentage": 0.83,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 166,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 83,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "%",
+      "unicode": "U+0025",
+      "unicode_name": "PERCENT SIGN",
+      "total_occurrences": 176,
+      "sample_count": 176,
+      "sample_percentage": 1.76,
+      "category_occurrences": {
+        "laboratory": 92,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 84
+      },
+      "category_samples": {
+        "laboratory": 92,
+        "medical_narrative": 0,
+        "medication": 0,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 84
+      }
+    },
+    {
+      "character": "O",
+      "unicode": "U+004F",
+      "unicode_name": "LATIN CAPITAL LETTER O",
+      "total_occurrences": 315,
+      "sample_count": 315,
+      "sample_percentage": 3.15,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 54,
+        "medication": 83,
+        "nursing": 46,
+        "patient_data": 41,
+        "short_fields": 91
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 54,
+        "medication": 83,
+        "nursing": 46,
+        "patient_data": 41,
+        "short_fields": 91
+      }
+    },
+    {
+      "character": "Ü",
+      "unicode": "U+00DC",
+      "unicode_name": "LATIN CAPITAL LETTER U WITH DIAERESIS",
+      "total_occurrences": 317,
+      "sample_count": 317,
+      "sample_percentage": 3.17,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 47,
+        "medication": 0,
+        "nursing": 166,
+        "patient_data": 21,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 47,
+        "medication": 0,
+        "nursing": 166,
+        "patient_data": 21,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "x",
+      "unicode": "U+0078",
+      "unicode_name": "LATIN SMALL LETTER X",
+      "total_occurrences": 348,
+      "sample_count": 344,
+      "sample_percentage": 3.44,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 28,
+        "medication": 190,
+        "nursing": 0,
+        "patient_data": 130,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 28,
+        "medication": 187,
+        "nursing": 0,
+        "patient_data": 129,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "y",
+      "unicode": "U+0079",
+      "unicode_name": "LATIN SMALL LETTER Y",
+      "total_occurrences": 391,
+      "sample_count": 391,
+      "sample_percentage": 3.91,
+      "category_occurrences": {
+        "laboratory": 192,
+        "medical_narrative": 151,
+        "medication": 12,
+        "nursing": 0,
+        "patient_data": 36,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 192,
+        "medical_narrative": 151,
+        "medication": 12,
+        "nursing": 0,
+        "patient_data": 36,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "I",
+      "unicode": "U+0049",
+      "unicode_name": "LATIN CAPITAL LETTER I",
+      "total_occurrences": 460,
+      "sample_count": 455,
+      "sample_percentage": 4.55,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 105,
+        "medication": 164,
+        "nursing": 84,
+        "patient_data": 16,
+        "short_fields": 8
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 105,
+        "medication": 159,
+        "nursing": 84,
+        "patient_data": 16,
+        "short_fields": 8
+      }
+    },
+    {
+      "character": "Z",
+      "unicode": "U+005A",
+      "unicode_name": "LATIN CAPITAL LETTER Z",
+      "total_occurrences": 603,
+      "sample_count": 601,
+      "sample_percentage": 6.01,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 88,
+        "medication": 16,
+        "nursing": 0,
+        "patient_data": 249,
+        "short_fields": 250
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 88,
+        "medication": 16,
+        "nursing": 0,
+        "patient_data": 247,
+        "short_fields": 250
+      }
+    },
+    {
+      "character": "W",
+      "unicode": "U+0057",
+      "unicode_name": "LATIN CAPITAL LETTER W",
+      "total_occurrences": 692,
+      "sample_count": 685,
+      "sample_percentage": 6.85,
+      "category_occurrences": {
+        "laboratory": 84,
+        "medical_narrative": 72,
+        "medication": 115,
+        "nursing": 174,
+        "patient_data": 164,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 84,
+        "medical_narrative": 72,
+        "medication": 115,
+        "nursing": 168,
+        "patient_data": 163,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "C",
+      "unicode": "U+0043",
+      "unicode_name": "LATIN CAPITAL LETTER C",
+      "total_occurrences": 722,
+      "sample_count": 702,
+      "sample_percentage": 7.02,
+      "category_occurrences": {
+        "laboratory": 262,
+        "medical_narrative": 34,
+        "medication": 187,
+        "nursing": 0,
+        "patient_data": 43,
+        "short_fields": 196
+      },
+      "category_samples": {
+        "laboratory": 262,
+        "medical_narrative": 34,
+        "medication": 187,
+        "nursing": 0,
+        "patient_data": 43,
+        "short_fields": 176
+      }
+    },
+    {
+      "character": "ö",
+      "unicode": "U+00F6",
+      "unicode_name": "LATIN SMALL LETTER O WITH DIAERESIS",
+      "total_occurrences": 722,
+      "sample_count": 704,
+      "sample_percentage": 7.04,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 90,
+        "medication": 94,
+        "nursing": 228,
+        "patient_data": 60,
+        "short_fields": 167
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 90,
+        "medication": 94,
+        "nursing": 210,
+        "patient_data": 60,
+        "short_fields": 167
+      }
+    },
+    {
+      "character": "L",
+      "unicode": "U+004C",
+      "unicode_name": "LATIN CAPITAL LETTER L",
+      "total_occurrences": 744,
+      "sample_count": 700,
+      "sample_percentage": 7.0,
+      "category_occurrences": {
+        "laboratory": 511,
+        "medical_narrative": 28,
+        "medication": 0,
+        "nursing": 27,
+        "patient_data": 178,
+        "short_fields": 0
+      },
+      "category_samples": {
+        "laboratory": 477,
+        "medical_narrative": 25,
+        "medication": 0,
+        "nursing": 27,
+        "patient_data": 171,
+        "short_fields": 0
+      }
+    },
+    {
+      "character": "ß",
+      "unicode": "U+00DF",
+      "unicode_name": "LATIN SMALL LETTER SHARP S",
+      "total_occurrences": 864,
+      "sample_count": 779,
+      "sample_percentage": 7.79,
+      "category_occurrences": {
+        "laboratory": 14,
+        "medical_narrative": 146,
+        "medication": 83,
+        "nursing": 205,
+        "patient_data": 0,
+        "short_fields": 416
+      },
+      "category_samples": {
+        "laboratory": 14,
+        "medical_narrative": 144,
+        "medication": 83,
+        "nursing": 205,
+        "patient_data": 0,
+        "short_fields": 333
+      }
+    },
+    {
+      "character": "H",
+      "unicode": "U+0048",
+      "unicode_name": "LATIN CAPITAL LETTER H",
+      "total_occurrences": 883,
+      "sample_count": 866,
+      "sample_percentage": 8.66,
+      "category_occurrences": {
+        "laboratory": 203,
+        "medical_narrative": 202,
+        "medication": 138,
+        "nursing": 179,
+        "patient_data": 77,
+        "short_fields": 84
+      },
+      "category_samples": {
+        "laboratory": 203,
+        "medical_narrative": 187,
+        "medication": 136,
+        "nursing": 179,
+        "patient_data": 77,
+        "short_fields": 84
+      }
+    },
+    {
+      "character": ";",
+      "unicode": "U+003B",
+      "unicode_name": "SEMICOLON",
+      "total_occurrences": 915,
+      "sample_count": 915,
+      "sample_percentage": 9.15,
+      "category_occurrences": {
+        "laboratory": 166,
+        "medical_narrative": 416,
+        "medication": 83,
+        "nursing": 167,
+        "patient_data": 0,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 166,
+        "medical_narrative": 416,
+        "medication": 83,
+        "nursing": 167,
+        "patient_data": 0,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "R",
+      "unicode": "U+0052",
+      "unicode_name": "LATIN CAPITAL LETTER R",
+      "total_occurrences": 976,
+      "sample_count": 877,
+      "sample_percentage": 8.77,
+      "category_occurrences": {
+        "laboratory": 210,
+        "medical_narrative": 83,
+        "medication": 182,
+        "nursing": 172,
+        "patient_data": 70,
+        "short_fields": 259
+      },
+      "category_samples": {
+        "laboratory": 207,
+        "medical_narrative": 83,
+        "medication": 171,
+        "nursing": 172,
+        "patient_data": 69,
+        "short_fields": 175
+      }
+    },
+    {
+      "character": "V",
+      "unicode": "U+0056",
+      "unicode_name": "LATIN CAPITAL LETTER V",
+      "total_occurrences": 1114,
+      "sample_count": 1067,
+      "sample_percentage": 10.67,
+      "category_occurrences": {
+        "laboratory": 101,
+        "medical_narrative": 352,
+        "medication": 346,
+        "nursing": 113,
+        "patient_data": 119,
+        "short_fields": 83
+      },
+      "category_samples": {
+        "laboratory": 101,
+        "medical_narrative": 305,
+        "medication": 346,
+        "nursing": 113,
+        "patient_data": 119,
+        "short_fields": 83
+      }
+    },
+    {
+      "character": "G",
+      "unicode": "U+0047",
+      "unicode_name": "LATIN CAPITAL LETTER G",
+      "total_occurrences": 1203,
+      "sample_count": 1112,
+      "sample_percentage": 11.12,
+      "category_occurrences": {
+        "laboratory": 99,
+        "medical_narrative": 106,
+        "medication": 93,
+        "nursing": 145,
+        "patient_data": 341,
+        "short_fields": 419
+      },
+      "category_samples": {
+        "laboratory": 99,
+        "medical_narrative": 106,
+        "medication": 93,
+        "nursing": 145,
+        "patient_data": 334,
+        "short_fields": 335
+      }
+    },
+    {
+      "character": "-",
+      "unicode": "U+002D",
+      "unicode_name": "HYPHEN-MINUS",
+      "total_occurrences": 1301,
+      "sample_count": 750,
+      "sample_percentage": 7.5,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 969,
+        "nursing": 0,
+        "patient_data": 83,
+        "short_fields": 166
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 0,
+        "medication": 418,
+        "nursing": 0,
+        "patient_data": 83,
+        "short_fields": 166
+      }
+    },
+    {
+      "character": "F",
+      "unicode": "U+0046",
+      "unicode_name": "LATIN CAPITAL LETTER F",
+      "total_occurrences": 1323,
+      "sample_count": 1276,
+      "sample_percentage": 12.76,
+      "category_occurrences": {
+        "laboratory": 0,
+        "medical_narrative": 52,
+        "medication": 447,
+        "nursing": 333,
+        "patient_data": 325,
+        "short_fields": 166
+      },
+      "category_samples": {
+        "laboratory": 0,
+        "medical_narrative": 52,
+        "medication": 447,
+        "nursing": 298,
+        "patient_data": 313,
+        "short_fields": 166
+      }
+    },
+    {
+      "character": "N",
+      "unicode": "U+004E",
+      "unicode_name": "LATIN CAPITAL LETTER N",
+      "total_occurrences": 1372,
+      "sample_count": 1344,
+      "sample_percentage": 13.44,
+      "category_occurrences": {
+        "laboratory": 102,
+        "medical_narrative": 241,
+        "medication": 153,
+        "nursing": 461,
+        "patient_data": 318,
+        "short_fields": 97
+      },
+      "category_samples": {
+        "laboratory": 102,
+        "medical_narrative": 240,
+        "medication": 152,
+        "nursing": 449,
+        "patient_data": 304,
+        "short_fields": 97
+      }
+    },
+    {
+      "character": "E",
+      "unicode": "U+0045",
+      "unicode_name": "LATIN CAPITAL LETTER E",
+      "total_occurrences": 1500,
+      "sample_count": 1379,
+      "sample_percentage": 13.79,
+      "category_occurrences": {
+        "laboratory": 83,
+        "medical_narrative": 302,
+        "medication": 532,
+        "nursing": 83,
+        "patient_data": 251,
+        "short_fields": 249
+      },
+      "category_samples": {
+        "laboratory": 83,
+        "medical_narrative": 295,
+        "medication": 422,
+        "nursing": 83,
+        "patient_data": 247,
+        "short_fields": 249
+      }
+    },
+    {
+      "character": "T",
+      "unicode": "U+0054",
+      "unicode_name": "LATIN CAPITAL LETTER T",
+      "total_occurrences": 1707,
+      "sample_count": 1682,
+      "sample_percentage": 16.82,
+      "category_occurrences": {
+        "laboratory": 172,
+        "medical_narrative": 456,
+        "medication": 711,
+        "nursing": 147,
+        "patient_data": 137,
+        "short_fields": 84
+      },
+      "category_samples": {
+        "laboratory": 172,
+        "medical_narrative": 456,
+        "medication": 705,
+        "nursing": 128,
+        "patient_data": 137,
+        "short_fields": 84
+      }
+    },
+    {
+      "character": "v",
+      "unicode": "U+0076",
+      "unicode_name": "LATIN SMALL LETTER V",
+      "total_occurrences": 1790,
+      "sample_count": 1677,
+      "sample_percentage": 16.77,
+      "category_occurrences": {
+        "laboratory": 435,
+        "medical_narrative": 300,
+        "medication": 400,
+        "nursing": 323,
+        "patient_data": 277,
+        "short_fields": 55
+      },
+      "category_samples": {
+        "laboratory": 435,
+        "medical_narrative": 269,
+        "medication": 380,
+        "nursing": 315,
+        "patient_data": 235,
+        "short_fields": 43
+      }
+    },
+    {
+      "character": "/",
+      "unicode": "U+002F",
+      "unicode_name": "SOLIDUS",
+      "total_occurrences": 1897,
+      "sample_count": 1677,
+      "sample_percentage": 16.77,
+      "category_occurrences": {
+        "laboratory": 1334,
+        "medical_narrative": 0,
+        "medication": 92,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 471
+      },
+      "category_samples": {
+        "laboratory": 1168,
+        "medical_narrative": 0,
+        "medication": 46,
+        "nursing": 0,
+        "patient_data": 0,
+        "short_fields": 463
+      }
+    },
+    {
+      "character": "K",
+      "unicode": "U+004B",
+      "unicode_name": "LATIN CAPITAL LETTER K",
+      "total_occurrences": 1985,
+      "sample_count": 1798,
+      "sample_percentage": 17.98,
+      "category_occurrences": {
+        "laboratory": 743,
+        "medical_narrative": 353,
+        "medication": 168,
+        "nursing": 259,
+        "patient_data": 374,
+        "short_fields": 88
+      },
+      "category_samples": {
+        "laboratory": 606,
+        "medical_narrative": 352,
+        "medication": 168,
+        "nursing": 249,
+        "patient_data": 335,
+        "short_fields": 88
+      }
+    },
+    {
+      "character": "A",
+      "unicode": "U+0041",
+      "unicode_name": "LATIN CAPITAL LETTER A",
+      "total_occurrences": 1993,
+      "sample_count": 1913,
+      "sample_percentage": 19.13,
+      "category_occurrences": {
+        "laboratory": 166,
+        "medical_narrative": 598,
+        "medication": 252,
+        "nursing": 154,
+        "patient_data": 615,
+        "short_fields": 208
+      },
+      "category_samples": {
+        "laboratory": 166,
+        "medical_narrative": 559,
+        "medication": 251,
+        "nursing": 154,
+        "patient_data": 575,
+        "short_fields": 208
+      }
+    },
+    {
+      "character": "S",
+      "unicode": "U+0053",
+      "unicode_name": "LATIN CAPITAL LETTER S",
+      "total_occurrences": 2125,
+      "sample_count": 2024,
+      "sample_percentage": 20.24,
+      "category_occurrences": {
+        "laboratory": 92,
+        "medical_narrative": 220,
+        "medication": 362,
+        "nursing": 569,
+        "patient_data": 466,
+        "short_fields": 416
+      },
+      "category_samples": {
+        "laboratory": 92,
+        "medical_narrative": 220,
+        "medication": 325,
+        "nursing": 517,
+        "patient_data": 454,
+        "short_fields": 416
+      }
+    },
+    {
+      "character": "M",
+      "unicode": "U+004D",
+      "unicode_name": "LATIN CAPITAL LETTER M",
+      "total_occurrences": 2483,
+      "sample_count": 2197,
+      "sample_percentage": 21.97,
+      "category_occurrences": {
+        "laboratory": 250,
+        "medical_narrative": 206,
+        "medication": 546,
+        "nursing": 577,
+        "patient_data": 396,
+        "short_fields": 508
+      },
+      "category_samples": {
+        "laboratory": 250,
+        "medical_narrative": 176,
+        "medication": 521,
+        "nursing": 542,
+        "patient_data": 366,
+        "short_fields": 342
+      }
+    },
+    {
+      "character": "D",
+      "unicode": "U+0044",
+      "unicode_name": "LATIN CAPITAL LETTER D",
+      "total_occurrences": 2688,
+      "sample_count": 2429,
+      "sample_percentage": 24.29,
+      "category_occurrences": {
+        "laboratory": 166,
+        "medical_narrative": 1055,
+        "medication": 615,
+        "nursing": 250,
+        "patient_data": 414,
+        "short_fields": 188
+      },
+      "category_samples": {
+        "laboratory": 166,
+        "medical_narrative": 985,
+        "medication": 532,
+        "nursing": 250,
+        "patient_data": 308,
+        "short_fields": 188
+      }
+    },
+    {
+      "character": "9",
+      "unicode": "U+0039",
+      "unicode_name": "DIGIT NINE",
+      "total_occurrences": 2875,
+      "sample_count": 2433,
+      "sample_percentage": 24.33,
+      "category_occurrences": {
+        "laboratory": 710,
+        "medical_narrative": 303,
+        "medication": 258,
+        "nursing": 339,
+        "patient_data": 339,
+        "short_fields": 926
+      },
+      "category_samples": {
+        "laboratory": 590,
+        "medical_narrative": 284,
+        "medication": 229,
+        "nursing": 313,
+        "patient_data": 300,
+        "short_fields": 717
+      }
+    },
+    {
+      "character": "7",
+      "unicode": "U+0037",
+      "unicode_name": "DIGIT SEVEN",
+      "total_occurrences": 2894,
+      "sample_count": 2453,
+      "sample_percentage": 24.53,
+      "category_occurrences": {
+        "laboratory": 726,
+        "medical_narrative": 380,
+        "medication": 298,
+        "nursing": 348,
+        "patient_data": 357,
+        "short_fields": 785
+      },
+      "category_samples": {
+        "laboratory": 593,
+        "medical_narrative": 352,
+        "medication": 249,
+        "nursing": 319,
+        "patient_data": 312,
+        "short_fields": 628
+      }
+    },
+    {
+      "character": "B",
+      "unicode": "U+0042",
+      "unicode_name": "LATIN CAPITAL LETTER B",
+      "total_occurrences": 2972,
+      "sample_count": 2731,
+      "sample_percentage": 27.31,
+      "category_occurrences": {
+        "laboratory": 462,
+        "medical_narrative": 773,
+        "medication": 464,
+        "nursing": 196,
+        "patient_data": 470,
+        "short_fields": 607
+      },
+      "category_samples": {
+        "laboratory": 438,
+        "medical_narrative": 766,
+        "medication": 360,
+        "nursing": 175,
+        "patient_data": 385,
+        "short_fields": 607
+      }
+    },
+    {
+      "character": "8",
+      "unicode": "U+0038",
+      "unicode_name": "DIGIT EIGHT",
+      "total_occurrences": 2987,
+      "sample_count": 2525,
+      "sample_percentage": 25.25,
+      "category_occurrences": {
+        "laboratory": 725,
+        "medical_narrative": 354,
+        "medication": 344,
+        "nursing": 383,
+        "patient_data": 323,
+        "short_fields": 858
+      },
+      "category_samples": {
+        "laboratory": 604,
+        "medical_narrative": 323,
+        "medication": 297,
+        "nursing": 349,
+        "patient_data": 288,
+        "short_fields": 664
+      }
+    },
+    {
+      "character": "w",
+      "unicode": "U+0077",
+      "unicode_name": "LATIN SMALL LETTER W",
+      "total_occurrences": 3252,
+      "sample_count": 2929,
+      "sample_percentage": 29.29,
+      "category_occurrences": {
+        "laboratory": 525,
+        "medical_narrative": 1266,
+        "medication": 250,
+        "nursing": 650,
+        "patient_data": 311,
+        "short_fields": 250
+      },
+      "category_samples": {
+        "laboratory": 525,
+        "medical_narrative": 1008,
+        "medication": 250,
+        "nursing": 601,
+        "patient_data": 295,
+        "short_fields": 250
+      }
+    },
+    {
+      "character": "ä",
+      "unicode": "U+00E4",
+      "unicode_name": "LATIN SMALL LETTER A WITH DIAERESIS",
+      "total_occurrences": 3314,
+      "sample_count": 2963,
+      "sample_percentage": 29.63,
+      "category_occurrences": {
+        "laboratory": 351,
+        "medical_narrative": 706,
+        "medication": 584,
+        "nursing": 1207,
+        "patient_data": 215,
+        "short_fields": 251
+      },
+      "category_samples": {
+        "laboratory": 338,
+        "medical_narrative": 664,
+        "medication": 584,
+        "nursing": 927,
+        "patient_data": 201,
+        "short_fields": 249
+      }
+    },
+    {
+      "character": "ü",
+      "unicode": "U+00FC",
+      "unicode_name": "LATIN SMALL LETTER U WITH DIAERESIS",
+      "total_occurrences": 3345,
+      "sample_count": 2728,
+      "sample_percentage": 27.28,
+      "category_occurrences": {
+        "laboratory": 23,
+        "medical_narrative": 655,
+        "medication": 781,
+        "nursing": 1223,
+        "patient_data": 395,
+        "short_fields": 268
+      },
+      "category_samples": {
+        "laboratory": 23,
+        "medical_narrative": 592,
+        "medication": 665,
+        "nursing": 911,
+        "patient_data": 352,
+        "short_fields": 185
+      }
+    },
+    {
+      "character": "P",
+      "unicode": "U+0050",
+      "unicode_name": "LATIN CAPITAL LETTER P",
+      "total_occurrences": 3400,
+      "sample_count": 3005,
+      "sample_percentage": 30.05,
+      "category_occurrences": {
+        "laboratory": 598,
+        "medical_narrative": 573,
+        "medication": 770,
+        "nursing": 447,
+        "patient_data": 674,
+        "short_fields": 338
+      },
+      "category_samples": {
+        "laboratory": 579,
+        "medical_narrative": 568,
+        "medication": 620,
+        "nursing": 414,
+        "patient_data": 491,
+        "short_fields": 333
+      }
+    },
+    {
+      "character": "6",
+      "unicode": "U+0036",
+      "unicode_name": "DIGIT SIX",
+      "total_occurrences": 3644,
+      "sample_count": 2968,
+      "sample_percentage": 29.68,
+      "category_occurrences": {
+        "laboratory": 783,
+        "medical_narrative": 528,
+        "medication": 461,
+        "nursing": 496,
+        "patient_data": 444,
+        "short_fields": 932
+      },
+      "category_samples": {
+        "laboratory": 621,
+        "medical_narrative": 456,
+        "medication": 386,
+        "nursing": 424,
+        "patient_data": 375,
+        "short_fields": 706
+      }
+    },
+    {
+      "character": "p",
+      "unicode": "U+0070",
+      "unicode_name": "LATIN SMALL LETTER P",
+      "total_occurrences": 3721,
+      "sample_count": 2750,
+      "sample_percentage": 27.5,
+      "category_occurrences": {
+        "laboratory": 181,
+        "medical_narrative": 672,
+        "medication": 1424,
+        "nursing": 440,
+        "patient_data": 566,
+        "short_fields": 438
+      },
+      "category_samples": {
+        "laboratory": 180,
+        "medical_narrative": 556,
+        "medication": 993,
+        "nursing": 380,
+        "patient_data": 286,
+        "short_fields": 355
+      }
+    },
+    {
+      "character": "z",
+      "unicode": "U+007A",
+      "unicode_name": "LATIN SMALL LETTER Z",
+      "total_occurrences": 3854,
+      "sample_count": 3184,
+      "sample_percentage": 31.84,
+      "category_occurrences": {
+        "laboratory": 388,
+        "medical_narrative": 1026,
+        "medication": 581,
+        "nursing": 1188,
+        "patient_data": 388,
+        "short_fields": 283
+      },
+      "category_samples": {
+        "laboratory": 362,
+        "medical_narrative": 660,
+        "medication": 518,
+        "nursing": 998,
+        "patient_data": 363,
+        "short_fields": 283
+      }
+    },
+    {
+      "character": "U",
+      "unicode": "U+0055",
+      "unicode_name": "LATIN CAPITAL LETTER U",
+      "total_occurrences": 4156,
+      "sample_count": 3573,
+      "sample_percentage": 35.73,
+      "category_occurrences": {
+        "laboratory": 334,
+        "medical_narrative": 1116,
+        "medication": 251,
+        "nursing": 1455,
+        "patient_data": 250,
+        "short_fields": 750
+      },
+      "category_samples": {
+        "laboratory": 334,
+        "medical_narrative": 949,
+        "medication": 251,
+        "nursing": 1122,
+        "patient_data": 250,
+        "short_fields": 667
+      }
+    },
+    {
+      "character": "4",
+      "unicode": "U+0034",
+      "unicode_name": "DIGIT FOUR",
+      "total_occurrences": 4984,
+      "sample_count": 3924,
+      "sample_percentage": 39.24,
+      "category_occurrences": {
+        "laboratory": 1000,
+        "medical_narrative": 807,
+        "medication": 715,
+        "nursing": 808,
+        "patient_data": 504,
+        "short_fields": 1150
+      },
+      "category_samples": {
+        "laboratory": 759,
+        "medical_narrative": 648,
+        "medication": 577,
+        "nursing": 668,
+        "patient_data": 428,
+        "short_fields": 844
+      }
+    },
+    {
+      "character": "k",
+      "unicode": "U+006B",
+      "unicode_name": "LATIN SMALL LETTER K",
+      "total_occurrences": 4986,
+      "sample_count": 3802,
+      "sample_percentage": 38.02,
+      "category_occurrences": {
+        "laboratory": 598,
+        "medical_narrative": 941,
+        "medication": 1190,
+        "nursing": 1252,
+        "patient_data": 584,
+        "short_fields": 421
+      },
+      "category_samples": {
+        "laboratory": 526,
+        "medical_narrative": 721,
+        "medication": 767,
+        "nursing": 900,
+        "patient_data": 467,
+        "short_fields": 421
+      }
+    },
+    {
+      "character": "3",
+      "unicode": "U+0033",
+      "unicode_name": "DIGIT THREE",
+      "total_occurrences": 5177,
+      "sample_count": 3973,
+      "sample_percentage": 39.73,
+      "category_occurrences": {
+        "laboratory": 1146,
+        "medical_narrative": 810,
+        "medication": 570,
+        "nursing": 794,
+        "patient_data": 583,
+        "short_fields": 1274
+      },
+      "category_samples": {
+        "laboratory": 840,
+        "medical_narrative": 641,
+        "medication": 452,
+        "nursing": 654,
+        "patient_data": 466,
+        "short_fields": 920
+      }
+    },
+    {
+      "character": "5",
+      "unicode": "U+0035",
+      "unicode_name": "DIGIT FIVE",
+      "total_occurrences": 6123,
+      "sample_count": 4605,
+      "sample_percentage": 46.05,
+      "category_occurrences": {
+        "laboratory": 1214,
+        "medical_narrative": 1052,
+        "medication": 934,
+        "nursing": 1161,
+        "patient_data": 527,
+        "short_fields": 1235
+      },
+      "category_samples": {
+        "laboratory": 796,
+        "medical_narrative": 798,
+        "medication": 729,
+        "nursing": 934,
+        "patient_data": 441,
+        "short_fields": 907
+      }
+    },
+    {
+      "character": "c",
+      "unicode": "U+0063",
+      "unicode_name": "LATIN SMALL LETTER C",
+      "total_occurrences": 7277,
+      "sample_count": 4792,
+      "sample_percentage": 47.92,
+      "category_occurrences": {
+        "laboratory": 717,
+        "medical_narrative": 2426,
+        "medication": 709,
+        "nursing": 1815,
+        "patient_data": 1080,
+        "short_fields": 530
+      },
+      "category_samples": {
+        "laboratory": 572,
+        "medical_narrative": 1376,
+        "medication": 569,
+        "nursing": 1146,
+        "patient_data": 713,
+        "short_fields": 416
+      }
+    },
+    {
+      "character": "b",
+      "unicode": "U+0062",
+      "unicode_name": "LATIN SMALL LETTER B",
+      "total_occurrences": 7455,
+      "sample_count": 5179,
+      "sample_percentage": 51.79,
+      "category_occurrences": {
+        "laboratory": 1484,
+        "medical_narrative": 1641,
+        "medication": 1496,
+        "nursing": 1837,
+        "patient_data": 642,
+        "short_fields": 355
+      },
+      "category_samples": {
+        "laboratory": 1113,
+        "medical_narrative": 1022,
+        "medication": 1146,
+        "nursing": 1092,
+        "patient_data": 534,
+        "short_fields": 272
+      }
+    },
+    {
+      "character": "f",
+      "unicode": "U+0066",
+      "unicode_name": "LATIN SMALL LETTER F",
+      "total_occurrences": 7652,
+      "sample_count": 5053,
+      "sample_percentage": 50.53,
+      "category_occurrences": {
+        "laboratory": 997,
+        "medical_narrative": 1603,
+        "medication": 1489,
+        "nursing": 2046,
+        "patient_data": 940,
+        "short_fields": 577
+      },
+      "category_samples": {
+        "laboratory": 781,
+        "medical_narrative": 983,
+        "medication": 903,
+        "nursing": 1253,
+        "patient_data": 675,
+        "short_fields": 458
+      }
+    },
+    {
+      "character": ",",
+      "unicode": "U+002C",
+      "unicode_name": "COMMA",
+      "total_occurrences": 7986,
+      "sample_count": 6258,
+      "sample_percentage": 62.58,
+      "category_occurrences": {
+        "laboratory": 1846,
+        "medical_narrative": 333,
+        "medication": 1646,
+        "nursing": 831,
+        "patient_data": 998,
+        "short_fields": 2332
+      },
+      "category_samples": {
+        "laboratory": 1173,
+        "medical_narrative": 333,
+        "medication": 1507,
+        "nursing": 748,
+        "patient_data": 915,
+        "short_fields": 1582
+      }
+    },
+    {
+      "character": ":",
+      "unicode": "U+003A",
+      "unicode_name": "COLON",
+      "total_occurrences": 10331,
+      "sample_count": 7581,
+      "sample_percentage": 75.81,
+      "category_occurrences": {
+        "laboratory": 2667,
+        "medical_narrative": 1165,
+        "medication": 1501,
+        "nursing": 2333,
+        "patient_data": 1251,
+        "short_fields": 1414
+      },
+      "category_samples": {
+        "laboratory": 1583,
+        "medical_narrative": 1082,
+        "medication": 1250,
+        "nursing": 1583,
+        "patient_data": 1167,
+        "short_fields": 916
+      }
+    },
+    {
+      "character": "d",
+      "unicode": "U+0064",
+      "unicode_name": "LATIN SMALL LETTER D",
+      "total_occurrences": 11598,
+      "sample_count": 5937,
+      "sample_percentage": 59.37,
+      "category_occurrences": {
+        "laboratory": 1280,
+        "medical_narrative": 3180,
+        "medication": 2208,
+        "nursing": 2979,
+        "patient_data": 1605,
+        "short_fields": 346
+      },
+      "category_samples": {
+        "laboratory": 778,
+        "medical_narrative": 1271,
+        "medication": 1338,
+        "nursing": 1291,
+        "patient_data": 920,
+        "short_fields": 339
+      }
+    },
+    {
+      "character": "1",
+      "unicode": "U+0031",
+      "unicode_name": "DIGIT ONE",
+      "total_occurrences": 12678,
+      "sample_count": 6965,
+      "sample_percentage": 69.65,
+      "category_occurrences": {
+        "laboratory": 2281,
+        "medical_narrative": 2177,
+        "medication": 2211,
+        "nursing": 2289,
+        "patient_data": 1236,
+        "short_fields": 2484
+      },
+      "category_samples": {
+        "laboratory": 1245,
+        "medical_narrative": 1169,
+        "medication": 1144,
+        "nursing": 1272,
+        "patient_data": 814,
+        "short_fields": 1321
+      }
+    },
+    {
+      "character": "g",
+      "unicode": "U+0067",
+      "unicode_name": "LATIN SMALL LETTER G",
+      "total_occurrences": 13534,
+      "sample_count": 7682,
+      "sample_percentage": 76.82,
+      "category_occurrences": {
+        "laboratory": 1549,
+        "medical_narrative": 2924,
+        "medication": 3036,
+        "nursing": 3085,
+        "patient_data": 1355,
+        "short_fields": 1585
+      },
+      "category_samples": {
+        "laboratory": 980,
+        "medical_narrative": 1453,
+        "medication": 1596,
+        "nursing": 1552,
+        "patient_data": 958,
+        "short_fields": 1143
+      }
+    },
+    {
+      "character": "h",
+      "unicode": "U+0068",
+      "unicode_name": "LATIN SMALL LETTER H",
+      "total_occurrences": 13790,
+      "sample_count": 7011,
+      "sample_percentage": 70.11,
+      "category_occurrences": {
+        "laboratory": 1102,
+        "medical_narrative": 4169,
+        "medication": 1035,
+        "nursing": 4044,
+        "patient_data": 1935,
+        "short_fields": 1505
+      },
+      "category_samples": {
+        "laboratory": 744,
+        "medical_narrative": 1584,
+        "medication": 932,
+        "nursing": 1513,
+        "patient_data": 1072,
+        "short_fields": 1166
+      }
+    },
+    {
+      "character": ".",
+      "unicode": "U+002E",
+      "unicode_name": "FULL STOP",
+      "total_occurrences": 14372,
+      "sample_count": 6289,
+      "sample_percentage": 62.89,
+      "category_occurrences": {
+        "laboratory": 1416,
+        "medical_narrative": 4165,
+        "medication": 2262,
+        "nursing": 3253,
+        "patient_data": 1695,
+        "short_fields": 1581
+      },
+      "category_samples": {
+        "laboratory": 666,
+        "medical_narrative": 1667,
+        "medication": 929,
+        "nursing": 1417,
+        "patient_data": 861,
+        "short_fields": 749
+      }
+    },
+    {
+      "character": "o",
+      "unicode": "U+006F",
+      "unicode_name": "LATIN SMALL LETTER O",
+      "total_occurrences": 14824,
+      "sample_count": 7345,
+      "sample_percentage": 73.45,
+      "category_occurrences": {
+        "laboratory": 3812,
+        "medical_narrative": 2599,
+        "medication": 3129,
+        "nursing": 2392,
+        "patient_data": 1460,
+        "short_fields": 1432
+      },
+      "category_samples": {
+        "laboratory": 1483,
+        "medical_narrative": 1228,
+        "medication": 1599,
+        "nursing": 1296,
+        "patient_data": 992,
+        "short_fields": 747
+      }
+    },
+    {
+      "character": "s",
+      "unicode": "U+0073",
+      "unicode_name": "LATIN SMALL LETTER S",
+      "total_occurrences": 15534,
+      "sample_count": 6956,
+      "sample_percentage": 69.56,
+      "category_occurrences": {
+        "laboratory": 1435,
+        "medical_narrative": 4124,
+        "medication": 2546,
+        "nursing": 3934,
+        "patient_data": 1881,
+        "short_fields": 1614
+      },
+      "category_samples": {
+        "laboratory": 772,
+        "medical_narrative": 1667,
+        "medication": 1339,
+        "nursing": 1525,
+        "patient_data": 903,
+        "short_fields": 750
+      }
+    },
+    {
+      "character": "l",
+      "unicode": "U+006C",
+      "unicode_name": "LATIN SMALL LETTER L",
+      "total_occurrences": 17444,
+      "sample_count": 7731,
+      "sample_percentage": 77.31,
+      "category_occurrences": {
+        "laboratory": 4214,
+        "medical_narrative": 3127,
+        "medication": 3479,
+        "nursing": 3091,
+        "patient_data": 1750,
+        "short_fields": 1783
+      },
+      "category_samples": {
+        "laboratory": 1583,
+        "medical_narrative": 1375,
+        "medication": 1512,
+        "nursing": 1328,
+        "patient_data": 952,
+        "short_fields": 981
+      }
+    },
+    {
+      "character": "2",
+      "unicode": "U+0032",
+      "unicode_name": "DIGIT TWO",
+      "total_occurrences": 18278,
+      "sample_count": 6889,
+      "sample_percentage": 68.89,
+      "category_occurrences": {
+        "laboratory": 2699,
+        "medical_narrative": 3792,
+        "medication": 3367,
+        "nursing": 3200,
+        "patient_data": 2169,
+        "short_fields": 3051
+      },
+      "category_samples": {
+        "laboratory": 1057,
+        "medical_narrative": 1334,
+        "medication": 1245,
+        "nursing": 1177,
+        "patient_data": 900,
+        "short_fields": 1176
+      }
+    },
+    {
+      "character": "u",
+      "unicode": "U+0075",
+      "unicode_name": "LATIN SMALL LETTER U",
+      "total_occurrences": 18451,
+      "sample_count": 8513,
+      "sample_percentage": 85.13,
+      "category_occurrences": {
+        "laboratory": 2905,
+        "medical_narrative": 4197,
+        "medication": 2219,
+        "nursing": 4511,
+        "patient_data": 2480,
+        "short_fields": 2139
+      },
+      "category_samples": {
+        "laboratory": 1404,
+        "medical_narrative": 1524,
+        "medication": 1396,
+        "nursing": 1666,
+        "patient_data": 1358,
+        "short_fields": 1165
+      }
+    },
+    {
+      "character": "0",
+      "unicode": "U+0030",
+      "unicode_name": "DIGIT ZERO",
+      "total_occurrences": 21341,
+      "sample_count": 7433,
+      "sample_percentage": 74.33,
+      "category_occurrences": {
+        "laboratory": 2610,
+        "medical_narrative": 4298,
+        "medication": 4992,
+        "nursing": 4076,
+        "patient_data": 2003,
+        "short_fields": 3362
+      },
+      "category_samples": {
+        "laboratory": 1037,
+        "medical_narrative": 1271,
+        "medication": 1547,
+        "nursing": 1471,
+        "patient_data": 857,
+        "short_fields": 1250
+      }
+    },
+    {
+      "character": "m",
+      "unicode": "U+006D",
+      "unicode_name": "LATIN SMALL LETTER M",
+      "total_occurrences": 21929,
+      "sample_count": 8887,
+      "sample_percentage": 88.87,
+      "category_occurrences": {
+        "laboratory": 4100,
+        "medical_narrative": 3765,
+        "medication": 4551,
+        "nursing": 4400,
+        "patient_data": 2788,
+        "short_fields": 2325
+      },
+      "category_samples": {
+        "laboratory": 1606,
+        "medical_narrative": 1424,
+        "medication": 1560,
+        "nursing": 1666,
+        "patient_data": 1297,
+        "short_fields": 1334
+      }
+    },
+    {
+      "character": "a",
+      "unicode": "U+0061",
+      "unicode_name": "LATIN SMALL LETTER A",
+      "total_occurrences": 24399,
+      "sample_count": 9059,
+      "sample_percentage": 90.59,
+      "category_occurrences": {
+        "laboratory": 2005,
+        "medical_narrative": 4032,
+        "medication": 6515,
+        "nursing": 4701,
+        "patient_data": 4700,
+        "short_fields": 2446
+      },
+      "category_samples": {
+        "laboratory": 1264,
+        "medical_narrative": 1667,
+        "medication": 1639,
+        "nursing": 1591,
+        "patient_data": 1651,
+        "short_fields": 1247
+      }
+    },
+    {
+      "character": "i",
+      "unicode": "U+0069",
+      "unicode_name": "LATIN SMALL LETTER I",
+      "total_occurrences": 25030,
+      "sample_count": 8335,
+      "sample_percentage": 83.35,
+      "category_occurrences": {
+        "laboratory": 1916,
+        "medical_narrative": 6758,
+        "medication": 5050,
+        "nursing": 5688,
+        "patient_data": 3689,
+        "short_fields": 1929
+      },
+      "category_samples": {
+        "laboratory": 1113,
+        "medical_narrative": 1667,
+        "medication": 1608,
+        "nursing": 1542,
+        "patient_data": 1407,
+        "short_fields": 998
+      }
+    },
+    {
+      "character": "n",
+      "unicode": "U+006E",
+      "unicode_name": "LATIN SMALL LETTER N",
+      "total_occurrences": 29329,
+      "sample_count": 8986,
+      "sample_percentage": 89.86,
+      "category_occurrences": {
+        "laboratory": 2666,
+        "medical_narrative": 7484,
+        "medication": 5469,
+        "nursing": 6711,
+        "patient_data": 5146,
+        "short_fields": 1853
+      },
+      "category_samples": {
+        "laboratory": 1323,
+        "medical_narrative": 1667,
+        "medication": 1639,
+        "nursing": 1666,
+        "patient_data": 1634,
+        "short_fields": 1057
+      }
+    },
+    {
+      "character": "t",
+      "unicode": "U+0074",
+      "unicode_name": "LATIN SMALL LETTER T",
+      "total_occurrences": 32376,
+      "sample_count": 8919,
+      "sample_percentage": 89.19,
+      "category_occurrences": {
+        "laboratory": 3471,
+        "medical_narrative": 7480,
+        "medication": 6480,
+        "nursing": 7590,
+        "patient_data": 4420,
+        "short_fields": 2935
+      },
+      "category_samples": {
+        "laboratory": 1397,
+        "medical_narrative": 1667,
+        "medication": 1573,
+        "nursing": 1648,
+        "patient_data": 1469,
+        "short_fields": 1165
+      }
+    },
+    {
+      "character": "r",
+      "unicode": "U+0072",
+      "unicode_name": "LATIN SMALL LETTER R",
+      "total_occurrences": 32397,
+      "sample_count": 9368,
+      "sample_percentage": 93.68,
+      "category_occurrences": {
+        "laboratory": 4878,
+        "medical_narrative": 7568,
+        "medication": 5585,
+        "nursing": 7008,
+        "patient_data": 4579,
+        "short_fields": 2779
+      },
+      "category_samples": {
+        "laboratory": 1619,
+        "medical_narrative": 1667,
+        "medication": 1642,
+        "nursing": 1623,
+        "patient_data": 1567,
+        "short_fields": 1250
+      }
+    },
+    {
+      "character": "e",
+      "unicode": "U+0065",
+      "unicode_name": "LATIN SMALL LETTER E",
+      "total_occurrences": 51281,
+      "sample_count": 9631,
+      "sample_percentage": 96.31,
+      "category_occurrences": {
+        "laboratory": 6272,
+        "medical_narrative": 15110,
+        "medication": 8184,
+        "nursing": 10783,
+        "patient_data": 7249,
+        "short_fields": 3683
+      },
+      "category_samples": {
+        "laboratory": 1623,
+        "medical_narrative": 1667,
+        "medication": 1625,
+        "nursing": 1658,
+        "patient_data": 1644,
+        "short_fields": 1414
+      }
+    },
+    {
+      "character": " ",
+      "unicode": "U+0020",
+      "unicode_name": "SPACE",
+      "total_occurrences": 72934,
+      "sample_count": 10000,
+      "sample_percentage": 100.0,
+      "category_occurrences": {
+        "laboratory": 10425,
+        "medical_narrative": 17110,
+        "medication": 12800,
+        "nursing": 14217,
+        "patient_data": 8386,
+        "short_fields": 9996
+      },
+      "category_samples": {
+        "laboratory": 1667,
+        "medical_narrative": 1667,
+        "medication": 1667,
+        "nursing": 1666,
+        "patient_data": 1667,
+        "short_fields": 1666
+      }
+    }
+  ]
+}

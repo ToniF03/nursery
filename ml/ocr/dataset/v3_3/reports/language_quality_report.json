@@ -1,0 +1,1427 @@
+{
+  "audit_name": "Nursery OCR Language Quality Audit",
+  "audit_version": "1.0.0",
+  "source_file": "ml\\ocr\\dataset\\v3_3\\generated\\texts.jsonl",
+  "total_samples": 10000,
+  "total_families": 120,
+  "unique_texts": 10000,
+  "findings_total": 26,
+  "affected_samples": 26,
+  "severity_counts": {
+    "WARNING": 26
+  },
+  "category_counts": {
+    "medical_semantics": 26
+  },
+  "rule_counts": {
+    "MED_PRN_MAINTENANCE_DRUG": 26
+  },
+  "family_distribution": {
+    "fragment_01": 84,
+    "fragment_02": 84,
+    "fragment_03": 84,
+    "fragment_04": 84,
+    "fragment_05": 84,
+    "fragment_06": 84,
+    "fragment_07": 83,
+    "fragment_08": 83,
+    "fragment_09": 83,
+    "fragment_10": 83,
+    "fragment_11": 83,
+    "fragment_12": 83,
+    "fragment_13": 83,
+    "fragment_14": 83,
+    "fragment_15": 83,
+    "fragment_16": 83,
+    "fragment_17": 83,
+    "fragment_18": 83,
+    "fragment_19": 83,
+    "fragment_20": 83,
+    "laboratory_01": 84,
+    "laboratory_02": 84,
+    "laboratory_03": 84,
+    "laboratory_04": 84,
+    "laboratory_05": 84,
+    "laboratory_06": 84,
+    "laboratory_07": 84,
+    "laboratory_08": 83,
+    "laboratory_09": 83,
+    "laboratory_10": 83,
+    "laboratory_11": 83,
+    "laboratory_12": 83,
+    "laboratory_13": 83,
+    "laboratory_14": 83,
+    "laboratory_15": 83,
+    "laboratory_16": 83,
+    "laboratory_17": 83,
+    "laboratory_18": 83,
+    "laboratory_19": 83,
+    "laboratory_20": 83,
+    "medication_01": 84,
+    "medication_02": 84,
+    "medication_03": 84,
+    "medication_04": 84,
+    "medication_05": 84,
+    "medication_06": 84,
+    "medication_07": 84,
+    "medication_08": 83,
+    "medication_09": 83,
+    "medication_10": 83,
+    "medication_11": 83,
+    "medication_12": 83,
+    "medication_13": 83,
+    "medication_14": 83,
+    "medication_15": 83,
+    "medication_16": 83,
+    "medication_17": 83,
+    "medication_18": 83,
+    "medication_19": 83,
+    "medication_20": 83,
+    "narrative_01": 84,
+    "narrative_02": 84,
+    "narrative_03": 84,
+    "narrative_04": 84,
+    "narrative_05": 84,
+    "narrative_06": 84,
+    "narrative_07": 84,
+    "narrative_08": 83,
+    "narrative_09": 83,
+    "narrative_10": 83,
+    "narrative_11": 83,
+    "narrative_12": 83,
+    "narrative_13": 83,
+    "narrative_14": 83,
+    "narrative_15": 83,
+    "narrative_16": 83,
+    "narrative_17": 83,
+    "narrative_18": 83,
+    "narrative_19": 83,
+    "narrative_20": 83,
+    "nursing_01": 84,
+    "nursing_02": 84,
+    "nursing_03": 84,
+    "nursing_04": 84,
+    "nursing_05": 84,
+    "nursing_06": 84,
+    "nursing_07": 83,
+    "nursing_08": 83,
+    "nursing_09": 83,
+    "nursing_10": 83,
+    "nursing_11": 83,
+    "nursing_12": 83,
+    "nursing_13": 83,
+    "nursing_14": 83,
+    "nursing_15": 83,
+    "nursing_16": 83,
+    "nursing_17": 83,
+    "nursing_18": 83,
+    "nursing_19": 83,
+    "nursing_20": 83,
+    "patient_01": 84,
+    "patient_02": 84,
+    "patient_03": 84,
+    "patient_04": 84,
+    "patient_05": 84,
+    "patient_06": 84,
+    "patient_07": 84,
+    "patient_08": 83,
+    "patient_09": 83,
+    "patient_10": 83,
+    "patient_11": 83,
+    "patient_12": 83,
+    "patient_13": 83,
+    "patient_14": 83,
+    "patient_15": 83,
+    "patient_16": 83,
+    "patient_17": 83,
+    "patient_18": 83,
+    "patient_19": 83,
+    "patient_20": 83
+  },
+  "families": [
+    {
+      "template_family_id": "fragment_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_07",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_11",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "fragment_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_07",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_11",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "laboratory_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_07",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_11",
+      "samples": 83,
+      "findings": 26,
+      "affected_samples": 26,
+      "severity_counts": {
+        "WARNING": 26
+      },
+      "rule_counts": {
+        "MED_PRN_MAINTENANCE_DRUG": 26
+      }
+    },
+    {
+      "template_family_id": "medication_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "medication_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_07",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_11",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "narrative_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_07",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_11",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "nursing_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_01",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_02",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_03",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_04",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_05",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_06",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_07",
+      "samples": 84,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_08",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_09",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_10",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_11",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_12",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_13",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_14",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_15",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_16",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_17",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_18",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_19",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    },
+    {
+      "template_family_id": "patient_20",
+      "samples": 83,
+      "findings": 0,
+      "affected_samples": 0,
+      "severity_counts": {},
+      "rule_counts": {}
+    }
+  ],
+  "findings": [
+    {
+      "sample_id": "v3_3_000201",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 5 mg Tablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_000697",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 10 mg Tablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_001261",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Metformin 850 mg Filmtablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_001489",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 40 mg Filmtablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_001682",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 10 mg Tablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_002129",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Metformin 850 mg Filmtablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_002972",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 10 mg Filmtablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_003111",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 5 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_003379",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Candesartan 32 mg Tablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_004539",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 20 mg Filmtablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_005175",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 20 mg Filmtablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_005209",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 5 mg Tablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_005515",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 10 mg Filmtablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_005657",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Candesartan 16 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_005924",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Ramipril 10 mg Tablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_006206",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Amlodipin 10 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_006639",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Simvastatin 40 mg Filmtablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_007576",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Metformin 1000 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_007898",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Ramipril 10 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_008228",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Ramipril 5 mg Tablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_008415",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Ramipril 5 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_009251",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Metformin 1000 mg Tablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_009399",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Candesartan 4 mg Tablette, maximal 3 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_009729",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Candesartan 8 mg Tablette, maximal 4 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_009825",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Metformin 850 mg Tablette, maximal 2 Gaben täglich"
+    },
+    {
+      "sample_id": "v3_3_009996",
+      "template_family_id": "medication_11",
+      "template_id": "medication_11",
+      "text_type": "medication",
+      "severity": "WARNING",
+      "category": "medical_semantics",
+      "rule_id": "MED_PRN_MAINTENANCE_DRUG",
+      "message": "Dauertherapie-Wirkstoff erscheint als Bedarfsmedikation; fachlich prüfen.",
+      "suggestion": "Bedarfsmedikation und Dauermedikation im Generator getrennt modellieren.",
+      "text": "Bei Bedarf verordnet: Ramipril 10 mg Tablette, maximal 3 Gaben täglich"
+    }
+  ],
+  "limitations": [
+    "Regelbasierte Prüfung; keine vollständige deutsche Grammatikprüfung.",
+    "Medizinische Auffälligkeiten sind Prüfhinweise und keine klinischen Diagnosen oder Therapieempfehlungen.",
+    "Zeitfenster für Früh-/Spät-/Nachtdienst sind grobe Heuristiken und müssen an lokale Dienstmodelle angepasst werden.",
+    "Sprachliche Natürlichkeit und Variation benötigen zusätzlich eine menschliche Stichprobenprüfung."
+  ]
+}

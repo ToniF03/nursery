@@ -8,8 +8,8 @@ ROOT_DIR = Path(__file__).resolve().parents[5]
 IMAGE_DIR = ROOT_DIR / "ml/ocr/dataset/real_world/images/medication_v2"
 ANNOTATION_FILE = ROOT_DIR / "ml/ocr/dataset/real_world/annotations/medication_v2.jsonl"
 OVERLAY_DIR = IMAGE_DIR / "audit_overlays"
-EXPECTED_DOCUMENTS = 30
-VALID_LAYOUTS = {"classic", "administration", "overview"}
+EXPECTED_DOCUMENTS = 40
+VALID_LAYOUTS = {"classic", "administration", "overview", "structured_medication_plan"}
 
 
 def load_documents():

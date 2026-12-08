@@ -99,6 +99,7 @@ def main():
         "classic",
         "administration",
         "overview",
+        "structured_medication_plan",
     ]
 
     generated = 0

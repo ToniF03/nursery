@@ -1,0 +1,121 @@
+﻿template_family_id,base_type,inferred_role,sample_count,normalized_unique,normalized_uniqueness_ratio,unique_skeletons,skeleton_diversity_ratio,dominant_skeleton_share,vocabulary_size,lexical_signature_count,distinct_numeric_strings,analyte_types,analyte_mentions,distinct_lab_measurements,medication_name_types,medication_mentions,strength_types,dosage_form_types,dosage_scheme_types,avg_tokens,avg_characters,status,reason
+fragment_01,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,2,1,91,,,,,,,,,3,14.07,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_02,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,3,1,78,,,,,,,,,7,23.37,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_03,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,3,1,125,,,,,,,,,7,38,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_04,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,4,1,122,,,,,,,,,13,55.01,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_05,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,4,1,93,,,,,,,,,8,22.75,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_06,SHORT_FIELD,SHORT_STRUCTURED,84,84,1.0,1,0.0119,1.0,4,1,123,,,,,,,,,7,29.45,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_07,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,1,0.012,1.0,2,1,130,,,,,,,,,7,40,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_08,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,38,,,,,,,,,8,29.34,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_09,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,4,0.0482,0.494,3,1,47,,,,,,,,,8,22.14,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_10,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,186,,,,,,,,,9,47,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_11,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,4,0.0482,0.3253,6,4,26,,,,,,,,,8,37.66,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_12,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,33,0.3976,0.0843,19,33,106,,,,,,,,,12.12,69.76,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_13,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,4,0.0482,0.3012,6,4,164,,,,,,,,,8,22,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_14,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,165,,,,,,,,,9,41,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_15,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,3,0.0361,0.5422,4,3,87,,,,,,,,,7,40.49,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_16,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,30,0.3614,0.0723,33,30,110,,,,,,,,,9,48.87,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_17,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,81,0.9759,0.0241,64,81,81,,,,,,,,,6,36.98,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_18,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,12,0.1446,0.1446,24,12,25,,,,,,,,,9,59.84,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_19,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,4,0.0482,0.3735,6,4,83,,,,,,,,,7,48.87,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+fragment_20,SHORT_FIELD,SHORT_STRUCTURED,83,83,1.0,10,0.1205,0.1928,32,10,82,,,,,,,,,9.55,69.53,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+laboratory_01,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2619,22,12,90,12,84,84,,,,,,5.42,19.62,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_02,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.3095,23,12,89,12,84,84,,,,,,6.38,28.19,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_03,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2857,22,12,159,12,84,72,,,,,,10.39,56.79,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_04,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2619,23,12,160,12,84,76,,,,,,9.35,47.75,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_05,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2619,24,12,109,12,84,80,,,,,,10.39,46.64,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_06,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2857,25,12,89,12,84,84,,,,,,13.3,69.71,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_07,LABORATORY,LAB_RESULT,84,84,1.0,9,0.1071,0.2381,23,12,107,12,84,79,,,,,,11.39,44.15,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_08,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.241,26,12,88,12,83,83,,,,,,12.34,58.18,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_09,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.2771,25,12,163,12,83,81,,,,,,11.34,57.71,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_10,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.2289,24,12,164,12,83,82,,,,,,11.37,58.37,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_11,LABORATORY,LAB_METADATA,83,83,1.0,1,0.012,1.0,3,1,189,0,0,0,,,,,,10,54,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+laboratory_12,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.253,23,12,165,12,83,79,,,,,,8.42,31.08,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_13,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.2169,24,12,158,12,83,80,,,,,,11.31,66.7,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_14,LABORATORY,LAB_RESULT,83,83,1.0,32,0.3855,0.1325,30,43,75,12,83,77,,,,,,11.37,57.64,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_15,LABORATORY,LAB_RESULT,83,83,1.0,48,0.5783,0.0723,33,57,85,12,83,80,,,,,,9.61,46.34,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_16,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.3012,25,12,107,12,83,80,,,,,,10.39,46.7,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_17,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.2048,23,12,164,12,83,79,,,,,,12.25,56.82,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_18,LABORATORY,LAB_RESULT,83,83,1.0,9,0.1084,0.1807,24,12,88,12,83,83,,,,,,9.28,46.48,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_19,LABORATORY,LAB_RESULT,83,83,1.0,1,0.012,1.0,6,1,145,0,0,145,,,,,,15,61.49,STRUCTURED_OK,Measurement data template: different analytes/values are present; a recurring pattern is expected.
+laboratory_20,LABORATORY,LAB_METADATA,83,83,1.0,4,0.0482,0.3012,5,4,83,0,0,0,,,,,,5,38.61,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+medication_01,MEDICATION,MEDICATION_ORDER,84,84,1.0,5,0.0595,0.7143,22,21,114,,,,14,84,13,5,0,13.06,80.25,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_02,MEDICATION,MEDICATION_ORDER,84,84,1.0,5,0.0595,0.6071,23,21,92,,,,15,84,13,5,0,11.02,65.24,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_03,MEDICATION,MEDICATION_ORDER,84,84,1.0,5,0.0595,0.619,25,21,95,,,,15,84,13,5,0,12.01,80.49,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_04,MEDICATION,MEDICATION_ORDER,84,84,1.0,6,0.0714,0.5595,26,22,114,,,,15,84,14,6,0,15.02,84.94,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_05,MEDICATION,MEDICATION_ORDER,84,84,1.0,3,0.0357,0.7857,18,15,17,,,,15,84,14,0,9,8,44.07,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_06,MEDICATION,MEDICATION_ORDER,84,84,1.0,38,0.4524,0.0952,33,61,15,,,,15,84,12,6,9,14.87,85.23,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_07,MEDICATION,MEDICATION_ORDER,84,84,1.0,3,0.0357,0.7619,16,15,17,,,,15,84,14,0,9,5,25.21,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_08,MEDICATION,MEDICATION_METADATA,83,83,1.0,7,0.0843,0.241,7,6,86,,,,0,0,0,0,0,7.87,48.33,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+medication_09,MEDICATION,MEDICATION_ORDER,83,83,1.0,6,0.0723,0.4458,22,21,80,,,,15,83,0,6,0,9.05,71.28,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_10,MEDICATION,MEDICATION_ORDER,83,83,1.0,15,0.1807,0.1687,10,6,82,,,,0,0,0,0,9,13,72.33,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_11,MEDICATION,MEDICATION_ORDER,83,83,1.0,6,0.0723,0.5904,27,22,17,,,,15,83,15,6,0,13.05,74.3,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_12,MEDICATION,MEDICATION_ORDER,83,83,1.0,23,0.2771,0.1566,31,61,13,,,,15,83,13,6,0,11.93,69.24,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_13,MEDICATION,MEDICATION_METADATA,83,83,1.0,4,0.0482,0.3012,7,4,87,,,,0,0,0,0,0,7.24,52.34,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+medication_14,MEDICATION,MEDICATION_ORDER,83,83,1.0,6,0.0723,0.5542,25,21,90,,,,15,83,13,6,0,11.06,71.9,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_15,MEDICATION,MEDICATION_METADATA,83,83,1.0,1,0.012,1.0,4,1,213,,,,0,0,0,0,0,10,59,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+medication_16,MEDICATION,MEDICATION_METADATA,83,83,1.0,10,0.1205,0.1325,23,10,79,,,,0,0,0,0,0,8.66,56.65,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+medication_17,MEDICATION,MEDICATION_ORDER,83,83,1.0,33,0.3976,0.0843,38,75,14,,,,15,83,13,5,0,9.25,63.6,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_18,MEDICATION,MEDICATION_ORDER,83,83,1.0,6,0.0723,0.6024,24,22,19,,,,15,83,14,6,0,9.02,52.16,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_19,MEDICATION,MEDICATION_ORDER,83,83,1.0,6,0.0723,0.6867,24,22,97,,,,15,83,13,6,0,11.02,72.8,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+medication_20,MEDICATION,MEDICATION_ORDER,83,83,1.0,11,0.1325,0.3976,25,22,39,,,,15,83,13,6,9,12.01,71.59,STRUCTURED_OK,Structured medication information; a limited vocabulary is to be expected.
+narrative_01,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,11,0.131,0.119,14,11,29,,,,,,,,,9,51.69,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_02,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,11,0.131,0.131,16,11,29,,,,,,,,,13,79.98,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_03,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,7,0.0833,0.2024,12,7,81,,,,,,,,,11.27,81.64,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_04,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,7,0.0833,0.25,10,7,82,,,,,,,,,9.31,70.46,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_05,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,12,0.1429,0.1429,18,12,111,,,,,,,,,14.56,82.54,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_06,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,12,0.1429,0.119,16,12,85,,,,,,,,,8.44,60.13,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_07,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,84,84,1.0,11,0.131,0.1429,16,11,14,,,,,,,,,10,63.26,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_08,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,5,0.0602,0.241,10,5,107,,,,,,,,,15.53,94.63,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_09,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,4,0.0482,0.3133,7,4,107,,,,,,,,,8.93,52.3,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_10,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,12,0.1446,0.1446,18,12,77,,,,,,,,,14.99,87.6,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_11,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,1,0.012,1.0,2,1,82,,,,,,,,,10,60,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_12,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,3,0.0361,0.3855,10,3,107,,,,,,,,,15.7,103.73,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_13,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,11,0.1325,0.1084,15,11,10,,,,,,,,,10,62.14,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_14,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,38,0.4578,0.0602,26,38,109,,,,,,,,,20.18,124.99,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_15,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,50,0.6024,0.0482,24,50,79,,,,,,,,,18.31,128.34,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_16,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,12,0.1446,0.1205,17,12,106,,,,,,,,,12.98,73.81,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_17,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,4,0.0482,0.3133,9,4,81,,,,,,,,,12.77,88.41,REVIEW_LANGUAGE_VARIATION,A natural-language template with minimal lexical variation.
+narrative_18,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,6,0.0723,0.2289,20,6,107,,,,,,,,,17.8,110.43,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_19,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,30,0.3614,0.0843,24,30,76,,,,,,,,,14.52,110.2,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+narrative_20,MEDICAL_NARRATIVE,MEDICAL_NARRATIVE,83,83,1.0,53,0.6386,0.0482,26,53,105,,,,,,,,,21.31,142.95,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+nursing_01,NURSING,NURSING_STRUCTURED,84,84,1.0,29,0.3452,0.0714,34,29,107,,,,,,,,,11.93,84.75,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_02,NURSING,NURSING_STRUCTURED,84,84,1.0,33,0.3929,0.0714,26,33,111,,,,,,,,,11,72.62,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_03,NURSING,NURSING_STRUCTURED,84,84,1.0,34,0.4048,0.0595,28,34,106,,,,,,,,,12,84.87,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_04,NURSING,NURSING_STRUCTURED,84,84,1.0,12,0.1429,0.131,24,12,26,,,,,,,,,8,48.81,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_05,NURSING,NURSING_STRUCTURED,84,84,1.0,10,0.119,0.1429,32,10,102,,,,,,,,,13.86,91.74,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_06,NURSING,NURSING_STRUCTURED,84,84,1.0,19,0.2262,0.0833,14,19,106,,,,,,,,,17.95,115.7,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_07,NURSING,NURSING_STRUCTURED,83,83,1.0,5,0.0602,0.253,8,5,85,,,,,,,,,8.05,55.17,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_08,NURSING,NURSING_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,36,,,,,,,,,10,45.07,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_09,NURSING,NURSING_STRUCTURED,83,83,1.0,4,0.0482,0.3133,8,4,80,,,,,,,,,9,45.75,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_10,NURSING,NURSING_STRUCTURED,83,83,1.0,12,0.1446,0.1446,9,9,108,,,,,,,,,14,98.23,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_11,NURSING,NURSING_NARRATIVE,83,83,1.0,30,0.3614,0.0723,16,30,26,,,,,,,,,10.86,64.96,LANGUAGE_OK,Natural language variation lies above the heuristic threshold.
+nursing_12,NURSING,NURSING_STRUCTURED,83,83,1.0,3,0.0361,0.4458,5,3,81,,,,,,,,,8,59.27,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_13,NURSING,NURSING_STRUCTURED,83,83,1.0,12,0.1446,0.1446,25,12,25,,,,,,,,,10,70.49,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_14,NURSING,NURSING_STRUCTURED,83,83,1.0,29,0.3494,0.0843,34,29,108,,,,,,,,,12.76,84.43,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_15,NURSING,NURSING_STRUCTURED,83,83,1.0,10,0.1205,0.1566,34,10,25,,,,,,,,,15.83,98.36,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_16,NURSING,NURSING_STRUCTURED,83,83,1.0,9,0.1084,0.1566,8,9,106,,,,,,,,,14,94.69,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_17,NURSING,NURSING_STRUCTURED,83,83,1.0,3,0.0361,0.3976,7,3,26,,,,,,,,,9.51,57.82,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_18,NURSING,NURSING_STRUCTURED,83,83,1.0,3,0.0361,0.4337,5,3,162,,,,,,,,,12,75.14,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_19,NURSING,NURSING_STRUCTURED,83,83,1.0,5,0.0602,0.2651,13,5,77,,,,,,,,,9.27,64.29,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+nursing_20,NURSING,NURSING_STRUCTURED,83,83,1.0,28,0.3373,0.0843,35,28,26,,,,,,,,,12.7,75.41,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_01,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,84,1.0,0.0119,58,84,0,,,,,,,,,4,20.94,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_02,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,84,1.0,0.0119,61,84,0,,,,,,,,,9,51.05,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_03,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,84,1.0,0.0119,61,84,0,,,,,,,,,6,40.14,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_04,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,82,0.9762,0.0238,62,82,80,,,,,,,,,8,52.89,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_05,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,79,0.9405,0.0238,59,79,25,,,,,,,,,8,43.88,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_06,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,82,0.9762,0.0238,59,82,85,,,,,,,,,8,53,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_07,PATIENT_DATA,PATIENT_STRUCTURED,84,84,1.0,81,0.9643,0.0238,61,81,81,,,,,,,,,8,41,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_08,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,78,0.9398,0.0241,59,78,82,,,,,,,,,5,37.18,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_09,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,1,0.012,1.0,2,1,83,,,,,,,,,6,27,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_10,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,79,0.9518,0.0241,60,79,83,,,,,,,,,6,33.78,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_11,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,12,0.1446,0.1325,15,12,80,,,,,,,,,8.1,55.86,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_12,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,80,0.9639,0.0241,63,80,83,,,,,,,,,10,67.96,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_13,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,10,0.1205,0.1566,22,10,80,,,,,,,,,7.8,45.65,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_14,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,83,1.0,0.012,36,83,0,,,,,,,,,8.82,67.28,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_15,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,12,0.1446,0.1325,16,12,20,,,,,,,,,7.13,43.37,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_16,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,38,,,,,,,,,8,28.31,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_17,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,1,0.012,1.0,3,1,107,,,,,,,,,7,40,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_18,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,79,0.9518,0.0241,62,79,106,,,,,,,,,12,65.9,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_19,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,3,0.0361,0.3614,6,3,83,,,,,,,,,7.64,49.49,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.
+patient_20,PATIENT_DATA,PATIENT_STRUCTURED,83,83,1.0,83,1.0,0.012,80,83,0,,,,,,,,,9.66,71.13,STRUCTURED_OK,Structured field or metadata: Repetition of record templates is to be expected.

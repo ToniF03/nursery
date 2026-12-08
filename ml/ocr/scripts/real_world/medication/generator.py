@@ -19,48 +19,64 @@ LAST_NAMES = [
 MEDICATIONS = [
     {
         "name": "Metformin",
+        "brand_names": ["Metformin-ratiopharm", "Metformin HEXAL", "Glucophage"],
+        "units": ["Tbl."],
         "strengths": ["500 mg", "850 mg", "1000 mg"],
         "forms": ["Filmtablette"],
         "indications": ["Diabetes mellitus Typ 2"],
     },
     {
         "name": "Ramipril",
+        "brand_names": ["Ramipril 1A Pharma", "Delix", "Ramipril-ratiopharm"],
+        "units": ["Tbl."],
         "strengths": ["2,5 mg", "5 mg", "10 mg"],
         "forms": ["Tablette"],
         "indications": ["Hypertonie"],
     },
     {
         "name": "Pantoprazol",
+        "brand_names": ["Pantoprazol Basics", "Pantozol", "Pantoprazol HEXAL"],
+        "units": ["Tbl."],
         "strengths": ["20 mg", "40 mg"],
         "forms": ["Tablette"],
         "indications": ["Magenschutz"],
     },
     {
         "name": "Bisoprolol",
+        "brand_names": ["Bisoprolol AL", "Concor", "Bisoprolol-ratiopharm"],
+        "units": ["Tbl."],
         "strengths": ["2,5 mg", "5 mg", "10 mg"],
         "forms": ["Tablette"],
         "indications": ["Herzinsuffizienz"],
     },
     {
         "name": "Ibuprofen",
+        "brand_names": ["Ibu-ratiopharm", "Ibuflam", "Ibuprofen AL"],
+        "units": ["Tbl."],
         "strengths": ["400 mg", "600 mg"],
         "forms": ["Filmtablette"],
         "indications": ["Schmerzen"],
     },
     {
         "name": "Amlodipin",
+        "brand_names": ["Amlodipin 1A Pharma", "Norvasc", "Amlodipin HEXAL"],
+        "units": ["Tbl."],
         "strengths": ["5 mg", "10 mg"],
         "forms": ["Tablette"],
         "indications": ["Hypertonie"],
     },
     {
         "name": "Paracetamol",
+        "brand_names": ["Paracetamol-ratiopharm", "ben-u-ron", "Paracetamol HEXAL"],
+        "units": ["Tbl."],
         "strengths": ["500 mg", "1000 mg"],
         "forms": ["Tablette"],
         "indications": ["Schmerzen"],
     },
     {
         "name": "Amoxicillin",
+        "brand_names": ["Amoxi 1A Pharma", "Amoxicillin-ratiopharm", "Infectomox"],
+        "units": ["Tbl."],
         "strengths": ["500 mg", "1000 mg"],
         "forms": ["Filmtablette"],
         "indications": ["Antibiotikatherapie"],
@@ -74,6 +90,8 @@ DOSAGES = [
     (0, 0, 1, 0),
     (1, 0, 0, 1),
     (0, 1, 0, 0),
+    (0.5, 0, 1, 0),
+    (1, 0.5, 0, 0),
 ]
 
 TIMES = [
@@ -119,10 +137,18 @@ def generate_medication():
 
     return {
         "name": medication["name"],
+        "brand_name": random.choice(medication["brand_names"]),
         "strength": random.choice(medication["strengths"]),
         "form": random.choice(medication["forms"]),
+        "unit": random.choice(medication["units"]),
         "indication": random.choice(medication["indications"]),
         "dosage": list(dosage),
+        "dosage_display": [
+            random.choice(["1/2", "0,5"]) if amount == 0.5
+            else str(int(amount)) if float(amount).is_integer()
+            else str(amount).replace(".", ",")
+            for amount in dosage
+        ],
         "times": TIMES.copy(),
         "is_prn": is_prn,
         "prn_max": (
@@ -130,14 +156,16 @@ def generate_medication():
             if is_prn
             else None
         ),
-        "instructions": (
-            random.choice([
-                "Vor dem Essen",
-                "Nach dem Essen",
-                "Mit ausreichend Flüssigkeit",
-                "Unzerkaut einnehmen",
-            ])
-        ),
+        "instructions": random.choice([
+            "Vor dem Essen",
+            "Nach dem Essen",
+            "Mit ausreichend Flüssigkeit",
+            "Unzerkaut einnehmen",
+            "Morgens direkt nach dem Aufstehen",
+            "Bei Bedarf nach ärztlicher Anordnung",
+            "Zu einer Mahlzeit einnehmen",
+            "Keine besonderen Hinweise",
+        ]),
     }
 
 

@@ -8,11 +8,10 @@ CHARACTERS = list(
     "abcdefghijklmnopqrstuvwxyz"
     "ÄÖÜäöüß"
     "0123456789"
-    " .,;:!?\x22'"
-    "+-=<>≤≥±"
-    "μ°%×"
-    "/\\()[]{}"
-    "#@&_€"
+    " .,;:!?'\"()[]{}#@&_€%§•"
+    "+-=<>≤≥±μ°×÷²³‰"
+    "*·"
+    "→/\\"
 )
 
 # Normalize Unicode characters and visually equivalent symbols.
@@ -47,7 +46,21 @@ def normalize_ocr_text(text: str) -> str:
     The micro sign (µ, U+00B5) is mapped to the Greek small letter mu
     (μ, U+03BC). NFC normalization is then applied consistently.
     """
-    text = text.replace("\u00B5", "\u03BC")
+    replacements = {
+        "\u00B5": "\u03BC",  # µ → μ
+        "\u2013": "-",       # – → -
+        "\u2014": "-",       # — → -
+        "\u2212": "-",       # − → -
+        "\u2018": "'",       # ‘ → '
+        "\u2019": "'",       # ’ → '
+        "\u201C": '"',       # “ → "
+        "\u201D": '"',       # ” → "
+        "\u2026": "...",     # … → ...
+    }
+
+    for source, target in replacements.items():
+        text = text.replace(source, target)
+
     return unicodedata.normalize("NFC", text)
 
 
