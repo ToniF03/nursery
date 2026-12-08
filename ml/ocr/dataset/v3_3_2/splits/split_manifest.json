@@ -1,0 +1,657 @@
+{
+  "source_file": "ml\\ocr\\dataset\\v3_3_2\\generated\\texts.jsonl",
+  "seed": 42,
+  "strategy": "stratified_group_split_by_template_family",
+  "ratios_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "ratios_actual_by_samples": {
+    "train": 0.7003,
+    "validation": 0.1496,
+    "test": 0.1501
+  },
+  "total_samples": 10000,
+  "total_families": 120,
+  "split_summary": {
+    "train": {
+      "samples": 7003,
+      "families": 84,
+      "categories": {
+        "laboratory": 1166,
+        "medical_narrative": 1168,
+        "medication": 1167,
+        "nursing": 1166,
+        "patient_data": 1168,
+        "short_fields": 1168
+      }
+    },
+    "validation": {
+      "samples": 1496,
+      "families": 18,
+      "categories": {
+        "laboratory": 250,
+        "medical_narrative": 249,
+        "medication": 250,
+        "nursing": 249,
+        "patient_data": 249,
+        "short_fields": 249
+      }
+    },
+    "test": {
+      "samples": 1501,
+      "families": 18,
+      "categories": {
+        "laboratory": 251,
+        "medical_narrative": 250,
+        "medication": 250,
+        "nursing": 251,
+        "patient_data": 250,
+        "short_fields": 249
+      }
+    }
+  },
+  "family_assignments": [
+    {
+      "template_family_id": "fragment_01",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_02",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_03",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_04",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_05",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_06",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_07",
+      "text_type": "short_fields",
+      "split": "test"
+    },
+    {
+      "template_family_id": "fragment_08",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_09",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_10",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_11",
+      "text_type": "short_fields",
+      "split": "test"
+    },
+    {
+      "template_family_id": "fragment_12",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_13",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_14",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_15",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_16",
+      "text_type": "short_fields",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "fragment_17",
+      "text_type": "short_fields",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "fragment_18",
+      "text_type": "short_fields",
+      "split": "train"
+    },
+    {
+      "template_family_id": "fragment_19",
+      "text_type": "short_fields",
+      "split": "test"
+    },
+    {
+      "template_family_id": "fragment_20",
+      "text_type": "short_fields",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "laboratory_01",
+      "text_type": "laboratory",
+      "split": "test"
+    },
+    {
+      "template_family_id": "laboratory_02",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_03",
+      "text_type": "laboratory",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "laboratory_04",
+      "text_type": "laboratory",
+      "split": "test"
+    },
+    {
+      "template_family_id": "laboratory_05",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_06",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_07",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_08",
+      "text_type": "laboratory",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "laboratory_09",
+      "text_type": "laboratory",
+      "split": "test"
+    },
+    {
+      "template_family_id": "laboratory_10",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_11",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_12",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_13",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_14",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_15",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_16",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_17",
+      "text_type": "laboratory",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "laboratory_18",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_19",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "laboratory_20",
+      "text_type": "laboratory",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_01",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_02",
+      "text_type": "medication",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "medication_03",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_04",
+      "text_type": "medication",
+      "split": "test"
+    },
+    {
+      "template_family_id": "medication_05",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_06",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_07",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_08",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_09",
+      "text_type": "medication",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "medication_10",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_11",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_12",
+      "text_type": "medication",
+      "split": "test"
+    },
+    {
+      "template_family_id": "medication_13",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_14",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_15",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_16",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_17",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "medication_18",
+      "text_type": "medication",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "medication_19",
+      "text_type": "medication",
+      "split": "test"
+    },
+    {
+      "template_family_id": "medication_20",
+      "text_type": "medication",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_01",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_02",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_03",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_04",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_05",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_06",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_07",
+      "text_type": "medical_narrative",
+      "split": "test"
+    },
+    {
+      "template_family_id": "narrative_08",
+      "text_type": "medical_narrative",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "narrative_09",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_10",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_11",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_12",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_13",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_14",
+      "text_type": "medical_narrative",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "narrative_15",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_16",
+      "text_type": "medical_narrative",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "narrative_17",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_18",
+      "text_type": "medical_narrative",
+      "split": "test"
+    },
+    {
+      "template_family_id": "narrative_19",
+      "text_type": "medical_narrative",
+      "split": "train"
+    },
+    {
+      "template_family_id": "narrative_20",
+      "text_type": "medical_narrative",
+      "split": "test"
+    },
+    {
+      "template_family_id": "nursing_01",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_02",
+      "text_type": "nursing",
+      "split": "test"
+    },
+    {
+      "template_family_id": "nursing_03",
+      "text_type": "nursing",
+      "split": "test"
+    },
+    {
+      "template_family_id": "nursing_04",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_05",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_06",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_07",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_08",
+      "text_type": "nursing",
+      "split": "test"
+    },
+    {
+      "template_family_id": "nursing_09",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_10",
+      "text_type": "nursing",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "nursing_11",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_12",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_13",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_14",
+      "text_type": "nursing",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "nursing_15",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_16",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_17",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_18",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_19",
+      "text_type": "nursing",
+      "split": "train"
+    },
+    {
+      "template_family_id": "nursing_20",
+      "text_type": "nursing",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "patient_01",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_02",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_03",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_04",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_05",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_06",
+      "text_type": "patient_data",
+      "split": "test"
+    },
+    {
+      "template_family_id": "patient_07",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_08",
+      "text_type": "patient_data",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "patient_09",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_10",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_11",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_12",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_13",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_14",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_15",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_16",
+      "text_type": "patient_data",
+      "split": "train"
+    },
+    {
+      "template_family_id": "patient_17",
+      "text_type": "patient_data",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "patient_18",
+      "text_type": "patient_data",
+      "split": "test"
+    },
+    {
+      "template_family_id": "patient_19",
+      "text_type": "patient_data",
+      "split": "validation"
+    },
+    {
+      "template_family_id": "patient_20",
+      "text_type": "patient_data",
+      "split": "test"
+    }
+  ]
+}

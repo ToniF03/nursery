@@ -142,13 +142,13 @@ def main() -> None:
     parser.add_argument(
         "--input",
         type=Path,
-        default=Path("ml/ocr/dataset/v3_3_1/generated/texts.jsonl"),
+        default=Path("ml/ocr/dataset/v3_3_2/generated/texts.jsonl"),
         help="Input JSONL dataset.",
     )
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path("ml/ocr/dataset/v3_3_1/splits"),
+        default=Path("ml/ocr/dataset/v3_3_2/splits"),
         help="Directory for train/validation/test JSONL and manifest.",
     )
     parser.add_argument("--seed", type=int, default=SEED)

@@ -1,0 +1,59 @@
+{
+  "dataset_version": "v3_3_2",
+  "seed": 42,
+  "image_mode": "L",
+  "image_height": 64,
+  "max_image_width": 1600,
+  "font_size_range": [
+    18,
+    34
+  ],
+  "source_samples": 10000,
+  "template_families": 120,
+  "split_integrity": "validated_before_rendering",
+  "annotation_format": "Document->Block->Line->Word->Character",
+  "splits": {
+    "train": {
+      "source_samples": 7003,
+      "rendered_lines": 7139,
+      "categories": {
+        "laboratory": 1166,
+        "medical_narrative": 1249,
+        "medication": 1178,
+        "nursing": 1210,
+        "patient_data": 1168,
+        "short_fields": 1168
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_2\\rendered\\train.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_2\\rendered\\images\\train"
+    },
+    "validation": {
+      "source_samples": 1496,
+      "rendered_lines": 1570,
+      "categories": {
+        "laboratory": 250,
+        "medical_narrative": 295,
+        "medication": 250,
+        "nursing": 277,
+        "patient_data": 249,
+        "short_fields": 249
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_2\\rendered\\images\\validation"
+    },
+    "test": {
+      "source_samples": 1501,
+      "rendered_lines": 1581,
+      "categories": {
+        "laboratory": 251,
+        "medical_narrative": 325,
+        "medication": 251,
+        "nursing": 255,
+        "patient_data": 250,
+        "short_fields": 249
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_2\\rendered\\test.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_2\\rendered\\images\\test"
+    }
+  }
+}
