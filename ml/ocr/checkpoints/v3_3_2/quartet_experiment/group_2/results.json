@@ -1,0 +1,211 @@
+{
+  "group": "group_2",
+  "sample_indices": [
+    0,
+    12,
+    5274,
+    2085
+  ],
+  "best_step": 5000,
+  "best_cer": 0.2631578947368421,
+  "best_evaluation_loss": 0.48738887906074524,
+  "final_cer": 0.2631578947368421,
+  "final_evaluation_loss": 0.48738887906074524,
+  "final_exact_matches": 1,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 12.634305953979492,
+      "evaluation_loss": 12.430057525634766,
+      "cer": 1.0,
+      "exact_matches": 0,
+      "grad_norm": 1.5393184423446655
+    },
+    {
+      "step": 250,
+      "train_loss": 2.6969051361083984,
+      "evaluation_loss": 2.6894888877868652,
+      "cer": 0.9638157894736842,
+      "exact_matches": 0,
+      "grad_norm": 0.6184327006340027
+    },
+    {
+      "step": 500,
+      "train_loss": 2.352221965789795,
+      "evaluation_loss": 2.3038737773895264,
+      "cer": 0.9605263157894737,
+      "exact_matches": 0,
+      "grad_norm": 5.6194939613342285
+    },
+    {
+      "step": 750,
+      "train_loss": 2.034898519515991,
+      "evaluation_loss": 2.077197313308716,
+      "cer": 0.9473684210526315,
+      "exact_matches": 0,
+      "grad_norm": 2.8352694511413574
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.7862963676452637,
+      "evaluation_loss": 1.78597891330719,
+      "cer": 0.9243421052631579,
+      "exact_matches": 0,
+      "grad_norm": 1.3645243644714355
+    },
+    {
+      "step": 1250,
+      "train_loss": 1.5994596481323242,
+      "evaluation_loss": 1.5971367359161377,
+      "cer": 0.8782894736842105,
+      "exact_matches": 0,
+      "grad_norm": 1.0759034156799316
+    },
+    {
+      "step": 1500,
+      "train_loss": 1.6583564281463623,
+      "evaluation_loss": 1.4787285327911377,
+      "cer": 0.8486842105263158,
+      "exact_matches": 0,
+      "grad_norm": 11.030426979064941
+    },
+    {
+      "step": 1750,
+      "train_loss": 1.4244343042373657,
+      "evaluation_loss": 1.373988389968872,
+      "cer": 0.7993421052631579,
+      "exact_matches": 0,
+      "grad_norm": 8.025813102722168
+    },
+    {
+      "step": 2000,
+      "train_loss": 1.2660108804702759,
+      "evaluation_loss": 1.2810041904449463,
+      "cer": 0.7631578947368421,
+      "exact_matches": 0,
+      "grad_norm": 2.228299140930176
+    },
+    {
+      "step": 2250,
+      "train_loss": 1.4962537288665771,
+      "evaluation_loss": 1.2426457405090332,
+      "cer": 0.7598684210526315,
+      "exact_matches": 0,
+      "grad_norm": 12.976373672485352
+    },
+    {
+      "step": 2500,
+      "train_loss": 1.129563570022583,
+      "evaluation_loss": 1.200079083442688,
+      "cer": 0.6710526315789473,
+      "exact_matches": 0,
+      "grad_norm": 6.951361656188965
+    },
+    {
+      "step": 2750,
+      "train_loss": 1.0129722356796265,
+      "evaluation_loss": 0.9814932346343994,
+      "cer": 0.569078947368421,
+      "exact_matches": 0,
+      "grad_norm": 4.759521007537842
+    },
+    {
+      "step": 3000,
+      "train_loss": 0.9126439094543457,
+      "evaluation_loss": 0.9324801564216614,
+      "cer": 0.5493421052631579,
+      "exact_matches": 0,
+      "grad_norm": 4.772850036621094
+    },
+    {
+      "step": 3250,
+      "train_loss": 0.963557243347168,
+      "evaluation_loss": 0.8405447602272034,
+      "cer": 0.5098684210526315,
+      "exact_matches": 0,
+      "grad_norm": 16.503551483154297
+    },
+    {
+      "step": 3500,
+      "train_loss": 0.779058575630188,
+      "evaluation_loss": 0.9254530668258667,
+      "cer": 0.5032894736842105,
+      "exact_matches": 0,
+      "grad_norm": 6.36387825012207
+    },
+    {
+      "step": 3750,
+      "train_loss": 0.6888417601585388,
+      "evaluation_loss": 0.8681276440620422,
+      "cer": 0.4407894736842105,
+      "exact_matches": 0,
+      "grad_norm": 7.3392653465271
+    },
+    {
+      "step": 4000,
+      "train_loss": 0.8204861879348755,
+      "evaluation_loss": 0.6509759426116943,
+      "cer": 0.3618421052631579,
+      "exact_matches": 1,
+      "grad_norm": 24.603513717651367
+    },
+    {
+      "step": 4250,
+      "train_loss": 0.6555492877960205,
+      "evaluation_loss": 0.616299033164978,
+      "cer": 0.32894736842105265,
+      "exact_matches": 1,
+      "grad_norm": 4.967562675476074
+    },
+    {
+      "step": 4500,
+      "train_loss": 0.5122289657592773,
+      "evaluation_loss": 0.6270154714584351,
+      "cer": 0.34539473684210525,
+      "exact_matches": 1,
+      "grad_norm": 6.0683817863464355
+    },
+    {
+      "step": 4750,
+      "train_loss": 0.5199936032295227,
+      "evaluation_loss": 0.49954450130462646,
+      "cer": 0.3092105263157895,
+      "exact_matches": 1,
+      "grad_norm": 8.785228729248047
+    },
+    {
+      "step": 5000,
+      "train_loss": 0.4606560468673706,
+      "evaluation_loss": 0.48738887906074524,
+      "cer": 0.2631578947368421,
+      "exact_matches": 1,
+      "grad_norm": 7.856522083282471
+    }
+  ],
+  "final_examples": [
+    {
+      "target": "Pflegebericht Frühdienst am 14.11.2022 um 06:45 Uhr: Keine akuten Beschwerden angegeben.",
+      "prediction": "Pflebericht Frühdiens am 14.1.2 u 06:45Uh: Kin akutenBeschwdegegeben.",
+      "errors": 19,
+      "exact": false
+    },
+    {
+      "target": "RR 99/68 mmHg",
+      "prediction": "RR 99/68 mmHg",
+      "errors": 0,
+      "exact": true
+    },
+    {
+      "target": "Patient benötigt Unterstützung bei der Körperpflege; Mobilität nur unter Begleitung, erfasst am 18.08.2020 um 20:00 Uhr.",
+      "prediction": "Patient bentit Utensüzum e rKrpfe; MobitätnunrBetug,erfas a 8.20 20:00 Uhr.",
+      "errors": 47,
+      "exact": false
+    },
+    {
+      "target": "Dosierung laut Plan: 2-0-0, Einnahme vor dem Essen, Präparat Omeprazol 40 mg Kapsel",
+      "prediction": "Dosieruntlaut Plan: 2- Einahme vor dem Esn, Präpat Omeprazol0mg Kapsel",
+      "errors": 14,
+      "exact": false
+    }
+  ]
+}

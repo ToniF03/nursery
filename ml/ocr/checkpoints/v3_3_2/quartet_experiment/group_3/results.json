@@ -1,0 +1,211 @@
+{
+  "group": "group_3",
+  "sample_indices": [
+    5660,
+    3222,
+    2991,
+    4822
+  ],
+  "best_step": 5000,
+  "best_cer": 0.03271028037383177,
+  "best_evaluation_loss": 0.080092653632164,
+  "final_cer": 0.03271028037383177,
+  "final_evaluation_loss": 0.080092653632164,
+  "final_exact_matches": 2,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 11.329529762268066,
+      "evaluation_loss": 11.137734413146973,
+      "cer": 1.0,
+      "exact_matches": 0,
+      "grad_norm": 1.371157169342041
+    },
+    {
+      "step": 250,
+      "train_loss": 2.5686817169189453,
+      "evaluation_loss": 2.5537190437316895,
+      "cer": 0.9579439252336449,
+      "exact_matches": 0,
+      "grad_norm": 2.2609221935272217
+    },
+    {
+      "step": 500,
+      "train_loss": 1.9722602367401123,
+      "evaluation_loss": 1.9536726474761963,
+      "cer": 0.9299065420560748,
+      "exact_matches": 0,
+      "grad_norm": 2.0080454349517822
+    },
+    {
+      "step": 750,
+      "train_loss": 1.602027416229248,
+      "evaluation_loss": 1.5441163778305054,
+      "cer": 0.8878504672897196,
+      "exact_matches": 0,
+      "grad_norm": 8.21146011352539
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.2921062707901,
+      "evaluation_loss": 1.3233801126480103,
+      "cer": 0.8457943925233645,
+      "exact_matches": 0,
+      "grad_norm": 2.1659631729125977
+    },
+    {
+      "step": 1250,
+      "train_loss": 1.170994520187378,
+      "evaluation_loss": 1.123372197151184,
+      "cer": 0.7850467289719626,
+      "exact_matches": 0,
+      "grad_norm": 5.747747421264648
+    },
+    {
+      "step": 1500,
+      "train_loss": 1.14535653591156,
+      "evaluation_loss": 1.1880741119384766,
+      "cer": 0.7102803738317757,
+      "exact_matches": 0,
+      "grad_norm": 12.981599807739258
+    },
+    {
+      "step": 1750,
+      "train_loss": 0.8374930620193481,
+      "evaluation_loss": 0.8211759328842163,
+      "cer": 0.5934579439252337,
+      "exact_matches": 0,
+      "grad_norm": 3.0202550888061523
+    },
+    {
+      "step": 2000,
+      "train_loss": 0.7080824971199036,
+      "evaluation_loss": 0.6909748315811157,
+      "cer": 0.48598130841121495,
+      "exact_matches": 0,
+      "grad_norm": 5.1914448738098145
+    },
+    {
+      "step": 2250,
+      "train_loss": 0.612366795539856,
+      "evaluation_loss": 0.6967402696609497,
+      "cer": 0.5046728971962616,
+      "exact_matches": 0,
+      "grad_norm": 2.306525945663452
+    },
+    {
+      "step": 2500,
+      "train_loss": 0.5325243473052979,
+      "evaluation_loss": 0.5226810574531555,
+      "cer": 0.3691588785046729,
+      "exact_matches": 1,
+      "grad_norm": 5.160677909851074
+    },
+    {
+      "step": 2750,
+      "train_loss": 0.45695123076438904,
+      "evaluation_loss": 0.4648706912994385,
+      "cer": 0.3411214953271028,
+      "exact_matches": 1,
+      "grad_norm": 2.2444655895233154
+    },
+    {
+      "step": 3000,
+      "train_loss": 0.3648751974105835,
+      "evaluation_loss": 0.354428768157959,
+      "cer": 0.24766355140186916,
+      "exact_matches": 1,
+      "grad_norm": 1.7433054447174072
+    },
+    {
+      "step": 3250,
+      "train_loss": 0.2904573380947113,
+      "evaluation_loss": 0.310743123292923,
+      "cer": 0.19158878504672897,
+      "exact_matches": 1,
+      "grad_norm": 2.4772562980651855
+    },
+    {
+      "step": 3500,
+      "train_loss": 0.2356259971857071,
+      "evaluation_loss": 0.2387426197528839,
+      "cer": 0.09813084112149532,
+      "exact_matches": 1,
+      "grad_norm": 1.6145737171173096
+    },
+    {
+      "step": 3750,
+      "train_loss": 0.19296011328697205,
+      "evaluation_loss": 0.2850876748561859,
+      "cer": 0.12149532710280374,
+      "exact_matches": 1,
+      "grad_norm": 1.7792048454284668
+    },
+    {
+      "step": 4000,
+      "train_loss": 0.204270139336586,
+      "evaluation_loss": 0.1696278601884842,
+      "cer": 0.0794392523364486,
+      "exact_matches": 2,
+      "grad_norm": 6.578094482421875
+    },
+    {
+      "step": 4250,
+      "train_loss": 0.14093679189682007,
+      "evaluation_loss": 0.1355862319469452,
+      "cer": 0.0514018691588785,
+      "exact_matches": 2,
+      "grad_norm": 3.205106258392334
+    },
+    {
+      "step": 4500,
+      "train_loss": 0.13286010921001434,
+      "evaluation_loss": 0.12639188766479492,
+      "cer": 0.04672897196261682,
+      "exact_matches": 2,
+      "grad_norm": 4.967406749725342
+    },
+    {
+      "step": 4750,
+      "train_loss": 0.13714566826820374,
+      "evaluation_loss": 0.09129569679498672,
+      "cer": 0.037383177570093455,
+      "exact_matches": 2,
+      "grad_norm": 7.319696426391602
+    },
+    {
+      "step": 5000,
+      "train_loss": 0.08575190603733063,
+      "evaluation_loss": 0.080092653632164,
+      "cer": 0.03271028037383177,
+      "exact_matches": 2,
+      "grad_norm": 0.5847440361976624
+    }
+  ],
+  "final_examples": [
+    {
+      "target": "Nach der weiteren Beobachtung wird am 08.06.2023 über die weitere Behandlung entschieden.",
+      "prediction": "Nach der weiteren Beobachtung wird am 08.06.23 über die were Behandlung entschieden.",
+      "errors": 5,
+      "exact": false
+    },
+    {
+      "target": "Beginn der Verordnung: 14.11.2026, Präparat Paracetamol 1000 mg Tablette",
+      "prediction": "Beginn der Verordnung: 14.11.2026, Präpara Paracetamol 100 mg Tablette",
+      "errors": 2,
+      "exact": false
+    },
+    {
+      "target": "Auftrag Nr. 73265, erstellt am 13.06.2021",
+      "prediction": "Auftrag Nr. 73265, erstellt am 13.06.2021",
+      "errors": 0,
+      "exact": true
+    },
+    {
+      "target": " 19.09.2020.",
+      "prediction": " 19.09.2020.",
+      "errors": 0,
+      "exact": true
+    }
+  ]
+}

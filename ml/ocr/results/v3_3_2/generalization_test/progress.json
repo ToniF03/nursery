@@ -1,0 +1,4275 @@
+{
+  "configuration": {
+    "seed": 42,
+    "total_samples": 320,
+    "train_samples": 256,
+    "test_samples": 64,
+    "batch_size": 16,
+    "learning_rate": 0.0005,
+    "max_steps": 3000,
+    "evaluation_interval": 100
+  },
+  "train_indices": [
+    5238,
+    912,
+    204,
+    6074,
+    2253,
+    2006,
+    1828,
+    1143,
+    6033,
+    839,
+    5543,
+    6067,
+    4467,
+    712,
+    4837,
+    3456,
+    260,
+    244,
+    767,
+    1791,
+    1905,
+    4139,
+    4931,
+    217,
+    4597,
+    1628,
+    5865,
+    5323,
+    5745,
+    4464,
+    3436,
+    1805,
+    3679,
+    4827,
+    2278,
+    6630,
+    7121,
+    53,
+    6216,
+    6601,
+    1307,
+    5719,
+    3462,
+    2787,
+    2276,
+    1273,
+    1763,
+    6254,
+    2757,
+    837,
+    759,
+    3112,
+    792,
+    2940,
+    6942,
+    2817,
+    4945,
+    2166,
+    6611,
+    355,
+    5977,
+    3763,
+    4392,
+    1022,
+    3100,
+    645,
+    4522,
+    2401,
+    6794,
+    5149,
+    5066,
+    7059,
+    2962,
+    4729,
+    1575,
+    5771,
+    569,
+    375,
+    5417,
+    1866,
+    6332,
+    2370,
+    653,
+    7006,
+    1907,
+    7098,
+    827,
+    3113,
+    2277,
+    3714,
+    5207,
+    6833,
+    2988,
+    1332,
+    3032,
+    2910,
+    1716,
+    5490,
+    2187,
+    5749,
+    5599,
+    5308,
+    584,
+    4990,
+    5201,
+    1401,
+    4375,
+    5973,
+    2005,
+    1338,
+    3786,
+    3108,
+    2211,
+    5242,
+    5637,
+    4562,
+    1799,
+    5608,
+    2656,
+    6904,
+    6294,
+    6356,
+    458,
+    1876,
+    6732,
+    262,
+    6594,
+    2584,
+    3286,
+    2193,
+    542,
+    1728,
+    4646,
+    5881,
+    2577,
+    1741,
+    5369,
+    4089,
+    3241,
+    5266,
+    3758,
+    1170,
+    2169,
+    2020,
+    6102,
+    4598,
+    4415,
+    2152,
+    6119,
+    4788,
+    3509,
+    4780,
+    3271,
+    2965,
+    1796,
+    1133,
+    4174,
+    4042,
+    744,
+    6191,
+    385,
+    7054,
+    898,
+    1252,
+    5140,
+    1310,
+    6488,
+    5574,
+    3458,
+    4885,
+    520,
+    3152,
+    3126,
+    4881,
+    3834,
+    4334,
+    2059,
+    4532,
+    7051,
+    94,
+    5572,
+    5904,
+    938,
+    5584,
+    4398,
+    6151,
+    2185,
+    6296,
+    5250,
+    2786,
+    913,
+    2404,
+    3561,
+    1295,
+    3716,
+    26,
+    5915,
+    5895,
+    2157,
+    4100,
+    6241,
+    1463,
+    4158,
+    871,
+    7131,
+    5122,
+    2444,
+    6894,
+    5234,
+    4988,
+    1629,
+    3063,
+    6246,
+    1323,
+    4418,
+    6378,
+    4344,
+    4,
+    4906,
+    2655,
+    4002,
+    159,
+    916,
+    2973,
+    6813,
+    6609,
+    2519,
+    1961,
+    474,
+    1973,
+    4647,
+    701,
+    5995,
+    3981,
+    6684,
+    566,
+    6230,
+    4363,
+    6273,
+    1030,
+    1051,
+    5404,
+    3893,
+    4503,
+    1352,
+    2171,
+    4322,
+    4969,
+    3466,
+    1735,
+    4417,
+    6187,
+    5979,
+    5651,
+    1647,
+    5840
+  ],
+  "test_indices": [
+    2553,
+    3268,
+    5502,
+    3059,
+    3588,
+    4239,
+    3698,
+    991,
+    2030,
+    1840,
+    524,
+    2769,
+    172,
+    4819,
+    4537,
+    1885,
+    4820,
+    1804,
+    58,
+    581,
+    5798,
+    5169,
+    482,
+    1875,
+    552,
+    257,
+    7042,
+    2706,
+    580,
+    4211,
+    1949,
+    2281,
+    5480,
+    3976,
+    1755,
+    1083,
+    5925,
+    4677,
+    4720,
+    3872,
+    1990,
+    6427,
+    3874,
+    6615,
+    3334,
+    1559,
+    772,
+    794,
+    5398,
+    3531,
+    2902,
+    3469,
+    3367,
+    3825,
+    7076,
+    5972,
+    443,
+    5516,
+    5353,
+    5293,
+    806,
+    496,
+    3298,
+    5965
+  ],
+  "history": [
+    {
+      "step": 1,
+      "training_step_loss": 11.402128219604492,
+      "gradient_norm": 1.3408634662628174,
+      "train": {
+        "loss": 12.521352529525757,
+        "cer": 0.9931142623397873,
+        "exact_match": 0.0,
+        "blank_ratio": 0.0,
+        "average_predicted_characters": 1.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "c",
+            "errors": 120
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "c",
+            "errors": 117
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "c",
+            "errors": 117
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "c",
+            "errors": 113
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "c",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "c",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "c",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "c",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "c",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "c",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 12.731835126876831,
+        "cer": 0.9929543245869776,
+        "exact_match": 0.0,
+        "blank_ratio": 0.0,
+        "average_predicted_characters": 1.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "c",
+            "errors": 127
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "c",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "c",
+            "errors": 107
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "c",
+            "errors": 99
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "c",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "c",
+            "errors": 95
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "c",
+            "errors": 92
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "c",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "c",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 18.10.2025 um 06:30 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "c",
+            "errors": 89
+          }
+        ]
+      }
+    },
+    {
+      "step": 100,
+      "training_step_loss": 3.590074062347412,
+      "gradient_norm": 1.5952953100204468,
+      "train": {
+        "loss": 3.6189450919628143,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "",
+            "errors": 120
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "",
+            "errors": 113
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "",
+            "errors": 109
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "",
+            "errors": 107
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "",
+            "errors": 98
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.598584771156311,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "",
+            "errors": 128
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "",
+            "errors": 112
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "",
+            "errors": 108
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "",
+            "errors": 100
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "",
+            "errors": 97
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "",
+            "errors": 96
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "",
+            "errors": 93
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 18.10.2025 um 06:30 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "",
+            "errors": 90
+          }
+        ]
+      }
+    },
+    {
+      "step": 200,
+      "training_step_loss": 3.5628881454467773,
+      "gradient_norm": 0.5481171011924744,
+      "train": {
+        "loss": 3.572772338986397,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "",
+            "errors": 120
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "",
+            "errors": 113
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "",
+            "errors": 109
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "",
+            "errors": 107
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "",
+            "errors": 98
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.555239200592041,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "",
+            "errors": 128
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "",
+            "errors": 112
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "",
+            "errors": 108
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "",
+            "errors": 100
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "",
+            "errors": 97
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "",
+            "errors": 96
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "",
+            "errors": 93
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 18.10.2025 um 06:30 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "",
+            "errors": 90
+          }
+        ]
+      }
+    },
+    {
+      "step": 300,
+      "training_step_loss": 3.5995845794677734,
+      "gradient_norm": 0.8469092845916748,
+      "train": {
+        "loss": 3.527857184410095,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "",
+            "errors": 120
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "",
+            "errors": 113
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "",
+            "errors": 109
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "",
+            "errors": 107
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "",
+            "errors": 98
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.5161644220352173,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "",
+            "errors": 128
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "",
+            "errors": 112
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "",
+            "errors": 108
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "",
+            "errors": 100
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "",
+            "errors": 97
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "",
+            "errors": 96
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "",
+            "errors": 93
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 18.10.2025 um 06:30 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "",
+            "errors": 90
+          }
+        ]
+      }
+    },
+    {
+      "step": 400,
+      "training_step_loss": 3.4162797927856445,
+      "gradient_norm": 1.1473524570465088,
+      "train": {
+        "loss": 3.4966151863336563,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "",
+            "errors": 120
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "",
+            "errors": 118
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "",
+            "errors": 113
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "",
+            "errors": 109
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "",
+            "errors": 107
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "",
+            "errors": 98
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "",
+            "errors": 98
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.491931974887848,
+        "cer": 1.0,
+        "exact_match": 0.0,
+        "blank_ratio": 1.0,
+        "average_predicted_characters": 0.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "",
+            "errors": 128
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "",
+            "errors": 112
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "",
+            "errors": 108
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "",
+            "errors": 100
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "",
+            "errors": 97
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "",
+            "errors": 96
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "",
+            "errors": 93
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "",
+            "errors": 92
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 18.10.2025 um 06:30 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "",
+            "errors": 90
+          }
+        ]
+      }
+    },
+    {
+      "step": 500,
+      "training_step_loss": 3.4938554763793945,
+      "gradient_norm": 1.1685115098953247,
+      "train": {
+        "loss": 3.47993104159832,
+        "cer": 0.9857512953367875,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9898923406875757,
+        "average_predicted_characters": 1.859375,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4767199754714966,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9908359409924006,
+        "average_predicted_characters": 1.921875,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 600,
+      "training_step_loss": 3.4392664432525635,
+      "gradient_norm": 1.051369309425354,
+      "train": {
+        "loss": 3.462938830256462,
+        "cer": 0.9854104172347968,
+        "exact_match": 0.0,
+        "blank_ratio": 0.989149130444015,
+        "average_predicted_characters": 1.99609375,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.46293443441391,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 700,
+      "training_step_loss": 3.3882853984832764,
+      "gradient_norm": 0.4262349605560303,
+      "train": {
+        "loss": 3.452874019742012,
+        "cer": 0.9853422416143987,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4614537358283997,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 800,
+      "training_step_loss": 3.4992923736572266,
+      "gradient_norm": 1.4535225629806519,
+      "train": {
+        "loss": 3.4361155033111572,
+        "cer": 0.9853422416143987,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.449629843235016,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 900,
+      "training_step_loss": 3.4823529720306396,
+      "gradient_norm": 1.0660886764526367,
+      "train": {
+        "loss": 3.428240656852722,
+        "cer": 0.985001363512408,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4445639848709106,
+        "cer": 0.9844509232264335,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1000,
+      "training_step_loss": 3.3736348152160645,
+      "gradient_norm": 0.8710470199584961,
+      "train": {
+        "loss": 3.4144341200590134,
+        "cer": 0.9853422416143987,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4309850931167603,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1100,
+      "training_step_loss": 3.446894884109497,
+      "gradient_norm": 1.7368288040161133,
+      "train": {
+        "loss": 3.4048879593610764,
+        "cer": 0.9852058903736024,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4301045536994934,
+        "cer": 0.9844509232264335,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1200,
+      "training_step_loss": 3.502204418182373,
+      "gradient_norm": 1.266984462738037,
+      "train": {
+        "loss": 3.392243728041649,
+        "cer": 0.9846604854104173,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4248191714286804,
+        "cer": 0.9842079689018465,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1300,
+      "training_step_loss": 3.354128837585449,
+      "gradient_norm": 1.17867112159729,
+      "train": {
+        "loss": 3.3843767046928406,
+        "cer": 0.9852740659940006,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4277133345603943,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1400,
+      "training_step_loss": 3.361301898956299,
+      "gradient_norm": 0.951286792755127,
+      "train": {
+        "loss": 3.37569098174572,
+        "cer": 0.9849331878920098,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9891278958656275,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.421229660511017,
+        "cer": 0.9844509232264335,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1500,
+      "training_step_loss": 3.3389251232147217,
+      "gradient_norm": 0.8526724576950073,
+      "train": {
+        "loss": 3.371288686990738,
+        "cer": 0.9852058903736024,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9890429575520778,
+        "average_predicted_characters": 2.01171875,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4162765741348267,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1600,
+      "training_step_loss": 3.4150826930999756,
+      "gradient_norm": 0.695500910282135,
+      "train": {
+        "loss": 3.3613224774599075,
+        "cer": 0.9849331878920098,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9890429575520778,
+        "average_predicted_characters": 2.01171875,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.407272517681122,
+        "cer": 0.9844509232264335,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1700,
+      "training_step_loss": 3.3919858932495117,
+      "gradient_norm": 0.6146259903907776,
+      "train": {
+        "loss": 3.3570006638765335,
+        "cer": 0.9847968366512135,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9890217229736904,
+        "average_predicted_characters": 2.015625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.409126400947571,
+        "cer": 0.9839650145772595,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9904634182685144,
+        "average_predicted_characters": 2.0,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1800,
+      "training_step_loss": 3.3605434894561768,
+      "gradient_norm": 1.271187424659729,
+      "train": {
+        "loss": 3.3612568974494934,
+        "cer": 0.9850695391328061,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9890217229736904,
+        "average_predicted_characters": 2.015625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.406769275665283,
+        "cer": 0.9846938775510204,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9903889137237372,
+        "average_predicted_characters": 2.015625,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 1900,
+      "training_step_loss": 3.2884178161621094,
+      "gradient_norm": 0.8518121242523193,
+      "train": {
+        "loss": 3.3468095511198044,
+        "cer": 0.9845923097900191,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9890429575520778,
+        "average_predicted_characters": 2.01171875,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.403834581375122,
+        "cer": 0.9839650145772595,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9903889137237372,
+        "average_predicted_characters": 2.015625,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 2000,
+      "training_step_loss": 3.4672491550445557,
+      "gradient_norm": 1.4169588088989258,
+      "train": {
+        "loss": 3.3486662805080414,
+        "cer": 0.9843196073084265,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9886607351411038,
+        "average_predicted_characters": 2.07421875,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "D.",
+            "errors": 119
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "D.",
+            "errors": 116
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "D.",
+            "errors": 112
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "D.",
+            "errors": 108
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "D.",
+            "errors": 97
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.4069923162460327,
+        "cer": 0.9839650145772595,
+        "exact_match": 0.0,
+        "blank_ratio": 0.99031440917896,
+        "average_predicted_characters": 2.03125,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "D.",
+            "errors": 126
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "D.",
+            "errors": 111
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "D.",
+            "errors": 106
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "D.",
+            "errors": 98
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "D.",
+            "errors": 94
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "D.",
+            "errors": 91
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "D.",
+            "errors": 90
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "D.",
+            "errors": 88
+          }
+        ]
+      }
+    },
+    {
+      "step": 2100,
+      "training_step_loss": 3.307723045349121,
+      "gradient_norm": 0.7029831409454346,
+      "train": {
+        "loss": 3.336152657866478,
+        "cer": 0.9801608944641397,
+        "exact_match": 0.0,
+        "blank_ratio": 0.987386660437857,
+        "average_predicted_characters": 2.31640625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "D.",
+            "errors": 97
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.39140385389328,
+        "cer": 0.9776482021379981,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9883772910147519,
+        "average_predicted_characters": 2.4375,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "D.",
+            "errors": 96
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2200,
+      "training_step_loss": 3.246670961380005,
+      "gradient_norm": 0.8937894105911255,
+      "train": {
+        "loss": 3.3363099694252014,
+        "cer": 0.9715707662939733,
+        "exact_match": 0.0,
+        "blank_ratio": 0.984435054042002,
+        "average_predicted_characters": 2.859375,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.39605450630188,
+        "cer": 0.9723032069970845,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9865891819400984,
+        "average_predicted_characters": 2.8125,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2300,
+      "training_step_loss": 3.32086443901062,
+      "gradient_norm": 0.7149002552032471,
+      "train": {
+        "loss": 3.323477193713188,
+        "cer": 0.9706844832287974,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9841802391013527,
+        "average_predicted_characters": 2.90625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.3825401663780212,
+        "cer": 0.9713313896987367,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9862911637609895,
+        "average_predicted_characters": 2.875,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2400,
+      "training_step_loss": 3.3155882358551025,
+      "gradient_norm": 0.9255562424659729,
+      "train": {
+        "loss": 3.3210176080465317,
+        "cer": 0.9703436051268066,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9840953007878028,
+        "average_predicted_characters": 2.91796875,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.381254494190216,
+        "cer": 0.9710884353741497,
+        "exact_match": 0.0,
+        "blank_ratio": 0.986142154671435,
+        "average_predicted_characters": 2.90625,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2500,
+      "training_step_loss": 3.3228392601013184,
+      "gradient_norm": 0.8329330086708069,
+      "train": {
+        "loss": 3.3136540055274963,
+        "cer": 0.9706844832287974,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9843288811500648,
+        "average_predicted_characters": 2.765625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.3716496229171753,
+        "cer": 0.9715743440233237,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9863656683057667,
+        "average_predicted_characters": 2.796875,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2600,
+      "training_step_loss": 3.283348798751831,
+      "gradient_norm": 0.6342648863792419,
+      "train": {
+        "loss": 3.3084483444690704,
+        "cer": 0.9682983365148623,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9837767821119912,
+        "average_predicted_characters": 2.92578125,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.366288423538208,
+        "cer": 0.9689018464528668,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9856951274027715,
+        "average_predicted_characters": 2.9375,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2700,
+      "training_step_loss": 3.275911331176758,
+      "gradient_norm": 0.9003369212150574,
+      "train": {
+        "loss": 3.3004803210496902,
+        "cer": 0.9670029997272975,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9825027074087443,
+        "average_predicted_characters": 3.05078125,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.3641526103019714,
+        "cer": 0.968415937803693,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9850990910445537,
+        "average_predicted_characters": 3.0625,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2800,
+      "training_step_loss": 3.352125644683838,
+      "gradient_norm": 1.0649065971374512,
+      "train": {
+        "loss": 3.291889250278473,
+        "cer": 0.9655713116989365,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9819293737922834,
+        "average_predicted_characters": 3.17578125,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.3622248768806458,
+        "cer": 0.967201166180758,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9845775592311131,
+        "average_predicted_characters": 3.109375,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 2900,
+      "training_step_loss": 3.30439829826355,
+      "gradient_norm": 0.8098610639572144,
+      "train": {
+        "loss": 3.284908816218376,
+        "cer": 0.966321243523316,
+        "exact_match": 0.00390625,
+        "blank_ratio": 0.9822691270464825,
+        "average_predicted_characters": 3.11328125,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.354627013206482,
+        "cer": 0.967444120505345,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9845775592311131,
+        "average_predicted_characters": 3.109375,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    },
+    {
+      "step": 3000,
+      "training_step_loss": 3.300445795059204,
+      "gradient_norm": 0.8642456531524658,
+      "train": {
+        "loss": 3.2832043915987015,
+        "cer": 0.9663894191437142,
+        "exact_match": 0.00390625,
+        "blank_ratio": 0.9820143121058331,
+        "average_predicted_characters": 3.16015625,
+        "average_expected_characters": 57.296875,
+        "samples": 256,
+        "examples": [
+          {
+            "target": "Patient benötigt Unterstützung bei der Mobilisation; Mobilität nur unter Begleitung, erfasst am 15.09.2026 um 15:30 Uhr.",
+            "prediction": "De.",
+            "errors": 118
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am 08.09.2020.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Husten. Dokumentiert am 06.07.2026.",
+            "prediction": "De.",
+            "errors": 115
+          },
+          {
+            "target": "Patient benötigt Unterstützung bei der Orientierung; Mobilität selbstständig, erfasst am 21.04.2025 um 00:15 Uhr.",
+            "prediction": "De.",
+            "errors": 111
+          },
+          {
+            "target": "Die Behandlung wird wegen Wundheilungsstörung zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft",
+            "prediction": "De.",
+            "errors": 107
+          },
+          {
+            "target": "Nach Angaben des Patienten bestehen weiterhin leichte Beschwerden; dokumentiert am 27.12.2025 um 21:15 Uhr.",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 18:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Nahrungsaufnahme teilweise erfolgt, erneute Kontrolle um 16:30 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Beobachtung während der Nacht: Keine akuten Beschwerden angegeben, erneute Kontrolle um 05:00 Uhr.",
+            "prediction": "De.",
+            "errors": 96
+          },
+          {
+            "target": "Medikationsübersicht, 15.06.2025: Novaminsulfon 500 mg Tropfen ist als Bedarfsmedikation vermerkt.",
+            "prediction": "De.",
+            "errors": 96
+          }
+        ]
+      },
+      "test": {
+        "loss": 3.3579225540161133,
+        "cer": 0.967444120505345,
+        "exact_match": 0.0,
+        "blank_ratio": 0.9842050365072269,
+        "average_predicted_characters": 3.171875,
+        "average_expected_characters": 64.3125,
+        "samples": 64,
+        "examples": [
+          {
+            "target": "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst mit angepasstem Behandlungsplan fortgesetzt; überprüft am 21.07.2022.",
+            "prediction": "De.",
+            "errors": 125
+          },
+          {
+            "target": "Eintrag der Einrichtung Praxis am Markt: Paracetamol 500 mg Filmtablette; als Bedarf dokumentiert am 23.09.2026.",
+            "prediction": "De.",
+            "errors": 110
+          },
+          {
+            "target": "Der klinische Eindruck ist insgesamt verbessert; zusätzlich berichtet der Patient über Atemnot. Dokumentiert",
+            "prediction": "De.",
+            "errors": 105
+          },
+          {
+            "target": "Die Behandlung wird wegen Vorhofflimmerns zunächst unverändert fortgesetzt; überprüft am 19.06.2022.",
+            "prediction": "De.",
+            "errors": 97
+          },
+          {
+            "target": "Dosierung laut Plan: 1/2-0-1/2, Einnahme vor dem Essen, Präparat Paracetamol 1000 mg Filmtablette",
+            "prediction": "De.",
+            "errors": 95
+          },
+          {
+            "target": "Als Bedarfsmedikation aufgeführt: Paracetamol 500 mg Filmtablette; Dokumentation vom 08.01.2025.",
+            "prediction": "De.",
+            "errors": 93
+          },
+          {
+            "target": "Unterstützung bei der Körperpflege wurde abgelehnt, dokumentiert am 27.08.2021 um 01:15 Uhr.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 28.01.2022 um 17:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+            "prediction": "De.",
+            "errors": 90
+          },
+          {
+            "target": "Es liegen Hinweise auf Diabetes mellitus Typ 2 vor; dokumentiert am 05.04.2021 um 22:45 Uhr.",
+            "prediction": "De.",
+            "errors": 89
+          },
+          {
+            "target": "Nach der weiteren Beobachtung wird am 25.10.2025 über die weitere Behandlung entschieden.",
+            "prediction": "De.",
+            "errors": 87
+          }
+        ]
+      }
+    }
+  ]
+}

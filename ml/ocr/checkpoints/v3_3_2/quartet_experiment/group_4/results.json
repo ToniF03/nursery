@@ -1,0 +1,211 @@
+{
+  "group": "group_4",
+  "sample_indices": [
+    791,
+    3620,
+    6707,
+    3387
+  ],
+  "best_step": 5000,
+  "best_cer": 0.3333333333333333,
+  "best_evaluation_loss": 0.6214841604232788,
+  "final_cer": 0.3333333333333333,
+  "final_evaluation_loss": 0.6214841604232788,
+  "final_exact_matches": 0,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 12.649174690246582,
+      "evaluation_loss": 12.436727523803711,
+      "cer": 1.0,
+      "exact_matches": 0,
+      "grad_norm": 1.5286035537719727
+    },
+    {
+      "step": 250,
+      "train_loss": 2.841209650039673,
+      "evaluation_loss": 2.8401601314544678,
+      "cer": 0.9682539682539683,
+      "exact_matches": 0,
+      "grad_norm": 0.5638576149940491
+    },
+    {
+      "step": 500,
+      "train_loss": 2.399184226989746,
+      "evaluation_loss": 2.395995855331421,
+      "cer": 0.9087301587301587,
+      "exact_matches": 0,
+      "grad_norm": 0.9464104175567627
+    },
+    {
+      "step": 750,
+      "train_loss": 2.1232306957244873,
+      "evaluation_loss": 2.1329715251922607,
+      "cer": 0.8571428571428571,
+      "exact_matches": 0,
+      "grad_norm": 3.9766664505004883
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.8940731287002563,
+      "evaluation_loss": 1.8166199922561646,
+      "cer": 0.7301587301587301,
+      "exact_matches": 0,
+      "grad_norm": 10.808622360229492
+    },
+    {
+      "step": 1250,
+      "train_loss": 1.6177033185958862,
+      "evaluation_loss": 1.7471659183502197,
+      "cer": 0.7063492063492064,
+      "exact_matches": 0,
+      "grad_norm": 3.1296260356903076
+    },
+    {
+      "step": 1500,
+      "train_loss": 1.4792324304580688,
+      "evaluation_loss": 1.4990838766098022,
+      "cer": 0.6428571428571429,
+      "exact_matches": 0,
+      "grad_norm": 6.294087886810303
+    },
+    {
+      "step": 1750,
+      "train_loss": 1.3686602115631104,
+      "evaluation_loss": 1.3105812072753906,
+      "cer": 0.5357142857142857,
+      "exact_matches": 0,
+      "grad_norm": 6.842921733856201
+    },
+    {
+      "step": 2000,
+      "train_loss": 1.2546759843826294,
+      "evaluation_loss": 1.3645259141921997,
+      "cer": 0.5634920634920635,
+      "exact_matches": 0,
+      "grad_norm": 6.821759223937988
+    },
+    {
+      "step": 2250,
+      "train_loss": 1.087244987487793,
+      "evaluation_loss": 1.0490509271621704,
+      "cer": 0.4722222222222222,
+      "exact_matches": 0,
+      "grad_norm": 7.263535976409912
+    },
+    {
+      "step": 2500,
+      "train_loss": 1.077256679534912,
+      "evaluation_loss": 1.1833826303482056,
+      "cer": 0.4880952380952381,
+      "exact_matches": 0,
+      "grad_norm": 3.359957695007324
+    },
+    {
+      "step": 2750,
+      "train_loss": 0.9459781050682068,
+      "evaluation_loss": 0.9038704633712769,
+      "cer": 0.4365079365079365,
+      "exact_matches": 0,
+      "grad_norm": 5.03671932220459
+    },
+    {
+      "step": 3000,
+      "train_loss": 0.8539751172065735,
+      "evaluation_loss": 0.8478546142578125,
+      "cer": 0.4087301587301587,
+      "exact_matches": 0,
+      "grad_norm": 1.8783245086669922
+    },
+    {
+      "step": 3250,
+      "train_loss": 0.8311742544174194,
+      "evaluation_loss": 0.7887830138206482,
+      "cer": 0.39285714285714285,
+      "exact_matches": 0,
+      "grad_norm": 8.15147590637207
+    },
+    {
+      "step": 3500,
+      "train_loss": 1.0345515012741089,
+      "evaluation_loss": 0.9661847352981567,
+      "cer": 0.4365079365079365,
+      "exact_matches": 0,
+      "grad_norm": 8.768924713134766
+    },
+    {
+      "step": 3750,
+      "train_loss": 0.8695077896118164,
+      "evaluation_loss": 0.8633625507354736,
+      "cer": 0.4007936507936508,
+      "exact_matches": 0,
+      "grad_norm": 2.140753746032715
+    },
+    {
+      "step": 4000,
+      "train_loss": 0.8163678050041199,
+      "evaluation_loss": 0.861021101474762,
+      "cer": 0.4126984126984127,
+      "exact_matches": 0,
+      "grad_norm": 2.8892123699188232
+    },
+    {
+      "step": 4250,
+      "train_loss": 0.7756156325340271,
+      "evaluation_loss": 0.8554786443710327,
+      "cer": 0.4087301587301587,
+      "exact_matches": 0,
+      "grad_norm": 1.8045934438705444
+    },
+    {
+      "step": 4500,
+      "train_loss": 0.7120760679244995,
+      "evaluation_loss": 0.7137308120727539,
+      "cer": 0.376984126984127,
+      "exact_matches": 0,
+      "grad_norm": 3.0769846439361572
+    },
+    {
+      "step": 4750,
+      "train_loss": 0.6869348287582397,
+      "evaluation_loss": 0.7100958824157715,
+      "cer": 0.36507936507936506,
+      "exact_matches": 0,
+      "grad_norm": 3.0765082836151123
+    },
+    {
+      "step": 5000,
+      "train_loss": 0.6421347856521606,
+      "evaluation_loss": 0.6214841604232788,
+      "cer": 0.3333333333333333,
+      "exact_matches": 0,
+      "grad_norm": 6.5985212326049805
+    }
+  ],
+  "final_examples": [
+    {
+      "target": "Nach der ärztlichen Rücksprache wird am 06.01.2026 über die weitere Behandlung entschieden.",
+      "prediction": "Nach der äz06.01.2026 über die weiter e Behandlung entschieden.",
+      "errors": 30,
+      "exact": false
+    },
+    {
+      "target": "Zusätzlich berichtet der Patient über Schwindel seit 3 Tagen.",
+      "prediction": "Nume berPatientPintoder des Pchwientel Eeis Weger",
+      "errors": 38,
+      "exact": false
+    },
+    {
+      "target": "Name der Patientin oder des Patienten: Elisa Weber",
+      "prediction": "Nume berPatientPintoder des Pchwientel Eeisa Weger",
+      "errors": 12,
+      "exact": false
+    },
+    {
+      "target": "Kontakt: Medizinisches Zentrum West, Durchwahl 404",
+      "prediction": "Kontakt: Medizches Zentrum West, Durchwahl 404",
+      "errors": 4,
+      "exact": false
+    }
+  ]
+}

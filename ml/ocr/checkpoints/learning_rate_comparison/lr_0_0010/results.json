@@ -1,0 +1,200 @@
+{
+    "learning_rate": 0.001,
+    "best_cer": 0.07476635514018691,
+    "best_step": 4750,
+    "final_cer": 0.17289719626168223,
+    "final_loss": 0.29400771856307983,
+    "final_exact_match": 0.25,
+    "history": [
+        {
+            "step": 1,
+            "train_loss": 11.275018692016602,
+            "eval_loss": 11.06078815460205,
+            "cer": 1.0,
+            "exact_match": 0.0,
+            "grad_norm": 1.364807367324829
+        },
+        {
+            "step": 250,
+            "train_loss": 2.5653622150421143,
+            "eval_loss": 2.5663578510284424,
+            "cer": 0.9579439252336449,
+            "exact_match": 0.0,
+            "grad_norm": 0.7594190835952759
+        },
+        {
+            "step": 500,
+            "train_loss": 2.0256712436676025,
+            "eval_loss": 2.0092873573303223,
+            "cer": 0.9345794392523364,
+            "exact_match": 0.0,
+            "grad_norm": 4.011551380157471
+        },
+        {
+            "step": 750,
+            "train_loss": 1.6282217502593994,
+            "eval_loss": 1.6024953126907349,
+            "cer": 0.8598130841121495,
+            "exact_match": 0.0,
+            "grad_norm": 5.846733093261719
+        },
+        {
+            "step": 1000,
+            "train_loss": 1.3668782711029053,
+            "eval_loss": 1.3202779293060303,
+            "cer": 0.780373831775701,
+            "exact_match": 0.0,
+            "grad_norm": 9.613126754760742
+        },
+        {
+            "step": 1250,
+            "train_loss": 1.099217414855957,
+            "eval_loss": 1.0964536666870117,
+            "cer": 0.7336448598130841,
+            "exact_match": 0.25,
+            "grad_norm": 4.967349529266357
+        },
+        {
+            "step": 1500,
+            "train_loss": 0.9022352695465088,
+            "eval_loss": 0.90085369348526,
+            "cer": 0.6588785046728972,
+            "exact_match": 0.25,
+            "grad_norm": 1.532468318939209
+        },
+        {
+            "step": 1750,
+            "train_loss": 0.7806058526039124,
+            "eval_loss": 0.7700054049491882,
+            "cer": 0.5841121495327103,
+            "exact_match": 0.25,
+            "grad_norm": 3.636619806289673
+        },
+        {
+            "step": 2000,
+            "train_loss": 0.7022563815116882,
+            "eval_loss": 0.6790153980255127,
+            "cer": 0.48130841121495327,
+            "exact_match": 0.25,
+            "grad_norm": 5.4758758544921875
+        },
+        {
+            "step": 2250,
+            "train_loss": 0.6285150647163391,
+            "eval_loss": 0.5842546224594116,
+            "cer": 0.45794392523364486,
+            "exact_match": 0.25,
+            "grad_norm": 8.419623374938965
+        },
+        {
+            "step": 2500,
+            "train_loss": 0.5994881391525269,
+            "eval_loss": 0.5159335732460022,
+            "cer": 0.40186915887850466,
+            "exact_match": 0.25,
+            "grad_norm": 11.255953788757324
+        },
+        {
+            "step": 2750,
+            "train_loss": 0.45683690905570984,
+            "eval_loss": 0.5307411551475525,
+            "cer": 0.40654205607476634,
+            "exact_match": 0.25,
+            "grad_norm": 2.2128701210021973
+        },
+        {
+            "step": 3000,
+            "train_loss": 0.40069088339805603,
+            "eval_loss": 0.3876550495624542,
+            "cer": 0.2850467289719626,
+            "exact_match": 0.25,
+            "grad_norm": 1.9825608730316162
+        },
+        {
+            "step": 3250,
+            "train_loss": 0.34807440638542175,
+            "eval_loss": 0.572661817073822,
+            "cer": 0.3691588785046729,
+            "exact_match": 0.25,
+            "grad_norm": 1.3401700258255005
+        },
+        {
+            "step": 3500,
+            "train_loss": 0.3092292845249176,
+            "eval_loss": 0.33091461658477783,
+            "cer": 0.24299065420560748,
+            "exact_match": 0.25,
+            "grad_norm": 3.295961618423462
+        },
+        {
+            "step": 3750,
+            "train_loss": 0.24457533657550812,
+            "eval_loss": 0.24077269434928894,
+            "cer": 0.16355140186915887,
+            "exact_match": 0.25,
+            "grad_norm": 1.3124096393585205
+        },
+        {
+            "step": 4000,
+            "train_loss": 0.21490950882434845,
+            "eval_loss": 0.2029174268245697,
+            "cer": 0.14953271028037382,
+            "exact_match": 0.25,
+            "grad_norm": 0.7700374722480774
+        },
+        {
+            "step": 4250,
+            "train_loss": 0.19440560042858124,
+            "eval_loss": 0.1898878812789917,
+            "cer": 0.1308411214953271,
+            "exact_match": 0.25,
+            "grad_norm": 1.9758518934249878
+        },
+        {
+            "step": 4500,
+            "train_loss": 0.15106646716594696,
+            "eval_loss": 0.16366970539093018,
+            "cer": 0.09345794392523364,
+            "exact_match": 0.25,
+            "grad_norm": 0.5226256847381592
+        },
+        {
+            "step": 4750,
+            "train_loss": 0.12050894647836685,
+            "eval_loss": 0.1183176189661026,
+            "cer": 0.07476635514018691,
+            "exact_match": 0.25,
+            "grad_norm": 0.33693379163742065
+        },
+        {
+            "step": 5000,
+            "train_loss": 0.11147559434175491,
+            "eval_loss": 0.29400771856307983,
+            "cer": 0.17289719626168223,
+            "exact_match": 0.25,
+            "grad_norm": 1.0704628229141235
+        }
+    ],
+    "final_examples": [
+        {
+            "target": "Nach der weiteren Beobachtung wird am 08.06.2023 über die weitere Behandlung entschieden.",
+            "prediction": "Nach der weiteren Beobachtung wiram 08.06.2023 P üet e e Bmlng enschieden.",
+            "errors": 21
+        },
+        {
+            "target": "Beginn der Verordnung: 14.11.2026, Präparat Paracetamol 1000 mg Tablette",
+            "prediction": "Begin der Verordnung: 14.1026, PäpatPacaemol 100 mgTablete",
+            "errors": 15
+        },
+        {
+            "target": "Auftrag Nr. 73265, erstellt am 13.06.2021",
+            "prediction": "Auftrag Nr. 73265, erstelt am 13.06.2021",
+            "errors": 1
+        },
+        {
+            "target": " 19.09.2020.",
+            "prediction": " 19.09.2020.",
+            "errors": 0
+        }
+    ]
+}

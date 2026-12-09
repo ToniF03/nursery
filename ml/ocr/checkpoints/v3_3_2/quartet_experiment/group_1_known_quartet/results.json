@@ -1,0 +1,211 @@
+{
+  "group": "group_1_known_quartet",
+  "sample_indices": [
+    4,
+    2,
+    3,
+    6
+  ],
+  "best_step": 4500,
+  "best_cer": 0.10460251046025104,
+  "best_evaluation_loss": 0.24414147436618805,
+  "final_cer": 0.1589958158995816,
+  "final_evaluation_loss": 0.3258610963821411,
+  "final_exact_matches": 1,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 11.051863670349121,
+      "evaluation_loss": 10.880783081054688,
+      "cer": 0.9916317991631799,
+      "exact_matches": 0,
+      "grad_norm": 1.2977001667022705
+    },
+    {
+      "step": 250,
+      "train_loss": 2.660731554031372,
+      "evaluation_loss": 2.646026611328125,
+      "cer": 0.9790794979079498,
+      "exact_matches": 0,
+      "grad_norm": 1.2420889139175415
+    },
+    {
+      "step": 500,
+      "train_loss": 2.122455358505249,
+      "evaluation_loss": 2.117168426513672,
+      "cer": 0.9246861924686193,
+      "exact_matches": 0,
+      "grad_norm": 1.1322104930877686
+    },
+    {
+      "step": 750,
+      "train_loss": 1.7255940437316895,
+      "evaluation_loss": 1.7202789783477783,
+      "cer": 0.8326359832635983,
+      "exact_matches": 0,
+      "grad_norm": 0.6614229083061218
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.478859305381775,
+      "evaluation_loss": 1.4582549333572388,
+      "cer": 0.7154811715481172,
+      "exact_matches": 0,
+      "grad_norm": 2.32086443901062
+    },
+    {
+      "step": 1250,
+      "train_loss": 1.2756428718566895,
+      "evaluation_loss": 1.262537956237793,
+      "cer": 0.6861924686192469,
+      "exact_matches": 0,
+      "grad_norm": 1.894405484199524
+    },
+    {
+      "step": 1500,
+      "train_loss": 1.1629983186721802,
+      "evaluation_loss": 1.1105034351348877,
+      "cer": 0.5857740585774058,
+      "exact_matches": 0,
+      "grad_norm": 4.105906963348389
+    },
+    {
+      "step": 1750,
+      "train_loss": 1.0323078632354736,
+      "evaluation_loss": 0.9787547588348389,
+      "cer": 0.5313807531380753,
+      "exact_matches": 0,
+      "grad_norm": 7.979228496551514
+    },
+    {
+      "step": 2000,
+      "train_loss": 0.901496171951294,
+      "evaluation_loss": 0.8496931791305542,
+      "cer": 0.45188284518828453,
+      "exact_matches": 0,
+      "grad_norm": 3.873647928237915
+    },
+    {
+      "step": 2250,
+      "train_loss": 0.8154119253158569,
+      "evaluation_loss": 0.7860367298126221,
+      "cer": 0.41841004184100417,
+      "exact_matches": 0,
+      "grad_norm": 2.9016575813293457
+    },
+    {
+      "step": 2500,
+      "train_loss": 0.7835628986358643,
+      "evaluation_loss": 0.9191821813583374,
+      "cer": 0.4602510460251046,
+      "exact_matches": 0,
+      "grad_norm": 8.895671844482422
+    },
+    {
+      "step": 2750,
+      "train_loss": 0.813230037689209,
+      "evaluation_loss": 0.9776626825332642,
+      "cer": 0.4309623430962343,
+      "exact_matches": 0,
+      "grad_norm": 13.18801212310791
+    },
+    {
+      "step": 3000,
+      "train_loss": 0.7850683927536011,
+      "evaluation_loss": 0.9700183868408203,
+      "cer": 0.42677824267782427,
+      "exact_matches": 0,
+      "grad_norm": 21.027145385742188
+    },
+    {
+      "step": 3250,
+      "train_loss": 0.472486674785614,
+      "evaluation_loss": 0.4658561944961548,
+      "cer": 0.22594142259414227,
+      "exact_matches": 1,
+      "grad_norm": 4.744101047515869
+    },
+    {
+      "step": 3500,
+      "train_loss": 0.40376731753349304,
+      "evaluation_loss": 0.47246265411376953,
+      "cer": 0.24686192468619247,
+      "exact_matches": 1,
+      "grad_norm": 8.52858829498291
+    },
+    {
+      "step": 3750,
+      "train_loss": 0.3314564824104309,
+      "evaluation_loss": 0.34238603711128235,
+      "cer": 0.13389121338912133,
+      "exact_matches": 1,
+      "grad_norm": 2.20043683052063
+    },
+    {
+      "step": 4000,
+      "train_loss": 0.440926730632782,
+      "evaluation_loss": 0.3206479251384735,
+      "cer": 0.15481171548117154,
+      "exact_matches": 1,
+      "grad_norm": 15.306377410888672
+    },
+    {
+      "step": 4250,
+      "train_loss": 0.6405541896820068,
+      "evaluation_loss": 1.5708415508270264,
+      "cer": 0.4393305439330544,
+      "exact_matches": 0,
+      "grad_norm": 26.152631759643555
+    },
+    {
+      "step": 4500,
+      "train_loss": 0.2529643774032593,
+      "evaluation_loss": 0.24414147436618805,
+      "cer": 0.10460251046025104,
+      "exact_matches": 1,
+      "grad_norm": 5.282749652862549
+    },
+    {
+      "step": 4750,
+      "train_loss": 0.24968549609184265,
+      "evaluation_loss": 0.27140507102012634,
+      "cer": 0.13389121338912133,
+      "exact_matches": 1,
+      "grad_norm": 9.702803611755371
+    },
+    {
+      "step": 5000,
+      "train_loss": 0.2528277039527893,
+      "evaluation_loss": 0.3258610963821411,
+      "cer": 0.1589958158995816,
+      "exact_matches": 1,
+      "grad_norm": 12.885628700256348
+    }
+  ],
+  "final_examples": [
+    {
+      "target": "Patientenkennung: PAT-72701",
+      "prediction": "Patientenkennung: PAT-72701",
+      "errors": 0,
+      "exact": true
+    },
+    {
+      "target": "Ergebnis der Verlaufskontrolle vom 19.07.2023: Leukozyten: 16865 /μl",
+      "prediction": "Ergebnis der Verlauskontrole om 19.07.2023: Leukozyten 16865le/μl",
+      "errors": 6,
+      "exact": false
+    },
+    {
+      "target": "Die Patientin berichtet über Atemnot; die Beschwerden bestehen seit 9 Tagen.",
+      "prediction": "DneiPatientin berichte über Atemnot; die Bschwerden bestshent sei mg Tagen.",
+      "errors": 9,
+      "exact": false
+    },
+    {
+      "target": "Indikation: Niereninsuffizienz, Medikament Candesartan 4 mg Tablette",
+      "prediction": "DieiPation: Nierenis ufienz, Medikament Cbanehaerstn m Tagen.",
+      "errors": 23,
+      "exact": false
+    }
+  ]
+}
