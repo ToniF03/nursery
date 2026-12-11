@@ -1,36 +1,46 @@
 from __future__ import annotations
 
-from collections import Counter
+import json
+import random
 from pathlib import Path
+from typing import Any
 
+import numpy as np
 import torch
-from torch.utils.data import DataLoader, Subset
+import torch.nn as nn
+from torch.utils.data import Subset
 
-from ml.ocr.checkpoint_utils import validate_checkpoint_charset
-from ml.ocr.config.charset import BLANK_ID, ID_TO_CHAR
+from ml.ocr.config.charset import (
+    BLANK_ID, CHARACTERS, CHAR_TO_ID, ID_TO_CHAR, NUM_CLASSES,
+    encode_text, normalize_ocr_text,
+)
 from ml.ocr.data_loader import OCRDataset, collate_ocr_batch
+from ml.ocr.loss import OCRCTCLoss
 from ml.ocr.models.crnn import CRNN
 from ml.ocr.models.decoder import ctc_greedy_decode
 
 
-ROOT = Path(__file__).resolve().parents[4]
-RENDERED_DIR = ROOT / "ml" / "ocr" / "dataset" / "v3_3_2" / "rendered"
-CHECKPOINT_PATH = (
-    ROOT / "ml" / "ocr" / "checkpoints" / "v3_3_2" / "overfit_test_best.pt"
-)
+# Configuration
+SEED = 42
+LEARNING_RATE = 0.0005
+MAX_STEPS = 3000
+EVALUATION_INTERVAL = 25
+GRADIENT_CLIP_NORM = 5.0
+BATCH_SIZES = (8, 16)
+DATASET_DIR = Path("ml/ocr/dataset/v3_3_2/rendered")
+TRAIN_LABELS = DATASET_DIR / "train.jsonl"
+SELECTION_PATH = Path("ml/ocr/results/v3_3_2/generalization_32/selection.json")
+OUTPUT_DIR = Path("ml/ocr/results/v3_3_2/batch_diagnostic")
 
 
-def find_labels_file() -> Path:
-    candidates = (
-        RENDERED_DIR / "train.jsonl",
-        RENDERED_DIR / "splits" / "train.jsonl",
-    )
-    for path in candidates:
-        if path.exists():
-            return path
-    raise FileNotFoundError(
-        "train.jsonl not found in rendered/ or rendered/splits/."
-    )
+def set_seed(seed: int) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
 
 
 def edit_distance(reference: str, hypothesis: str) -> int:
@@ -39,140 +49,249 @@ def edit_distance(reference: str, hypothesis: str) -> int:
         current = [i]
         for j, hyp_char in enumerate(hypothesis, start=1):
             current.append(min(
+                previous[j - 1] + (ref_char != hyp_char),
                 previous[j] + 1,
                 current[j - 1] + 1,
-                previous[j - 1] + (ref_char != hyp_char),
             ))
         previous = current
     return previous[-1]
 
 
-def main() -> None:
-    print("=" * 72)
-    print("NURSERY OCR - CHECKPOINT-DRIVEN OVERFIT DIAGNOSTICS")
-    print("=" * 72)
+def move_batch(batch: dict[str, Any], device: torch.device) -> dict[str, Any]:
+    result = dict(batch)
+    result["images"] = batch["images"].to(device)
+    result["targets"] = batch["targets"].to(device)
+    return result
 
-    if not CHECKPOINT_PATH.exists():
-        raise FileNotFoundError(
-            f"Checkpoint not found: {CHECKPOINT_PATH}\n"
-            "Run the corrected overfit_test.py first."
-        )
 
-    labels_path = find_labels_file()
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-    checkpoint = torch.load(
-        CHECKPOINT_PATH,
-        map_location=device,
-        weights_only=False,
-    )
-    if not isinstance(checkpoint, dict) or "model_state_dict" not in checkpoint:
-        raise RuntimeError("Checkpoint does not contain model_state_dict.")
-
-    validate_checkpoint_charset(checkpoint)
-
-    metadata = checkpoint.get("metadata", {})
-    sample_indices = checkpoint.get("sample_indices")
-    if sample_indices is None:
-        sample_indices = metadata.get("sample_indices")
-    if not isinstance(sample_indices, list) or not sample_indices:
-        raise RuntimeError(
-            "Checkpoint has no valid sample_indices. "
-            "Cannot determine which examples were used."
-        )
-
-    saved_texts = checkpoint.get("texts", metadata.get("texts"))
-    if saved_texts is not None and len(saved_texts) != len(sample_indices):
-        raise RuntimeError(
-            "Checkpoint texts and sample_indices have different lengths."
-        )
-
-    print(f"Dataset:    {RENDERED_DIR}")
-    print(f"Labels:     {labels_path}")
-    print(f"Checkpoint: {CHECKPOINT_PATH}")
-    print(f"Device:     {device}")
-    print(f"Checkpoint step: {checkpoint.get('step', metadata.get('step', 'unknown'))}")
-    print(f"Saved best CER:  {checkpoint.get('best_cer', metadata.get('best_cer', 'unknown'))}")
-    print(f"Saved samples:   {len(sample_indices)}")
-    print(f"Top-level keys:  {list(checkpoint.keys())}")
-
-    dataset = OCRDataset(labels_path=labels_path, images_dir=RENDERED_DIR)
-    if min(sample_indices) < 0 or max(sample_indices) >= len(dataset):
-        raise IndexError(
-            f"Checkpoint sample index outside dataset of size {len(dataset)}."
-        )
-
-    subset = Subset(dataset, sample_indices)
-    loader = DataLoader(
-        subset,
-        batch_size=1,
-        shuffle=False,
-        collate_fn=collate_ocr_batch,
-        num_workers=0,
-    )
-
-    model = CRNN().to(device)
-    model.load_state_dict(checkpoint["model_state_dict"], strict=True)
+def evaluate(model, batch, criterion, device) -> dict[str, Any]:
     model.eval()
+    current = move_batch(batch, device)
+    with torch.inference_mode():
+        log_probs = model(current["images"], current["widths"])
+        loss = criterion(log_probs, current["targets"], current["widths"], current["target_lengths"])
+        input_lengths = model.output_lengths(current["widths"])
+        predictions = ctc_greedy_decode(log_probs, input_lengths)
+        predicted_classes = log_probs.argmax(dim=2)
+        total_steps = int(input_lengths.sum().item())
+        blank_steps = sum(
+            int((predicted_classes[:length, i] == BLANK_ID).sum().item())
+            for i, length in enumerate(input_lengths.tolist())
+        )
+        blank_mean_probability = float(
+            log_probs.exp()[:, :, BLANK_ID].mean().item()
+        )
 
-    total_errors = 0
-    total_characters = 0
-    exact_matches = 0
+    errors = 0
+    characters = 0
+    exact = 0
+    examples = []
+    for target, prediction in zip(current["texts"], predictions):
+        distance = edit_distance(target, prediction)
+        errors += distance
+        characters += len(target)
+        exact += int(target == prediction)
+        examples.append({
+            "target": target,
+            "prediction": prediction,
+            "errors": distance,
+            "exact_match": target == prediction,
+        })
+    return {
+        "loss": float(loss.item()),
+        "cer": errors / max(characters, 1),
+        "exact_matches": exact,
+        "samples": len(current["texts"]),
+        "blank_ratio": blank_steps / max(total_steps, 1),
+        "blank_mean_probability": blank_mean_probability,
+        "examples": examples,
+    }
 
-    print("\n--- Per-sample diagnostics ---")
-    for position, batch in enumerate(loader):
-        dataset_index = sample_indices[position]
-        target = batch["texts"][0]
 
-        if saved_texts is not None and target != saved_texts[position]:
+def inspect_charset_and_samples(dataset, records) -> dict[str, Any]:
+    if BLANK_ID != 0:
+        raise RuntimeError(f"Expected blank ID 0, got {BLANK_ID}.")
+    if len(CHAR_TO_ID) != len(CHARACTERS) or NUM_CLASSES != len(CHARACTERS) + 1:
+        raise RuntimeError("Charset size / NUM_CLASSES mismatch.")
+    for char, token_id in CHAR_TO_ID.items():
+        if not (1 <= token_id < NUM_CLASSES) or ID_TO_CHAR.get(token_id) != char:
+            raise RuntimeError(f"Invalid charset mapping for {char!r} -> {token_id}.")
+
+    samples = []
+    for record in records:
+        idx = int(record["dataset_index"])
+        item = dataset[idx]
+        normalized = normalize_ocr_text(item["text"])
+        encoded = encode_text(normalized)
+        if not encoded or any(token == BLANK_ID for token in encoded):
+            raise RuntimeError(f"Invalid/blank target at dataset index {idx}.")
+        if any(token < 1 or token >= NUM_CLASSES for token in encoded):
+            raise RuntimeError(f"Out-of-range target ID at dataset index {idx}.")
+
+        input_length = int(item["width"]) // 4
+        repeated = sum(a == b for a, b in zip(encoded, encoded[1:]))
+        minimum_steps = len(encoded) + repeated
+        if input_length < minimum_steps:
             raise RuntimeError(
-                f"Text mismatch for dataset index {dataset_index}: "
-                f"checkpoint={saved_texts[position]!r}, dataset={target!r}. "
-                "The dataset or normalization version may have changed."
+                f"CTC-infeasible sample {idx}: input={input_length}, minimum={minimum_steps}."
             )
+        samples.append({
+            "dataset_index": idx,
+            "category": record.get("category"),
+            "text": normalized,
+            "target_length": len(encoded),
+            "input_length": input_length,
+            "minimum_ctc_steps": minimum_steps,
+            "target_to_input_ratio": len(encoded) / input_length,
+            "minimum_to_input_ratio": minimum_steps / input_length,
+            "width": int(item["width"]),
+            "group_id": record.get("group_id"),
+            "template_family_id": record.get("template_family_id"),
+        })
 
-        images = batch["images"].to(device)
-        widths = batch["widths"]
-        with torch.inference_mode():
-            log_probs = model(images, widths)
+    ratios = [sample["minimum_to_input_ratio"] for sample in samples]
+    return {
+        "blank_id": BLANK_ID,
+        "num_characters": len(CHARACTERS),
+        "num_classes": NUM_CLASSES,
+        "charset_round_trip_checks": len(CHAR_TO_ID),
+        "sample_count": len(samples),
+        "ctc_minimum_ratio_min": min(ratios),
+        "ctc_minimum_ratio_mean": sum(ratios) / len(ratios),
+        "ctc_minimum_ratio_max": max(ratios),
+        "samples": samples,
+    }
 
-        input_length = int(model.output_lengths(widths)[0].item())
-        raw_ids = log_probs[:input_length, 0, :].argmax(dim=-1).tolist()
-        prediction = ctc_greedy_decode(
-            log_probs,
-            model.output_lengths(widths),
-        )[0]
 
-        blank_steps = sum(token == BLANK_ID for token in raw_ids)
-        raw_counts = Counter(raw_ids)
-        errors = edit_distance(target, prediction)
-        cer = errors / max(len(target), 1)
-        exact = prediction == target
+def run_fixed_batch(batch_size, batch, device) -> dict[str, Any]:
+    # Identical initialization and dropout RNG at the start of each condition.
+    set_seed(SEED)
+    model = CRNN(num_classes=NUM_CLASSES).to(device)
+    criterion = OCRCTCLoss()
+    optimizer = torch.optim.Adam(model.parameters(), lr=LEARNING_RATE)
+    initial = evaluate(model, batch, criterion, device)
+    history = [{"step": 0, **{k: v for k, v in initial.items() if k != "examples"}}]
 
-        total_errors += errors
-        total_characters += len(target)
-        exact_matches += int(exact)
+    print(
+        f"\n[Batch {batch_size}] initial | loss={initial['loss']:.4f} "
+        f"CER={initial['cer']:.2%} exact={initial['exact_matches']}/{batch_size} "
+        f"blank={initial['blank_ratio']:.2%}"
+    )
 
-        print("\n" + "-" * 72)
-        print(f"Sample position: {position + 1}")
-        print(f"Dataset index:   {dataset_index}")
-        print(f"Image width:     {int(widths[0])} px")
-        print(f"Time steps:      {input_length}")
-        print(f"Blank frames:    {blank_steps}/{input_length} ({blank_steps / max(input_length, 1):.2%})")
-        print(f"Edit errors:     {errors} | CER: {cer:.2%} | Exact: {exact}")
-        print("Target:         ", repr(target))
-        print("Prediction:     ", repr(prediction))
-        print("Most frequent raw classes:")
-        for token_id, count in raw_counts.most_common(12):
-            label = "<BLANK>" if token_id == BLANK_ID else repr(ID_TO_CHAR[token_id])
-            print(f"  {label:12s} {count:4d} ({count / max(input_length, 1):.1%})")
+    for step in range(1, MAX_STEPS + 1):
+        model.train()
+        current = move_batch(batch, device)
+        optimizer.zero_grad(set_to_none=True)
+        log_probs = model(current["images"], current["widths"])
+        loss = criterion(log_probs, current["targets"], current["widths"], current["target_lengths"])
+        if not torch.isfinite(loss):
+            raise RuntimeError(f"Non-finite loss at batch={batch_size}, step={step}.")
+        loss.backward()
+        gradient_norm = nn.utils.clip_grad_norm_(model.parameters(), GRADIENT_CLIP_NORM)
+        optimizer.step()
 
-    overall_cer = total_errors / max(total_characters, 1)
-    print("\n" + "=" * 72)
-    print(f"OVERALL CER:      {overall_cer:.2%}")
-    print(f"EXACT MATCHES:    {exact_matches}/{len(sample_indices)}")
-    print("Read-only diagnostics completed; no files were modified.")
-    print("=" * 72)
+        if step % EVALUATION_INTERVAL == 0 or step == 1 or step == MAX_STEPS:
+            metrics = evaluate(model, batch, criterion, device)
+            history.append({
+                "step": step,
+                **{k: v for k, v in metrics.items() if k != "examples"},
+                "gradient_norm_before_clipping": float(gradient_norm.item()),
+            })
+            print(
+                f"[Batch {batch_size}] step {step:4d}/{MAX_STEPS} | "
+                f"loss={metrics['loss']:.4f} CER={metrics['cer']:.2%} "
+                f"exact={metrics['exact_matches']}/{batch_size} "
+                f"blank={metrics['blank_ratio']:.2%} "
+                f"blank_P={metrics['blank_mean_probability']:.2%} "
+                f"grad={gradient_norm.item():.3f}"
+            )
+            if metrics["exact_matches"] == batch_size:
+                print(f"[Batch {batch_size}] All samples memorized at step {step}.")
+                break
+
+    return {
+        "batch_size": batch_size,
+        "learning_rate": LEARNING_RATE,
+        "steps_completed": history[-1]["step"],
+        "initial": initial,
+        "final": evaluate(model, batch, criterion, device),
+        "history": history,
+    }
+
+
+def main() -> None:
+    set_seed(SEED)
+    for path in (DATASET_DIR, TRAIN_LABELS, SELECTION_PATH):
+        if not path.exists():
+            raise FileNotFoundError(path)
+
+    with SELECTION_PATH.open("r", encoding="utf-8") as file:
+        selection = json.load(file)
+    if selection.get("dataset_version") != "v3_3_2":
+        raise RuntimeError(f"Expected v3_3_2, got {selection.get('dataset_version')!r}.")
+
+    records = selection.get("train_samples", [])
+    if len(records) < max(BATCH_SIZES):
+        raise RuntimeError(f"Need at least {max(BATCH_SIZES)} selected samples; got {len(records)}.")
+
+    dataset = OCRDataset(TRAIN_LABELS, DATASET_DIR, image_height=64)
+    for record in records:
+        idx = int(record["dataset_index"])
+        source = dataset.samples[idx]
+        if source["image"] != record["image"] or source["text"] != record["text"]:
+            raise RuntimeError(f"selection.json mismatch at dataset index {idx}.")
+
+    preflight = inspect_charset_and_samples(dataset, records)
+    batches = {}
+    for batch_size in BATCH_SIZES:
+        indices = [int(record["dataset_index"]) for record in records[:batch_size]]
+        subset = Subset(dataset, indices)
+        batches[batch_size] = collate_ocr_batch([subset[i] for i in range(len(subset))])
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print("=" * 76)
+    print("NURSERY OCR - FIXED-BATCH OVERFIT DIAGNOSTIC")
+    print("=" * 76)
+    print(f"Device: {device} | Charset: {len(CHARACTERS)} chars / {NUM_CLASSES} classes")
+    print(f"LR: {LEARNING_RATE} | Max steps: {MAX_STEPS} | Batch sizes: {BATCH_SIZES}")
+    print(
+        "CTC minimum/input ratio: "
+        f"min={preflight['ctc_minimum_ratio_min']:.3f}, "
+        f"mean={preflight['ctc_minimum_ratio_mean']:.3f}, "
+        f"max={preflight['ctc_minimum_ratio_max']:.3f}"
+    )
+
+    results = {
+        "experiment": "fixed_batch_overfit_diagnostic",
+        "dataset_version": "v3_3_2",
+        "seed": SEED,
+        "learning_rate": LEARNING_RATE,
+        "max_steps": MAX_STEPS,
+        "evaluation_interval": EVALUATION_INTERVAL,
+        "gradient_clip_norm": GRADIENT_CLIP_NORM,
+        "device": str(device),
+        "charset_and_ctc_preflight": preflight,
+        "runs": [],
+    }
+    for batch_size in BATCH_SIZES:
+        results["runs"].append(run_fixed_batch(batch_size, batches[batch_size], device))
+
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    output_path = OUTPUT_DIR / "fixed_batch_diagnostic.json"
+    with output_path.open("w", encoding="utf-8") as file:
+        json.dump(results, file, indent=2, ensure_ascii=False)
+
+    print("\n" + "=" * 76)
+    print("DIAGNOSTIC COMPLETED")
+    print("=" * 76)
+    for run in results["runs"]:
+        final = run["final"]
+        print(
+            f"Batch {run['batch_size']:2d}: CER={final['cer']:.2%}, "
+            f"exact={final['exact_matches']}/{run['batch_size']}, "
+            f"blank={final['blank_ratio']:.2%}, steps={run['steps_completed']}"
+        )
+    print(f"Results: {output_path}")
 
 
 if __name__ == "__main__":

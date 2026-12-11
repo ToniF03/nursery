@@ -27,9 +27,9 @@ SEED = 42
 
 BATCH_SIZE = 8
 LEARNING_RATE = 0.0005
-MAX_STEPS = 2000
+MAX_STEPS = 3000
 EVALUATION_INTERVAL = 25
-EARLY_STOPPING_PATIENCE = 20  # evaluation rounds without improvement
+EARLY_STOPPING_PATIENCE = None  # evaluation rounds without improvement
 MIN_CER_IMPROVEMENT = 0.0001
 GRADIENT_CLIP_NORM = 5.0
 
@@ -609,7 +609,7 @@ def main() -> None:
                 f"{EARLY_STOPPING_PATIENCE})"
             )
 
-        if evaluations_without_improvement >= EARLY_STOPPING_PATIENCE:
+        if EARLY_STOPPING_PATIENCE is not None and evaluations_without_improvement >= EARLY_STOPPING_PATIENCE:
             print("\nEarly stopping: validation CER has stopped improving.")
             break
 
@@ -653,7 +653,7 @@ def main() -> None:
     clipping_ratio = clipped_steps / max(total_steps, 1)
 
     results = {
-        "experiment": "generalization_32",
+        "experiment": "generalization_32_extended",
         "dataset_version": DATASET_VERSION,
         "seed": SEED,
         "learning_rate": LEARNING_RATE,

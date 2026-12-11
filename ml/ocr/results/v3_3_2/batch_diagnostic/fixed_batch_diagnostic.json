@@ -1,0 +1,2890 @@
+{
+  "experiment": "fixed_batch_overfit_diagnostic",
+  "dataset_version": "v3_3_2",
+  "seed": 42,
+  "learning_rate": 0.0005,
+  "max_steps": 3000,
+  "evaluation_interval": 25,
+  "gradient_clip_norm": 5.0,
+  "device": "cpu",
+  "charset_and_ctc_preflight": {
+    "blank_id": 0,
+    "num_characters": 112,
+    "num_classes": 113,
+    "charset_round_trip_checks": 112,
+    "sample_count": 32,
+    "ctc_minimum_ratio_min": 0.1976401179941003,
+    "ctc_minimum_ratio_mean": 0.32682054278715345,
+    "ctc_minimum_ratio_max": 0.4576271186440678,
+    "samples": [
+      {
+        "dataset_index": 3633,
+        "category": "short_fields",
+        "text": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+        "target_length": 40,
+        "input_length": 123,
+        "minimum_ctc_steps": 41,
+        "target_to_input_ratio": 0.3252032520325203,
+        "minimum_to_input_ratio": 0.3333333333333333,
+        "width": 494,
+        "group_id": "afdfee6eb4a6e0c135cb",
+        "template_family_id": "fragment_15"
+      },
+      {
+        "dataset_index": 6755,
+        "category": "nursing",
+        "text": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+        "target_length": 90,
+        "input_length": 256,
+        "minimum_ctc_steps": 90,
+        "target_to_input_ratio": 0.3515625,
+        "minimum_to_input_ratio": 0.3515625,
+        "width": 1024,
+        "group_id": "e378e13093464e69fd56",
+        "template_family_id": "nursing_05"
+      },
+      {
+        "dataset_index": 966,
+        "category": "medication",
+        "text": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+        "target_length": 55,
+        "input_length": 214,
+        "minimum_ctc_steps": 57,
+        "target_to_input_ratio": 0.2570093457943925,
+        "minimum_to_input_ratio": 0.26635514018691586,
+        "width": 857,
+        "group_id": "1751c58afdf02e66f854",
+        "template_family_id": "medication_13"
+      },
+      {
+        "dataset_index": 524,
+        "category": "laboratory",
+        "text": "Messwert Kreatinin: 0,9 mg/dl",
+        "target_length": 29,
+        "input_length": 93,
+        "minimum_ctc_steps": 30,
+        "target_to_input_ratio": 0.3118279569892473,
+        "minimum_to_input_ratio": 0.3225806451612903,
+        "width": 373,
+        "group_id": "a284cefca6761b683da3",
+        "template_family_id": "laboratory_02"
+      },
+      {
+        "dataset_index": 1710,
+        "category": "medical_narrative",
+        "text": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+        "target_length": 60,
+        "input_length": 132,
+        "minimum_ctc_steps": 60,
+        "target_to_input_ratio": 0.45454545454545453,
+        "minimum_to_input_ratio": 0.45454545454545453,
+        "width": 528,
+        "group_id": "300d1290ce8d494691c2",
+        "template_family_id": "narrative_11"
+      },
+      {
+        "dataset_index": 895,
+        "category": "patient_data",
+        "text": "Patientenkennung: PAT-20358",
+        "target_length": 27,
+        "input_length": 105,
+        "minimum_ctc_steps": 28,
+        "target_to_input_ratio": 0.2571428571428571,
+        "minimum_to_input_ratio": 0.26666666666666666,
+        "width": 421,
+        "group_id": "5fa13ce03991626cc0da",
+        "template_family_id": "patient_09"
+      },
+      {
+        "dataset_index": 2151,
+        "category": "short_fields",
+        "text": "Mo 1 - Mi 1, Woche 16",
+        "target_length": 21,
+        "input_length": 50,
+        "minimum_ctc_steps": 21,
+        "target_to_input_ratio": 0.42,
+        "minimum_to_input_ratio": 0.42,
+        "width": 203,
+        "group_id": "1187a158191a72a9a344",
+        "template_family_id": "fragment_09"
+      },
+      {
+        "dataset_index": 3690,
+        "category": "nursing",
+        "text": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+        "target_length": 94,
+        "input_length": 395,
+        "minimum_ctc_steps": 96,
+        "target_to_input_ratio": 0.2379746835443038,
+        "minimum_to_input_ratio": 0.2430379746835443,
+        "width": 1580,
+        "group_id": "48562f7afc0cbd301d86",
+        "template_family_id": "nursing_15"
+      },
+      {
+        "dataset_index": 5389,
+        "category": "medication",
+        "text": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+        "target_length": 53,
+        "input_length": 118,
+        "minimum_ctc_steps": 54,
+        "target_to_input_ratio": 0.4491525423728814,
+        "minimum_to_input_ratio": 0.4576271186440678,
+        "width": 472,
+        "group_id": "e16d5eaf7b815947a5e0",
+        "template_family_id": "medication_13"
+      },
+      {
+        "dataset_index": 6771,
+        "category": "laboratory",
+        "text": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+        "target_length": 62,
+        "input_length": 224,
+        "minimum_ctc_steps": 63,
+        "target_to_input_ratio": 0.2767857142857143,
+        "minimum_to_input_ratio": 0.28125,
+        "width": 898,
+        "group_id": "1c7174a9bec488202ac9",
+        "template_family_id": "laboratory_19"
+      },
+      {
+        "dataset_index": 1009,
+        "category": "medical_narrative",
+        "text": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+        "target_length": 96,
+        "input_length": 382,
+        "minimum_ctc_steps": 98,
+        "target_to_input_ratio": 0.2513089005235602,
+        "minimum_to_input_ratio": 0.25654450261780104,
+        "width": 1528,
+        "group_id": "c7d9b06eca9f7a23175a",
+        "template_family_id": "narrative_19"
+      },
+      {
+        "dataset_index": 2072,
+        "category": "patient_data",
+        "text": "Station 7, Zimmer 13, Bett 4",
+        "target_length": 28,
+        "input_length": 97,
+        "minimum_ctc_steps": 30,
+        "target_to_input_ratio": 0.28865979381443296,
+        "minimum_to_input_ratio": 0.30927835051546393,
+        "width": 388,
+        "group_id": "3b5e3b6cdf353a22b5ed",
+        "template_family_id": "patient_16"
+      },
+      {
+        "dataset_index": 7129,
+        "category": "short_fields",
+        "text": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+        "target_length": 65,
+        "input_length": 231,
+        "minimum_ctc_steps": 66,
+        "target_to_input_ratio": 0.2813852813852814,
+        "minimum_to_input_ratio": 0.2857142857142857,
+        "width": 924,
+        "group_id": "80cd93dd32ead6e7cef8",
+        "template_family_id": "fragment_12"
+      },
+      {
+        "dataset_index": 5952,
+        "category": "nursing",
+        "text": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+        "target_length": 89,
+        "input_length": 260,
+        "minimum_ctc_steps": 90,
+        "target_to_input_ratio": 0.3423076923076923,
+        "minimum_to_input_ratio": 0.34615384615384615,
+        "width": 1043,
+        "group_id": "7a7b8f6c44b6888f6565",
+        "template_family_id": "nursing_01"
+      },
+      {
+        "dataset_index": 1063,
+        "category": "medication",
+        "text": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+        "target_length": 84,
+        "input_length": 285,
+        "minimum_ctc_steps": 85,
+        "target_to_input_ratio": 0.29473684210526313,
+        "minimum_to_input_ratio": 0.2982456140350877,
+        "width": 1142,
+        "group_id": "92d858f4c690980b6675",
+        "template_family_id": "medication_11"
+      },
+      {
+        "dataset_index": 560,
+        "category": "laboratory",
+        "text": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+        "target_length": 48,
+        "input_length": 135,
+        "minimum_ctc_steps": 50,
+        "target_to_input_ratio": 0.35555555555555557,
+        "minimum_to_input_ratio": 0.37037037037037035,
+        "width": 542,
+        "group_id": "b201b59fe619b76e48a8",
+        "template_family_id": "laboratory_05"
+      },
+      {
+        "dataset_index": 363,
+        "category": "medical_narrative",
+        "text": "Wiedervorstellung am 03.04.2021 um 07:30 Uhr.",
+        "target_length": 45,
+        "input_length": 169,
+        "minimum_ctc_steps": 46,
+        "target_to_input_ratio": 0.26627218934911245,
+        "minimum_to_input_ratio": 0.27218934911242604,
+        "width": 676,
+        "group_id": "32f367b09dd67965ef2b",
+        "template_family_id": "narrative_09"
+      },
+      {
+        "dataset_index": 2697,
+        "category": "patient_data",
+        "text": "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+        "target_length": 54,
+        "input_length": 192,
+        "minimum_ctc_steps": 54,
+        "target_to_input_ratio": 0.28125,
+        "minimum_to_input_ratio": 0.28125,
+        "width": 769,
+        "group_id": "4213d8559e86bacd66e3",
+        "template_family_id": "patient_11"
+      },
+      {
+        "dataset_index": 6737,
+        "category": "short_fields",
+        "text": "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr",
+        "target_length": 60,
+        "input_length": 156,
+        "minimum_ctc_steps": 62,
+        "target_to_input_ratio": 0.38461538461538464,
+        "minimum_to_input_ratio": 0.3974358974358974,
+        "width": 625,
+        "group_id": "a3e171e09ea62c08f656",
+        "template_family_id": "fragment_18"
+      },
+      {
+        "dataset_index": 5767,
+        "category": "nursing",
+        "text": "Trinkmenge im Verlauf: 1196 ml, Getränk Wasser",
+        "target_length": 46,
+        "input_length": 117,
+        "minimum_ctc_steps": 48,
+        "target_to_input_ratio": 0.39316239316239315,
+        "minimum_to_input_ratio": 0.41025641025641024,
+        "width": 470,
+        "group_id": "d8fd3d9f27c3b2d6f2da",
+        "template_family_id": "nursing_09"
+      },
+      {
+        "dataset_index": 790,
+        "category": "medication",
+        "text": "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+        "target_length": 76,
+        "input_length": 244,
+        "minimum_ctc_steps": 78,
+        "target_to_input_ratio": 0.3114754098360656,
+        "minimum_to_input_ratio": 0.319672131147541,
+        "width": 976,
+        "group_id": "ca397a7c3c4b22ef1eb3",
+        "template_family_id": "medication_10"
+      },
+      {
+        "dataset_index": 6095,
+        "category": "laboratory",
+        "text": "Ergebnis der Verlaufskontrolle vom 01.07.2025: CRP: 137,1 mg/l",
+        "target_length": 62,
+        "input_length": 214,
+        "minimum_ctc_steps": 63,
+        "target_to_input_ratio": 0.2897196261682243,
+        "minimum_to_input_ratio": 0.29439252336448596,
+        "width": 856,
+        "group_id": "3fe0c51069f08d4186a2",
+        "template_family_id": "laboratory_13"
+      },
+      {
+        "dataset_index": 4581,
+        "category": "medical_narrative",
+        "text": "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+        "target_length": 67,
+        "input_length": 165,
+        "minimum_ctc_steps": 67,
+        "target_to_input_ratio": 0.40606060606060607,
+        "minimum_to_input_ratio": 0.40606060606060607,
+        "width": 660,
+        "group_id": "55dafebefa83b3e867be",
+        "template_family_id": "narrative_13"
+      },
+      {
+        "dataset_index": 2392,
+        "category": "patient_data",
+        "text": "Geboren am 04.05.2020, Name: Stefan Hoffmann",
+        "target_length": 44,
+        "input_length": 131,
+        "minimum_ctc_steps": 46,
+        "target_to_input_ratio": 0.33587786259541985,
+        "minimum_to_input_ratio": 0.3511450381679389,
+        "width": 527,
+        "group_id": "ce2135ee67421a838fb2",
+        "template_family_id": "patient_07"
+      },
+      {
+        "dataset_index": 3631,
+        "category": "short_fields",
+        "text": "Kontrolle in 2 Stunden, Termin 14.08.2021",
+        "target_length": 41,
+        "input_length": 134,
+        "minimum_ctc_steps": 42,
+        "target_to_input_ratio": 0.30597014925373134,
+        "minimum_to_input_ratio": 0.31343283582089554,
+        "width": 538,
+        "group_id": "f938cf54831eacc680c1",
+        "template_family_id": "fragment_15"
+      },
+      {
+        "dataset_index": 3099,
+        "category": "nursing",
+        "text": "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+        "target_length": 66,
+        "input_length": 339,
+        "minimum_ctc_steps": 67,
+        "target_to_input_ratio": 0.19469026548672566,
+        "minimum_to_input_ratio": 0.1976401179941003,
+        "width": 1358,
+        "group_id": "3dbc00d337d1d3b8b859",
+        "template_family_id": "nursing_01"
+      },
+      {
+        "dataset_index": 5504,
+        "category": "medication",
+        "text": "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+        "target_length": 99,
+        "input_length": 294,
+        "minimum_ctc_steps": 101,
+        "target_to_input_ratio": 0.336734693877551,
+        "minimum_to_input_ratio": 0.3435374149659864,
+        "width": 1176,
+        "group_id": "9dda3f74ac9a4bed3561",
+        "template_family_id": "medication_01"
+      },
+      {
+        "dataset_index": 2785,
+        "category": "laboratory",
+        "text": "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+        "target_length": 68,
+        "input_length": 184,
+        "minimum_ctc_steps": 71,
+        "target_to_input_ratio": 0.3695652173913043,
+        "minimum_to_input_ratio": 0.3858695652173913,
+        "width": 738,
+        "group_id": "0ec64d5a4c29cb1db924",
+        "template_family_id": "laboratory_13"
+      },
+      {
+        "dataset_index": 2748,
+        "category": "medical_narrative",
+        "text": "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen.",
+        "target_length": 78,
+        "input_length": 217,
+        "minimum_ctc_steps": 78,
+        "target_to_input_ratio": 0.35944700460829493,
+        "minimum_to_input_ratio": 0.35944700460829493,
+        "width": 870,
+        "group_id": "6cb855ddf4fe27dc1b1a",
+        "template_family_id": "narrative_02"
+      },
+      {
+        "dataset_index": 5336,
+        "category": "patient_data",
+        "text": "Aufgenommen wurde Mila Braun um 15:45 Uhr.",
+        "target_length": 42,
+        "input_length": 128,
+        "minimum_ctc_steps": 43,
+        "target_to_input_ratio": 0.328125,
+        "minimum_to_input_ratio": 0.3359375,
+        "width": 513,
+        "group_id": "21482de9c8985c0fadf7",
+        "template_family_id": "patient_05"
+      },
+      {
+        "dataset_index": 4828,
+        "category": "short_fields",
+        "text": "Priorität: hoch, Bereich Kardiologie, erfasst am 12.06.2026 um 20:15",
+        "target_length": 68,
+        "input_length": 241,
+        "minimum_ctc_steps": 69,
+        "target_to_input_ratio": 0.2821576763485477,
+        "minimum_to_input_ratio": 0.2863070539419087,
+        "width": 964,
+        "group_id": "bce5c0696533afcdda03",
+        "template_family_id": "fragment_12"
+      },
+      {
+        "dataset_index": 1720,
+        "category": "nursing",
+        "text": "Hautzustand an den Unterschenkeln: reduziert, Kontrolle um 23:15 Uhr",
+        "target_length": 68,
+        "input_length": 287,
+        "minimum_ctc_steps": 69,
+        "target_to_input_ratio": 0.23693379790940766,
+        "minimum_to_input_ratio": 0.24041811846689895,
+        "width": 1151,
+        "group_id": "dab2343c9459116bcb62",
+        "template_family_id": "nursing_11"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "batch_size": 8,
+      "learning_rate": 0.0005,
+      "steps_completed": 2450,
+      "initial": {
+        "loss": 12.406042098999023,
+        "cer": 0.9879807692307693,
+        "exact_matches": 0,
+        "samples": 8,
+        "blank_ratio": 0.0,
+        "blank_mean_probability": 0.008712001144886017,
+        "examples": [
+          {
+            "target": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "prediction": "c",
+            "errors": 40,
+            "exact_match": false
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "c",
+            "errors": 89,
+            "exact_match": false
+          },
+          {
+            "target": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "prediction": "c",
+            "errors": 55,
+            "exact_match": false
+          },
+          {
+            "target": "Messwert Kreatinin: 0,9 mg/dl",
+            "prediction": "c",
+            "errors": 29,
+            "exact_match": false
+          },
+          {
+            "target": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "prediction": "c≤c",
+            "errors": 59,
+            "exact_match": false
+          },
+          {
+            "target": "Patientenkennung: PAT-20358",
+            "prediction": "c",
+            "errors": 27,
+            "exact_match": false
+          },
+          {
+            "target": "Mo 1 - Mi 1, Woche 16",
+            "prediction": "c",
+            "errors": 20,
+            "exact_match": false
+          },
+          {
+            "target": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "prediction": "c≤c",
+            "errors": 92,
+            "exact_match": false
+          }
+        ]
+      },
+      "final": {
+        "loss": 0.030043020844459534,
+        "cer": 0.0,
+        "exact_matches": 8,
+        "samples": 8,
+        "blank_ratio": 0.30409356725146197,
+        "blank_mean_probability": 0.13954828679561615,
+        "examples": [
+          {
+            "target": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "prediction": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "prediction": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Messwert Kreatinin: 0,9 mg/dl",
+            "prediction": "Messwert Kreatinin: 0,9 mg/dl",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "prediction": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Patientenkennung: PAT-20358",
+            "prediction": "Patientenkennung: PAT-20358",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Mo 1 - Mi 1, Woche 16",
+            "prediction": "Mo 1 - Mi 1, Woche 16",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "prediction": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "errors": 0,
+            "exact_match": true
+          }
+        ]
+      },
+      "history": [
+        {
+          "step": 0,
+          "loss": 12.406042098999023,
+          "cer": 0.9879807692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.0,
+          "blank_mean_probability": 0.008712001144886017
+        },
+        {
+          "step": 1,
+          "loss": 12.303024291992188,
+          "cer": 0.9903846153846154,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.0,
+          "blank_mean_probability": 0.009010381065309048,
+          "gradient_norm_before_clipping": 1.4986368417739868
+        },
+        {
+          "step": 25,
+          "loss": 3.6064040660858154,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.2734588086605072,
+          "gradient_norm_before_clipping": 1.6233280897140503
+        },
+        {
+          "step": 50,
+          "loss": 3.478881359100342,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.2923283874988556,
+          "gradient_norm_before_clipping": 0.9773979187011719
+        },
+        {
+          "step": 75,
+          "loss": 3.4501054286956787,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.30298855900764465,
+          "gradient_norm_before_clipping": 0.09234311431646347
+        },
+        {
+          "step": 100,
+          "loss": 3.4146604537963867,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.30250924825668335,
+          "gradient_norm_before_clipping": 0.3209516704082489
+        },
+        {
+          "step": 125,
+          "loss": 3.3547468185424805,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.299822598695755,
+          "gradient_norm_before_clipping": 0.5372530221939087
+        },
+        {
+          "step": 150,
+          "loss": 3.2602338790893555,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3041244447231293,
+          "gradient_norm_before_clipping": 0.38983994722366333
+        },
+        {
+          "step": 175,
+          "loss": 3.17563533782959,
+          "cer": 0.9927884615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9941520467836257,
+          "blank_mean_probability": 0.30997997522354126,
+          "gradient_norm_before_clipping": 0.8453248143196106
+        },
+        {
+          "step": 200,
+          "loss": 3.105388641357422,
+          "cer": 0.9927884615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9941520467836257,
+          "blank_mean_probability": 0.3041689991950989,
+          "gradient_norm_before_clipping": 1.4260528087615967
+        },
+        {
+          "step": 225,
+          "loss": 3.0498318672180176,
+          "cer": 0.9927884615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9941520467836257,
+          "blank_mean_probability": 0.3055192828178406,
+          "gradient_norm_before_clipping": 1.6522365808486938
+        },
+        {
+          "step": 250,
+          "loss": 2.9795706272125244,
+          "cer": 0.9903846153846154,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9926900584795322,
+          "blank_mean_probability": 0.30267035961151123,
+          "gradient_norm_before_clipping": 3.8911962509155273
+        },
+        {
+          "step": 275,
+          "loss": 2.952096462249756,
+          "cer": 0.9879807692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9883040935672515,
+          "blank_mean_probability": 0.3101162016391754,
+          "gradient_norm_before_clipping": 2.2535219192504883
+        },
+        {
+          "step": 300,
+          "loss": 2.8977675437927246,
+          "cer": 0.9879807692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9868421052631579,
+          "blank_mean_probability": 0.305684894323349,
+          "gradient_norm_before_clipping": 0.9068378806114197
+        },
+        {
+          "step": 325,
+          "loss": 2.848358154296875,
+          "cer": 0.9879807692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9875730994152047,
+          "blank_mean_probability": 0.3046535551548004,
+          "gradient_norm_before_clipping": 1.2512832880020142
+        },
+        {
+          "step": 350,
+          "loss": 2.8041481971740723,
+          "cer": 0.9855769230769231,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9875730994152047,
+          "blank_mean_probability": 0.3015834093093872,
+          "gradient_norm_before_clipping": 3.2680246829986572
+        },
+        {
+          "step": 375,
+          "loss": 2.7728796005249023,
+          "cer": 0.9855769230769231,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9875730994152047,
+          "blank_mean_probability": 0.3085920810699463,
+          "gradient_norm_before_clipping": 4.183230876922607
+        },
+        {
+          "step": 400,
+          "loss": 2.709178924560547,
+          "cer": 0.9663461538461539,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9809941520467836,
+          "blank_mean_probability": 0.30435237288475037,
+          "gradient_norm_before_clipping": 3.2428689002990723
+        },
+        {
+          "step": 425,
+          "loss": 2.670870065689087,
+          "cer": 0.9615384615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9802631578947368,
+          "blank_mean_probability": 0.30338746309280396,
+          "gradient_norm_before_clipping": 2.81037974357605
+        },
+        {
+          "step": 450,
+          "loss": 2.5787737369537354,
+          "cer": 0.9567307692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9780701754385965,
+          "blank_mean_probability": 0.3030568063259125,
+          "gradient_norm_before_clipping": 1.3651738166809082
+        },
+        {
+          "step": 475,
+          "loss": 2.516906261444092,
+          "cer": 0.9519230769230769,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9744152046783626,
+          "blank_mean_probability": 0.29797613620758057,
+          "gradient_norm_before_clipping": 3.097656011581421
+        },
+        {
+          "step": 500,
+          "loss": 2.4375219345092773,
+          "cer": 0.9519230769230769,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9744152046783626,
+          "blank_mean_probability": 0.29945504665374756,
+          "gradient_norm_before_clipping": 1.6531693935394287
+        },
+        {
+          "step": 525,
+          "loss": 2.3475427627563477,
+          "cer": 0.9423076923076923,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9671052631578947,
+          "blank_mean_probability": 0.30005428194999695,
+          "gradient_norm_before_clipping": 3.1415388584136963
+        },
+        {
+          "step": 550,
+          "loss": 2.3022727966308594,
+          "cer": 0.9350961538461539,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9619883040935673,
+          "blank_mean_probability": 0.31048187613487244,
+          "gradient_norm_before_clipping": 2.601215362548828
+        },
+        {
+          "step": 575,
+          "loss": 2.2073450088500977,
+          "cer": 0.9230769230769231,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9517543859649122,
+          "blank_mean_probability": 0.29668742418289185,
+          "gradient_norm_before_clipping": 5.17262601852417
+        },
+        {
+          "step": 600,
+          "loss": 2.1359808444976807,
+          "cer": 0.9158653846153846,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9444444444444444,
+          "blank_mean_probability": 0.2954390048980713,
+          "gradient_norm_before_clipping": 1.8295382261276245
+        },
+        {
+          "step": 625,
+          "loss": 2.046964645385742,
+          "cer": 0.9014423076923077,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9342105263157895,
+          "blank_mean_probability": 0.28935128450393677,
+          "gradient_norm_before_clipping": 1.6136994361877441
+        },
+        {
+          "step": 650,
+          "loss": 1.9867093563079834,
+          "cer": 0.8918269230769231,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9269005847953217,
+          "blank_mean_probability": 0.28494930267333984,
+          "gradient_norm_before_clipping": 8.518235206604004
+        },
+        {
+          "step": 675,
+          "loss": 1.910759687423706,
+          "cer": 0.8894230769230769,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9276315789473685,
+          "blank_mean_probability": 0.29065045714378357,
+          "gradient_norm_before_clipping": 2.8510727882385254
+        },
+        {
+          "step": 700,
+          "loss": 1.8360545635223389,
+          "cer": 0.8870192307692307,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9305555555555556,
+          "blank_mean_probability": 0.2904100716114044,
+          "gradient_norm_before_clipping": 3.076860189437866
+        },
+        {
+          "step": 725,
+          "loss": 1.7639507055282593,
+          "cer": 0.875,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9254385964912281,
+          "blank_mean_probability": 0.2947721779346466,
+          "gradient_norm_before_clipping": 2.475391149520874
+        },
+        {
+          "step": 750,
+          "loss": 1.7069485187530518,
+          "cer": 0.8798076923076923,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9210526315789473,
+          "blank_mean_probability": 0.2902434170246124,
+          "gradient_norm_before_clipping": 3.962235927581787
+        },
+        {
+          "step": 775,
+          "loss": 1.6583300828933716,
+          "cer": 0.8629807692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.918859649122807,
+          "blank_mean_probability": 0.29030221700668335,
+          "gradient_norm_before_clipping": 4.707534313201904
+        },
+        {
+          "step": 800,
+          "loss": 1.6125437021255493,
+          "cer": 0.8701923076923077,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9166666666666666,
+          "blank_mean_probability": 0.29313957691192627,
+          "gradient_norm_before_clipping": 6.300111770629883
+        },
+        {
+          "step": 825,
+          "loss": 1.5595638751983643,
+          "cer": 0.8533653846153846,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9115497076023392,
+          "blank_mean_probability": 0.28767433762550354,
+          "gradient_norm_before_clipping": 2.682027578353882
+        },
+        {
+          "step": 850,
+          "loss": 1.5043020248413086,
+          "cer": 0.84375,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9035087719298246,
+          "blank_mean_probability": 0.2799217104911804,
+          "gradient_norm_before_clipping": 3.339165210723877
+        },
+        {
+          "step": 875,
+          "loss": 1.463989496231079,
+          "cer": 0.8413461538461539,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.9035087719298246,
+          "blank_mean_probability": 0.2866423726081848,
+          "gradient_norm_before_clipping": 2.6280672550201416
+        },
+        {
+          "step": 900,
+          "loss": 1.4229185581207275,
+          "cer": 0.8341346153846154,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8998538011695907,
+          "blank_mean_probability": 0.28110745549201965,
+          "gradient_norm_before_clipping": 1.7931486368179321
+        },
+        {
+          "step": 925,
+          "loss": 1.3820977210998535,
+          "cer": 0.8389423076923077,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8991228070175439,
+          "blank_mean_probability": 0.2794303297996521,
+          "gradient_norm_before_clipping": 2.5038585662841797
+        },
+        {
+          "step": 950,
+          "loss": 1.3123351335525513,
+          "cer": 0.8149038461538461,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8830409356725146,
+          "blank_mean_probability": 0.27650541067123413,
+          "gradient_norm_before_clipping": 2.0352094173431396
+        },
+        {
+          "step": 975,
+          "loss": 1.2877752780914307,
+          "cer": 0.8028846153846154,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8771929824561403,
+          "blank_mean_probability": 0.27545180916786194,
+          "gradient_norm_before_clipping": 3.2381701469421387
+        },
+        {
+          "step": 1000,
+          "loss": 1.2262276411056519,
+          "cer": 0.7908653846153846,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8779239766081871,
+          "blank_mean_probability": 0.28084585070610046,
+          "gradient_norm_before_clipping": 2.1419155597686768
+        },
+        {
+          "step": 1025,
+          "loss": 1.193426489830017,
+          "cer": 0.7740384615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8589181286549707,
+          "blank_mean_probability": 0.2675131559371948,
+          "gradient_norm_before_clipping": 2.837207078933716
+        },
+        {
+          "step": 1050,
+          "loss": 1.1291139125823975,
+          "cer": 0.7596153846153846,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8552631578947368,
+          "blank_mean_probability": 0.2713179886341095,
+          "gradient_norm_before_clipping": 1.6563090085983276
+        },
+        {
+          "step": 1075,
+          "loss": 1.0959264039993286,
+          "cer": 0.7259615384615384,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8340643274853801,
+          "blank_mean_probability": 0.27114737033843994,
+          "gradient_norm_before_clipping": 4.739588737487793
+        },
+        {
+          "step": 1100,
+          "loss": 1.0462684631347656,
+          "cer": 0.7067307692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8296783625730995,
+          "blank_mean_probability": 0.2721058428287506,
+          "gradient_norm_before_clipping": 3.282336711883545
+        },
+        {
+          "step": 1125,
+          "loss": 0.9925401210784912,
+          "cer": 0.6826923076923077,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.8048245614035088,
+          "blank_mean_probability": 0.263240247964859,
+          "gradient_norm_before_clipping": 4.430192470550537
+        },
+        {
+          "step": 1150,
+          "loss": 0.9538553953170776,
+          "cer": 0.65625,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7880116959064327,
+          "blank_mean_probability": 0.2571702301502228,
+          "gradient_norm_before_clipping": 2.31423020362854
+        },
+        {
+          "step": 1175,
+          "loss": 0.9127597808837891,
+          "cer": 0.6442307692307693,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7850877192982456,
+          "blank_mean_probability": 0.2581411898136139,
+          "gradient_norm_before_clipping": 5.3217387199401855
+        },
+        {
+          "step": 1200,
+          "loss": 0.8823779821395874,
+          "cer": 0.6322115384615384,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.777046783625731,
+          "blank_mean_probability": 0.2591431438922882,
+          "gradient_norm_before_clipping": 5.507384300231934
+        },
+        {
+          "step": 1225,
+          "loss": 0.8373104929924011,
+          "cer": 0.6177884615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7631578947368421,
+          "blank_mean_probability": 0.25025835633277893,
+          "gradient_norm_before_clipping": 3.5155563354492188
+        },
+        {
+          "step": 1250,
+          "loss": 0.7898483276367188,
+          "cer": 0.5673076923076923,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7397660818713451,
+          "blank_mean_probability": 0.24704353511333466,
+          "gradient_norm_before_clipping": 6.827487468719482
+        },
+        {
+          "step": 1275,
+          "loss": 0.7468985915184021,
+          "cer": 0.5552884615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7346491228070176,
+          "blank_mean_probability": 0.2466607540845871,
+          "gradient_norm_before_clipping": 4.169595241546631
+        },
+        {
+          "step": 1300,
+          "loss": 0.7083483934402466,
+          "cer": 0.5240384615384616,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.7192982456140351,
+          "blank_mean_probability": 0.24454949796199799,
+          "gradient_norm_before_clipping": 1.846374273300171
+        },
+        {
+          "step": 1325,
+          "loss": 0.6721807718276978,
+          "cer": 0.4807692307692308,
+          "exact_matches": 0,
+          "samples": 8,
+          "blank_ratio": 0.685672514619883,
+          "blank_mean_probability": 0.2370888590812683,
+          "gradient_norm_before_clipping": 2.464219331741333
+        },
+        {
+          "step": 1350,
+          "loss": 0.6265712976455688,
+          "cer": 0.4567307692307692,
+          "exact_matches": 1,
+          "samples": 8,
+          "blank_ratio": 0.6805555555555556,
+          "blank_mean_probability": 0.23697513341903687,
+          "gradient_norm_before_clipping": 4.920510292053223
+        },
+        {
+          "step": 1375,
+          "loss": 0.5951619744300842,
+          "cer": 0.4254807692307692,
+          "exact_matches": 1,
+          "samples": 8,
+          "blank_ratio": 0.6535087719298246,
+          "blank_mean_probability": 0.22875794768333435,
+          "gradient_norm_before_clipping": 7.130534648895264
+        },
+        {
+          "step": 1400,
+          "loss": 0.5846063494682312,
+          "cer": 0.4206730769230769,
+          "exact_matches": 1,
+          "samples": 8,
+          "blank_ratio": 0.64546783625731,
+          "blank_mean_probability": 0.23098522424697876,
+          "gradient_norm_before_clipping": 1.6618682146072388
+        },
+        {
+          "step": 1425,
+          "loss": 0.5303434729576111,
+          "cer": 0.38461538461538464,
+          "exact_matches": 2,
+          "samples": 8,
+          "blank_ratio": 0.6242690058479532,
+          "blank_mean_probability": 0.22366522252559662,
+          "gradient_norm_before_clipping": 2.9882030487060547
+        },
+        {
+          "step": 1450,
+          "loss": 0.49851688742637634,
+          "cer": 0.35336538461538464,
+          "exact_matches": 2,
+          "samples": 8,
+          "blank_ratio": 0.6081871345029239,
+          "blank_mean_probability": 0.22157275676727295,
+          "gradient_norm_before_clipping": 4.664305210113525
+        },
+        {
+          "step": 1475,
+          "loss": 0.46897396445274353,
+          "cer": 0.3317307692307692,
+          "exact_matches": 2,
+          "samples": 8,
+          "blank_ratio": 0.5928362573099415,
+          "blank_mean_probability": 0.21502670645713806,
+          "gradient_norm_before_clipping": 6.929107189178467
+        },
+        {
+          "step": 1500,
+          "loss": 0.44371113181114197,
+          "cer": 0.2980769230769231,
+          "exact_matches": 1,
+          "samples": 8,
+          "blank_ratio": 0.5650584795321637,
+          "blank_mean_probability": 0.21399161219596863,
+          "gradient_norm_before_clipping": 4.125683307647705
+        },
+        {
+          "step": 1525,
+          "loss": 0.40600472688674927,
+          "cer": 0.2644230769230769,
+          "exact_matches": 3,
+          "samples": 8,
+          "blank_ratio": 0.547514619883041,
+          "blank_mean_probability": 0.20909222960472107,
+          "gradient_norm_before_clipping": 2.420111894607544
+        },
+        {
+          "step": 1550,
+          "loss": 0.3819034695625305,
+          "cer": 0.2620192307692308,
+          "exact_matches": 3,
+          "samples": 8,
+          "blank_ratio": 0.5504385964912281,
+          "blank_mean_probability": 0.20942305028438568,
+          "gradient_norm_before_clipping": 1.7427479028701782
+        },
+        {
+          "step": 1575,
+          "loss": 0.341033935546875,
+          "cer": 0.23798076923076922,
+          "exact_matches": 2,
+          "samples": 8,
+          "blank_ratio": 0.5292397660818714,
+          "blank_mean_probability": 0.20234346389770508,
+          "gradient_norm_before_clipping": 1.8761112689971924
+        },
+        {
+          "step": 1600,
+          "loss": 0.34250208735466003,
+          "cer": 0.22115384615384615,
+          "exact_matches": 3,
+          "samples": 8,
+          "blank_ratio": 0.5197368421052632,
+          "blank_mean_probability": 0.20290498435497284,
+          "gradient_norm_before_clipping": 4.227842807769775
+        },
+        {
+          "step": 1625,
+          "loss": 0.3009118139743805,
+          "cer": 0.18509615384615385,
+          "exact_matches": 3,
+          "samples": 8,
+          "blank_ratio": 0.49122807017543857,
+          "blank_mean_probability": 0.19471336901187897,
+          "gradient_norm_before_clipping": 1.0510295629501343
+        },
+        {
+          "step": 1650,
+          "loss": 0.28450149297714233,
+          "cer": 0.18269230769230768,
+          "exact_matches": 4,
+          "samples": 8,
+          "blank_ratio": 0.4758771929824561,
+          "blank_mean_probability": 0.19229082763195038,
+          "gradient_norm_before_clipping": 3.1283416748046875
+        },
+        {
+          "step": 1675,
+          "loss": 0.25930750370025635,
+          "cer": 0.15384615384615385,
+          "exact_matches": 4,
+          "samples": 8,
+          "blank_ratio": 0.45394736842105265,
+          "blank_mean_probability": 0.1824442446231842,
+          "gradient_norm_before_clipping": 1.2634384632110596
+        },
+        {
+          "step": 1700,
+          "loss": 0.2412521243095398,
+          "cer": 0.1466346153846154,
+          "exact_matches": 3,
+          "samples": 8,
+          "blank_ratio": 0.44371345029239767,
+          "blank_mean_probability": 0.1816844642162323,
+          "gradient_norm_before_clipping": 2.5836894512176514
+        },
+        {
+          "step": 1725,
+          "loss": 0.2164003849029541,
+          "cer": 0.12740384615384615,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.4371345029239766,
+          "blank_mean_probability": 0.18072453141212463,
+          "gradient_norm_before_clipping": 3.562407970428467
+        },
+        {
+          "step": 1750,
+          "loss": 0.2071366161108017,
+          "cer": 0.11538461538461539,
+          "exact_matches": 4,
+          "samples": 8,
+          "blank_ratio": 0.4298245614035088,
+          "blank_mean_probability": 0.1781647950410843,
+          "gradient_norm_before_clipping": 2.6145520210266113
+        },
+        {
+          "step": 1775,
+          "loss": 0.18936052918434143,
+          "cer": 0.11778846153846154,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.4203216374269006,
+          "blank_mean_probability": 0.17372629046440125,
+          "gradient_norm_before_clipping": 4.609314441680908
+        },
+        {
+          "step": 1800,
+          "loss": 0.17441099882125854,
+          "cer": 0.10336538461538461,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.4130116959064328,
+          "blank_mean_probability": 0.17331603169441223,
+          "gradient_norm_before_clipping": 1.2703838348388672
+        },
+        {
+          "step": 1825,
+          "loss": 0.16865436732769012,
+          "cer": 0.10336538461538461,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.4144736842105263,
+          "blank_mean_probability": 0.17443428933620453,
+          "gradient_norm_before_clipping": 1.3977850675582886
+        },
+        {
+          "step": 1850,
+          "loss": 0.14768576622009277,
+          "cer": 0.08653846153846154,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3881578947368421,
+          "blank_mean_probability": 0.16451217234134674,
+          "gradient_norm_before_clipping": 3.02571439743042
+        },
+        {
+          "step": 1875,
+          "loss": 0.140128493309021,
+          "cer": 0.08413461538461539,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.38596491228070173,
+          "blank_mean_probability": 0.16357576847076416,
+          "gradient_norm_before_clipping": 1.183077096939087
+        },
+        {
+          "step": 1900,
+          "loss": 0.1293412148952484,
+          "cer": 0.08173076923076923,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3815789473684211,
+          "blank_mean_probability": 0.16345620155334473,
+          "gradient_norm_before_clipping": 0.7761421799659729
+        },
+        {
+          "step": 1925,
+          "loss": 0.12003196775913239,
+          "cer": 0.06971153846153846,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.37280701754385964,
+          "blank_mean_probability": 0.16217119991779327,
+          "gradient_norm_before_clipping": 2.6093437671661377
+        },
+        {
+          "step": 1950,
+          "loss": 0.11099309474229813,
+          "cer": 0.052884615384615384,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3618421052631579,
+          "blank_mean_probability": 0.15920394659042358,
+          "gradient_norm_before_clipping": 0.9237219095230103
+        },
+        {
+          "step": 1975,
+          "loss": 0.10583828389644623,
+          "cer": 0.05048076923076923,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.358187134502924,
+          "blank_mean_probability": 0.15819045901298523,
+          "gradient_norm_before_clipping": 2.9959187507629395
+        },
+        {
+          "step": 2000,
+          "loss": 0.09963895380496979,
+          "cer": 0.055288461538461536,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.3574561403508772,
+          "blank_mean_probability": 0.1579555720090866,
+          "gradient_norm_before_clipping": 1.212721347808838
+        },
+        {
+          "step": 2025,
+          "loss": 0.10014063864946365,
+          "cer": 0.052884615384615384,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3516081871345029,
+          "blank_mean_probability": 0.15572968125343323,
+          "gradient_norm_before_clipping": 0.6927907466888428
+        },
+        {
+          "step": 2050,
+          "loss": 0.08530379831790924,
+          "cer": 0.038461538461538464,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3369883040935672,
+          "blank_mean_probability": 0.15055963397026062,
+          "gradient_norm_before_clipping": 0.587523877620697
+        },
+        {
+          "step": 2075,
+          "loss": 0.08044852316379547,
+          "cer": 0.036057692307692304,
+          "exact_matches": 5,
+          "samples": 8,
+          "blank_ratio": 0.3362573099415205,
+          "blank_mean_probability": 0.1510859876871109,
+          "gradient_norm_before_clipping": 0.8894464373588562
+        },
+        {
+          "step": 2100,
+          "loss": 0.07317304611206055,
+          "cer": 0.026442307692307692,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.33187134502923976,
+          "blank_mean_probability": 0.1501220315694809,
+          "gradient_norm_before_clipping": 0.5812320709228516
+        },
+        {
+          "step": 2125,
+          "loss": 0.07271808385848999,
+          "cer": 0.038461538461538464,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.3340643274853801,
+          "blank_mean_probability": 0.1509360522031784,
+          "gradient_norm_before_clipping": 1.5617656707763672
+        },
+        {
+          "step": 2150,
+          "loss": 0.06424452364444733,
+          "cer": 0.028846153846153848,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.3355263157894737,
+          "blank_mean_probability": 0.1512518674135208,
+          "gradient_norm_before_clipping": 0.9767876267433167
+        },
+        {
+          "step": 2175,
+          "loss": 0.06194768100976944,
+          "cer": 0.028846153846153848,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.33114035087719296,
+          "blank_mean_probability": 0.15013855695724487,
+          "gradient_norm_before_clipping": 1.3404877185821533
+        },
+        {
+          "step": 2200,
+          "loss": 0.05725716054439545,
+          "cer": 0.014423076923076924,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.32090643274853803,
+          "blank_mean_probability": 0.14650075137615204,
+          "gradient_norm_before_clipping": 0.5838808417320251
+        },
+        {
+          "step": 2225,
+          "loss": 0.05331017076969147,
+          "cer": 0.016826923076923076,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.31798245614035087,
+          "blank_mean_probability": 0.14552529156208038,
+          "gradient_norm_before_clipping": 1.124759316444397
+        },
+        {
+          "step": 2250,
+          "loss": 0.04882271587848663,
+          "cer": 0.014423076923076924,
+          "exact_matches": 6,
+          "samples": 8,
+          "blank_ratio": 0.31067251461988304,
+          "blank_mean_probability": 0.14250755310058594,
+          "gradient_norm_before_clipping": 0.3669317066669464
+        },
+        {
+          "step": 2275,
+          "loss": 0.047902680933475494,
+          "cer": 0.019230769230769232,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.3194444444444444,
+          "blank_mean_probability": 0.1461489051580429,
+          "gradient_norm_before_clipping": 0.8143642544746399
+        },
+        {
+          "step": 2300,
+          "loss": 0.045620307326316833,
+          "cer": 0.009615384615384616,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.3092105263157895,
+          "blank_mean_probability": 0.14314529299736023,
+          "gradient_norm_before_clipping": 0.5159010887145996
+        },
+        {
+          "step": 2325,
+          "loss": 0.04177992045879364,
+          "cer": 0.009615384615384616,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.3128654970760234,
+          "blank_mean_probability": 0.1436476707458496,
+          "gradient_norm_before_clipping": 0.5395985841751099
+        },
+        {
+          "step": 2350,
+          "loss": 0.03890301287174225,
+          "cer": 0.004807692307692308,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.3055555555555556,
+          "blank_mean_probability": 0.1402895599603653,
+          "gradient_norm_before_clipping": 0.2760949432849884
+        },
+        {
+          "step": 2375,
+          "loss": 0.036193810403347015,
+          "cer": 0.009615384615384616,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.31140350877192985,
+          "blank_mean_probability": 0.141628697514534,
+          "gradient_norm_before_clipping": 0.6419521570205688
+        },
+        {
+          "step": 2400,
+          "loss": 0.03447694331407547,
+          "cer": 0.004807692307692308,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.30701754385964913,
+          "blank_mean_probability": 0.14095613360404968,
+          "gradient_norm_before_clipping": 1.1880134344100952
+        },
+        {
+          "step": 2425,
+          "loss": 0.0330430306494236,
+          "cer": 0.004807692307692308,
+          "exact_matches": 7,
+          "samples": 8,
+          "blank_ratio": 0.3055555555555556,
+          "blank_mean_probability": 0.1409037560224533,
+          "gradient_norm_before_clipping": 0.7555272579193115
+        },
+        {
+          "step": 2450,
+          "loss": 0.030043020844459534,
+          "cer": 0.0,
+          "exact_matches": 8,
+          "samples": 8,
+          "blank_ratio": 0.30409356725146197,
+          "blank_mean_probability": 0.13954828679561615,
+          "gradient_norm_before_clipping": 0.4814264178276062
+        }
+      ]
+    },
+    {
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "steps_completed": 2725,
+      "initial": {
+        "loss": 12.463974952697754,
+        "cer": 0.9914984059511158,
+        "exact_matches": 0,
+        "samples": 16,
+        "blank_ratio": 0.0,
+        "blank_mean_probability": 0.00871367659419775,
+        "examples": [
+          {
+            "target": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "prediction": "c",
+            "errors": 40,
+            "exact_match": false
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "c",
+            "errors": 89,
+            "exact_match": false
+          },
+          {
+            "target": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "prediction": "c",
+            "errors": 55,
+            "exact_match": false
+          },
+          {
+            "target": "Messwert Kreatinin: 0,9 mg/dl",
+            "prediction": "c",
+            "errors": 29,
+            "exact_match": false
+          },
+          {
+            "target": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "prediction": "c≤c",
+            "errors": 59,
+            "exact_match": false
+          },
+          {
+            "target": "Patientenkennung: PAT-20358",
+            "prediction": "c",
+            "errors": 27,
+            "exact_match": false
+          },
+          {
+            "target": "Mo 1 - Mi 1, Woche 16",
+            "prediction": "c",
+            "errors": 20,
+            "exact_match": false
+          },
+          {
+            "target": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "prediction": "c≤c",
+            "errors": 92,
+            "exact_match": false
+          },
+          {
+            "target": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+            "prediction": "c",
+            "errors": 53,
+            "exact_match": false
+          },
+          {
+            "target": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+            "prediction": "c",
+            "errors": 62,
+            "exact_match": false
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+            "prediction": "c≤c",
+            "errors": 95,
+            "exact_match": false
+          },
+          {
+            "target": "Station 7, Zimmer 13, Bett 4",
+            "prediction": "c",
+            "errors": 28,
+            "exact_match": false
+          },
+          {
+            "target": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+            "prediction": "c",
+            "errors": 64,
+            "exact_match": false
+          },
+          {
+            "target": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+            "prediction": "c",
+            "errors": 88,
+            "exact_match": false
+          },
+          {
+            "target": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+            "prediction": "c",
+            "errors": 84,
+            "exact_match": false
+          },
+          {
+            "target": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+            "prediction": "c",
+            "errors": 48,
+            "exact_match": false
+          }
+        ]
+      },
+      "final": {
+        "loss": 0.03784506022930145,
+        "cer": 0.0,
+        "exact_matches": 16,
+        "samples": 16,
+        "blank_ratio": 0.3296774193548387,
+        "blank_mean_probability": 0.16940361261367798,
+        "examples": [
+          {
+            "target": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "prediction": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "prediction": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "prediction": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Messwert Kreatinin: 0,9 mg/dl",
+            "prediction": "Messwert Kreatinin: 0,9 mg/dl",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "prediction": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Patientenkennung: PAT-20358",
+            "prediction": "Patientenkennung: PAT-20358",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Mo 1 - Mi 1, Woche 16",
+            "prediction": "Mo 1 - Mi 1, Woche 16",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "prediction": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+            "prediction": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+            "prediction": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+            "prediction": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Station 7, Zimmer 13, Bett 4",
+            "prediction": "Station 7, Zimmer 13, Bett 4",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+            "prediction": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+            "prediction": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+            "prediction": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+            "errors": 0,
+            "exact_match": true
+          },
+          {
+            "target": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+            "prediction": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+            "errors": 0,
+            "exact_match": true
+          }
+        ]
+      },
+      "history": [
+        {
+          "step": 0,
+          "loss": 12.463974952697754,
+          "cer": 0.9914984059511158,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.0,
+          "blank_mean_probability": 0.00871367659419775
+        },
+        {
+          "step": 1,
+          "loss": 12.359119415283203,
+          "cer": 0.9925611052072264,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.0,
+          "blank_mean_probability": 0.009059327654540539,
+          "gradient_norm_before_clipping": 1.504503846168518
+        },
+        {
+          "step": 25,
+          "loss": 3.6758272647857666,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3133000135421753,
+          "gradient_norm_before_clipping": 1.3431332111358643
+        },
+        {
+          "step": 50,
+          "loss": 3.5672385692596436,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3319704532623291,
+          "gradient_norm_before_clipping": 0.8313901424407959
+        },
+        {
+          "step": 75,
+          "loss": 3.5475974082946777,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.34189704060554504,
+          "gradient_norm_before_clipping": 0.1321336328983307
+        },
+        {
+          "step": 100,
+          "loss": 3.527928590774536,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3431626260280609,
+          "gradient_norm_before_clipping": 0.06722777336835861
+        },
+        {
+          "step": 125,
+          "loss": 3.491184711456299,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3431592583656311,
+          "gradient_norm_before_clipping": 0.23983891308307648
+        },
+        {
+          "step": 150,
+          "loss": 3.426755666732788,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3409900665283203,
+          "gradient_norm_before_clipping": 0.5466924905776978
+        },
+        {
+          "step": 175,
+          "loss": 3.3544845581054688,
+          "cer": 1.0,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 1.0,
+          "blank_mean_probability": 0.3452097773551941,
+          "gradient_norm_before_clipping": 0.8344876170158386
+        },
+        {
+          "step": 200,
+          "loss": 3.311519145965576,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9948387096774194,
+          "blank_mean_probability": 0.3492732644081116,
+          "gradient_norm_before_clipping": 1.4885368347167969
+        },
+        {
+          "step": 225,
+          "loss": 3.2641665935516357,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9948387096774194,
+          "blank_mean_probability": 0.34661057591438293,
+          "gradient_norm_before_clipping": 1.0367181301116943
+        },
+        {
+          "step": 250,
+          "loss": 3.236161708831787,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9948387096774194,
+          "blank_mean_probability": 0.344831645488739,
+          "gradient_norm_before_clipping": 1.7794183492660522
+        },
+        {
+          "step": 275,
+          "loss": 3.1895291805267334,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9948387096774194,
+          "blank_mean_probability": 0.3445660471916199,
+          "gradient_norm_before_clipping": 0.6990188956260681
+        },
+        {
+          "step": 300,
+          "loss": 3.165199041366577,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9948387096774194,
+          "blank_mean_probability": 0.34881916642189026,
+          "gradient_norm_before_clipping": 0.4799502193927765
+        },
+        {
+          "step": 325,
+          "loss": 3.1430797576904297,
+          "cer": 0.9946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9945161290322581,
+          "blank_mean_probability": 0.3482394814491272,
+          "gradient_norm_before_clipping": 1.6662402153015137
+        },
+        {
+          "step": 350,
+          "loss": 3.1177618503570557,
+          "cer": 0.9936238044633369,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9941935483870967,
+          "blank_mean_probability": 0.3493303060531616,
+          "gradient_norm_before_clipping": 2.430469036102295
+        },
+        {
+          "step": 375,
+          "loss": 3.0958871841430664,
+          "cer": 0.9936238044633369,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9945161290322581,
+          "blank_mean_probability": 0.3440404236316681,
+          "gradient_norm_before_clipping": 0.7409424185752869
+        },
+        {
+          "step": 400,
+          "loss": 3.0685524940490723,
+          "cer": 0.9851222104144527,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9903225806451613,
+          "blank_mean_probability": 0.3492007553577423,
+          "gradient_norm_before_clipping": 0.5990196466445923
+        },
+        {
+          "step": 425,
+          "loss": 3.0443997383117676,
+          "cer": 0.9840595111583422,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9896774193548387,
+          "blank_mean_probability": 0.3475573658943176,
+          "gradient_norm_before_clipping": 4.46909236907959
+        },
+        {
+          "step": 450,
+          "loss": 3.0082039833068848,
+          "cer": 0.9776833156216791,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.987741935483871,
+          "blank_mean_probability": 0.34547868371009827,
+          "gradient_norm_before_clipping": 1.2825530767440796
+        },
+        {
+          "step": 475,
+          "loss": 2.996640205383301,
+          "cer": 0.9681190223166843,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.984516129032258,
+          "blank_mean_probability": 0.3443770706653595,
+          "gradient_norm_before_clipping": 2.8058736324310303
+        },
+        {
+          "step": 500,
+          "loss": 2.96860671043396,
+          "cer": 0.9681190223166843,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9848387096774194,
+          "blank_mean_probability": 0.3438299298286438,
+          "gradient_norm_before_clipping": 1.2941563129425049
+        },
+        {
+          "step": 525,
+          "loss": 2.9272255897521973,
+          "cer": 0.9681190223166843,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.984516129032258,
+          "blank_mean_probability": 0.3398551344871521,
+          "gradient_norm_before_clipping": 1.1626867055892944
+        },
+        {
+          "step": 550,
+          "loss": 2.878241539001465,
+          "cer": 0.9681190223166843,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.984516129032258,
+          "blank_mean_probability": 0.3457632064819336,
+          "gradient_norm_before_clipping": 1.2274974584579468
+        },
+        {
+          "step": 575,
+          "loss": 2.8445723056793213,
+          "cer": 0.9659936238044633,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9838709677419355,
+          "blank_mean_probability": 0.3430725336074829,
+          "gradient_norm_before_clipping": 1.919459581375122
+        },
+        {
+          "step": 600,
+          "loss": 2.7908716201782227,
+          "cer": 0.9649309245483528,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.984516129032258,
+          "blank_mean_probability": 0.3409666419029236,
+          "gradient_norm_before_clipping": 2.298673629760742
+        },
+        {
+          "step": 625,
+          "loss": 2.7882039546966553,
+          "cer": 0.9670563230605739,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9838709677419355,
+          "blank_mean_probability": 0.35189691185951233,
+          "gradient_norm_before_clipping": 4.325929641723633
+        },
+        {
+          "step": 650,
+          "loss": 2.706787109375,
+          "cer": 0.9649309245483528,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9841935483870968,
+          "blank_mean_probability": 0.3378545343875885,
+          "gradient_norm_before_clipping": 2.7767763137817383
+        },
+        {
+          "step": 675,
+          "loss": 2.654721260070801,
+          "cer": 0.9659936238044633,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9841935483870968,
+          "blank_mean_probability": 0.3385436236858368,
+          "gradient_norm_before_clipping": 3.138145923614502
+        },
+        {
+          "step": 700,
+          "loss": 2.598750114440918,
+          "cer": 0.9638682252922423,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9835483870967742,
+          "blank_mean_probability": 0.3359875977039337,
+          "gradient_norm_before_clipping": 2.323615312576294
+        },
+        {
+          "step": 725,
+          "loss": 2.5550405979156494,
+          "cer": 0.9606801275239107,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.983225806451613,
+          "blank_mean_probability": 0.32548558712005615,
+          "gradient_norm_before_clipping": 8.123513221740723
+        },
+        {
+          "step": 750,
+          "loss": 2.4867641925811768,
+          "cer": 0.9617428267800212,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9835483870967742,
+          "blank_mean_probability": 0.33763137459754944,
+          "gradient_norm_before_clipping": 1.7430554628372192
+        },
+        {
+          "step": 775,
+          "loss": 2.439303398132324,
+          "cer": 0.9596174282678002,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9822580645161291,
+          "blank_mean_probability": 0.3374478816986084,
+          "gradient_norm_before_clipping": 2.9490928649902344
+        },
+        {
+          "step": 800,
+          "loss": 2.3617286682128906,
+          "cer": 0.9585547290116897,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9803225806451613,
+          "blank_mean_probability": 0.3372679054737091,
+          "gradient_norm_before_clipping": 2.5696399211883545
+        },
+        {
+          "step": 825,
+          "loss": 2.29579496383667,
+          "cer": 0.9574920297555791,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.98,
+          "blank_mean_probability": 0.34028732776641846,
+          "gradient_norm_before_clipping": 2.8467116355895996
+        },
+        {
+          "step": 850,
+          "loss": 2.247525691986084,
+          "cer": 0.953241232731137,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9761290322580645,
+          "blank_mean_probability": 0.33759206533432007,
+          "gradient_norm_before_clipping": 3.6118292808532715
+        },
+        {
+          "step": 875,
+          "loss": 2.185572624206543,
+          "cer": 0.9458023379383634,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9716129032258064,
+          "blank_mean_probability": 0.3345816731452942,
+          "gradient_norm_before_clipping": 2.15820574760437
+        },
+        {
+          "step": 900,
+          "loss": 2.111065626144409,
+          "cer": 0.946865037194474,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9738709677419355,
+          "blank_mean_probability": 0.3357115089893341,
+          "gradient_norm_before_clipping": 2.6067445278167725
+        },
+        {
+          "step": 925,
+          "loss": 2.052382469177246,
+          "cer": 0.9351753453772582,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9680645161290322,
+          "blank_mean_probability": 0.3383358418941498,
+          "gradient_norm_before_clipping": 4.722983360290527
+        },
+        {
+          "step": 950,
+          "loss": 1.9757533073425293,
+          "cer": 0.9287991498405951,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9648387096774194,
+          "blank_mean_probability": 0.3348294794559479,
+          "gradient_norm_before_clipping": 1.979794979095459
+        },
+        {
+          "step": 975,
+          "loss": 1.9215530157089233,
+          "cer": 0.9234856535600425,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.96,
+          "blank_mean_probability": 0.3352978229522705,
+          "gradient_norm_before_clipping": 4.613298416137695
+        },
+        {
+          "step": 1000,
+          "loss": 1.8598930835723877,
+          "cer": 0.9160467587672688,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9519354838709677,
+          "blank_mean_probability": 0.3307390809059143,
+          "gradient_norm_before_clipping": 3.2209746837615967
+        },
+        {
+          "step": 1025,
+          "loss": 1.870816707611084,
+          "cer": 0.9171094580233794,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9467741935483871,
+          "blank_mean_probability": 0.33183640241622925,
+          "gradient_norm_before_clipping": 10.840611457824707
+        },
+        {
+          "step": 1050,
+          "loss": 1.7817329168319702,
+          "cer": 0.8990435706695006,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9280645161290323,
+          "blank_mean_probability": 0.31906020641326904,
+          "gradient_norm_before_clipping": 4.814517974853516
+        },
+        {
+          "step": 1075,
+          "loss": 1.6996569633483887,
+          "cer": 0.8916046758767269,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9270967741935484,
+          "blank_mean_probability": 0.3231910467147827,
+          "gradient_norm_before_clipping": 2.417867660522461
+        },
+        {
+          "step": 1100,
+          "loss": 1.6592055559158325,
+          "cer": 0.8916046758767269,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9241935483870968,
+          "blank_mean_probability": 0.33223727345466614,
+          "gradient_norm_before_clipping": 4.172146320343018
+        },
+        {
+          "step": 1125,
+          "loss": 1.6023777723312378,
+          "cer": 0.873538788522848,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.9112903225806451,
+          "blank_mean_probability": 0.32199615240097046,
+          "gradient_norm_before_clipping": 4.1982622146606445
+        },
+        {
+          "step": 1150,
+          "loss": 1.5557847023010254,
+          "cer": 0.8671625929861849,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.8996774193548387,
+          "blank_mean_probability": 0.32663848996162415,
+          "gradient_norm_before_clipping": 1.9655665159225464
+        },
+        {
+          "step": 1175,
+          "loss": 1.5208790302276611,
+          "cer": 0.844845908607864,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.8793548387096775,
+          "blank_mean_probability": 0.32099005579948425,
+          "gradient_norm_before_clipping": 3.4407715797424316
+        },
+        {
+          "step": 1200,
+          "loss": 1.4386886358261108,
+          "cer": 0.8235919234856536,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.8738709677419355,
+          "blank_mean_probability": 0.31696003675460815,
+          "gradient_norm_before_clipping": 3.024228096008301
+        },
+        {
+          "step": 1225,
+          "loss": 1.3769463300704956,
+          "cer": 0.793836344314559,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.8464516129032258,
+          "blank_mean_probability": 0.30656298995018005,
+          "gradient_norm_before_clipping": 2.0920655727386475
+        },
+        {
+          "step": 1250,
+          "loss": 1.3215829133987427,
+          "cer": 0.7747077577045696,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.8422580645161291,
+          "blank_mean_probability": 0.3112463355064392,
+          "gradient_norm_before_clipping": 1.8964240550994873
+        },
+        {
+          "step": 1275,
+          "loss": 1.2822433710098267,
+          "cer": 0.7683315621679064,
+          "exact_matches": 0,
+          "samples": 16,
+          "blank_ratio": 0.8341935483870968,
+          "blank_mean_probability": 0.3058969974517822,
+          "gradient_norm_before_clipping": 3.863715171813965
+        },
+        {
+          "step": 1300,
+          "loss": 1.2337322235107422,
+          "cer": 0.7577045696068013,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.8206451612903226,
+          "blank_mean_probability": 0.30355507135391235,
+          "gradient_norm_before_clipping": 2.465843439102173
+        },
+        {
+          "step": 1325,
+          "loss": 1.180668830871582,
+          "cer": 0.7035069075451648,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.8003225806451613,
+          "blank_mean_probability": 0.3008432984352112,
+          "gradient_norm_before_clipping": 2.731433868408203
+        },
+        {
+          "step": 1350,
+          "loss": 1.1173852682113647,
+          "cer": 0.6790648246546227,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7880645161290323,
+          "blank_mean_probability": 0.2965727150440216,
+          "gradient_norm_before_clipping": 3.0945029258728027
+        },
+        {
+          "step": 1375,
+          "loss": 1.0637481212615967,
+          "cer": 0.6631243358129649,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7787096774193548,
+          "blank_mean_probability": 0.29394808411598206,
+          "gradient_norm_before_clipping": 1.9731731414794922
+        },
+        {
+          "step": 1400,
+          "loss": 1.0278770923614502,
+          "cer": 0.6493092454835282,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7648387096774194,
+          "blank_mean_probability": 0.2927604615688324,
+          "gradient_norm_before_clipping": 2.3039660453796387
+        },
+        {
+          "step": 1425,
+          "loss": 0.9716668725013733,
+          "cer": 0.6184909670563231,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.756774193548387,
+          "blank_mean_probability": 0.2911892235279083,
+          "gradient_norm_before_clipping": 2.092961311340332
+        },
+        {
+          "step": 1450,
+          "loss": 0.9301360845565796,
+          "cer": 0.5791710945802337,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7316129032258064,
+          "blank_mean_probability": 0.2824063003063202,
+          "gradient_norm_before_clipping": 3.054412364959717
+        },
+        {
+          "step": 1475,
+          "loss": 0.8837387561798096,
+          "cer": 0.5419766206163655,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7090322580645161,
+          "blank_mean_probability": 0.2777429223060608,
+          "gradient_norm_before_clipping": 3.09209942817688
+        },
+        {
+          "step": 1500,
+          "loss": 0.8853075504302979,
+          "cer": 0.536663124335813,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.7012903225806452,
+          "blank_mean_probability": 0.2803858816623688,
+          "gradient_norm_before_clipping": 4.1050214767456055
+        },
+        {
+          "step": 1525,
+          "loss": 0.7986418604850769,
+          "cer": 0.4973432518597237,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.6864516129032258,
+          "blank_mean_probability": 0.27619415521621704,
+          "gradient_norm_before_clipping": 3.554410934448242
+        },
+        {
+          "step": 1550,
+          "loss": 0.7449855804443359,
+          "cer": 0.4452709883103082,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.6525806451612903,
+          "blank_mean_probability": 0.2661671042442322,
+          "gradient_norm_before_clipping": 3.9350876808166504
+        },
+        {
+          "step": 1575,
+          "loss": 0.7308421730995178,
+          "cer": 0.44314558979808716,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.6429032258064517,
+          "blank_mean_probability": 0.26333266496658325,
+          "gradient_norm_before_clipping": 4.109482765197754
+        },
+        {
+          "step": 1600,
+          "loss": 0.6636536717414856,
+          "cer": 0.3995749202975558,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.6254838709677419,
+          "blank_mean_probability": 0.2598433792591095,
+          "gradient_norm_before_clipping": 2.6851346492767334
+        },
+        {
+          "step": 1625,
+          "loss": 0.6186071634292603,
+          "cer": 0.3687566418703507,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.6119354838709677,
+          "blank_mean_probability": 0.25855550169944763,
+          "gradient_norm_before_clipping": 2.2938787937164307
+        },
+        {
+          "step": 1650,
+          "loss": 0.5826318264007568,
+          "cer": 0.3368756641870351,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.5890322580645161,
+          "blank_mean_probability": 0.2508675158023834,
+          "gradient_norm_before_clipping": 2.4984383583068848
+        },
+        {
+          "step": 1675,
+          "loss": 0.5408348441123962,
+          "cer": 0.3145589798087141,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.5780645161290323,
+          "blank_mean_probability": 0.24772049486637115,
+          "gradient_norm_before_clipping": 4.172293663024902
+        },
+        {
+          "step": 1700,
+          "loss": 0.5101377964019775,
+          "cer": 0.2858660998937301,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.5548387096774193,
+          "blank_mean_probability": 0.2438666969537735,
+          "gradient_norm_before_clipping": 3.4613475799560547
+        },
+        {
+          "step": 1725,
+          "loss": 0.47975996136665344,
+          "cer": 0.2614240170031881,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.5429032258064516,
+          "blank_mean_probability": 0.2429773211479187,
+          "gradient_norm_before_clipping": 2.584881544113159
+        },
+        {
+          "step": 1750,
+          "loss": 0.4450541138648987,
+          "cer": 0.22741764080765142,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.5132258064516129,
+          "blank_mean_probability": 0.23248650133609772,
+          "gradient_norm_before_clipping": 4.035042762756348
+        },
+        {
+          "step": 1775,
+          "loss": 0.4205785095691681,
+          "cer": 0.21253985122210414,
+          "exact_matches": 2,
+          "samples": 16,
+          "blank_ratio": 0.5048387096774194,
+          "blank_mean_probability": 0.2335444986820221,
+          "gradient_norm_before_clipping": 4.31594705581665
+        },
+        {
+          "step": 1800,
+          "loss": 0.40157705545425415,
+          "cer": 0.20191285866099895,
+          "exact_matches": 1,
+          "samples": 16,
+          "blank_ratio": 0.4932258064516129,
+          "blank_mean_probability": 0.22837179899215698,
+          "gradient_norm_before_clipping": 3.0579566955566406
+        },
+        {
+          "step": 1825,
+          "loss": 0.36661458015441895,
+          "cer": 0.1785334750265675,
+          "exact_matches": 2,
+          "samples": 16,
+          "blank_ratio": 0.48,
+          "blank_mean_probability": 0.22387869656085968,
+          "gradient_norm_before_clipping": 2.5073015689849854
+        },
+        {
+          "step": 1850,
+          "loss": 0.34574487805366516,
+          "cer": 0.1742826780021254,
+          "exact_matches": 2,
+          "samples": 16,
+          "blank_ratio": 0.4661290322580645,
+          "blank_mean_probability": 0.22030645608901978,
+          "gradient_norm_before_clipping": 3.2916202545166016
+        },
+        {
+          "step": 1875,
+          "loss": 0.3247123062610626,
+          "cer": 0.14558979808714134,
+          "exact_matches": 3,
+          "samples": 16,
+          "blank_ratio": 0.45,
+          "blank_mean_probability": 0.21458910405635834,
+          "gradient_norm_before_clipping": 1.9607715606689453
+        },
+        {
+          "step": 1900,
+          "loss": 0.30018550157546997,
+          "cer": 0.13708820403825717,
+          "exact_matches": 3,
+          "samples": 16,
+          "blank_ratio": 0.4474193548387097,
+          "blank_mean_probability": 0.21562592685222626,
+          "gradient_norm_before_clipping": 1.318017601966858
+        },
+        {
+          "step": 1925,
+          "loss": 0.2832520008087158,
+          "cer": 0.12327311370882041,
+          "exact_matches": 2,
+          "samples": 16,
+          "blank_ratio": 0.43451612903225806,
+          "blank_mean_probability": 0.2112378031015396,
+          "gradient_norm_before_clipping": 3.266110420227051
+        },
+        {
+          "step": 1950,
+          "loss": 0.26254817843437195,
+          "cer": 0.10945802337938364,
+          "exact_matches": 3,
+          "samples": 16,
+          "blank_ratio": 0.432258064516129,
+          "blank_mean_probability": 0.21073177456855774,
+          "gradient_norm_before_clipping": 3.4576282501220703
+        },
+        {
+          "step": 1975,
+          "loss": 0.2447926551103592,
+          "cer": 0.09139213602550478,
+          "exact_matches": 4,
+          "samples": 16,
+          "blank_ratio": 0.4164516129032258,
+          "blank_mean_probability": 0.2047571837902069,
+          "gradient_norm_before_clipping": 1.5776376724243164
+        },
+        {
+          "step": 2000,
+          "loss": 0.236678808927536,
+          "cer": 0.08820403825717323,
+          "exact_matches": 3,
+          "samples": 16,
+          "blank_ratio": 0.4112903225806452,
+          "blank_mean_probability": 0.20257611572742462,
+          "gradient_norm_before_clipping": 1.6868526935577393
+        },
+        {
+          "step": 2025,
+          "loss": 0.22008474171161652,
+          "cer": 0.07545164718384698,
+          "exact_matches": 5,
+          "samples": 16,
+          "blank_ratio": 0.3996774193548387,
+          "blank_mean_probability": 0.199898362159729,
+          "gradient_norm_before_clipping": 1.7606031894683838
+        },
+        {
+          "step": 2050,
+          "loss": 0.20077459514141083,
+          "cer": 0.07226354941551541,
+          "exact_matches": 4,
+          "samples": 16,
+          "blank_ratio": 0.39838709677419354,
+          "blank_mean_probability": 0.20050427317619324,
+          "gradient_norm_before_clipping": 1.2150981426239014
+        },
+        {
+          "step": 2075,
+          "loss": 0.18597012758255005,
+          "cer": 0.04994686503719448,
+          "exact_matches": 5,
+          "samples": 16,
+          "blank_ratio": 0.38483870967741934,
+          "blank_mean_probability": 0.19531039893627167,
+          "gradient_norm_before_clipping": 0.8325074315071106
+        },
+        {
+          "step": 2100,
+          "loss": 0.1761597990989685,
+          "cer": 0.053134962805526036,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.37806451612903225,
+          "blank_mean_probability": 0.19129058718681335,
+          "gradient_norm_before_clipping": 1.0673705339431763
+        },
+        {
+          "step": 2125,
+          "loss": 0.16344504058361053,
+          "cer": 0.044633368756641874,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.37516129032258067,
+          "blank_mean_probability": 0.1907031536102295,
+          "gradient_norm_before_clipping": 0.8997800350189209
+        },
+        {
+          "step": 2150,
+          "loss": 0.15304389595985413,
+          "cer": 0.04144527098831031,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.3690322580645161,
+          "blank_mean_probability": 0.18987111747264862,
+          "gradient_norm_before_clipping": 1.7395453453063965
+        },
+        {
+          "step": 2175,
+          "loss": 0.14314544200897217,
+          "cer": 0.03825717321997875,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.36258064516129035,
+          "blank_mean_probability": 0.1860266774892807,
+          "gradient_norm_before_clipping": 1.4324904680252075
+        },
+        {
+          "step": 2200,
+          "loss": 0.13544942438602448,
+          "cer": 0.03506907545164718,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.3535483870967742,
+          "blank_mean_probability": 0.18280403316020966,
+          "gradient_norm_before_clipping": 1.336626648902893
+        },
+        {
+          "step": 2225,
+          "loss": 0.12810587882995605,
+          "cer": 0.02975557917109458,
+          "exact_matches": 7,
+          "samples": 16,
+          "blank_ratio": 0.35580645161290325,
+          "blank_mean_probability": 0.18556943535804749,
+          "gradient_norm_before_clipping": 1.8320428133010864
+        },
+        {
+          "step": 2250,
+          "loss": 0.11585911363363266,
+          "cer": 0.026567481402763018,
+          "exact_matches": 7,
+          "samples": 16,
+          "blank_ratio": 0.34580645161290324,
+          "blank_mean_probability": 0.1799287050962448,
+          "gradient_norm_before_clipping": 1.618918538093567
+        },
+        {
+          "step": 2275,
+          "loss": 0.10955579578876495,
+          "cer": 0.020191285866099893,
+          "exact_matches": 8,
+          "samples": 16,
+          "blank_ratio": 0.3445161290322581,
+          "blank_mean_probability": 0.17958791553974152,
+          "gradient_norm_before_clipping": 1.1606303453445435
+        },
+        {
+          "step": 2300,
+          "loss": 0.10542546212673187,
+          "cer": 0.022316684378320937,
+          "exact_matches": 6,
+          "samples": 16,
+          "blank_ratio": 0.34419354838709676,
+          "blank_mean_probability": 0.17774544656276703,
+          "gradient_norm_before_clipping": 0.9513152241706848
+        },
+        {
+          "step": 2325,
+          "loss": 0.09748499095439911,
+          "cer": 0.01487778958554729,
+          "exact_matches": 8,
+          "samples": 16,
+          "blank_ratio": 0.3429032258064516,
+          "blank_mean_probability": 0.17761509120464325,
+          "gradient_norm_before_clipping": 0.8467022776603699
+        },
+        {
+          "step": 2350,
+          "loss": 0.09000737965106964,
+          "cer": 0.01381509032943677,
+          "exact_matches": 8,
+          "samples": 16,
+          "blank_ratio": 0.3393548387096774,
+          "blank_mean_probability": 0.17573711276054382,
+          "gradient_norm_before_clipping": 1.177060604095459
+        },
+        {
+          "step": 2375,
+          "loss": 0.08457338809967041,
+          "cer": 0.01487778958554729,
+          "exact_matches": 9,
+          "samples": 16,
+          "blank_ratio": 0.33516129032258063,
+          "blank_mean_probability": 0.1748047024011612,
+          "gradient_norm_before_clipping": 1.237575888633728
+        },
+        {
+          "step": 2400,
+          "loss": 0.0790792927145958,
+          "cer": 0.012752391073326248,
+          "exact_matches": 10,
+          "samples": 16,
+          "blank_ratio": 0.3406451612903226,
+          "blank_mean_probability": 0.17724965512752533,
+          "gradient_norm_before_clipping": 1.4501540660858154
+        },
+        {
+          "step": 2425,
+          "loss": 0.07443243265151978,
+          "cer": 0.011689691817215728,
+          "exact_matches": 9,
+          "samples": 16,
+          "blank_ratio": 0.3345161290322581,
+          "blank_mean_probability": 0.1736060231924057,
+          "gradient_norm_before_clipping": 1.6737596988677979
+        },
+        {
+          "step": 2450,
+          "loss": 0.06933692842721939,
+          "cer": 0.012752391073326248,
+          "exact_matches": 9,
+          "samples": 16,
+          "blank_ratio": 0.33580645161290323,
+          "blank_mean_probability": 0.1733914315700531,
+          "gradient_norm_before_clipping": 0.932210385799408
+        },
+        {
+          "step": 2475,
+          "loss": 0.06681942194700241,
+          "cer": 0.010626992561105207,
+          "exact_matches": 10,
+          "samples": 16,
+          "blank_ratio": 0.3364516129032258,
+          "blank_mean_probability": 0.17406731843948364,
+          "gradient_norm_before_clipping": 0.6432937979698181
+        },
+        {
+          "step": 2500,
+          "loss": 0.06502815335988998,
+          "cer": 0.008501594048884165,
+          "exact_matches": 10,
+          "samples": 16,
+          "blank_ratio": 0.33741935483870966,
+          "blank_mean_probability": 0.1729198545217514,
+          "gradient_norm_before_clipping": 1.0612634420394897
+        },
+        {
+          "step": 2525,
+          "loss": 0.058599069714546204,
+          "cer": 0.003188097768331562,
+          "exact_matches": 13,
+          "samples": 16,
+          "blank_ratio": 0.33,
+          "blank_mean_probability": 0.17058329284191132,
+          "gradient_norm_before_clipping": 1.1421364545822144
+        },
+        {
+          "step": 2550,
+          "loss": 0.05502845346927643,
+          "cer": 0.0021253985122210413,
+          "exact_matches": 14,
+          "samples": 16,
+          "blank_ratio": 0.33516129032258063,
+          "blank_mean_probability": 0.1723625212907791,
+          "gradient_norm_before_clipping": 0.6465752124786377
+        },
+        {
+          "step": 2575,
+          "loss": 0.05269891396164894,
+          "cer": 0.003188097768331562,
+          "exact_matches": 14,
+          "samples": 16,
+          "blank_ratio": 0.3293548387096774,
+          "blank_mean_probability": 0.16892386972904205,
+          "gradient_norm_before_clipping": 1.0653743743896484
+        },
+        {
+          "step": 2600,
+          "loss": 0.049269430339336395,
+          "cer": 0.003188097768331562,
+          "exact_matches": 13,
+          "samples": 16,
+          "blank_ratio": 0.33064516129032256,
+          "blank_mean_probability": 0.16915859282016754,
+          "gradient_norm_before_clipping": 0.7604040503501892
+        },
+        {
+          "step": 2625,
+          "loss": 0.04707520455121994,
+          "cer": 0.0010626992561105207,
+          "exact_matches": 15,
+          "samples": 16,
+          "blank_ratio": 0.33064516129032256,
+          "blank_mean_probability": 0.16946683824062347,
+          "gradient_norm_before_clipping": 0.6113621592521667
+        },
+        {
+          "step": 2650,
+          "loss": 0.04366661235690117,
+          "cer": 0.0010626992561105207,
+          "exact_matches": 15,
+          "samples": 16,
+          "blank_ratio": 0.3293548387096774,
+          "blank_mean_probability": 0.16869717836380005,
+          "gradient_norm_before_clipping": 0.5502563118934631
+        },
+        {
+          "step": 2675,
+          "loss": 0.041470978409051895,
+          "cer": 0.0010626992561105207,
+          "exact_matches": 15,
+          "samples": 16,
+          "blank_ratio": 0.32838709677419353,
+          "blank_mean_probability": 0.16745860874652863,
+          "gradient_norm_before_clipping": 0.5677089691162109
+        },
+        {
+          "step": 2700,
+          "loss": 0.03960864245891571,
+          "cer": 0.0010626992561105207,
+          "exact_matches": 15,
+          "samples": 16,
+          "blank_ratio": 0.32870967741935486,
+          "blank_mean_probability": 0.1679575890302658,
+          "gradient_norm_before_clipping": 0.41078096628189087
+        },
+        {
+          "step": 2725,
+          "loss": 0.03784506022930145,
+          "cer": 0.0,
+          "exact_matches": 16,
+          "samples": 16,
+          "blank_ratio": 0.3296774193548387,
+          "blank_mean_probability": 0.16940361261367798,
+          "gradient_norm_before_clipping": 0.5143840312957764
+        }
+      ]
+    }
+  ]
+}

@@ -329,6 +329,79 @@ The pipeline is CPU-based and intentionally analyzes reduced live frames. Detect
 
 The goal of the OCR component is to extract text from images of documents, such as scanned pages or photos of text. The user-visible behavior includes the ability to recognize and extract text from various sources, including printed materials, handwritten notes, and digital images.
 
+== The Theory behind OCR
+
+=== The Basics
+
+OCR (Optical Character Recognition) is a technology that converts text on pictures to machine-encoded text.
+
+In simple terms, OCR consists of five major steps:
+
+#align(center)[
+```pintora
+activityDiagram
+  :Image Preprocessing;
+  :Text Detection;
+  :Character Segmentation;
+  :Character Recognition;
+  :Post-processing;
+```
+]
+
+These phases build upon each other to produce accurate text recognition. The preprocessing step prepares the image for analysis, while text detection identifies areas of interest. Character segmentation isolates individual characters, which are then recognized using machine learning models. Finally, post-processing refines the output to improve accuracy and readability.
+
+=== Preprocessing
+
+Preprocessing is a crucial step in OCR that involves preparing the input image for further analysis. This step includes several techniques to enhance the quality of the image and make it suitable for text recognition. 
+
+Typical preprocessing techniques include:
+- *Grayscale Conversion*: Converting the image to grayscale simplifies the data and reduces computational complexity.
+- *Noise Reduction*: Applying filters to remove noise and improve the clarity of the text.
+- *Image Enhancement*: Adjusting the brightness, contrast, and sharpness of the image to improve text visibility.
+- *Deskewing*: Correcting any skew or rotation in the image to align the text properly.
+- *Morphological Operations*: Applying operations such as dilation and erosion to enhance the structure of the text and remove small artifacts.
+- *Binarization*: Converting the image to a binary format (black and white) to facilitate text detection and segmentation.
+
+=== Text Detection
+
+Text detection is the process of identifying regions in the image that contain text. This step is essential for isolating the areas of interest and reducing the amount of data that needs to be processed in subsequent steps.
+
+Modern Systems often use deep learning-based methods for text detection, such as Convolutional Neural Networks (CNNs) or Region-based CNNs (R-CNNs). These models can accurately detect text regions even in complex backgrounds and varying lighting conditions.
+
+They learn to recognize patterns and features associated with text, allowing them to distinguish text from non-text areas effectively.
+
+=== Segmentation
+
+Segmentation is the process of dividing the detected text regions into individual characters or words. This step is crucial for accurate character recognition, as it allows the OCR system to analyze each character separately.
+
+Traditionally, segmentation can be differed in three ways:
+- *Character Segmentation*: Isolating individual characters from the text regions. This can be challenging for cursive or connected text, where characters may overlap or touch each other.
+- *Word Segmentation*: Dividing the text regions into words, which can be useful for languages with clear word boundaries.
+- *Line Segmentation*: Separating the text into lines, which can help in maintaining the structure and layout of the original document.
+
+However, for a classical OCR-Pipeline, this can look like this:
+
+- *Whole Document*
+- *Lines*
+- *Words*
+- *Single Characters*
+
+Modern OCR-systems do not need to segment the text into individual characters, as they can recognize entire words or lines of text using deep learning models. This approach can improve accuracy and reduce the complexity of the OCR process.
+
+=== Character Recognition
+
+Character recognition is the core step of OCR, where the isolated characters or words are analyzed and converted into machine-encoded text. This step involves using machine learning models, such as neural networks, to classify the characters based on their visual features.
+
+Older OCR systems relied on template matching or feature extraction methods for character recognition. However, modern OCR systems use deep learning models, such as Convolutional Neural Networks (CNNs) or Recurrent Neural Networks (RNNs), which can learn complex patterns and variations in character shapes.
+
+=== Post-processing
+
+Post-processing is the final step in the OCR pipeline, where the recognized text is refined and corrected to improve accuracy and readability. This step may involve several techniques, such as:
+- *Spell Checking*: Correcting any spelling errors in the recognized text using dictionaries or language models.
+- *Grammar Checking*: Ensuring that the recognized text follows proper grammar rules and sentence structure.
+- *Date-recognition*: Identifying and formatting dates in the recognized text.
+- *Contextual Analysis*: Using context and semantic information to resolve ambiguities and improve the overall quality of the recognized text.
+
 == Live Detection and Recognition Pipeline
 
 The live detection and recognition pipeline integrates the document scanner with the OCR component to provide real-time text extraction from live camera feeds.
@@ -337,6 +410,8 @@ The live detection and recognition pipeline integrates the document scanner with
 Stabilized image corners from document scanner
   -> sample grayscale image
   -> Gaussian blur
+  -> Noise Reduction
+  -> Image Enhancement
   -> Tresholding
   -> Deskewing
   -> Morphological Operations
