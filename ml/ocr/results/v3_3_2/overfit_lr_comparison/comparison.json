@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "sample_indices": [
+    4,
+    2,
+    3,
+    6,
+    0,
+    12,
+    3805,
+    6177,
+    1503,
+    1170,
+    3867,
+    3572,
+    6066,
+    7071,
+    2588,
+    2724
+  ],
+  "num_samples": 16,
+  "max_steps": 8000,
+  "gradient_clip_norm": 5.0,
+  "experiments": {
+    "lr_0_0005": {
+      "learning_rate": 0.0005,
+      "best_cer": 0.0,
+      "best_step": 2725,
+      "best_exact_matches": 16,
+      "final_cer": 0.0,
+      "final_exact_matches": 16,
+      "minimum_train_loss": 0.03858631104230881,
+      "final_eval_loss": 0.028295280411839485,
+      "clipping_ratio": 0.08477064220183486
+    },
+    "lr_0_001": {
+      "learning_rate": 0.001,
+      "best_cer": 0.35072815533980584,
+      "best_step": 7800,
+      "best_exact_matches": 2,
+      "final_cer": 0.3604368932038835,
+      "final_exact_matches": 2,
+      "minimum_train_loss": 0.8012000918388367,
+      "final_eval_loss": 0.830979585647583,
+      "clipping_ratio": 0.734
+    },
+    "lr_0_00025": {
+      "learning_rate": 0.00025,
+      "best_cer": 0.0,
+      "best_step": 5050,
+      "best_exact_matches": 16,
+      "final_cer": 0.0,
+      "final_exact_matches": 16,
+      "minimum_train_loss": 0.031561993062496185,
+      "final_eval_loss": 0.024112777784466743,
+      "clipping_ratio": 0.18475247524752475
+    }
+  }
+}

@@ -1,0 +1,1245 @@
+{
+  "experiment": "first_10_updates_diagnostics",
+  "seed": 42,
+  "learning_rate": 0.0005,
+  "batch_size": 8,
+  "device": "cpu",
+  "steps": [
+    {
+      "step": 1,
+      "loss_before_update": 11.170310974121094,
+      "total_gradient_norm_before_clipping": 1.3038129806518555,
+      "module_gradient_norms": {
+        "cnn": 0.10916163224300268,
+        "projection": 0.19253638112025034,
+        "lstm": 0.47733225603262314,
+        "classifier": 1.1929364617855287
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.1224884366293057,
+        "projection": 0.2544560589054138,
+        "lstm": 0.4071999413664742,
+        "classifier": 0.08519928866707431
+      },
+      "batch_widths": [
+        472,
+        676,
+        1024,
+        625,
+        738,
+        470,
+        203,
+        1580
+      ],
+      "target_lengths": [
+        53,
+        45,
+        90,
+        60,
+        68,
+        46,
+        21,
+        94
+      ],
+      "targets": [
+        "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+        "Wiedervorstellung am 03.04.2021 um 07:30 Uhr.",
+        "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+        "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr",
+        "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+        "Trinkmenge im Verlauf: 1196 ml, Getränk Wasser",
+        "Mo 1 - Mi 1, Woche 16",
+        "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um"
+      ],
+      "predictions_after_update": [
+        "c",
+        "c",
+        "c",
+        "c",
+        "c",
+        "c",
+        "c",
+        "c"
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.00939807016402483,
+        "blank_argmax_ratio": 0.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 29,
+            "count": 1445
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 29,
+            "character": "c",
+            "mean_probability": 0.009714575484395027
+          },
+          {
+            "class_id": 98,
+            "character": "≤",
+            "mean_probability": 0.00965309701859951
+          },
+          {
+            "class_id": 100,
+            "character": "±",
+            "mean_probability": 0.009619344025850296
+          },
+          {
+            "class_id": 89,
+            "character": "€",
+            "mean_probability": 0.009593880735337734
+          },
+          {
+            "class_id": 36,
+            "character": "j",
+            "mean_probability": 0.009548383764922619
+          },
+          {
+            "class_id": 97,
+            "character": ">",
+            "mean_probability": 0.009488685987889767
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.00947620440274477
+          },
+          {
+            "class_id": 12,
+            "character": "L",
+            "mean_probability": 0.009472548961639404
+          },
+          {
+            "class_id": 91,
+            "character": "§",
+            "mean_probability": 0.009431191720068455
+          },
+          {
+            "class_id": 111,
+            "character": "/",
+            "mean_probability": 0.00939938984811306
+          }
+        ],
+        "log_probs_mean": -4.728248119354248,
+        "log_probs_std": 0.04153365641832352
+      }
+    },
+    {
+      "step": 2,
+      "loss_before_update": 12.856304168701172,
+      "total_gradient_norm_before_clipping": 1.7803616523742676,
+      "module_gradient_norms": {
+        "cnn": 0.3979914335666196,
+        "projection": 0.32363370021590115,
+        "lstm": 0.6574384511083565,
+        "classifier": 1.5730001877931943
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.09820258336194233,
+        "projection": 0.21047977824236283,
+        "lstm": 0.3486030219381139,
+        "classifier": 0.07773085536245365
+      },
+      "batch_widths": [
+        976,
+        870,
+        898,
+        856,
+        924,
+        388,
+        1528,
+        542
+      ],
+      "target_lengths": [
+        76,
+        78,
+        62,
+        62,
+        65,
+        28,
+        96,
+        48
+      ],
+      "targets": [
+        "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+        "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen.",
+        "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+        "Ergebnis der Verlaufskontrolle vom 01.07.2025: CRP: 137,1 mg/l",
+        "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+        "Station 7, Zimmer 13, Bett 4",
+        "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+        "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl"
+      ],
+      "predictions_after_update": [
+        " ",
+        " ",
+        "",
+        " ",
+        "",
+        "",
+        "c",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.010459699667990208,
+        "blank_argmax_ratio": 0.997706413269043,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1740
+          },
+          {
+            "class_id": 70,
+            "count": 3
+          },
+          {
+            "class_id": 29,
+            "count": 1
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.010459698736667633
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.009754939936101437
+          },
+          {
+            "class_id": 100,
+            "character": "±",
+            "mean_probability": 0.009670601226389408
+          },
+          {
+            "class_id": 29,
+            "character": "c",
+            "mean_probability": 0.009657214395701885
+          },
+          {
+            "class_id": 98,
+            "character": "≤",
+            "mean_probability": 0.009573540650308132
+          },
+          {
+            "class_id": 89,
+            "character": "€",
+            "mean_probability": 0.0095577547326684
+          },
+          {
+            "class_id": 36,
+            "character": "j",
+            "mean_probability": 0.009521495550870895
+          },
+          {
+            "class_id": 79,
+            "character": "(",
+            "mean_probability": 0.009502844884991646
+          },
+          {
+            "class_id": 97,
+            "character": ">",
+            "mean_probability": 0.009473965503275394
+          },
+          {
+            "class_id": 91,
+            "character": "§",
+            "mean_probability": 0.009466711431741714
+          }
+        ],
+        "log_probs_mean": -4.728485107421875,
+        "log_probs_std": 0.046877454966306686
+      }
+    },
+    {
+      "step": 3,
+      "loss_before_update": 13.301151275634766,
+      "total_gradient_norm_before_clipping": 2.438241720199585,
+      "module_gradient_norms": {
+        "cnn": 1.0417336028666464,
+        "projection": 0.5700723178244149,
+        "lstm": 0.8962731195587608,
+        "classifier": 1.931717549982202
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.0947556672455477,
+        "projection": 0.19227460059578638,
+        "lstm": 0.3210241708784758,
+        "classifier": 0.0745940869989741
+      },
+      "batch_widths": [
+        769,
+        373,
+        964,
+        421,
+        527,
+        1142,
+        1151,
+        538
+      ],
+      "target_lengths": [
+        54,
+        29,
+        68,
+        27,
+        44,
+        84,
+        68,
+        41
+      ],
+      "targets": [
+        "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+        "Messwert Kreatinin: 0,9 mg/dl",
+        "Priorität: hoch, Bereich Kardiologie, erfasst am 12.06.2026 um 20:15",
+        "Patientenkennung: PAT-20358",
+        "Geboren am 04.05.2020, Name: Stefan Hoffmann",
+        "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+        "Hautzustand an den Unterschenkeln: reduziert, Kontrolle um 23:15 Uhr",
+        "Kontrolle in 2 Stunden, Termin 14.08.2021"
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.012466171756386757,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1468
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.012466170825064182
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.010138193145394325
+          },
+          {
+            "class_id": 79,
+            "character": "(",
+            "mean_probability": 0.009739326313138008
+          },
+          {
+            "class_id": 100,
+            "character": "±",
+            "mean_probability": 0.009708954952657223
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.009678450413048267
+          },
+          {
+            "class_id": 23,
+            "character": "W",
+            "mean_probability": 0.009606494568288326
+          },
+          {
+            "class_id": 29,
+            "character": "c",
+            "mean_probability": 0.00957005750387907
+          },
+          {
+            "class_id": 91,
+            "character": "§",
+            "mean_probability": 0.009501485154032707
+          },
+          {
+            "class_id": 53,
+            "character": "Ä",
+            "mean_probability": 0.009495948441326618
+          },
+          {
+            "class_id": 89,
+            "character": "€",
+            "mean_probability": 0.00948949996381998
+          }
+        ],
+        "log_probs_mean": -4.729190349578857,
+        "log_probs_std": 0.05957195907831192
+      }
+    },
+    {
+      "step": 4,
+      "loss_before_update": 11.888999938964844,
+      "total_gradient_norm_before_clipping": 3.3198204040527344,
+      "module_gradient_norms": {
+        "cnn": 1.9409425563574423,
+        "projection": 0.8324887233638394,
+        "lstm": 1.2176644430199395,
+        "classifier": 2.2534926115921676
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.09545077135245165,
+        "projection": 0.18591945050293152,
+        "lstm": 0.30125090873918203,
+        "classifier": 0.07133947305110216
+      },
+      "batch_widths": [
+        857,
+        494,
+        660,
+        1358,
+        513,
+        1043,
+        1176,
+        528
+      ],
+      "target_lengths": [
+        55,
+        40,
+        67,
+        66,
+        42,
+        89,
+        99,
+        60
+      ],
+      "targets": [
+        "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+        "Kontrolle in 1 Stunde, Termin 02.05.2021",
+        "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+        "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+        "Aufgenommen wurde Mila Braun um 15:45 Uhr.",
+        "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+        "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+        "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen."
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.016615604981780052,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1655
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.016615603119134903
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.010757185518741608
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.010158881545066833
+          },
+          {
+            "class_id": 79,
+            "character": "(",
+            "mean_probability": 0.010112956166267395
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.00980830006301403
+          },
+          {
+            "class_id": 23,
+            "character": "W",
+            "mean_probability": 0.009788948111236095
+          },
+          {
+            "class_id": 74,
+            "character": ":",
+            "mean_probability": 0.009745843708515167
+          },
+          {
+            "class_id": 40,
+            "character": "n",
+            "mean_probability": 0.009728855453431606
+          },
+          {
+            "class_id": 100,
+            "character": "±",
+            "mean_probability": 0.009653544053435326
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.009612894617021084
+          }
+        ],
+        "log_probs_mean": -4.731014728546143,
+        "log_probs_std": 0.08237894624471664
+      }
+    },
+    {
+      "step": 5,
+      "loss_before_update": 11.447056770324707,
+      "total_gradient_norm_before_clipping": 5.254559516906738,
+      "module_gradient_norms": {
+        "cnn": 3.2637292170894727,
+        "projection": 1.2290575836426663,
+        "lstm": 1.999992886079862,
+        "classifier": 3.3834834677798415
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.09761407805629278,
+        "projection": 0.17728793968619622,
+        "lstm": 0.2926520444520134,
+        "classifier": 0.06874756245701312
+      },
+      "batch_widths": [
+        203,
+        1151,
+        1176,
+        542,
+        856,
+        527,
+        769,
+        388
+      ],
+      "target_lengths": [
+        21,
+        68,
+        99,
+        48,
+        62,
+        44,
+        54,
+        28
+      ],
+      "targets": [
+        "Mo 1 - Mi 1, Woche 16",
+        "Hautzustand an den Unterschenkeln: reduziert, Kontrolle um 23:15 Uhr",
+        "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+        "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+        "Ergebnis der Verlaufskontrolle vom 01.07.2025: CRP: 137,1 mg/l",
+        "Geboren am 04.05.2020, Name: Stefan Hoffmann",
+        "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+        "Station 7, Zimmer 13, Bett 4"
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.024927152320742607,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1400
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.024927152320742607
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.011797613464295864
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.01086642686277628
+          },
+          {
+            "class_id": 79,
+            "character": "(",
+            "mean_probability": 0.01054405327886343
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.010421340353786945
+          },
+          {
+            "class_id": 74,
+            "character": ":",
+            "mean_probability": 0.0101970499381423
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.010166211053729057
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.01008552871644497
+          },
+          {
+            "class_id": 40,
+            "character": "n",
+            "mean_probability": 0.010016868822276592
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.010003511793911457
+          }
+        ],
+        "log_probs_mean": -4.7357707023620605,
+        "log_probs_std": 0.11977959424257278
+      }
+    },
+    {
+      "step": 6,
+      "loss_before_update": 10.419258117675781,
+      "total_gradient_norm_before_clipping": 7.134261608123779,
+      "module_gradient_norms": {
+        "cnn": 3.858241648422305,
+        "projection": 1.4836903637046468,
+        "lstm": 2.9680578893202236,
+        "classifier": 5.000106643493148
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.10283383702554451,
+        "projection": 0.17401070225810916,
+        "lstm": 0.3022526368175743,
+        "classifier": 0.06938105198636955
+      },
+      "batch_widths": [
+        976,
+        494,
+        472,
+        738,
+        898,
+        1580,
+        1528,
+        528
+      ],
+      "target_lengths": [
+        76,
+        40,
+        53,
+        68,
+        62,
+        94,
+        96,
+        60
+      ],
+      "targets": [
+        "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+        "Kontrolle in 1 Stunde, Termin 02.05.2021",
+        "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+        "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+        "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+        "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+        "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+        "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen."
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.04154961183667183,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1802
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.04154961183667183
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.01347704790532589
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.011671006679534912
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.011118286289274693
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.010877700522542
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.010861535556614399
+          },
+          {
+            "class_id": 79,
+            "character": "(",
+            "mean_probability": 0.010814321227371693
+          },
+          {
+            "class_id": 74,
+            "character": ":",
+            "mean_probability": 0.010730447247624397
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.010590435937047005
+          },
+          {
+            "class_id": 20,
+            "character": "T",
+            "mean_probability": 0.0105665884912014
+          }
+        ],
+        "log_probs_mean": -4.74635648727417,
+        "log_probs_std": 0.1694711148738861
+      }
+    },
+    {
+      "step": 7,
+      "loss_before_update": 9.20725154876709,
+      "total_gradient_norm_before_clipping": 8.588593482971191,
+      "module_gradient_norms": {
+        "cnn": 3.221689281466683,
+        "projection": 1.4111908950203915,
+        "lstm": 3.775748681151525,
+        "classifier": 6.865648602812752
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.10612066232995396,
+        "projection": 0.1673758350342873,
+        "lstm": 0.3086386854239789,
+        "classifier": 0.06962409114945546
+      },
+      "batch_widths": [
+        924,
+        513,
+        676,
+        964,
+        1043,
+        660,
+        625,
+        870
+      ],
+      "target_lengths": [
+        65,
+        42,
+        45,
+        68,
+        89,
+        67,
+        60,
+        78
+      ],
+      "targets": [
+        "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+        "Aufgenommen wurde Mila Braun um 15:45 Uhr.",
+        "Wiedervorstellung am 03.04.2021 um 07:30 Uhr.",
+        "Priorität: hoch, Bereich Kardiologie, erfasst am 12.06.2026 um 20:15",
+        "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+        "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+        "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr",
+        "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen."
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.07047758251428604,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1567
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.07047758251428604
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.015493962913751602
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.012098653241991997
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.011797637678682804
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.01177971437573433
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.011690477840602398
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.011250019073486328
+          },
+          {
+            "class_id": 46,
+            "character": "t",
+            "mean_probability": 0.011244898661971092
+          },
+          {
+            "class_id": 38,
+            "character": "l",
+            "mean_probability": 0.011112977750599384
+          },
+          {
+            "class_id": 20,
+            "character": "T",
+            "mean_probability": 0.011031439527869225
+          }
+        ],
+        "log_probs_mean": -4.779280185699463,
+        "log_probs_std": 0.25977373123168945
+      }
+    },
+    {
+      "step": 8,
+      "loss_before_update": 9.206550598144531,
+      "total_gradient_norm_before_clipping": 12.139074325561523,
+      "module_gradient_norms": {
+        "cnn": 2.408409352688103,
+        "projection": 1.354940329292233,
+        "lstm": 5.1401144445586615,
+        "classifier": 10.644272278601456
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.10480864228920261,
+        "projection": 0.15781422828387476,
+        "lstm": 0.3133550091476545,
+        "classifier": 0.06969464172337868
+      },
+      "batch_widths": [
+        538,
+        373,
+        1024,
+        1358,
+        470,
+        421,
+        857,
+        1142
+      ],
+      "target_lengths": [
+        41,
+        29,
+        90,
+        66,
+        46,
+        27,
+        55,
+        84
+      ],
+      "targets": [
+        "Kontrolle in 2 Stunden, Termin 14.08.2021",
+        "Messwert Kreatinin: 0,9 mg/dl",
+        "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+        "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+        "Trinkmenge im Verlauf: 1196 ml, Getränk Wasser",
+        "Patientenkennung: PAT-20358",
+        "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+        "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023."
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.1173839345574379,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1543
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.11738395690917969
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.017388978973031044
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.012662342749536037
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.012424854561686516
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.012384353205561638
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.012086914852261543
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.011980503797531128
+          },
+          {
+            "class_id": 46,
+            "character": "t",
+            "mean_probability": 0.01189258974045515
+          },
+          {
+            "class_id": 38,
+            "character": "l",
+            "mean_probability": 0.011673543602228165
+          },
+          {
+            "class_id": 20,
+            "character": "T",
+            "mean_probability": 0.01120310090482235
+          }
+        ],
+        "log_probs_mean": -4.801313877105713,
+        "log_probs_std": 0.29022976756095886
+      }
+    },
+    {
+      "step": 9,
+      "loss_before_update": 7.714722633361816,
+      "total_gradient_norm_before_clipping": 12.56828498840332,
+      "module_gradient_norms": {
+        "cnn": 1.2829585150691516,
+        "projection": 1.1001553317162884,
+        "lstm": 5.0080913602378345,
+        "classifier": 11.40284903002362
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.10068399454599505,
+        "projection": 0.1477216986162545,
+        "lstm": 0.3153709218109847,
+        "classifier": 0.07026120824581775
+      },
+      "batch_widths": [
+        976,
+        421,
+        1358,
+        924,
+        738,
+        870,
+        373,
+        625
+      ],
+      "target_lengths": [
+        76,
+        27,
+        66,
+        65,
+        68,
+        78,
+        29,
+        60
+      ],
+      "targets": [
+        "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+        "Patientenkennung: PAT-20358",
+        "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+        "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+        "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+        "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen.",
+        "Messwert Kreatinin: 0,9 mg/dl",
+        "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr"
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.19116027653217316,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1569
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.19116026163101196
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.018885819241404533
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.01313293632119894
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.012994244694709778
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.012940559536218643
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.012887539342045784
+          },
+          {
+            "class_id": 46,
+            "character": "t",
+            "mean_probability": 0.012222649529576302
+          },
+          {
+            "class_id": 38,
+            "character": "l",
+            "mean_probability": 0.011790183372795582
+          },
+          {
+            "class_id": 42,
+            "character": "p",
+            "mean_probability": 0.011357277631759644
+          },
+          {
+            "class_id": 20,
+            "character": "T",
+            "mean_probability": 0.010972216725349426
+          }
+        ],
+        "log_probs_mean": -4.8612518310546875,
+        "log_probs_std": 0.36570265889167786
+      }
+    },
+    {
+      "step": 10,
+      "loss_before_update": 6.468410491943359,
+      "total_gradient_norm_before_clipping": 12.504541397094727,
+      "module_gradient_norms": {
+        "cnn": 0.7945343033167874,
+        "projection": 0.9985323306652281,
+        "lstm": 4.688794158562758,
+        "classifier": 11.521758714362752
+      },
+      "module_parameter_delta_l2": {
+        "cnn": 0.09472805788741136,
+        "projection": 0.14047165720474392,
+        "lstm": 0.3137890404203293,
+        "classifier": 0.07117573732827857
+      },
+      "batch_widths": [
+        1142,
+        1176,
+        898,
+        1580,
+        769,
+        660,
+        494,
+        388
+      ],
+      "target_lengths": [
+        84,
+        99,
+        62,
+        94,
+        54,
+        67,
+        40,
+        28
+      ],
+      "targets": [
+        "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+        "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+        "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+        "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+        "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+        "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+        "Kontrolle in 1 Stunde, Termin 02.05.2021",
+        "Station 7, Zimmer 13, Bett 4"
+      ],
+      "predictions_after_update": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "output_diagnostics_after_update": {
+        "blank_probability_mean": 0.29659709334373474,
+        "blank_argmax_ratio": 1.0,
+        "argmax_class_counts": [
+          {
+            "class_id": 0,
+            "count": 1775
+          }
+        ],
+        "mean_probability_top_classes": [
+          {
+            "class_id": 0,
+            "character": "<blank>",
+            "mean_probability": 0.29659709334373474
+          },
+          {
+            "class_id": 70,
+            "character": " ",
+            "mean_probability": 0.019723491743206978
+          },
+          {
+            "class_id": 31,
+            "character": "e",
+            "mean_probability": 0.013899801298975945
+          },
+          {
+            "class_id": 44,
+            "character": "r",
+            "mean_probability": 0.013265740126371384
+          },
+          {
+            "class_id": 27,
+            "character": "a",
+            "mean_probability": 0.012747770175337791
+          },
+          {
+            "class_id": 60,
+            "character": "0",
+            "mean_probability": 0.012339812703430653
+          },
+          {
+            "class_id": 46,
+            "character": "t",
+            "mean_probability": 0.012108567170798779
+          },
+          {
+            "class_id": 38,
+            "character": "l",
+            "mean_probability": 0.011200137436389923
+          },
+          {
+            "class_id": 35,
+            "character": "i",
+            "mean_probability": 0.01073500793427229
+          },
+          {
+            "class_id": 20,
+            "character": "T",
+            "mean_probability": 0.010119488462805748
+          }
+        ],
+        "log_probs_mean": -4.947301864624023,
+        "log_probs_std": 0.4500415623188019
+      }
+    }
+  ],
+  "padding_comparison_after_step_10": [
+    {
+      "dataset_index": 2151,
+      "image_width": 203,
+      "batch_padded_width": 1580,
+      "mean_abs_log_prob_difference": 0.0005475605139508843,
+      "max_abs_log_prob_difference": 0.06585860252380371,
+      "argmax_disagreement_ratio": 0.0
+    },
+    {
+      "dataset_index": 3690,
+      "image_width": 1580,
+      "batch_padded_width": 1580,
+      "mean_abs_log_prob_difference": 1.2196818488519057e-07,
+      "max_abs_log_prob_difference": 9.5367431640625e-07,
+      "argmax_disagreement_ratio": 0.0
+    }
+  ]
+}

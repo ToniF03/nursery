@@ -1,0 +1,217 @@
+{
+  "train": {
+    "name": "train",
+    "count": 7139,
+    "errors": [],
+    "warnings": [
+      "8 normalized text(s) occur more than once"
+    ],
+    "categories": {
+      "nursing": 1210,
+      "laboratory": 1166,
+      "medical_narrative": 1249,
+      "patient_data": 1168,
+      "medication": 1178,
+      "short_fields": 1168
+    },
+    "fonts": {
+      "NotoSans-VariableFont_wdth,wght.ttf": 448,
+      "RobotoMono-VariableFont_wght.ttf": 363,
+      "Ubuntu-Light.ttf": 406,
+      "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf": 375,
+      "Quicksand-VariableFont_wght.ttf": 364,
+      "Ubuntu-MediumItalic.ttf": 357,
+      "Ubuntu-Regular.ttf": 384,
+      "RobotoMono-Italic-VariableFont_wght.ttf": 414,
+      "OpenSans-VariableFont_wdth,wght.ttf": 383,
+      "Ubuntu-Bold.ttf": 412,
+      "OpenSans-Italic-VariableFont_wdth,wght.ttf": 429,
+      "NotoSans-Italic-VariableFont_wdth,wght.ttf": 419,
+      "Ubuntu-BoldItalic.ttf": 384,
+      "GoogleSans-VariableFont_GRAD,opsz,wght.ttf": 366,
+      "Ubuntu-Italic.ttf": 400,
+      "Ubuntu-LightItalic.ttf": 400,
+      "ShareTech-Regular.ttf": 423,
+      "Ubuntu-Medium.ttf": 412
+    },
+    "width_min": 85,
+    "width_median": 704,
+    "width_max": 1600,
+    "text_length_min": 4,
+    "text_length_median": 55,
+    "text_length_max": 143,
+    "ctc_margin_min": 16,
+    "ctc_margin_median": 118,
+    "duplicate_texts": {
+      " Uhr.": [
+        340,
+        588,
+        629,
+        1428,
+        1544,
+        1600,
+        1786,
+        2357,
+        2627,
+        2678,
+        2828,
+        3563,
+        3959,
+        4076,
+        4501,
+        4760,
+        4837,
+        5131,
+        5450,
+        6494,
+        6928
+      ],
+      "Die Behandlung wird wegen Pneumonie zunächst unter regelmäßiger Kontrolle fortgesetzt; überprüft am": [
+        448,
+        1064,
+        5126
+      ],
+      "Der klinische Eindruck ist insgesamt stabil; zusätzlich berichtet der Patient über Müdigkeit. Dokumentiert am": [
+        872,
+        4776
+      ],
+      "Der klinische Eindruck ist insgesamt leicht eingeschränkt; zusätzlich berichtet der Patient über Rückenschmerzen. Dokumentiert am": [
+        1732,
+        2458
+      ],
+      "Die Behandlung wird wegen Diabetes mellitus Typ 2 zunächst unter regelmäßiger Kontrolle fortgesetzt;": [
+        2222,
+        6417
+      ],
+      "Der klinische Eindruck ist insgesamt deutlich eingeschränkt; zusätzlich berichtet der Patient über": [
+        2297,
+        4264
+      ],
+      " Uhr": [
+        4670,
+        6829
+      ],
+      " 10:45 Uhr.": [
+        5578,
+        5814
+      ]
+    },
+    "duplicate_images": {}
+  },
+  "validation": {
+    "name": "validation",
+    "count": 1570,
+    "errors": [],
+    "warnings": [
+      "10 normalized text(s) occur more than once"
+    ],
+    "categories": {
+      "patient_data": 249,
+      "short_fields": 249,
+      "laboratory": 250,
+      "medical_narrative": 295,
+      "medication": 250,
+      "nursing": 277
+    },
+    "fonts": {
+      "OpenSans-Italic-VariableFont_wdth,wght.ttf": 92,
+      "RobotoMono-Italic-VariableFont_wght.ttf": 106,
+      "Ubuntu-Medium.ttf": 90,
+      "Ubuntu-Bold.ttf": 91,
+      "NotoSans-VariableFont_wdth,wght.ttf": 77,
+      "NotoSans-Italic-VariableFont_wdth,wght.ttf": 87,
+      "RobotoMono-VariableFont_wght.ttf": 85,
+      "Ubuntu-LightItalic.ttf": 73,
+      "Quicksand-VariableFont_wght.ttf": 79,
+      "GoogleSans-VariableFont_GRAD,opsz,wght.ttf": 99,
+      "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf": 85,
+      "Ubuntu-BoldItalic.ttf": 56,
+      "Ubuntu-Regular.ttf": 93,
+      "ShareTech-Regular.ttf": 87,
+      "Ubuntu-MediumItalic.ttf": 81,
+      "Ubuntu-Light.ttf": 92,
+      "Ubuntu-Italic.ttf": 110,
+      "OpenSans-VariableFont_wdth,wght.ttf": 87
+    },
+    "width_min": 79,
+    "width_median": 798,
+    "width_max": 1599,
+    "text_length_min": 4,
+    "text_length_median": 64,
+    "text_length_max": 136,
+    "ctc_margin_min": 15,
+    "ctc_margin_median": 131,
+    "duplicate_texts": {
+      " vorgesehen.": [
+        8,
+        263,
+        513,
+        896,
+        1150,
+        1398
+      ],
+      " geplant.": [
+        26,
+        206,
+        243,
+        276,
+        824,
+        1019,
+        1066,
+        1193,
+        1241,
+        1244,
+        1278,
+        1523
+      ],
+      " Uhr": [
+        171,
+        530,
+        595,
+        625,
+        845,
+        1201,
+        1509
+      ],
+      " Uhr geplant.": [
+        194,
+        321,
+        538,
+        583,
+        1452
+      ],
+      " aufgenommen.": [
+        202,
+        1380
+      ],
+      "Im Vordergrund steht die Behandlung von Herzinsuffizienz; eine Verlaufskontrolle ist für den": [
+        256,
+        503
+      ],
+      "Im Vordergrund steht die Behandlung von chronischen Schmerzen; eine ärztliche Rücksprache ist für den": [
+        399,
+        1558
+      ],
+      " regelmäßig.": [
+        641,
+        1032,
+        1153
+      ],
+      "Nahrungsaufnahme: teilweise aufgenommen; Unterstützung teilweise erforderlich, erfasst am": [
+        786,
+        912,
+        1552
+      ],
+      " 12:30 Uhr geplant.": [
+        1275,
+        1403
+      ]
+    },
+    "duplicate_images": {}
+  },
+  "leakage": {
+    "shared_group_ids": [],
+    "shared_template_families": [],
+    "shared_normalized_text_count": 4
+  }
+}

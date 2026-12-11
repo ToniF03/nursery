@@ -1,0 +1,990 @@
+{
+  "dataset_version": "v3_3_2",
+  "seed": 20261210,
+  "previous_16_indices_excluded": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    12,
+    1170,
+    1503,
+    2588,
+    2724,
+    3572,
+    3805,
+    3867,
+    6066,
+    6177,
+    7071
+  ],
+  "train_indices": [
+    3633,
+    6755,
+    966,
+    524,
+    1710,
+    895,
+    2151,
+    3690,
+    5389,
+    6771,
+    1009,
+    2072,
+    7129,
+    5952,
+    1063,
+    560,
+    363,
+    2697,
+    6737,
+    5767,
+    790,
+    6095,
+    4581,
+    2392,
+    3631,
+    3099,
+    5504,
+    2785,
+    2748,
+    5336,
+    4828,
+    1720
+  ],
+  "validation_indices": [
+    575,
+    1,
+    750,
+    589,
+    964,
+    132,
+    1560,
+    849,
+    255,
+    1215,
+    1340,
+    590,
+    982,
+    1311,
+    182,
+    289,
+    503,
+    1345,
+    1448,
+    904,
+    485,
+    297,
+    1467,
+    1359,
+    641,
+    5,
+    1525,
+    1549,
+    1003,
+    1162,
+    786,
+    288,
+    1126,
+    116,
+    1511,
+    350,
+    1125,
+    752,
+    645,
+    1116,
+    538,
+    454,
+    534,
+    847,
+    958,
+    874,
+    1403,
+    1440,
+    749,
+    696,
+    658,
+    1504,
+    731,
+    587,
+    953,
+    280,
+    231,
+    112,
+    959,
+    733,
+    578,
+    544,
+    1280,
+    469
+  ],
+  "train_samples": [
+    {
+      "dataset_index": 3633,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_005060_line_000.png",
+      "text": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+      "group_id": "afdfee6eb4a6e0c135cb",
+      "template_family_id": "fragment_15",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 6755,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_009453_line_000.png",
+      "text": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+      "group_id": "e378e13093464e69fd56",
+      "template_family_id": "nursing_05",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 966,
+      "category": "medication",
+      "image": "images/train/v3_3_2_001362_line_000.png",
+      "text": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+      "group_id": "1751c58afdf02e66f854",
+      "template_family_id": "medication_13",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 524,
+      "category": "laboratory",
+      "image": "images/train/v3_3_2_000744_line_000.png",
+      "text": "Messwert Kreatinin: 0,9 mg/dl",
+      "group_id": "a284cefca6761b683da3",
+      "template_family_id": "laboratory_02",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1710,
+      "category": "medical_narrative",
+      "image": "images/train/v3_3_2_002384_line_000.png",
+      "text": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+      "group_id": "300d1290ce8d494691c2",
+      "template_family_id": "narrative_11",
+      "font": "ShareTech-Regular.ttf"
+    },
+    {
+      "dataset_index": 895,
+      "category": "patient_data",
+      "image": "images/train/v3_3_2_001262_line_000.png",
+      "text": "Patientenkennung: PAT-20358",
+      "group_id": "5fa13ce03991626cc0da",
+      "template_family_id": "patient_09",
+      "font": "ShareTech-Regular.ttf"
+    },
+    {
+      "dataset_index": 2151,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_003007_line_000.png",
+      "text": "Mo 1 - Mi 1, Woche 16",
+      "group_id": "1187a158191a72a9a344",
+      "template_family_id": "fragment_09",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 3690,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_005139_line_000.png",
+      "text": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+      "group_id": "48562f7afc0cbd301d86",
+      "template_family_id": "nursing_15",
+      "font": "Quicksand-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 5389,
+      "category": "medication",
+      "image": "images/train/v3_3_2_007546_line_000.png",
+      "text": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+      "group_id": "e16d5eaf7b815947a5e0",
+      "template_family_id": "medication_13",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 6771,
+      "category": "laboratory",
+      "image": "images/train/v3_3_2_009475_line_000.png",
+      "text": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+      "group_id": "1c7174a9bec488202ac9",
+      "template_family_id": "laboratory_19",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 1009,
+      "category": "medical_narrative",
+      "image": "images/train/v3_3_2_001423_line_000.png",
+      "text": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+      "group_id": "c7d9b06eca9f7a23175a",
+      "template_family_id": "narrative_19",
+      "font": "Ubuntu-Light.ttf"
+    },
+    {
+      "dataset_index": 2072,
+      "category": "patient_data",
+      "image": "images/train/v3_3_2_002897_line_000.png",
+      "text": "Station 7, Zimmer 13, Bett 4",
+      "group_id": "3b5e3b6cdf353a22b5ed",
+      "template_family_id": "patient_16",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 7129,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_009986_line_000.png",
+      "text": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+      "group_id": "80cd93dd32ead6e7cef8",
+      "template_family_id": "fragment_12",
+      "font": "Ubuntu-Bold.ttf"
+    },
+    {
+      "dataset_index": 5952,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_008357_line_000.png",
+      "text": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+      "group_id": "7a7b8f6c44b6888f6565",
+      "template_family_id": "nursing_01",
+      "font": "Ubuntu-Regular.ttf"
+    },
+    {
+      "dataset_index": 1063,
+      "category": "medication",
+      "image": "images/train/v3_3_2_001493_line_000.png",
+      "text": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+      "group_id": "92d858f4c690980b6675",
+      "template_family_id": "medication_11",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 560,
+      "category": "laboratory",
+      "image": "images/train/v3_3_2_000796_line_000.png",
+      "text": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+      "group_id": "b201b59fe619b76e48a8",
+      "template_family_id": "laboratory_05",
+      "font": "Ubuntu-BoldItalic.ttf"
+    },
+    {
+      "dataset_index": 363,
+      "category": "medical_narrative",
+      "image": "images/train/v3_3_2_000505_line_000.png",
+      "text": "Wiedervorstellung am 03.04.2021 um 07:30 Uhr.",
+      "group_id": "32f367b09dd67965ef2b",
+      "template_family_id": "narrative_09",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 2697,
+      "category": "patient_data",
+      "image": "images/train/v3_3_2_003739_line_000.png",
+      "text": "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+      "group_id": "4213d8559e86bacd66e3",
+      "template_family_id": "patient_11",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 6737,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_009431_line_000.png",
+      "text": "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr",
+      "group_id": "a3e171e09ea62c08f656",
+      "template_family_id": "fragment_18",
+      "font": "Ubuntu-Regular.ttf"
+    },
+    {
+      "dataset_index": 5767,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_008102_line_000.png",
+      "text": "Trinkmenge im Verlauf: 1196 ml, Getränk Wasser",
+      "group_id": "d8fd3d9f27c3b2d6f2da",
+      "template_family_id": "nursing_09",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 790,
+      "category": "medication",
+      "image": "images/train/v3_3_2_001136_line_000.png",
+      "text": "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+      "group_id": "ca397a7c3c4b22ef1eb3",
+      "template_family_id": "medication_10",
+      "font": "Ubuntu-BoldItalic.ttf"
+    },
+    {
+      "dataset_index": 6095,
+      "category": "laboratory",
+      "image": "images/train/v3_3_2_008552_line_000.png",
+      "text": "Ergebnis der Verlaufskontrolle vom 01.07.2025: CRP: 137,1 mg/l",
+      "group_id": "3fe0c51069f08d4186a2",
+      "template_family_id": "laboratory_13",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 4581,
+      "category": "medical_narrative",
+      "image": "images/train/v3_3_2_006395_line_000.png",
+      "text": "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+      "group_id": "55dafebefa83b3e867be",
+      "template_family_id": "narrative_13",
+      "font": "Quicksand-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 2392,
+      "category": "patient_data",
+      "image": "images/train/v3_3_2_003328_line_000.png",
+      "text": "Geboren am 04.05.2020, Name: Stefan Hoffmann",
+      "group_id": "ce2135ee67421a838fb2",
+      "template_family_id": "patient_07",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 3631,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_005057_line_000.png",
+      "text": "Kontrolle in 2 Stunden, Termin 14.08.2021",
+      "group_id": "f938cf54831eacc680c1",
+      "template_family_id": "fragment_15",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 3099,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_004303_line_000.png",
+      "text": "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+      "group_id": "3dbc00d337d1d3b8b859",
+      "template_family_id": "nursing_01",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 5504,
+      "category": "medication",
+      "image": "images/train/v3_3_2_007704_line_000.png",
+      "text": "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+      "group_id": "9dda3f74ac9a4bed3561",
+      "template_family_id": "medication_01",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 2785,
+      "category": "laboratory",
+      "image": "images/train/v3_3_2_003875_line_000.png",
+      "text": "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+      "group_id": "0ec64d5a4c29cb1db924",
+      "template_family_id": "laboratory_13",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 2748,
+      "category": "medical_narrative",
+      "image": "images/train/v3_3_2_003825_line_000.png",
+      "text": "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen.",
+      "group_id": "6cb855ddf4fe27dc1b1a",
+      "template_family_id": "narrative_02",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 5336,
+      "category": "patient_data",
+      "image": "images/train/v3_3_2_007459_line_000.png",
+      "text": "Aufgenommen wurde Mila Braun um 15:45 Uhr.",
+      "group_id": "21482de9c8985c0fadf7",
+      "template_family_id": "patient_05",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 4828,
+      "category": "short_fields",
+      "image": "images/train/v3_3_2_006759_line_000.png",
+      "text": "Priorität: hoch, Bereich Kardiologie, erfasst am 12.06.2026 um 20:15",
+      "group_id": "bce5c0696533afcdda03",
+      "template_family_id": "fragment_12",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 1720,
+      "category": "nursing",
+      "image": "images/train/v3_3_2_002395_line_000.png",
+      "text": "Hautzustand an den Unterschenkeln: reduziert, Kontrolle um 23:15 Uhr",
+      "group_id": "dab2343c9459116bcb62",
+      "template_family_id": "nursing_11",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    }
+  ],
+  "validation_samples": [
+    {
+      "dataset_index": 575,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_003787_line_000.png",
+      "text": "Übergabe an den Frühdienst am 21.05.2025 um 06:00 Uhr: Atmung ruhig und regelmäßig.",
+      "group_id": "1bf96e230cde6375ac7c",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 1,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_000013_line_000.png",
+      "text": "Rückmeldung: Allgemeinzustand unverändert, erfasst am 17.07.2022",
+      "group_id": "a225fc047065ff030b13",
+      "template_family_id": "fragment_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 750,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_004941_line_000.png",
+      "text": "David Zimmermann, Geburtsdatum 26.12.2025",
+      "group_id": "cd841f021ce32c1f07d0",
+      "template_family_id": "patient_08",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 589,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_003845_line_000.png",
+      "text": "Verordnet wurde Furosemid 20 mg Tablette, Beginn am 14.04.2021.",
+      "group_id": "cb25de79a7b359eff9c9",
+      "template_family_id": "medication_02",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 964,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_006305_line_000.png",
+      "text": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 22.06.2024 um 08:45 Uhr vorgesehen.",
+      "group_id": "d96c53c81a1e805359c2",
+      "template_family_id": "narrative_08",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 132,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_000750_line_000.png",
+      "text": "Der Befund vom 02.03.2026 liegt vor: Kreatinin: 2,3 mg/dl",
+      "group_id": "c0fb147b8bf5299827a7",
+      "template_family_id": "laboratory_17",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1560,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_009932_line_000.png",
+      "text": "Rückmeldung im Spätdienst am 19.04.2026 um 19:00 Uhr: Patient ist wach und ansprechbar.",
+      "group_id": "29b60029c5ea1bd4e69a",
+      "template_family_id": "nursing_14",
+      "font": "Ubuntu-BoldItalic.ttf"
+    },
+    {
+      "dataset_index": 849,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_005549_line_000.png",
+      "text": "Rückmeldung: Keine akuten Beschwerden angegeben, erfasst am 22.11.2020",
+      "group_id": "9f326607be789fc6f3cc",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 255,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_001495_line_000.png",
+      "text": "Andreas Frank, Geburtsdatum 12.09.2024",
+      "group_id": "29d2a31db4ab4c3d88d2",
+      "template_family_id": "patient_08",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1215,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_007788_line_000.png",
+      "text": "Darreichungsform: Hartkapsel für Amoxicillin, dokumentiert am 07.05.2026",
+      "group_id": "cbbfc0b8a39777130523",
+      "template_family_id": "medication_09",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1340,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_008624_line_000.png",
+      "text": "Die Untersuchung fand am 11.04.2023 um 05:15 Uhr in der Allgemeinmedizin statt.",
+      "group_id": "430d219536dd9e04b6ef",
+      "template_family_id": "narrative_16",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 590,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_003850_line_000.png",
+      "text": "Der Befund vom 06.01.2020 liegt vor: Natrium: 140,9 mmol/l",
+      "group_id": "fb82f1fb3f50832fc813",
+      "template_family_id": "laboratory_17",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 982,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_006418_line_000.png",
+      "text": "Rückmeldung im Spätdienst am 10.11.2025 um 19:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+      "group_id": "d409fedcfd85ab3a83f7",
+      "template_family_id": "nursing_14",
+      "font": "Ubuntu-Regular.ttf"
+    },
+    {
+      "dataset_index": 1311,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_008430_line_000.png",
+      "text": "Eintrag vom 17.01.2022 um 21:45 Uhr, Kürzel Ben",
+      "group_id": "4cd0661091451090465c",
+      "template_family_id": "fragment_16",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 182,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_001008_line_000.png",
+      "text": "Tim Müller, Geburtsdatum 12.09.2024",
+      "group_id": "caf1bd8860e72bccce96",
+      "template_family_id": "patient_08",
+      "font": "Ubuntu-Bold.ttf"
+    },
+    {
+      "dataset_index": 289,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_001690_line_000.png",
+      "text": "Verordnet wurde Furosemid 40 mg Tablette, Beginn am 25.07.2021.",
+      "group_id": "d11b4f21bb95f013e845",
+      "template_family_id": "medication_02",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 503,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_003294_line_000.png",
+      "text": "Im Vordergrund steht die Behandlung von Herzinsuffizienz; eine Verlaufskontrolle ist für den",
+      "group_id": "36f89ff9c816f2099bea",
+      "template_family_id": "narrative_14",
+      "font": "Ubuntu-Bold.ttf"
+    },
+    {
+      "dataset_index": 1345,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_008653_line_000.png",
+      "text": "Im Labor zeigte sich folgender Befund: Hämoglobin: 8,8 g/dl",
+      "group_id": "14dd60a5846ffeb3455f",
+      "template_family_id": "laboratory_08",
+      "font": "Ubuntu-Light.ttf"
+    },
+    {
+      "dataset_index": 1448,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_009268_line_000.png",
+      "text": "Nahrungsaufnahme: nur eine geringe Menge aufgenommen; Unterstützung angeboten, erfasst am 10.12.2025 um 19:45 Uhr",
+      "group_id": "29c5980679d71557ffe2",
+      "template_family_id": "nursing_10",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 904,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_005869_line_000.png",
+      "text": "Rückmeldung: Atmung ruhig und regelmäßig, erfasst am 01.06.2020",
+      "group_id": "7fb40ed3f630262ddc64",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-Regular.ttf"
+    },
+    {
+      "dataset_index": 485,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_003154_line_000.png",
+      "text": "Lisa Braun, Geburtsdatum 10.06.2020",
+      "group_id": "268ca03cdfe6ff473d05",
+      "template_family_id": "patient_08",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 297,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_001755_line_000.png",
+      "text": "Packungsgröße: 100 Stück, Paracetamol 1000 mg Tablette",
+      "group_id": "f552d5ffb78f4bb9ec05",
+      "template_family_id": "medication_18",
+      "font": "Ubuntu-MediumItalic.ttf"
+    },
+    {
+      "dataset_index": 1467,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_009378_line_000.png",
+      "text": "Im Vordergrund steht die Behandlung von Diabetes mellitus Typ 2; eine ärztliche Rücksprache ist für den 08.01.2020 um 18:45 Uhr geplant.",
+      "group_id": "ade28283ba694e6f7ada",
+      "template_family_id": "narrative_14",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1359,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_008703_line_000.png",
+      "text": "Der Befund vom 12.07.2023 liegt vor: Leukozyten: 11648 /μl",
+      "group_id": "df17dc1391b000cce2b7",
+      "template_family_id": "laboratory_17",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 641,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_004220_line_001.png",
+      "text": " regelmäßig.",
+      "group_id": "56bb7c8ef7728c10e4a2",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 5,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_000032_line_000.png",
+      "text": "Eintrag vom 19.04.2023 um 09:45 Uhr, Kürzel Max",
+      "group_id": "ca89e69dd14ac98225ea",
+      "template_family_id": "fragment_16",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1525,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_009756_line_000.png",
+      "text": "Fall angelegt am 14.11.2021 um 10:45 Uhr",
+      "group_id": "73c2a3d6db747054b248",
+      "template_family_id": "patient_17",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1549,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_009875_line_000.png",
+      "text": "Verordnet wurde Paracetamol 1000 mg Filmtablette, Beginn am 17.11.2025.",
+      "group_id": "e47d8fa166970c5d8947",
+      "template_family_id": "medication_02",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1003,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_006550_line_000.png",
+      "text": "Im Vordergrund steht die Behandlung von Exsikkose; eine Verlaufskontrolle ist für den 23.03.2022 um",
+      "group_id": "e2b72d5377a5a3139639",
+      "template_family_id": "narrative_14",
+      "font": "Quicksand-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 1162,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_007496_line_000.png",
+      "text": "Der Befund vom 18.08.2026 liegt vor: Natrium: 136,2 mmol/l",
+      "group_id": "22c767258ea299d31fc0",
+      "template_family_id": "laboratory_17",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 786,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_005203_line_000.png",
+      "text": "Nahrungsaufnahme: teilweise aufgenommen; Unterstützung teilweise erforderlich, erfasst am",
+      "group_id": "945e2135dbe9aa839d23",
+      "template_family_id": "nursing_10",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 288,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_001686_line_000.png",
+      "text": "Abzeichnung: Markus Müller, 25.02.2021",
+      "group_id": "be5670cb79fa07703c2b",
+      "template_family_id": "fragment_17",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1126,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_007299_line_000.png",
+      "text": "Jonas Werner, Geburtsdatum 04.07.2024",
+      "group_id": "874a0bd4091db1110fda",
+      "template_family_id": "patient_08",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 116,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_000645_line_000.png",
+      "text": "Darreichungsform: Filmtablette für Paracetamol, dokumentiert am 15.07.2024",
+      "group_id": "4aaada23e9302749c87f",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-Bold.ttf"
+    },
+    {
+      "dataset_index": 1511,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_009636_line_000.png",
+      "text": "Die Untersuchung fand am 21.07.2025 um 03:30 Uhr in der Geriatrie statt.",
+      "group_id": "371cbff61dc4d2402166",
+      "template_family_id": "narrative_16",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 350,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_002173_line_000.png",
+      "text": "Der Befund vom 24.05.2025 liegt vor: CRP: 107,2 mg/l",
+      "group_id": "c7cfe0ad967bc2a77160",
+      "template_family_id": "laboratory_17",
+      "font": "ShareTech-Regular.ttf"
+    },
+    {
+      "dataset_index": 1125,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_007279_line_000.png",
+      "text": "Rückmeldung im Spätdienst am 09.01.2020 um 15:15 Uhr: Weitere Beobachtung erforderlich.",
+      "group_id": "1d92caa2ff8cb6c54e6e",
+      "template_family_id": "nursing_14",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 752,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_004975_line_000.png",
+      "text": "Abzeichnung: Monika Richter, 15.06.2021",
+      "group_id": "4fe8e44581733b0ae0f1",
+      "template_family_id": "fragment_17",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 645,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_004239_line_000.png",
+      "text": "Versichertenstatus: privat versichert, Fall 240384",
+      "group_id": "3c0ec4056e4b95bb1876",
+      "template_family_id": "patient_19",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 1116,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_007217_line_000.png",
+      "text": "Verordnet wurde Amlodipin 5 mg Tablette, Beginn am 16.05.2020.",
+      "group_id": "4f487a1a81edfab8308a",
+      "template_family_id": "medication_02",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 538,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_003544_line_001.png",
+      "text": " Uhr geplant.",
+      "group_id": "073232cadc18081efc19",
+      "template_family_id": "narrative_14",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 454,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_002922_line_000.png",
+      "text": "Der Laborwert Natrium wurde am 06.08.2026 mit 142,9 mmol/l dokumentiert.",
+      "group_id": "9ccd31670b2b691414bb",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Light.ttf"
+    },
+    {
+      "dataset_index": 534,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_003536_line_000.png",
+      "text": "Übergabe an den Frühdienst am 20.04.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+      "group_id": "b30910012e6555319f42",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 847,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_005537_line_000.png",
+      "text": "Abzeichnung: Mila Richter, 23.12.2023",
+      "group_id": "5397947cf1fb46f7a51d",
+      "template_family_id": "fragment_17",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 958,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_006269_line_000.png",
+      "text": "Versichertenstatus: gesetzlich versichert, Fall 433222",
+      "group_id": "21d4a2c0b702fbc0e981",
+      "template_family_id": "patient_19",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 874,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_005687_line_000.png",
+      "text": "Packungsgröße: 50 Stück, Furosemid 20 mg Tablette",
+      "group_id": "9bb6f53e68defe3a8378",
+      "template_family_id": "medication_18",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 1403,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_008986_line_001.png",
+      "text": " 12:30 Uhr geplant.",
+      "group_id": "e595d3cfb0c1cbf55fb2",
+      "template_family_id": "narrative_14",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1440,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_009241_line_000.png",
+      "text": "Im Labor zeigte sich folgender Befund: Kalium: 3,8 mmol/l",
+      "group_id": "a31e2f2d70a0ed136f4f",
+      "template_family_id": "laboratory_08",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 749,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_004940_line_000.png",
+      "text": "Rückmeldung im Spätdienst am 22.10.2021 um 18:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+      "group_id": "ce08265c3f91212a3fd7",
+      "template_family_id": "nursing_14",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 696,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_004556_line_000.png",
+      "text": "Abzeichnung: Nina Zimmermann, 04.05.2020",
+      "group_id": "82194f1fe9945b0c2a6e",
+      "template_family_id": "fragment_17",
+      "font": "ShareTech-Regular.ttf"
+    },
+    {
+      "dataset_index": 658,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_004304_line_000.png",
+      "text": "Emma Schwarz, Geburtsdatum 27.01.2022",
+      "group_id": "a030f48a5d0388657369",
+      "template_family_id": "patient_08",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 1504,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_009587_line_000.png",
+      "text": "Verordnet wurde Bisoprolol 5 mg Tablette, Beginn am 02.05.2021.",
+      "group_id": "1078622626370e7a41f2",
+      "template_family_id": "medication_02",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 731,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_004835_line_000.png",
+      "text": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 03.07.2022 um 07:45 Uhr vorgesehen.",
+      "group_id": "f17a4340a03152f438fa",
+      "template_family_id": "narrative_08",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf"
+    },
+    {
+      "dataset_index": 587,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_003836_line_000.png",
+      "text": "Der Befund vom 19.10.2023 liegt vor: Glukose: 237 mg/dl",
+      "group_id": "e9fbde94043e760cb57d",
+      "template_family_id": "laboratory_17",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 953,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_006242_line_000.png",
+      "text": "Übergabe an den Spätdienst am 24.06.2024 um 14:30 Uhr: Weitere Beobachtung erforderlich.",
+      "group_id": "2d4484d1c26a63b52627",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 280,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_001638_line_000.png",
+      "text": "Rückmeldung: Nahrungsaufnahme teilweise erfolgt, erfasst am 10.08.2020",
+      "group_id": "8bbafd3bc79db940d3b2",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-Italic.ttf"
+    },
+    {
+      "dataset_index": 231,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_001346_line_000.png",
+      "text": "Versichertenstatus: Selbstzahler, Fall 214119",
+      "group_id": "bf4aa8b46c9b2208712e",
+      "template_family_id": "patient_19",
+      "font": "Ubuntu-Regular.ttf"
+    },
+    {
+      "dataset_index": 112,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_000627_line_000.png",
+      "text": "Packungsgröße: 60 Stück, Atorvastatin 40 mg Filmtablette",
+      "group_id": "9351f290d6259fefc91e",
+      "template_family_id": "medication_18",
+      "font": "RobotoMono-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 959,
+      "category": "medical_narrative",
+      "image": "images/validation/v3_3_2_006271_line_000.png",
+      "text": "Die Untersuchung fand am 05.02.2024 um 17:15 Uhr in der Onkologie statt.",
+      "group_id": "fc9879fb8b3445be28c8",
+      "template_family_id": "narrative_16",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "dataset_index": 733,
+      "category": "laboratory",
+      "image": "images/validation/v3_3_2_004848_line_000.png",
+      "text": "Im Labor zeigte sich folgender Befund: CRP: 4,4 mg/l",
+      "group_id": "51b02a3ad1d6ecabb81e",
+      "template_family_id": "laboratory_08",
+      "font": "Ubuntu-MediumItalic.ttf"
+    },
+    {
+      "dataset_index": 578,
+      "category": "nursing",
+      "image": "images/validation/v3_3_2_003790_line_001.png",
+      "text": " um 00:30 Uhr",
+      "group_id": "43e84cf5ed6bec7e9dda",
+      "template_family_id": "nursing_10",
+      "font": "Ubuntu-Medium.ttf"
+    },
+    {
+      "dataset_index": 544,
+      "category": "short_fields",
+      "image": "images/validation/v3_3_2_003582_line_000.png",
+      "text": "Rückmeldung: Mobilität mit Unterstützung möglich, erfasst am 22.12.2025",
+      "group_id": "12f378bbd1532a541ca1",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-LightItalic.ttf"
+    },
+    {
+      "dataset_index": 1280,
+      "category": "patient_data",
+      "image": "images/validation/v3_3_2_008188_line_000.png",
+      "text": "Fall angelegt am 20.10.2025 um 04:45 Uhr",
+      "group_id": "db3ad89d7030cb6fd4df",
+      "template_family_id": "patient_17",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf"
+    },
+    {
+      "dataset_index": 469,
+      "category": "medication",
+      "image": "images/validation/v3_3_2_003027_line_000.png",
+      "text": "Verordnet wurde Pantoprazol 40 mg Tablette, Beginn am 18.06.2023.",
+      "group_id": "9d88665cc5911fed902e",
+      "template_family_id": "medication_02",
+      "font": "Ubuntu-LightItalic.ttf"
+    }
+  ]
+}

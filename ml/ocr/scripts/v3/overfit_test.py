@@ -8,7 +8,8 @@ from torch.utils.data import DataLoader, Subset
 import torch
 import torch.nn as nn
 
-from ml.ocr.config.charset import NUM_CLASSES
+from ml.ocr.config.charset import NUM_CLASSES, CHARACTERS, NORMALIZATION_VERSION
+from ml.ocr.checkpoint_utils import save_checkpoint
 from ml.ocr.data_loader import OCRDataset, collate_ocr_batch
 from ml.ocr.loss import OCRCTCLoss
 from ml.ocr.models.crnn import CRNN
@@ -31,7 +32,8 @@ LABEL_CANDIDATES = [
 ]
 
 CHECKPOINT_DIR = ROOT_DIR / "ml" / "ocr" / "checkpoints" / "v3_3_2"
-OUTPUT_CHECKPOINT = CHECKPOINT_DIR / "overfit_test.pt"
+BEST_CHECKPOINT = CHECKPOINT_DIR / "overfit_test_best.pt"
+FINAL_CHECKPOINT = CHECKPOINT_DIR / "overfit_test_final.pt"
 
 SEED = 42
 NUM_SAMPLES = 16
@@ -39,7 +41,7 @@ MAX_STEPS = 5000
 LEARNING_RATE = 0.001
 LOG_EVERY = 25
 
-# Stop early only when all four examples are decoded perfectly.
+# Stop early only when all selected examples are decoded perfectly.
 STOP_ON_PERFECT_MATCH = True
 
 
@@ -140,7 +142,7 @@ def select_indices(dataset: OCRDataset) -> list[int]:
     return selected
 
 
-def evaluate_four(model, batch, device):
+def evaluate_batch(model, batch, device):
     model.eval()
 
     with torch.inference_mode():
@@ -168,7 +170,7 @@ def main():
     set_seed(SEED)
 
     print("=" * 68)
-    print("NURSERY OCR - V3.3.2 FOUR-SAMPLE OVERFIT TEST")
+    print("NURSERY OCR - V3.3.2 FIXED-BATCH OVERFIT TEST")
     print("=" * 68)
 
     labels_path = find_train_labels()
@@ -276,10 +278,12 @@ def main():
 
     print("\n--- Starting overfit test ---")
     print("A new model is initialized; the V3.3.2 checkpoint is NOT loaded.")
-    print("The regular best_model.pt will NOT be overwritten.")
+    print("Existing checkpoints will NOT be overwritten.")
 
     best_cer = float("inf")
+    best_step = 0
     best_loss = float("inf")
+    train_loss_before_update_at_best_cer = None
 
     for step in range(1, MAX_STEPS + 1):
         model.train()
@@ -312,12 +316,39 @@ def main():
         best_loss = min(best_loss, current_loss)
 
         if step == 1 or step % LOG_EVERY == 0 or step == MAX_STEPS:
-            cer, exact_matches, predictions = evaluate_four(
+            cer, exact_matches, predictions = evaluate_batch(
                 model,
                 batch,
                 device,
             )
-            best_cer = min(best_cer, cer)
+            improved = cer < best_cer
+            if improved:
+                best_cer = cer
+                best_step = step
+                train_loss_before_update_at_best_cer = current_loss
+
+                save_checkpoint(
+                    BEST_CHECKPOINT,
+                    model=model,
+                    optimizer=optimizer,
+                    metadata={
+                        "experiment": "v3_3_2_overfit",
+                        "dataset_version": "v3_3_2",
+                        "model_class": model.__class__.__name__,
+                        "seed": SEED,
+                        "step": step,
+                        "sample_indices": list(selected_indices),
+                        "texts": list(batch["texts"]),
+                        "cer": cer,
+                        "exact_matches": exact_matches,
+                        "train_loss_before_update": current_loss,
+                        "best_cer": cer,
+                        "best_step": step,
+                        "num_samples": NUM_SAMPLES,
+                        "normalization_version": NORMALIZATION_VERSION,
+                    },
+                )
+                print(f"  -> New best checkpoint saved: {BEST_CHECKPOINT}")
 
             print(
                 f"Step {step:4d}/{MAX_STEPS} | "
@@ -339,43 +370,52 @@ def main():
                 and exact_matches == NUM_SAMPLES
             ):
                 print(
-                    "\nAll four training samples are decoded perfectly. "
+                    "\nAll selected training samples are decoded perfectly. "
                     "Stopping early."
                 )
                 break
 
-    CHECKPOINT_DIR.mkdir(parents=True, exist_ok=True)
-
-    torch.save(
-        {
-            "model_state_dict": model.state_dict(),
-            "steps": step,
-            "seed": SEED,
-            "sample_indices": selected_indices,
-            "texts": batch["texts"],
-            "best_loss": best_loss,
-            "best_cer": best_cer,
-            "dataset_version": "v3_3_2",
-            "test_type": "four_sample_overfit",
-        },
-        OUTPUT_CHECKPOINT,
-    )
-
-    final_cer, final_exact, final_predictions = evaluate_four(
+    final_cer, final_exact, final_predictions = evaluate_batch(
         model,
         batch,
         device,
+    )
+
+    save_checkpoint(
+        FINAL_CHECKPOINT,
+        model=model,
+        optimizer=optimizer,
+        metadata={
+            "experiment": "v3_3_2_overfit",
+            "dataset_version": "v3_3_2",
+            "model_class": model.__class__.__name__,
+            "seed": SEED,
+            "step": step,
+            "sample_indices": list(selected_indices),
+            "texts": list(batch["texts"]),
+            "cer": final_cer,
+            "exact_matches": final_exact,
+            "best_cer": best_cer,
+            "best_step": best_step,
+            "minimum_train_loss": best_loss,
+            "train_loss_before_update_at_best_cer": train_loss_before_update_at_best_cer,
+            "num_samples": NUM_SAMPLES,
+            "normalization_version": NORMALIZATION_VERSION,
+        },
     )
 
     print("\n" + "=" * 68)
     print("OVERFIT TEST COMPLETED")
     print("=" * 68)
     print(f"Steps completed:  {step}")
-    print(f"Best observed loss: {best_loss:.4f}")
-    print(f"Best observed CER:  {best_cer:.2%}")
+    print(f"Minimum observed loss: {best_loss:.4f}")
+    print(f"Best CER:             {best_cer:.2%} at step {best_step}")
+    print(f"Train loss at best CER: {train_loss_before_update_at_best_cer}")
     print(f"Final CER:          {final_cer:.2%}")
     print(f"Final exact matches:{final_exact}/{NUM_SAMPLES}")
-    print(f"Checkpoint:         {OUTPUT_CHECKPOINT}")
+    print(f"Best checkpoint:    {BEST_CHECKPOINT}")
+    print(f"Final checkpoint:   {FINAL_CHECKPOINT}")
+    print("The legacy overfit_test.pt was not modified.")
 
     print("\n--- Final predictions ---")
     for index, (target, prediction) in enumerate(

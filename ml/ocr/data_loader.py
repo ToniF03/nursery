@@ -1,21 +1,18 @@
+from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import numpy as np
 import torch
-
-from pathlib import Path
 from PIL import Image
+from torch.utils.data import DataLoader, Dataset
 
-from torch.utils.data import Dataset, DataLoader
-
-from ml.ocr.config.charset import encode_text
+from ml.ocr.config.charset import encode_text, normalize_ocr_text
 
 
 class OCRDataset(Dataset):
-    """
-    Loads OCR images and their corresponding text labels.
-    """
+    """Load OCR line images and canonically normalized text labels."""
 
     def __init__(
         self,
@@ -29,137 +26,127 @@ class OCRDataset(Dataset):
 
         if not self.labels_path.exists():
             raise FileNotFoundError(self.labels_path)
+        if image_height <= 0:
+            raise ValueError(f"image_height must be positive, got {image_height}")
 
-        self.samples = []
-
-        with self.labels_path.open(
-            "r",
-            encoding="utf-8"
-        ) as file:
-
-            for line in file:
+        self.samples: list[dict] = []
+        with self.labels_path.open("r", encoding="utf-8") as file:
+            for line_number, line in enumerate(file, start=1):
                 if not line.strip():
                     continue
+                try:
+                    sample = json.loads(line)
+                except json.JSONDecodeError as exc:
+                    raise ValueError(
+                        f"Invalid JSON in {self.labels_path}, line {line_number}: {exc}"
+                    ) from exc
 
-                self.samples.append(json.loads(line))
+                if not isinstance(sample, dict):
+                    raise ValueError(
+                        f"Expected a JSON object in {self.labels_path}, line {line_number}."
+                    )
+                if "image" not in sample or "text" not in sample:
+                    raise KeyError(
+                        f"Missing 'image' or 'text' in {self.labels_path}, line {line_number}."
+                    )
+                if not isinstance(sample["image"], str) or not isinstance(sample["text"], str):
+                    raise TypeError(
+                        f"'image' and 'text' must be strings in {self.labels_path}, "
+                        f"line {line_number}."
+                    )
 
-    def __len__(self):
+                # Preserve the source record. Normalized text is generated per item below.
+                self.samples.append(sample)
+
+    def __len__(self) -> int:
         return len(self.samples)
 
-    def __getitem__(self, index: int):
+    def __getitem__(self, index: int) -> dict:
         sample = self.samples[index]
-
         image_path = self.images_dir / sample["image"]
 
         if not image_path.exists():
             raise FileNotFoundError(image_path)
 
-        text = sample["text"]
+        raw_text = sample["text"]
+        text = normalize_ocr_text(raw_text)
+        if not text:
+            raise ValueError(
+                f"Empty OCR target at dataset index {index}: {sample['image']!r}"
+            )
 
-        # Load image as grayscale.
+        # encode_text performs the same normalization and rejects unsupported symbols.
+        target_ids = encode_text(text)
+
         with Image.open(image_path) as source:
             image = source.convert("L")
 
-        # Preserve aspect ratio while normalizing height.
         original_width, original_height = image.size
+        if original_width <= 0 or original_height <= 0:
+            raise ValueError(f"Invalid image dimensions at {image_path}: {image.size}")
 
         scale = self.image_height / original_height
-
-        new_width = max(
-            1,
-            round(original_width * scale)
-        )
-
+        new_width = max(1, round(original_width * scale))
         image = image.resize(
             (new_width, self.image_height),
-            Image.Resampling.LANCZOS
+            Image.Resampling.LANCZOS,
         )
 
-        # Convert image to a NumPy array.
-        pixels = np.array(
-            image,
-            dtype=np.float32,
-            copy=True
-        )
-
-        # Normalize pixel values to [0, 1].
+        pixels = np.array(image, dtype=np.float32, copy=True)
         pixels /= 255.0
-
-        # Convert to PyTorch tensor.
-        # Shape: [1, height, width]
-        image_tensor = torch.from_numpy(
-            pixels
-        ).unsqueeze(0)
-
-        # Encode text into character IDs.
-        target = torch.tensor(
-            encode_text(text),
-            dtype=torch.long
-        )
+        image_tensor = torch.from_numpy(pixels).unsqueeze(0)
 
         return {
             "image": image_tensor,
-            "target": target,
+            "target": torch.tensor(target_ids, dtype=torch.long),
             "text": text,
+            "raw_text": raw_text,
             "width": new_width,
         }
 
 
-def collate_ocr_batch(batch):
-    """
-    Combines samples with different widths into one batch.
+def collate_ocr_batch(batch: list[dict]) -> dict:
+    """Pad line images with white pixels and concatenate CTC targets."""
+    if not batch:
+        raise ValueError("Cannot collate an empty OCR batch.")
 
-    Images are padded with white pixels.
-    Targets are concatenated for CTC training.
-    """
+    heights = {sample["image"].shape[1] for sample in batch}
+    if len(heights) != 1:
+        raise ValueError(f"All images must have equal height, got {sorted(heights)}")
 
     batch_size = len(batch)
-
     height = batch[0]["image"].shape[1]
+    max_width = max(sample["width"] for sample in batch)
 
-    max_width = max(
-        sample["width"]
-        for sample in batch
-    )
+    # White background is 1.0 after [0, 1] normalization.
+    images = torch.ones((batch_size, 1, height, max_width), dtype=torch.float32)
 
-    # White padding because white pixels = 1.0.
-    images = torch.ones(
-        (batch_size, 1, height, max_width),
-        dtype=torch.float32
-    )
-
-    widths = []
-    targets = []
-    texts = []
+    widths: list[int] = []
+    targets: list[torch.Tensor] = []
+    texts: list[str] = []
+    raw_texts: list[str] = []
 
     for index, sample in enumerate(batch):
         width = sample["width"]
-
-        images[
-            index,
-            :,
-            :,
-            :width
-        ] = sample["image"]
-
+        images[index, :, :, :width] = sample["image"]
         widths.append(width)
         targets.append(sample["target"])
         texts.append(sample["text"])
+        raw_texts.append(sample["raw_text"])
 
-    # CTC expects concatenated target sequences.
-    targets = torch.cat(targets)
-
+    concatenated_targets = torch.cat(targets)
     target_lengths = torch.tensor(
-        [len(sample["target"]) for sample in batch],
-        dtype=torch.long
+        [target.numel() for target in targets],
+        dtype=torch.long,
     )
 
     return {
         "images": images,
-        "targets": targets,
-        "widths": torch.tensor(widths),
+        "targets": concatenated_targets,
+        "widths": torch.tensor(widths, dtype=torch.long),
         "target_lengths": target_lengths,
         "texts": texts,
+        "raw_texts": raw_texts,
     }
 
 
@@ -168,13 +155,12 @@ def create_dataloader(
     images_dir: str | Path,
     batch_size: int = 16,
     shuffle: bool = True,
-):
+) -> DataLoader:
     dataset = OCRDataset(
         labels_path=labels_path,
         images_dir=images_dir,
         image_height=64,
     )
-
     return DataLoader(
         dataset,
         batch_size=batch_size,

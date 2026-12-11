@@ -1,5 +1,9 @@
 import unicodedata
 
+"""Character vocabulary and canonical text normalization for Nursery OCR."""
+
+NORMALIZATION_VERSION = "ocr-text-nfc-v2"
+
 # Supported characters for Nursery OCR.
 # The micro sign (µ, U+00B5) is intentionally excluded.
 # We use only the Greek small letter mu (μ, U+03BC).
@@ -53,8 +57,11 @@ def normalize_ocr_text(text: str) -> str:
         "\u2212": "-",       # − → -
         "\u2018": "'",       # ‘ → '
         "\u2019": "'",       # ’ → '
+        "\u201A": "'",       # ‚ → ' 
         "\u201C": '"',       # “ → "
         "\u201D": '"',       # ” → "
+        "\u201E": '"',       # „ → " 
+        "\u00A0": " ",       # non-breaking space → space 
         "\u2026": "...",     # … → ...
     }
 

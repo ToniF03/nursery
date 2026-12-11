@@ -13,7 +13,8 @@ from ml.ocr.data_loader import OCRDataset, collate_ocr_batch
 from ml.ocr.loss import OCRCTCLoss
 from ml.ocr.models.crnn import CRNN
 from ml.ocr.models.decoder import ctc_greedy_decode
-from ml.ocr.config.charset import CHARACTERS
+from ml.ocr.config.charset import NORMALIZATION_VERSION
+from ml.ocr.checkpoint_utils import save_checkpoint
 
 
 # ==================================================
@@ -283,18 +284,24 @@ def run_group(
                 best_step = step
                 best_loss = metrics["loss"]
 
-                torch.save(
-                    {
-                        "group": group_name,
-                        "sample_indices": sample_indices,
-                        "step": step,
-                        "model_state_dict": model.state_dict(),
-                        "optimizer_state_dict": optimizer.state_dict(),
-                        "cer": metrics["cer"],
-                        "evaluation_loss": metrics["loss"],
-                        "characters": CHARACTERS,
-                    },
+                save_checkpoint(
                     group_dir / "best_model.pt",
+                    model=model,
+                    optimizer=optimizer,
+                    metadata={
+                        "experiment": "v3_3_2_quartet_overfit",
+                        "dataset_version": "v3_3_2",
+                        "group": group_name,
+                        "seed": SEED,
+                        "step": step,
+                        "sample_indices": list(sample_indices),
+                        "texts": list(batch["texts"]),
+                        "cer": metrics["cer"],
+                        "best_cer": metrics["cer"],
+                        "exact_matches": metrics["exact_matches"],
+                        "evaluation_loss": metrics["loss"],
+                        "normalization_version": NORMALIZATION_VERSION,
+                    },
                 )
 
                 print("  -> Best checkpoint saved.")
@@ -302,18 +309,25 @@ def run_group(
     # Save the final state separately; do not confuse it with the best CER state.
     final_metrics = evaluate(model, batch, device)
 
-    torch.save(
-        {
-            "group": group_name,
-            "sample_indices": sample_indices,
-            "step": MAX_STEPS,
-            "model_state_dict": model.state_dict(),
-            "optimizer_state_dict": optimizer.state_dict(),
-            "cer": final_metrics["cer"],
-            "evaluation_loss": final_metrics["loss"],
-            "characters": CHARACTERS,
-        },
+    save_checkpoint(
         group_dir / "final_model.pt",
+        model=model,
+        optimizer=optimizer,
+        metadata={
+            "experiment": "v3_3_2_quartet_overfit",
+            "dataset_version": "v3_3_2",
+            "group": group_name,
+            "seed": SEED,
+            "step": MAX_STEPS,
+            "sample_indices": list(sample_indices),
+            "texts": list(batch["texts"]),
+            "cer": final_metrics["cer"],
+            "exact_matches": final_metrics["exact_matches"],
+            "best_cer": best_cer,
+            "best_step": best_step,
+            "evaluation_loss": final_metrics["loss"],
+            "normalization_version": NORMALIZATION_VERSION,
+        },
     )
 
     result = {

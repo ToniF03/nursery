@@ -1,0 +1,3084 @@
+{
+  "experiment": "generalization_32",
+  "dataset_version": "v3_3_2",
+  "seed": 42,
+  "learning_rate": 0.0005,
+  "batch_size": 8,
+  "max_steps": 2000,
+  "steps_completed": 500,
+  "evaluation_interval": 25,
+  "gradient_clip_norm": 5.0,
+  "clipped_steps": 9,
+  "total_steps": 500,
+  "clipping_ratio": 0.018,
+  "best_step": 1,
+  "best_validation_cer": 0.9913198876691346,
+  "best_train": {
+    "loss": 12.43044900894165,
+    "cer": 0.9932467532467533,
+    "exact_matches": 0,
+    "exact_match_rate": 0.0,
+    "blank_ratio": 0.0,
+    "samples": 32,
+    "per_category": {
+      "laboratory": {
+        "samples": 5,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "medical_narrative": {
+        "samples": 5,
+        "cer": 0.9884393063583815,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "medication": {
+        "samples": 5,
+        "cer": 0.997275204359673,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "nursing": {
+        "samples": 6,
+        "cer": 0.9889624724061811,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "patient_data": {
+        "samples": 5,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "short_fields": {
+        "samples": 6,
+        "cer": 0.9898305084745763,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      }
+    },
+    "examples": [
+      {
+        "dataset_index": 3633,
+        "category": "short_fields",
+        "target": "Kontrolle in 1 Stunde, Termin 02.05.2021",
+        "prediction": "c",
+        "errors": 40,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 6755,
+        "category": "nursing",
+        "target": "Die Pflegekraft dokumentiert am 03.10.2024 um 15:45 Uhr: Weitere Beobachtung erforderlich.",
+        "prediction": "c",
+        "errors": 89,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 966,
+        "category": "medication",
+        "target": "Medikationsstatus: neu angesetzt, geprüft am 02.02.2022",
+        "prediction": "c",
+        "errors": 55,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 524,
+        "category": "laboratory",
+        "target": "Messwert Kreatinin: 0,9 mg/dl",
+        "prediction": "c",
+        "errors": 29,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1710,
+        "category": "medical_narrative",
+        "target": "Der Befund wurde am 12.06.2026 mit dem Patienten besprochen.",
+        "prediction": "c",
+        "errors": 59,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 895,
+        "category": "patient_data",
+        "target": "Patientenkennung: PAT-20358",
+        "prediction": "c",
+        "errors": 27,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2151,
+        "category": "short_fields",
+        "target": "Mo 1 - Mi 1, Woche 16",
+        "prediction": "c",
+        "errors": 20,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 3690,
+        "category": "nursing",
+        "target": "Beobachtung während der Nacht: Trinkmenge wird selbstständig aufgenommen, erneute Kontrolle um",
+        "prediction": "c",
+        "errors": 93,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5389,
+        "category": "medication",
+        "target": "Medikationsstatus: fortgeführt, geprüft am 15.10.2021",
+        "prediction": "c",
+        "errors": 53,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 6771,
+        "category": "laboratory",
+        "target": "Vorheriger Wert: 158,1 mg/dl; aktueller Glukosewert: 235 mg/dl",
+        "prediction": "c",
+        "errors": 62,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1009,
+        "category": "medical_narrative",
+        "target": "Die Behandlung wird wegen Herzinsuffizienz zunächst mit angepasstem Behandlungsplan fortgesetzt;",
+        "prediction": "c",
+        "errors": 95,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2072,
+        "category": "patient_data",
+        "target": "Station 7, Zimmer 13, Bett 4",
+        "prediction": "c",
+        "errors": 28,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 7129,
+        "category": "short_fields",
+        "target": "Priorität: hoch, Bereich Ambulanz, erfasst am 14.04.2021 um 09:45",
+        "prediction": "c",
+        "errors": 64,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5952,
+        "category": "nursing",
+        "target": "Pflegebericht Spätdienst am 20.10.2024 um 14:00 Uhr: Mobilität mit Unterstützung möglich.",
+        "prediction": "c",
+        "errors": 88,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1063,
+        "category": "medication",
+        "target": "Bedarfsmedikation dokumentiert: Cetirizin 10 mg Filmtablette; geprüft am 23.04.2023.",
+        "prediction": "c",
+        "errors": 84,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 560,
+        "category": "laboratory",
+        "target": "Kontrollwert um 08:45 Uhr: Leukozyten: 11574 /μl",
+        "prediction": "c",
+        "errors": 48,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 363,
+        "category": "medical_narrative",
+        "target": "Wiedervorstellung am 03.04.2021 um 07:30 Uhr.",
+        "prediction": "c",
+        "errors": 45,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2697,
+        "category": "patient_data",
+        "target": "Aufnahmedatum ist der 10.01.2024, zuständig: Onkologie",
+        "prediction": "c",
+        "errors": 54,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 6737,
+        "category": "short_fields",
+        "target": "Bedarf: Hilfsmittel bereitstellen, dokumentiert um 13:30 Uhr",
+        "prediction": "c",
+        "errors": 60,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5767,
+        "category": "nursing",
+        "target": "Trinkmenge im Verlauf: 1196 ml, Getränk Wasser",
+        "prediction": "c",
+        "errors": 46,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 790,
+        "category": "medication",
+        "target": "Die Einnahme erfolgt nach dem Essen; Dosierung 1-0-0, geprüft am 20.01.2025.",
+        "prediction": "c",
+        "errors": 75,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 6095,
+        "category": "laboratory",
+        "target": "Ergebnis der Verlaufskontrolle vom 01.07.2025: CRP: 137,1 mg/l",
+        "prediction": "c",
+        "errors": 62,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 4581,
+        "category": "medical_narrative",
+        "target": "Zusätzlich berichtet der Patient über Schlafstörungen seit 9 Tagen.",
+        "prediction": "c",
+        "errors": 66,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2392,
+        "category": "patient_data",
+        "target": "Geboren am 04.05.2020, Name: Stefan Hoffmann",
+        "prediction": "c",
+        "errors": 44,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 3631,
+        "category": "short_fields",
+        "target": "Kontrolle in 2 Stunden, Termin 14.08.2021",
+        "prediction": "c",
+        "errors": 41,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 3099,
+        "category": "nursing",
+        "target": "Pflegebericht Spätdienst am 11.08.2024 um 20:15 Uhr: Mobilität mit",
+        "prediction": "c",
+        "errors": 65,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5504,
+        "category": "medication",
+        "target": "Medikament: Pantoprazol 40 mg magensaftresistente Tablette, dokumentiert am 27.11.2025 um 23:45 Uhr",
+        "prediction": "c",
+        "errors": 99,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2785,
+        "category": "laboratory",
+        "target": "Ergebnis der Verlaufskontrolle vom 11.05.2022: Hämoglobin: 13,2 g/dl",
+        "prediction": "c",
+        "errors": 68,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 2748,
+        "category": "medical_narrative",
+        "target": "Die Patientin berichtet über Übelkeit; die Beschwerden bestehen seit 28 Tagen.",
+        "prediction": "c",
+        "errors": 77,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5336,
+        "category": "patient_data",
+        "target": "Aufgenommen wurde Mila Braun um 15:45 Uhr.",
+        "prediction": "c",
+        "errors": 42,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 4828,
+        "category": "short_fields",
+        "target": "Priorität: hoch, Bereich Kardiologie, erfasst am 12.06.2026 um 20:15",
+        "prediction": "c",
+        "errors": 67,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1720,
+        "category": "nursing",
+        "target": "Hautzustand an den Unterschenkeln: reduziert, Kontrolle um 23:15 Uhr",
+        "prediction": "c",
+        "errors": 67,
+        "exact_match": false
+      }
+    ]
+  },
+  "best_validation": {
+    "loss": 12.84936809539795,
+    "cer": 0.9913198876691346,
+    "exact_matches": 0,
+    "exact_match_rate": 0.0,
+    "blank_ratio": 0.0,
+    "samples": 64,
+    "per_category": {
+      "laboratory": {
+        "samples": 10,
+        "cer": 0.9948096885813149,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "medical_narrative": {
+        "samples": 10,
+        "cer": 0.9921875,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "medication": {
+        "samples": 11,
+        "cer": 0.9913294797687862,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "nursing": {
+        "samples": 11,
+        "cer": 0.9928656361474435,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "patient_data": {
+        "samples": 11,
+        "cer": 0.9911504424778761,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      },
+      "short_fields": {
+        "samples": 11,
+        "cer": 0.984641638225256,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0
+      }
+    },
+    "examples": [
+      {
+        "dataset_index": 575,
+        "category": "nursing",
+        "target": "Übergabe an den Frühdienst am 21.05.2025 um 06:00 Uhr: Atmung ruhig und regelmäßig.",
+        "prediction": "c",
+        "errors": 83,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1,
+        "category": "short_fields",
+        "target": "Rückmeldung: Allgemeinzustand unverändert, erfasst am 17.07.2022",
+        "prediction": "c",
+        "errors": 63,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 750,
+        "category": "patient_data",
+        "target": "David Zimmermann, Geburtsdatum 26.12.2025",
+        "prediction": "c",
+        "errors": 41,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 589,
+        "category": "medication",
+        "target": "Verordnet wurde Furosemid 20 mg Tablette, Beginn am 14.04.2021.",
+        "prediction": "c",
+        "errors": 63,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 964,
+        "category": "medical_narrative",
+        "target": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 22.06.2024 um 08:45 Uhr vorgesehen.",
+        "prediction": "c",
+        "errors": 94,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 132,
+        "category": "laboratory",
+        "target": "Der Befund vom 02.03.2026 liegt vor: Kreatinin: 2,3 mg/dl",
+        "prediction": "c",
+        "errors": 57,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1560,
+        "category": "nursing",
+        "target": "Rückmeldung im Spätdienst am 19.04.2026 um 19:00 Uhr: Patient ist wach und ansprechbar.",
+        "prediction": "c",
+        "errors": 86,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 849,
+        "category": "short_fields",
+        "target": "Rückmeldung: Keine akuten Beschwerden angegeben, erfasst am 22.11.2020",
+        "prediction": "c",
+        "errors": 69,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 255,
+        "category": "patient_data",
+        "target": "Andreas Frank, Geburtsdatum 12.09.2024",
+        "prediction": "c",
+        "errors": 38,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1215,
+        "category": "medication",
+        "target": "Darreichungsform: Hartkapsel für Amoxicillin, dokumentiert am 07.05.2026",
+        "prediction": "c",
+        "errors": 71,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1340,
+        "category": "medical_narrative",
+        "target": "Die Untersuchung fand am 11.04.2023 um 05:15 Uhr in der Allgemeinmedizin statt.",
+        "prediction": "c",
+        "errors": 78,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 590,
+        "category": "laboratory",
+        "target": "Der Befund vom 06.01.2020 liegt vor: Natrium: 140,9 mmol/l",
+        "prediction": "c",
+        "errors": 58,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 982,
+        "category": "nursing",
+        "target": "Rückmeldung im Spätdienst am 10.11.2025 um 19:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+        "prediction": "c",
+        "errors": 89,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1311,
+        "category": "short_fields",
+        "target": "Eintrag vom 17.01.2022 um 21:45 Uhr, Kürzel Ben",
+        "prediction": "c",
+        "errors": 47,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 182,
+        "category": "patient_data",
+        "target": "Tim Müller, Geburtsdatum 12.09.2024",
+        "prediction": "c",
+        "errors": 35,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 289,
+        "category": "medication",
+        "target": "Verordnet wurde Furosemid 40 mg Tablette, Beginn am 25.07.2021.",
+        "prediction": "c",
+        "errors": 63,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 503,
+        "category": "medical_narrative",
+        "target": "Im Vordergrund steht die Behandlung von Herzinsuffizienz; eine Verlaufskontrolle ist für den",
+        "prediction": "c",
+        "errors": 92,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1345,
+        "category": "laboratory",
+        "target": "Im Labor zeigte sich folgender Befund: Hämoglobin: 8,8 g/dl",
+        "prediction": "c",
+        "errors": 58,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1448,
+        "category": "nursing",
+        "target": "Nahrungsaufnahme: nur eine geringe Menge aufgenommen; Unterstützung angeboten, erfasst am 10.12.2025 um 19:45 Uhr",
+        "prediction": "c",
+        "errors": 113,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 904,
+        "category": "short_fields",
+        "target": "Rückmeldung: Atmung ruhig und regelmäßig, erfasst am 01.06.2020",
+        "prediction": "c",
+        "errors": 62,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 485,
+        "category": "patient_data",
+        "target": "Lisa Braun, Geburtsdatum 10.06.2020",
+        "prediction": "c",
+        "errors": 35,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 297,
+        "category": "medication",
+        "target": "Packungsgröße: 100 Stück, Paracetamol 1000 mg Tablette",
+        "prediction": "c",
+        "errors": 53,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1467,
+        "category": "medical_narrative",
+        "target": "Im Vordergrund steht die Behandlung von Diabetes mellitus Typ 2; eine ärztliche Rücksprache ist für den 08.01.2020 um 18:45 Uhr geplant.",
+        "prediction": "c",
+        "errors": 135,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1359,
+        "category": "laboratory",
+        "target": "Der Befund vom 12.07.2023 liegt vor: Leukozyten: 11648 /μl",
+        "prediction": "c",
+        "errors": 58,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 641,
+        "category": "nursing",
+        "target": " regelmäßig.",
+        "prediction": "c",
+        "errors": 12,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 5,
+        "category": "short_fields",
+        "target": "Eintrag vom 19.04.2023 um 09:45 Uhr, Kürzel Max",
+        "prediction": "c",
+        "errors": 47,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1525,
+        "category": "patient_data",
+        "target": "Fall angelegt am 14.11.2021 um 10:45 Uhr",
+        "prediction": "c",
+        "errors": 40,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1549,
+        "category": "medication",
+        "target": "Verordnet wurde Paracetamol 1000 mg Filmtablette, Beginn am 17.11.2025.",
+        "prediction": "c",
+        "errors": 70,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1003,
+        "category": "medical_narrative",
+        "target": "Im Vordergrund steht die Behandlung von Exsikkose; eine Verlaufskontrolle ist für den 23.03.2022 um",
+        "prediction": "c",
+        "errors": 99,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1162,
+        "category": "laboratory",
+        "target": "Der Befund vom 18.08.2026 liegt vor: Natrium: 136,2 mmol/l",
+        "prediction": "c",
+        "errors": 58,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 786,
+        "category": "nursing",
+        "target": "Nahrungsaufnahme: teilweise aufgenommen; Unterstützung teilweise erforderlich, erfasst am",
+        "prediction": "c",
+        "errors": 88,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 288,
+        "category": "short_fields",
+        "target": "Abzeichnung: Markus Müller, 25.02.2021",
+        "prediction": "c",
+        "errors": 37,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1126,
+        "category": "patient_data",
+        "target": "Jonas Werner, Geburtsdatum 04.07.2024",
+        "prediction": "c",
+        "errors": 37,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 116,
+        "category": "medication",
+        "target": "Darreichungsform: Filmtablette für Paracetamol, dokumentiert am 15.07.2024",
+        "prediction": "c",
+        "errors": 73,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1511,
+        "category": "medical_narrative",
+        "target": "Die Untersuchung fand am 21.07.2025 um 03:30 Uhr in der Geriatrie statt.",
+        "prediction": "c",
+        "errors": 71,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 350,
+        "category": "laboratory",
+        "target": "Der Befund vom 24.05.2025 liegt vor: CRP: 107,2 mg/l",
+        "prediction": "c",
+        "errors": 52,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1125,
+        "category": "nursing",
+        "target": "Rückmeldung im Spätdienst am 09.01.2020 um 15:15 Uhr: Weitere Beobachtung erforderlich.",
+        "prediction": "c",
+        "errors": 86,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 752,
+        "category": "short_fields",
+        "target": "Abzeichnung: Monika Richter, 15.06.2021",
+        "prediction": "c",
+        "errors": 38,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 645,
+        "category": "patient_data",
+        "target": "Versichertenstatus: privat versichert, Fall 240384",
+        "prediction": "c",
+        "errors": 49,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1116,
+        "category": "medication",
+        "target": "Verordnet wurde Amlodipin 5 mg Tablette, Beginn am 16.05.2020.",
+        "prediction": "c",
+        "errors": 62,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 538,
+        "category": "medical_narrative",
+        "target": " Uhr geplant.",
+        "prediction": "c",
+        "errors": 13,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 454,
+        "category": "laboratory",
+        "target": "Der Laborwert Natrium wurde am 06.08.2026 mit 142,9 mmol/l dokumentiert.",
+        "prediction": "c",
+        "errors": 72,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 534,
+        "category": "nursing",
+        "target": "Übergabe an den Frühdienst am 20.04.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+        "prediction": "c",
+        "errors": 90,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 847,
+        "category": "short_fields",
+        "target": "Abzeichnung: Mila Richter, 23.12.2023",
+        "prediction": "c",
+        "errors": 36,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 958,
+        "category": "patient_data",
+        "target": "Versichertenstatus: gesetzlich versichert, Fall 433222",
+        "prediction": "c",
+        "errors": 53,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 874,
+        "category": "medication",
+        "target": "Packungsgröße: 50 Stück, Furosemid 20 mg Tablette",
+        "prediction": "c",
+        "errors": 48,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1403,
+        "category": "medical_narrative",
+        "target": " 12:30 Uhr geplant.",
+        "prediction": "c",
+        "errors": 19,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1440,
+        "category": "laboratory",
+        "target": "Im Labor zeigte sich folgender Befund: Kalium: 3,8 mmol/l",
+        "prediction": "c",
+        "errors": 56,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 749,
+        "category": "nursing",
+        "target": "Rückmeldung im Spätdienst am 22.10.2021 um 18:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+        "prediction": "c",
+        "errors": 88,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 696,
+        "category": "short_fields",
+        "target": "Abzeichnung: Nina Zimmermann, 04.05.2020",
+        "prediction": "c",
+        "errors": 39,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 658,
+        "category": "patient_data",
+        "target": "Emma Schwarz, Geburtsdatum 27.01.2022",
+        "prediction": "c",
+        "errors": 36,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1504,
+        "category": "medication",
+        "target": "Verordnet wurde Bisoprolol 5 mg Tablette, Beginn am 02.05.2021.",
+        "prediction": "c",
+        "errors": 63,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 731,
+        "category": "medical_narrative",
+        "target": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 03.07.2022 um 07:45 Uhr vorgesehen.",
+        "prediction": "c",
+        "errors": 90,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 587,
+        "category": "laboratory",
+        "target": "Der Befund vom 19.10.2023 liegt vor: Glukose: 237 mg/dl",
+        "prediction": "c",
+        "errors": 55,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 953,
+        "category": "nursing",
+        "target": "Übergabe an den Spätdienst am 24.06.2024 um 14:30 Uhr: Weitere Beobachtung erforderlich.",
+        "prediction": "c",
+        "errors": 87,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 280,
+        "category": "short_fields",
+        "target": "Rückmeldung: Nahrungsaufnahme teilweise erfolgt, erfasst am 10.08.2020",
+        "prediction": "c",
+        "errors": 69,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 231,
+        "category": "patient_data",
+        "target": "Versichertenstatus: Selbstzahler, Fall 214119",
+        "prediction": "c",
+        "errors": 44,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 112,
+        "category": "medication",
+        "target": "Packungsgröße: 60 Stück, Atorvastatin 40 mg Filmtablette",
+        "prediction": "c",
+        "errors": 55,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 959,
+        "category": "medical_narrative",
+        "target": "Die Untersuchung fand am 05.02.2024 um 17:15 Uhr in der Onkologie statt.",
+        "prediction": "c",
+        "errors": 71,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 733,
+        "category": "laboratory",
+        "target": "Im Labor zeigte sich folgender Befund: CRP: 4,4 mg/l",
+        "prediction": "c",
+        "errors": 51,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 578,
+        "category": "nursing",
+        "target": " um 00:30 Uhr",
+        "prediction": "c",
+        "errors": 13,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 544,
+        "category": "short_fields",
+        "target": "Rückmeldung: Mobilität mit Unterstützung möglich, erfasst am 22.12.2025",
+        "prediction": "c",
+        "errors": 70,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 1280,
+        "category": "patient_data",
+        "target": "Fall angelegt am 20.10.2025 um 04:45 Uhr",
+        "prediction": "c",
+        "errors": 40,
+        "exact_match": false
+      },
+      {
+        "dataset_index": 469,
+        "category": "medication",
+        "target": "Verordnet wurde Pantoprazol 40 mg Tablette, Beginn am 18.06.2023.",
+        "prediction": "c",
+        "errors": 65,
+        "exact_match": false
+      }
+    ]
+  },
+  "train_indices": [
+    3633,
+    6755,
+    966,
+    524,
+    1710,
+    895,
+    2151,
+    3690,
+    5389,
+    6771,
+    1009,
+    2072,
+    7129,
+    5952,
+    1063,
+    560,
+    363,
+    2697,
+    6737,
+    5767,
+    790,
+    6095,
+    4581,
+    2392,
+    3631,
+    3099,
+    5504,
+    2785,
+    2748,
+    5336,
+    4828,
+    1720
+  ],
+  "validation_indices": [
+    575,
+    1,
+    750,
+    589,
+    964,
+    132,
+    1560,
+    849,
+    255,
+    1215,
+    1340,
+    590,
+    982,
+    1311,
+    182,
+    289,
+    503,
+    1345,
+    1448,
+    904,
+    485,
+    297,
+    1467,
+    1359,
+    641,
+    5,
+    1525,
+    1549,
+    1003,
+    1162,
+    786,
+    288,
+    1126,
+    116,
+    1511,
+    350,
+    1125,
+    752,
+    645,
+    1116,
+    538,
+    454,
+    534,
+    847,
+    958,
+    874,
+    1403,
+    1440,
+    749,
+    696,
+    658,
+    1504,
+    731,
+    587,
+    953,
+    280,
+    231,
+    112,
+    959,
+    733,
+    578,
+    544,
+    1280,
+    469
+  ],
+  "best_checkpoint": "ml\\ocr\\checkpoints\\v3_3_2\\generalization_32\\best_generalization.pt",
+  "final_checkpoint": "ml\\ocr\\checkpoints\\v3_3_2\\generalization_32\\final_generalization.pt",
+  "history": [
+    {
+      "step": 1,
+      "train_step_loss": 10.549763679504395,
+      "gradient_norm_before_clipping": 1.2200347185134888,
+      "was_clipped": false,
+      "train": {
+        "loss": 12.43044900894165,
+        "cer": 0.9932467532467533,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 0.9884393063583815,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 0.997275204359673,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 0.9889624724061811,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 0.9898305084745763,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 12.84936809539795,
+        "cer": 0.9913198876691346,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 0.9948096885813149,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 0.9921875,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 0.9913294797687862,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 0.9928656361474435,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 0.9911504424778761,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 0.984641638225256,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 25,
+      "train_step_loss": 3.630044460296631,
+      "gradient_norm_before_clipping": 0.5211750268936157,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.6709359288215637,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.7438930571079254,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 50,
+      "train_step_loss": 3.5255768299102783,
+      "gradient_norm_before_clipping": 1.8066328763961792,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.573395311832428,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.655100464820862,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 75,
+      "train_step_loss": 3.5704338550567627,
+      "gradient_norm_before_clipping": 1.0190023183822632,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.5565754175186157,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.640314817428589,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 100,
+      "train_step_loss": 3.524163246154785,
+      "gradient_norm_before_clipping": 0.8430706858634949,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.5482813119888306,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.635524034500122,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 125,
+      "train_step_loss": 3.5327489376068115,
+      "gradient_norm_before_clipping": 0.5315089225769043,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.541269600391388,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.631575435400009,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 150,
+      "train_step_loss": 3.5031533241271973,
+      "gradient_norm_before_clipping": 0.9520564675331116,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.535124123096466,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.6256102323532104,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 175,
+      "train_step_loss": 3.569125175476074,
+      "gradient_norm_before_clipping": 1.4766753911972046,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.5246386528015137,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.6234765350818634,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 200,
+      "train_step_loss": 3.580502986907959,
+      "gradient_norm_before_clipping": 1.5657511949539185,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.505291700363159,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.6065025329589844,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 225,
+      "train_step_loss": 3.49969482421875,
+      "gradient_norm_before_clipping": 0.8376024961471558,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.4935441613197327,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.6098863184452057,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 250,
+      "train_step_loss": 3.4163737297058105,
+      "gradient_norm_before_clipping": 0.48749926686286926,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.461364984512329,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5879566073417664,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 275,
+      "train_step_loss": 3.3777196407318115,
+      "gradient_norm_before_clipping": 1.0601634979248047,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.438107192516327,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.575729727745056,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 300,
+      "train_step_loss": 3.4236621856689453,
+      "gradient_norm_before_clipping": 0.8393170237541199,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.4165470600128174,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5610156059265137,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 325,
+      "train_step_loss": 3.4119930267333984,
+      "gradient_norm_before_clipping": 1.9688576459884644,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.4100579619407654,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5893574953079224,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 350,
+      "train_step_loss": 3.4337244033813477,
+      "gradient_norm_before_clipping": 1.5471290349960327,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.3851482272148132,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5560517609119415,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 375,
+      "train_step_loss": 3.3177309036254883,
+      "gradient_norm_before_clipping": 1.923534631729126,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.3875749111175537,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.549174517393112,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 400,
+      "train_step_loss": 3.415196180343628,
+      "gradient_norm_before_clipping": 1.5041539669036865,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.3734196424484253,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.545452117919922,
+        "cer": 1.0,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 1.0,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 425,
+      "train_step_loss": 3.2710001468658447,
+      "gradient_norm_before_clipping": 2.158010959625244,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.357926607131958,
+        "cer": 0.9958441558441559,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9949302915082383,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 0.9962825278810409,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 0.9918256130790191,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 0.9955849889624724,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 0.9948717948717949,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 0.9966101694915255,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5556026101112366,
+        "cer": 0.9982129180495277,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9950081896887918,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 0.9988109393579072,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 0.9977876106194691,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 0.9914675767918089,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 450,
+      "train_step_loss": 3.480726480484009,
+      "gradient_norm_before_clipping": 1.1077909469604492,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.351664960384369,
+        "cer": 0.9958441558441559,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9949302915082383,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 0.9962825278810409,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 0.9918256130790191,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 0.9955849889624724,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 0.9948717948717949,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 0.9966101694915255,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5582442581653595,
+        "cer": 0.9982129180495277,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9950081896887918,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 0.9988109393579072,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 0.9977876106194691,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 0.9914675767918089,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 475,
+      "train_step_loss": 3.392524480819702,
+      "gradient_norm_before_clipping": 2.11781644821167,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.3473079204559326,
+        "cer": 0.9958441558441559,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9949302915082383,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 0.9962825278810409,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 0.9918256130790191,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 0.9955849889624724,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 0.9948717948717949,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 0.9966101694915255,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.569343537092209,
+        "cer": 0.9982129180495277,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9950081896887918,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 0.9988109393579072,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 0.9977876106194691,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 0.9914675767918089,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    },
+    {
+      "step": 500,
+      "train_step_loss": 3.2567083835601807,
+      "gradient_norm_before_clipping": 0.8882403373718262,
+      "was_clipped": false,
+      "train": {
+        "loss": 3.32975035905838,
+        "cer": 0.9958441558441559,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9949302915082383,
+        "samples": 32,
+        "per_category": {
+          "laboratory": {
+            "samples": 5,
+            "cer": 0.9962825278810409,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 5,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 5,
+            "cer": 0.9918256130790191,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 6,
+            "cer": 0.9955849889624724,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 5,
+            "cer": 0.9948717948717949,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 6,
+            "cer": 0.9966101694915255,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "validation": {
+        "loss": 3.5623245239257812,
+        "cer": 0.9982129180495277,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.9950081896887918,
+        "samples": 64,
+        "per_category": {
+          "laboratory": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medical_narrative": {
+            "samples": 10,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "medication": {
+            "samples": 11,
+            "cer": 1.0,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "nursing": {
+            "samples": 11,
+            "cer": 0.9988109393579072,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "patient_data": {
+            "samples": 11,
+            "cer": 0.9977876106194691,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          },
+          "short_fields": {
+            "samples": 11,
+            "cer": 0.9914675767918089,
+            "exact_matches": 0,
+            "exact_match_rate": 0.0
+          }
+        }
+      },
+      "best_validation_cer": 0.9913198876691346,
+      "best_step": 1
+    }
+  ]
+}
