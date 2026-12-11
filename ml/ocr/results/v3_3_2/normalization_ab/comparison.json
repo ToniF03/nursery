@@ -1,0 +1,35 @@
+{
+  "experiment": "normalization_ab",
+  "dataset_version": "v3_3_2",
+  "configuration": {
+    "seed": 42,
+    "batch_size": 8,
+    "learning_rate": 0.0005,
+    "max_steps": 3000,
+    "evaluation_interval": 25,
+    "gradient_clip_norm": 5.0
+  },
+  "same_train_indices": true,
+  "same_validation_indices": true,
+  "same_batch_sequence": true,
+  "shared_layer_initialization": true,
+  "baseline": {
+    "best_step": 2950,
+    "train_cer": 0.0,
+    "validation_cer": 0.3357161092672964,
+    "validation_exact_matches": 0,
+    "validation_blank_ratio": 0.47235005069807345,
+    "validation_loss": 1.8811566829681396,
+    "clipping_ratio": 0.007666666666666666
+  },
+  "layer_norm": {
+    "best_step": 2950,
+    "train_cer": 0.0,
+    "validation_cer": 0.1981107990809293,
+    "validation_exact_matches": 0,
+    "validation_blank_ratio": 0.37773964589345604,
+    "validation_loss": 1.1026721745729446,
+    "clipping_ratio": 0.006
+  },
+  "validation_cer_delta_layer_norm_minus_baseline": -0.1376053101863671
+}

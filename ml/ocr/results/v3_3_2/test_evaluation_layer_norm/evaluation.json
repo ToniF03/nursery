@@ -1,0 +1,338 @@
+{
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\test.jsonl",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\normalization_ab\\layer_norm\\best_model.pt",
+  "overall": {
+    "samples": 1581,
+    "exact_matches": 6,
+    "exact_match_accuracy": 0.003795066413662239,
+    "reference_characters": 100555,
+    "character_errors": 19396,
+    "cer": 0.19288946347769878,
+    "substitutions": 8205,
+    "insertions": 1441,
+    "deletions": 9376,
+    "blank_steps": 119082,
+    "total_steps": 324661,
+    "blank_ratio": 0.36678874271932876,
+    "confusions": [
+      {
+        "reference": "m",
+        "prediction": "n",
+        "count": 235
+      },
+      {
+        "reference": "n",
+        "prediction": "m",
+        "count": 203
+      },
+      {
+        "reference": "6",
+        "prediction": "5",
+        "count": 114
+      },
+      {
+        "reference": "ä",
+        "prediction": "i",
+        "count": 113
+      },
+      {
+        "reference": "9",
+        "prediction": "0",
+        "count": 98
+      },
+      {
+        "reference": "n",
+        "prediction": "r",
+        "count": 98
+      },
+      {
+        "reference": "p",
+        "prediction": "o",
+        "count": 93
+      },
+      {
+        "reference": ".",
+        "prediction": " ",
+        "count": 85
+      },
+      {
+        "reference": "ü",
+        "prediction": "i",
+        "count": 85
+      },
+      {
+        "reference": "S",
+        "prediction": "E",
+        "count": 77
+      },
+      {
+        "reference": "W",
+        "prediction": "M",
+        "count": 75
+      },
+      {
+        "reference": "a",
+        "prediction": "e",
+        "count": 74
+      },
+      {
+        "reference": "a",
+        "prediction": "s",
+        "count": 73
+      },
+      {
+        "reference": "M",
+        "prediction": "i",
+        "count": 70
+      },
+      {
+        "reference": "a",
+        "prediction": "o",
+        "count": 67
+      },
+      {
+        "reference": "s",
+        "prediction": "e",
+        "count": 62
+      },
+      {
+        "reference": "0",
+        "prediction": " ",
+        "count": 61
+      },
+      {
+        "reference": "r",
+        "prediction": "n",
+        "count": 60
+      },
+      {
+        "reference": "g",
+        "prediction": "s",
+        "count": 60
+      },
+      {
+        "reference": "z",
+        "prediction": "s",
+        "count": 56
+      },
+      {
+        "reference": "ü",
+        "prediction": "u",
+        "count": 55
+      },
+      {
+        "reference": "m",
+        "prediction": "r",
+        "count": 55
+      },
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 50
+      },
+      {
+        "reference": "z",
+        "prediction": "2",
+        "count": 49
+      },
+      {
+        "reference": ";",
+        "prediction": ":",
+        "count": 49
+      },
+      {
+        "reference": "8",
+        "prediction": "3",
+        "count": 49
+      },
+      {
+        "reference": "e",
+        "prediction": "s",
+        "count": 49
+      },
+      {
+        "reference": "o",
+        "prediction": "a",
+        "count": 47
+      },
+      {
+        "reference": "e",
+        "prediction": "g",
+        "count": 47
+      },
+      {
+        "reference": "t",
+        "prediction": "g",
+        "count": 45
+      }
+    ]
+  },
+  "categories": {
+    "unknown": {
+      "samples": 1581,
+      "exact_matches": 6,
+      "exact_match_accuracy": 0.003795066413662239,
+      "reference_characters": 100555,
+      "character_errors": 19396,
+      "cer": 0.19288946347769878,
+      "substitutions": 8205,
+      "insertions": 1441,
+      "deletions": 9376,
+      "blank_steps": 119082,
+      "total_steps": 324661,
+      "blank_ratio": 0.36678874271932876,
+      "confusions": [
+        {
+          "reference": "m",
+          "prediction": "n",
+          "count": 235
+        },
+        {
+          "reference": "n",
+          "prediction": "m",
+          "count": 203
+        },
+        {
+          "reference": "6",
+          "prediction": "5",
+          "count": 114
+        },
+        {
+          "reference": "ä",
+          "prediction": "i",
+          "count": 113
+        },
+        {
+          "reference": "9",
+          "prediction": "0",
+          "count": 98
+        },
+        {
+          "reference": "n",
+          "prediction": "r",
+          "count": 98
+        },
+        {
+          "reference": "p",
+          "prediction": "o",
+          "count": 93
+        },
+        {
+          "reference": ".",
+          "prediction": " ",
+          "count": 85
+        },
+        {
+          "reference": "ü",
+          "prediction": "i",
+          "count": 85
+        },
+        {
+          "reference": "S",
+          "prediction": "E",
+          "count": 77
+        },
+        {
+          "reference": "W",
+          "prediction": "M",
+          "count": 75
+        },
+        {
+          "reference": "a",
+          "prediction": "e",
+          "count": 74
+        },
+        {
+          "reference": "a",
+          "prediction": "s",
+          "count": 73
+        },
+        {
+          "reference": "M",
+          "prediction": "i",
+          "count": 70
+        },
+        {
+          "reference": "a",
+          "prediction": "o",
+          "count": 67
+        },
+        {
+          "reference": "s",
+          "prediction": "e",
+          "count": 62
+        },
+        {
+          "reference": "0",
+          "prediction": " ",
+          "count": 61
+        },
+        {
+          "reference": "r",
+          "prediction": "n",
+          "count": 60
+        },
+        {
+          "reference": "g",
+          "prediction": "s",
+          "count": 60
+        },
+        {
+          "reference": "z",
+          "prediction": "s",
+          "count": 56
+        },
+        {
+          "reference": "ü",
+          "prediction": "u",
+          "count": 55
+        },
+        {
+          "reference": "m",
+          "prediction": "r",
+          "count": 55
+        },
+        {
+          "reference": ".",
+          "prediction": ",",
+          "count": 50
+        },
+        {
+          "reference": "z",
+          "prediction": "2",
+          "count": 49
+        },
+        {
+          "reference": ";",
+          "prediction": ":",
+          "count": 49
+        },
+        {
+          "reference": "8",
+          "prediction": "3",
+          "count": 49
+        },
+        {
+          "reference": "e",
+          "prediction": "s",
+          "count": 49
+        },
+        {
+          "reference": "o",
+          "prediction": "a",
+          "count": 47
+        },
+        {
+          "reference": "e",
+          "prediction": "g",
+          "count": 47
+        },
+        {
+          "reference": "t",
+          "prediction": "g",
+          "count": 45
+        }
+      ]
+    }
+  }
+}
