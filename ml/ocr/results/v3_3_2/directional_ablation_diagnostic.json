@@ -1,0 +1,1700 @@
+{
+  "experiment": "directional_ablation_padding_sensitivity",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\normalization_ab\\layer_norm\\best_model.pt",
+  "checkpoint_step": 2950,
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+  "guards": [
+    0,
+    8
+  ],
+  "modes": [
+    "full",
+    "forward_only",
+    "backward_only"
+  ],
+  "ablation_definition": "After the trained bidirectional LSTM, zero either the forward or backward half of the concatenated final representation before the unchanged classifier. This is inference-time ablation, not a separately trained unidirectional model.",
+  "summary": {
+    "full": {
+      "samples": 46,
+      "mean_abs_log_prob_diff": 0.042583837766078825,
+      "max_abs_log_prob_diff": 6.010215759277344,
+      "total_changed_argmax_steps": 52,
+      "total_valid_steps": 9821,
+      "changed_decoded_predictions": 19
+    },
+    "forward_only": {
+      "samples": 46,
+      "mean_abs_log_prob_diff": 0.011198372929356992,
+      "max_abs_log_prob_diff": 2.582834243774414,
+      "total_changed_argmax_steps": 32,
+      "total_valid_steps": 9821,
+      "changed_decoded_predictions": 11
+    },
+    "backward_only": {
+      "samples": 46,
+      "mean_abs_log_prob_diff": 0.025550938732719616,
+      "max_abs_log_prob_diff": 3.8244895935058594,
+      "total_changed_argmax_steps": 59,
+      "total_valid_steps": 9821,
+      "changed_decoded_predictions": 18
+    }
+  },
+  "samples": [
+    {
+      "dataset_index": 13,
+      "role": "changed",
+      "original_width": 706,
+      "valid_sequence_length": 176,
+      "reference": "Im Labor zeigte sich folgender Befund: CRP: 72,7 mg/l",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.06696366518735886,
+          "max_abs_log_prob_diff": 5.512027263641357,
+          "changed_argmax_steps": 2,
+          "valid_steps": 176,
+          "decoded_equal": false,
+          "prediction_0px": "Knm abor eigte sich folgender Befundl: : 2,7 mgl",
+          "prediction_8px": "Knm abor eigte sich folgender Befundl: k: 2,7 mgl"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.013728654943406582,
+          "max_abs_log_prob_diff": 1.2705583572387695,
+          "changed_argmax_steps": 1,
+          "valid_steps": 176,
+          "decoded_equal": true,
+          "prediction_0px": "Mnm aor eigte sih folgender Befundl: R: .2,.71 mgl",
+          "prediction_8px": "Mnm aor eigte sih folgender Befundl: R: .2,.71 mgl"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.037957701832056046,
+          "max_abs_log_prob_diff": 3.010225772857666,
+          "changed_argmax_steps": 3,
+          "valid_steps": 176,
+          "decoded_equal": false,
+          "prediction_0px": "n  abor eigte sich folgender Befundl:  HP: 2, 7  mg/1",
+          "prediction_8px": "n  abor eigte sich folgender Befundl:  HP: 2 7  mg/l"
+        }
+      }
+    },
+    {
+      "dataset_index": 51,
+      "role": "changed",
+      "original_width": 370,
+      "valid_sequence_length": 92,
+      "reference": "Abzeichnung: Jonas Vogel, 11.05.2023",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.11902712285518646,
+          "max_abs_log_prob_diff": 1.7171401977539062,
+          "changed_argmax_steps": 1,
+          "valid_steps": 92,
+          "decoded_equal": false,
+          "prediction_0px": "Abeiochnuna oee oae110.20",
+          "prediction_8px": "Abeiochnuna oee oae110. 0"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.04456810653209686,
+          "max_abs_log_prob_diff": 0.8209185600280762,
+          "changed_argmax_steps": 2,
+          "valid_steps": 92,
+          "decoded_equal": false,
+          "prediction_0px": "Abeihmuna omee ioael 1110. u",
+          "prediction_8px": "Abeihmuna omee ioael1110. u"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.06372808665037155,
+          "max_abs_log_prob_diff": 1.0556516647338867,
+          "changed_argmax_steps": 2,
+          "valid_steps": 92,
+          "decoded_equal": false,
+          "prediction_0px": "Abeichnuns onee ose0.0",
+          "prediction_8px": "Abeichnuns onee ode0a0"
+        }
+      }
+    },
+    {
+      "dataset_index": 54,
+      "role": "changed",
+      "original_width": 606,
+      "valid_sequence_length": 151,
+      "reference": "Im Labor zeigte sich folgender Befund: Glukose: 209 mg/dl",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.050750721246004105,
+          "max_abs_log_prob_diff": 2.173884391784668,
+          "changed_argmax_steps": 2,
+          "valid_steps": 151,
+          "decoded_equal": true,
+          "prediction_0px": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_8px": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.011315259151160717,
+          "max_abs_log_prob_diff": 0.7486352920532227,
+          "changed_argmax_steps": 3,
+          "valid_steps": 151,
+          "decoded_equal": false,
+          "prediction_0px": "Mm bor eilgte diohfolgender Beflurnd Cilukoe: 205 mgd",
+          "prediction_8px": "Mm bor eilgte diohfolgender Beflurnd Cilukoe: 205 mgdl"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0427151657640934,
+          "max_abs_log_prob_diff": 1.7141871452331543,
+          "changed_argmax_steps": 1,
+          "valid_steps": 151,
+          "decoded_equal": true,
+          "prediction_0px": "m abor beligte diochfolgender efund Glw kose: 20 mg/dl",
+          "prediction_8px": "m abor beligte diochfolgender efund Glw kose: 20 mg/dl"
+        }
+      }
+    },
+    {
+      "dataset_index": 61,
+      "role": "changed",
+      "original_width": 734,
+      "valid_sequence_length": 183,
+      "reference": "Die Untersuchung fand am 23.03.2020 um 05:30 Uhr im Pflegebereich statt.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.05024721845984459,
+          "max_abs_log_prob_diff": 2.2937655448913574,
+          "changed_argmax_steps": 1,
+          "valid_steps": 183,
+          "decoded_equal": false,
+          "prediction_0px": "Die untereuchuna endamn zzoumn sa Uhrin febereich stet.",
+          "prediction_8px": "Die untereuchuna end amn zzoumn sa Uhrin febereich stet."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.012678641825914383,
+          "max_abs_log_prob_diff": 1.3830814361572266,
+          "changed_argmax_steps": 0,
+          "valid_steps": 183,
+          "decoded_equal": true,
+          "prediction_0px": "Die Unteneuhuna end am .u um  Uhrin eflebereinh tet.",
+          "prediction_8px": "Die Unteneuhuna end am .u um  Uhrin eflebereinh tet."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.03385530412197113,
+          "max_abs_log_prob_diff": 1.036590576171875,
+          "changed_argmax_steps": 2,
+          "valid_steps": 183,
+          "decoded_equal": false,
+          "prediction_0px": "Die unteresuchun ndamn aSoooozSumn Sso Uhrin Gbebereich stet.",
+          "prediction_8px": "Die unteresuchun ndamn aoooozSumn Sso Uhrin Gbebereich stet."
+        }
+      }
+    },
+    {
+      "dataset_index": 65,
+      "role": "changed",
+      "original_width": 1484,
+      "valid_sequence_length": 371,
+      "reference": "Die Beschwerden sind unverändert geblieben. Eine Kontrolle ist am 08.04.2024 um 12:15 Uhr vorgesehen.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.021814975887537003,
+          "max_abs_log_prob_diff": 3.207080841064453,
+          "changed_argmax_steps": 1,
+          "valid_steps": 371,
+          "decoded_equal": true,
+          "prediction_0px": "Die Beschwerden sind uneräindert geblieben, ine ontrolle st am 0.04.2024 um 12:15 Uhr orgesehen.",
+          "prediction_8px": "Die Beschwerden sind uneräindert geblieben, ine ontrolle st am 0.04.2024 um 12:15 Uhr orgesehen."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.005417425651103258,
+          "max_abs_log_prob_diff": 1.1796255111694336,
+          "changed_argmax_steps": 0,
+          "valid_steps": 371,
+          "decoded_equal": true,
+          "prediction_0px": "Die Besh werden sind unerindert geblieben. 0ine iontrole st am 08.04.2024 um 12:15 Uhr eorgesehen.",
+          "prediction_8px": "Die Besh werden sind unerindert geblieben. 0ine iontrole st am 08.04.2024 um 12:15 Uhr eorgesehen."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.01355530321598053,
+          "max_abs_log_prob_diff": 1.946605920791626,
+          "changed_argmax_steps": 1,
+          "valid_steps": 371,
+          "decoded_equal": true,
+          "prediction_0px": "Die BeschwVerdensind unVeräindert gebbieben, ine Kontrolle st am 0.04.2024 um 12:15 hr orgesehen.",
+          "prediction_8px": "Die BeschwVerdensind unVeräindert gebbieben, ine Kontrolle st am 0.04.2024 um 12:15 hr orgesehen."
+        }
+      }
+    },
+    {
+      "dataset_index": 93,
+      "role": "changed",
+      "original_width": 1091,
+      "valid_sequence_length": 272,
+      "reference": "Rückmeldung im Spätdienst am 24.01.2023 um 21:30 Uhr: Trinkmenge wird selbstständig aufgenommen.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.006138123571872711,
+          "max_abs_log_prob_diff": 0.532233715057373,
+          "changed_argmax_steps": 1,
+          "valid_steps": 272,
+          "decoded_equal": true,
+          "prediction_0px": "Pitckmeldung inm Spätdienst am 24.00.202 um 23:30 Uhr: Trinkmenge uird selbststindig aufgenammen.",
+          "prediction_8px": "Pitckmeldung inm Spätdienst am 24.00.202 um 23:30 Uhr: Trinkmenge uird selbststindig aufgenammen."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.002009544987231493,
+          "max_abs_log_prob_diff": 0.2661302089691162,
+          "changed_argmax_steps": 0,
+          "valid_steps": 272,
+          "decoded_equal": true,
+          "prediction_0px": "Plikmeldung im Spätdienst am 24.00.20283 um 20.30 Uhr: Trinkmenge uird selststäindig aufgenommen.",
+          "prediction_8px": "Plikmeldung im Spätdienst am 24.00.20283 um 20.30 Uhr: Trinkmenge uird selststäindig aufgenommen."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0048154983669519424,
+          "max_abs_log_prob_diff": 0.2686440944671631,
+          "changed_argmax_steps": 1,
+          "valid_steps": 272,
+          "decoded_equal": true,
+          "prediction_0px": "Eisckmeldung im SäStdienst am 24.01.202 um 23:30 Uhr: rinHkmenge uwird sebbststäindlig aufgenammen.",
+          "prediction_8px": "Eisckmeldung im SäStdienst am 24.01.202 um 23:30 Uhr: rinHkmenge uwird sebbststäindlig aufgenammen."
+        }
+      }
+    },
+    {
+      "dataset_index": 146,
+      "role": "changed",
+      "original_width": 1064,
+      "valid_sequence_length": 266,
+      "reference": "Der Laborwert Hämoglobin wurde am 07.11.2023 mit 17,3 g/dl dokumentiert.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.02412944659590721,
+          "max_abs_log_prob_diff": 2.749502182006836,
+          "changed_argmax_steps": 1,
+          "valid_steps": 266,
+          "decoded_equal": true,
+          "prediction_0px": "Der aborwert inmngloblin wurde am 011.2023 mit 13 gdl dokumentiert.",
+          "prediction_8px": "Der aborwert inmngloblin wurde am 011.2023 mit 13 gdl dokumentiert."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.005897806957364082,
+          "max_abs_log_prob_diff": 1.0796537399291992,
+          "changed_argmax_steps": 1,
+          "valid_steps": 266,
+          "decoded_equal": true,
+          "prediction_0px": "Aer aorert ingloblin lurde am 07.11.20238 mit 17.3 gdl dokumentiert.",
+          "prediction_8px": "Aer aorert ingloblin lurde am 07.11.20238 mit 17.3 gdl dokumentiert."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.01688104122877121,
+          "max_abs_log_prob_diff": 1.8803977966308594,
+          "changed_argmax_steps": 1,
+          "valid_steps": 266,
+          "decoded_equal": true,
+          "prediction_0px": "Der aboorwert inmoglobin wurde am 011.2023 mit 1:3 gd dokumentiert.",
+          "prediction_8px": "Der aboorwert inmoglobin wurde am 011.2023 mit 1:3 gd dokumentiert."
+        }
+      }
+    },
+    {
+      "dataset_index": 178,
+      "role": "changed",
+      "original_width": 1070,
+      "valid_sequence_length": 267,
+      "reference": "Darreichungsform: Tablette für Cetirizin, dokumentiert am 13.03.2025",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.01123765204101801,
+          "max_abs_log_prob_diff": 1.6006526947021484,
+          "changed_argmax_steps": 1,
+          "valid_steps": 267,
+          "decoded_equal": false,
+          "prediction_0px": "Earreichungsform: ablette fir etirzin, dokumentiert am 13.03.2025",
+          "prediction_8px": "Earreichungsform: ablette fir etirzin, dokumentiert am 13.03.20255"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0053684283047914505,
+          "max_abs_log_prob_diff": 1.2922272682189941,
+          "changed_argmax_steps": 0,
+          "valid_steps": 267,
+          "decoded_equal": true,
+          "prediction_0px": "Darreithungsform: olette fir Cetirzin, dokumentiert am 13.03.20.25",
+          "prediction_8px": "Darreithungsform: olette fir Cetirzin, dokumentiert am 13.03.20.25"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.007192723918706179,
+          "max_abs_log_prob_diff": 1.0215158462524414,
+          "changed_argmax_steps": 0,
+          "valid_steps": 267,
+          "decoded_equal": true,
+          "prediction_0px": "arreichungsform: ablettefüir etdrdzoin, dokSumentiert am 13.03.2025",
+          "prediction_8px": "arreichungsform: ablettefüir etdrdzoin, dokSumentiert am 13.03.2025"
+        }
+      }
+    },
+    {
+      "dataset_index": 206,
+      "role": "changed",
+      "original_width": 129,
+      "valid_sequence_length": 32,
+      "reference": " geplant.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.18123258650302887,
+          "max_abs_log_prob_diff": 3.3745908737182617,
+          "changed_argmax_steps": 2,
+          "valid_steps": 32,
+          "decoded_equal": true,
+          "prediction_0px": "Bgeplant.",
+          "prediction_8px": "Bgeplant."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0385572612285614,
+          "max_abs_log_prob_diff": 1.0750617980957031,
+          "changed_argmax_steps": 0,
+          "valid_steps": 32,
+          "decoded_equal": true,
+          "prediction_0px": "Mgeplant.",
+          "prediction_8px": "Mgeplant."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.10342642664909363,
+          "max_abs_log_prob_diff": 1.9737043380737305,
+          "changed_argmax_steps": 1,
+          "valid_steps": 32,
+          "decoded_equal": true,
+          "prediction_0px": "geplant.",
+          "prediction_8px": "geplant."
+        }
+      }
+    },
+    {
+      "dataset_index": 228,
+      "role": "changed",
+      "original_width": 645,
+      "valid_sequence_length": 161,
+      "reference": "Die Untersuchung fand am 15.11.2021 um 08:45 Uhr in der Ambulanz statt.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.08172708749771118,
+          "max_abs_log_prob_diff": 5.259274005889893,
+          "changed_argmax_steps": 1,
+          "valid_steps": 161,
+          "decoded_equal": false,
+          "prediction_0px": "Die untersuchunufandam 1 1.202 um 04:45 Uhrin der mbulons satat",
+          "prediction_8px": "Die untersuchunufandam 1 1.202 um 04:45 Uhrin der mbulons satat."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.020417364314198494,
+          "max_abs_log_prob_diff": 1.7552032470703125,
+          "changed_argmax_steps": 0,
+          "valid_steps": 161,
+          "decoded_equal": true,
+          "prediction_0px": "Die untersuchlunufandam 1 1.202 um 04:45 Uhmrin der rmuons atot.",
+          "prediction_8px": "Die untersuchlunufandam 1 1.202 um 04:45 Uhmrin der rmuons atot."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.04096191003918648,
+          "max_abs_log_prob_diff": 3.119049549102783,
+          "changed_argmax_steps": 2,
+          "valid_steps": 161,
+          "decoded_equal": false,
+          "prediction_0px": "Die untersuSzchunufsandam 112022 um 01:4 Uhrn der mnbulons stasStr",
+          "prediction_8px": "Die untersuSzchunufsandam 112022 um 01:4 Uhrn der mnbulons sasSt."
+        }
+      }
+    },
+    {
+      "dataset_index": 318,
+      "role": "changed",
+      "original_width": 645,
+      "valid_sequence_length": 161,
+      "reference": "Der Befund vom 17.01.2023 liegt vor: Kreatinin: 0,5 mg/dl",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.04224849119782448,
+          "max_abs_log_prob_diff": 4.2930192947387695,
+          "changed_argmax_steps": 2,
+          "valid_steps": 161,
+          "decoded_equal": true,
+          "prediction_0px": "Der Befund aom .01.2023 iegt aor: ireatinin: 0, mg/dl",
+          "prediction_8px": "Der Befund aom .01.2023 iegt aor: ireatinin: 0, mg/dl"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.014995359815657139,
+          "max_abs_log_prob_diff": 1.5855960845947266,
+          "changed_argmax_steps": 1,
+          "valid_steps": 161,
+          "decoded_equal": false,
+          "prediction_0px": "Der Beflund aom 1 17.01.2028 iegt ao: ireatinin: 0., mgil",
+          "prediction_8px": "Der Beflund aom 1 17.01.2028 iegt ao: ireatinin: 0., mglil"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.02303004078567028,
+          "max_abs_log_prob_diff": 2.203925609588623,
+          "changed_argmax_steps": 1,
+          "valid_steps": 161,
+          "decoded_equal": true,
+          "prediction_0px": "Der BefSund om  .01.202 iegt Wor: reatinin: 0,9 mg/dl",
+          "prediction_8px": "Der BefSund om  .01.202 iegt Wor: reatinin: 0,9 mg/dl"
+        }
+      }
+    },
+    {
+      "dataset_index": 333,
+      "role": "changed",
+      "original_width": 1045,
+      "valid_sequence_length": 261,
+      "reference": "Der Laborwert Thrombozyten wurde am 20.06.2026 mit 109  /nl dokumentiert.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.017973370850086212,
+          "max_abs_log_prob_diff": 3.028470993041992,
+          "changed_argmax_steps": 1,
+          "valid_steps": 261,
+          "decoded_equal": false,
+          "prediction_0px": "Der aaruert 1hramazten urde am 20.05.2025 mit 00 hnl dkumentiert.",
+          "prediction_8px": "Der aaruert 1hramazten urde am 20.05.2025 mit 00 hl dkumentiert."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.005582205485552549,
+          "max_abs_log_prob_diff": 1.0446529388427734,
+          "changed_argmax_steps": 0,
+          "valid_steps": 261,
+          "decoded_equal": true,
+          "prediction_0px": "Der annruert 1imrammoten urde am 20.08.2025 mit 00 hml dokumentiert.",
+          "prediction_8px": "Der annruert 1imrammoten urde am 20.08.2025 mit 00 hml dokumentiert."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.010709499008953571,
+          "max_abs_log_prob_diff": 1.49540376663208,
+          "changed_argmax_steps": 1,
+          "valid_steps": 261,
+          "decoded_equal": false,
+          "prediction_0px": "Der aaruerthramazten urde am 200.0202 mit 000 hnl dakumemtiertr",
+          "prediction_8px": "Der aaruerthramazten urde am 200.0202 mit 000 hnl dakumemtiert"
+        }
+      }
+    },
+    {
+      "dataset_index": 350,
+      "role": "changed",
+      "original_width": 522,
+      "valid_sequence_length": 130,
+      "reference": "Der Befund vom 24.05.2025 liegt vor: CRP: 107,2 mg/l",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.03734498843550682,
+          "max_abs_log_prob_diff": 1.648507833480835,
+          "changed_argmax_steps": 2,
+          "valid_steps": 130,
+          "decoded_equal": false,
+          "prediction_0px": "Der efund aam 24.05.202 iegt war: 0PP: 102 mgll",
+          "prediction_8px": "Der efund aam 24.05.202 iegt war: 0PP: 102 mgl"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.01285154651850462,
+          "max_abs_log_prob_diff": 1.3779394626617432,
+          "changed_argmax_steps": 2,
+          "valid_steps": 130,
+          "decoded_equal": false,
+          "prediction_0px": "Mer efund wrarm 24.05.202 iegt wrar 05P 0i.,2 mgll",
+          "prediction_8px": "Mer efund wrarm 24.05.202 iegt wrar 05P 0i.,2. mgl"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.021834570914506912,
+          "max_abs_log_prob_diff": 1.0341172218322754,
+          "changed_argmax_steps": 3,
+          "valid_steps": 130,
+          "decoded_equal": true,
+          "prediction_0px": "Der eSund aam 24.0.202iegt ur: 0P: 102 mg/dl",
+          "prediction_8px": "Der eSund aam 24.0.202iegt ur: 0P: 102 mg/dl"
+        }
+      }
+    },
+    {
+      "dataset_index": 407,
+      "role": "changed",
+      "original_width": 1428,
+      "valid_sequence_length": 357,
+      "reference": "Im Vordergrund steht die Behandlung von Pneumonie; eine weitere Beobachtung ist für den 27.03.2023 um 08:00 Uhr geplant.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.02867026813328266,
+          "max_abs_log_prob_diff": 3.435847282409668,
+          "changed_argmax_steps": 1,
+          "valid_steps": 357,
+          "decoded_equal": true,
+          "prediction_0px": "Trm Kordergrurd steht die Behardlurg on reurrie eire eitere Bebachtung st ir der 27052025 urm äi00 Uhr geplart.",
+          "prediction_8px": "Trm Kordergrurd steht die Behardlurg on reurrie eire eitere Bebachtung st ir der 27052025 urm äi00 Uhr geplart."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.006558160297572613,
+          "max_abs_log_prob_diff": 1.5711021423339844,
+          "changed_argmax_steps": 2,
+          "valid_steps": 357,
+          "decoded_equal": false,
+          "prediction_0px": "Mrm Wordergrund steht die Behardlurg aor Preurrie eire eitere Beibtahtung ist ir der 27808.20257 urm 0ä8l0 Uhr getlart.",
+          "prediction_8px": "Mrm Wordergrund steht die Behardlurg aor Preurrie eire eitere Beibtahtung ist ir der 27808.20257 urm 0ä8l0 Uhr getliart."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.021718155592679977,
+          "max_abs_log_prob_diff": 2.250986099243164,
+          "changed_argmax_steps": 4,
+          "valid_steps": 357,
+          "decoded_equal": false,
+          "prediction_0px": "rm srdergrurd steht die Behardlurg son reursorie eire weitere Besbdbsachtung st iSrden 20202e urmn ooi00 Uhrgeslart.",
+          "prediction_8px": "rm srdergrurd steht die Behardlurg son reursorie eire weitere Besbdbsachtung st iSrden 20202e urmn Sooi00 Uhr geslart."
+        }
+      }
+    },
+    {
+      "dataset_index": 440,
+      "role": "changed",
+      "original_width": 181,
+      "valid_sequence_length": 45,
+      "reference": " möglich.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.17158596217632294,
+          "max_abs_log_prob_diff": 5.026915550231934,
+          "changed_argmax_steps": 1,
+          "valid_steps": 45,
+          "decoded_equal": true,
+          "prediction_0px": "Mglich.",
+          "prediction_8px": "Mglich."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.020714087411761284,
+          "max_abs_log_prob_diff": 0.8573322296142578,
+          "changed_argmax_steps": 0,
+          "valid_steps": 45,
+          "decoded_equal": true,
+          "prediction_0px": "Mniglich.",
+          "prediction_8px": "Mniglich."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.09854451566934586,
+          "max_abs_log_prob_diff": 2.809842348098755,
+          "changed_argmax_steps": 2,
+          "valid_steps": 45,
+          "decoded_equal": true,
+          "prediction_0px": "mogich.",
+          "prediction_8px": "mogich."
+        }
+      }
+    },
+    {
+      "dataset_index": 447,
+      "role": "changed",
+      "original_width": 852,
+      "valid_sequence_length": 213,
+      "reference": "Darreichungsform: Tablette für Bisoprolol, dokumentiert am 08.06.2020",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.04918791353702545,
+          "max_abs_log_prob_diff": 3.9431533813476562,
+          "changed_argmax_steps": 2,
+          "valid_steps": 213,
+          "decoded_equal": false,
+          "prediction_0px": "Krretachungeforn ab üette ur tsopr u , dakunent tert am 9, . 2020",
+          "prediction_8px": "Krretachungeforn ab üette ur tsopr u 0, dakunent tert am 9, . 202"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.01628100872039795,
+          "max_abs_log_prob_diff": 1.4260931015014648,
+          "changed_argmax_steps": 2,
+          "valid_steps": 213,
+          "decoded_equal": false,
+          "prediction_0px": "Moarretiashungefeon ab uette üur teapra ü ü. dakunent tert ar 16. -o. 2024",
+          "prediction_8px": "Moarretiashungefeon ab uette üur teapra ü ü. dakunent tert ar 16. -o. 20246"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.025994043797254562,
+          "max_abs_log_prob_diff": 1.9118385314941406,
+          "changed_argmax_steps": 1,
+          "valid_steps": 213,
+          "decoded_equal": true,
+          "prediction_0px": "Erretachungeforn ab Sette ur atsopro uo, dawkunent tert an , . 202",
+          "prediction_8px": "Erretachungeforn ab Sette ur atsopro uo, dawkunent tert an , . 202"
+        }
+      }
+    },
+    {
+      "dataset_index": 451,
+      "role": "changed",
+      "original_width": 508,
+      "valid_sequence_length": 127,
+      "reference": "Emma Krüger, Geburtsdatum 11.09.2026",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.042298324406147,
+          "max_abs_log_prob_diff": 2.8307390213012695,
+          "changed_argmax_steps": 1,
+          "valid_steps": 127,
+          "decoded_equal": true,
+          "prediction_0px": "Emma rlger, Geburtsdatum 11.0.2025",
+          "prediction_8px": "Emma rlger, Geburtsdatum 11.0.2025"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.011268014088273048,
+          "max_abs_log_prob_diff": 1.4221038818359375,
+          "changed_argmax_steps": 1,
+          "valid_steps": 127,
+          "decoded_equal": true,
+          "prediction_0px": "Dmma rlger, eburtdatum 11.0.20.25",
+          "prediction_8px": "Dmma rlger, eburtdatum 11.0.20.25"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.03249518945813179,
+          "max_abs_log_prob_diff": 2.138784408569336,
+          "changed_argmax_steps": 1,
+          "valid_steps": 127,
+          "decoded_equal": true,
+          "prediction_0px": "Bmma rüger, Geburtsdatum 11.0.2025",
+          "prediction_8px": "Bmma rüger, Geburtsdatum 11.0.2025"
+        }
+      }
+    },
+    {
+      "dataset_index": 541,
+      "role": "changed",
+      "original_width": 1276,
+      "valid_sequence_length": 319,
+      "reference": "Übergabe an den Nachtdienst am 05.08.2020 um 22:15 Uhr: Patient berichtet über besseren Schlaf.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.022158192470669746,
+          "max_abs_log_prob_diff": 3.428647041320801,
+          "changed_argmax_steps": 1,
+          "valid_steps": 319,
+          "decoded_equal": true,
+          "prediction_0px": "Dergebe an den eiechtdienst am 0.0.2020 um 21 Uhr Patient erichtet über eseseren chla.",
+          "prediction_8px": "Dergebe an den eiechtdienst am 0.0.2020 um 21 Uhr Patient erichtet über eseseren chla."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.006719321012496948,
+          "max_abs_log_prob_diff": 1.5787086486816406,
+          "changed_argmax_steps": 1,
+          "valid_steps": 319,
+          "decoded_equal": true,
+          "prediction_0px": "Mergee an den eehtdienset earm 0.08.2020 um 2:1 Uhr 4Patient erihtet üenr eeeeren hlaf.",
+          "prediction_8px": "Mergee an den eehtdienset earm 0.08.2020 um 2:1 Uhr 4Patient erihtet üenr eeeeren hlaf."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.013886426575481892,
+          "max_abs_log_prob_diff": 1.7189044952392578,
+          "changed_argmax_steps": 4,
+          "valid_steps": 319,
+          "decoded_equal": false,
+          "prediction_0px": "bergbe an den VGaechtdienst am 0.0.2020 umn 21Uhr atient BerdiMchtet uber esseren chla.",
+          "prediction_8px": "bergbe an den VGaechtdienst am 0.0.2020 umn 21Uhr atient BerdiMchtet uber Beseseren chla."
+        }
+      }
+    },
+    {
+      "dataset_index": 552,
+      "role": "changed",
+      "original_width": 1062,
+      "valid_sequence_length": 265,
+      "reference": "Übergabe an den Nachtdienst am 16.05.2023 um 21:45 Uhr: Allgemeinzustand unverändert.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0371738076210022,
+          "max_abs_log_prob_diff": 3.22029447555542,
+          "changed_argmax_steps": 1,
+          "valid_steps": 265,
+          "decoded_equal": true,
+          "prediction_0px": "Dbergabe an den achtdienst am 1.05.2023 um 21e45 Uhr: 4lgemeinzustand unerindert.",
+          "prediction_8px": "Dbergabe an den achtdienst am 1.05.2023 um 21e45 Uhr: 4lgemeinzustand unerindert."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0069890096783638,
+          "max_abs_log_prob_diff": 1.0638327598571777,
+          "changed_argmax_steps": 1,
+          "valid_steps": 265,
+          "decoded_equal": false,
+          "prediction_0px": "D bergabe an den lahtdienst am 1.05.2023 um 2 1e45 Uhr 4lgemeinzustand umerindert.",
+          "prediction_8px": "D bergabe an den lahtdienst am 1.05.2023 um 2 1e45 Uhr 4lgemeinzustand umnerindert."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.026082927361130714,
+          "max_abs_log_prob_diff": 1.9280438423156738,
+          "changed_argmax_steps": 1,
+          "valid_steps": 265,
+          "decoded_equal": true,
+          "prediction_0px": "bergabe an den Vachtdienst am 1.05.202Sl um 213:45 Uhr: 4gemeinzustand unerändert.",
+          "prediction_8px": "bergabe an den Vachtdienst am 1.05.202Sl um 213:45 Uhr: 4gemeinzustand unerändert."
+        }
+      }
+    },
+    {
+      "dataset_index": 569,
+      "role": "changed",
+      "original_width": 638,
+      "valid_sequence_length": 159,
+      "reference": "Abzeichnung: Sarah Werner, 08.10.2022",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.04004398360848427,
+          "max_abs_log_prob_diff": 3.4291725158691406,
+          "changed_argmax_steps": 1,
+          "valid_steps": 159,
+          "decoded_equal": true,
+          "prediction_0px": "Azeichnung: arah erner. 08.10.2022",
+          "prediction_8px": "Azeichnung: arah erner. 08.10.2022"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.011814014054834843,
+          "max_abs_log_prob_diff": 1.4316520690917969,
+          "changed_argmax_steps": 0,
+          "valid_steps": 159,
+          "decoded_equal": true,
+          "prediction_0px": "Dzeichnung: arah erner. 08.10.20.22",
+          "prediction_8px": "Dzeichnung: arah erner. 08.10.20.22"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.022089654579758644,
+          "max_abs_log_prob_diff": 2.3865647315979004,
+          "changed_argmax_steps": 0,
+          "valid_steps": 159,
+          "decoded_equal": true,
+          "prediction_0px": "Abzeichnung: arah Vermer. 010.2022",
+          "prediction_8px": "Abzeichnung: arah Vermer. 010.2022"
+        }
+      }
+    },
+    {
+      "dataset_index": 689,
+      "role": "changed",
+      "original_width": 728,
+      "valid_sequence_length": 182,
+      "reference": "Packungsgröße: 60 Stück, Amoxicillin 1000 mg Hartkapsel",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.06384674459695816,
+          "max_abs_log_prob_diff": 4.215075969696045,
+          "changed_argmax_steps": 1,
+          "valid_steps": 182,
+          "decoded_equal": false,
+          "prediction_0px": "Pasckungsgre: 10 Stüsk, moioin 1000 mg artkapsell",
+          "prediction_8px": "Pasckungsgre: 10 Stüsk, moioin 1000 mg artkapsel"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.011508569121360779,
+          "max_abs_log_prob_diff": 1.129054069519043,
+          "changed_argmax_steps": 0,
+          "valid_steps": 182,
+          "decoded_equal": true,
+          "prediction_0px": "Pahkunggsgre: 0 Stlk., 4mokiin 1000 mg heartkapsel",
+          "prediction_8px": "Pahkunggsgre: 0 Stlk., 4mokiin 1000 mg heartkapsel"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.039456017315387726,
+          "max_abs_log_prob_diff": 2.009525775909424,
+          "changed_argmax_steps": 2,
+          "valid_steps": 182,
+          "decoded_equal": false,
+          "prediction_0px": "PascdkungsgrSbe: :0 Stüsk: moMiobin1000 mg artdkapsedd",
+          "prediction_8px": "PascdkungsgrSbe: :0 Stüsk: moMiobin1000 mg artdkapsed"
+        }
+      }
+    },
+    {
+      "dataset_index": 758,
+      "role": "changed",
+      "original_width": 956,
+      "valid_sequence_length": 239,
+      "reference": "Rückmeldung: Weitere Beobachtung erforderlich, erfasst am 11.01.2026",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.04127533361315727,
+          "max_abs_log_prob_diff": 4.877758979797363,
+          "changed_argmax_steps": 1,
+          "valid_steps": 239,
+          "decoded_equal": false,
+          "prediction_0px": "Kuckmeldung: Weitere Beobachtung erforderioch, erfasst am 1.0.20255",
+          "prediction_8px": "Kuckmeldung: Weitere Beobachtung erforderioch, erfasst am 1.0.2025"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0118222301825881,
+          "max_abs_log_prob_diff": 2.0356292724609375,
+          "changed_argmax_steps": 0,
+          "valid_steps": 239,
+          "decoded_equal": true,
+          "prediction_0px": "Pukmeldadung: eitere Beobachtung erforderioh, erfasst am 1.0.202",
+          "prediction_8px": "Pukmeldadung: eitere Beobachtung erforderioh, erfasst am 1.0.202"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.021090466529130936,
+          "max_abs_log_prob_diff": 2.433112621307373,
+          "changed_argmax_steps": 2,
+          "valid_steps": 239,
+          "decoded_equal": false,
+          "prediction_0px": "Kusbkmeldung: Weitere Beobachtung erforderich, erfasst am 11.0.202/55",
+          "prediction_8px": "Kusbkmeldung: Weitere Beobachtung erforderich, erfasst am 11.0.202/551"
+        }
+      }
+    },
+    {
+      "dataset_index": 865,
+      "role": "changed",
+      "original_width": 893,
+      "valid_sequence_length": 223,
+      "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 12.06.2024 um 15:00 Uhr vorgesehen.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0325993113219738,
+          "max_abs_log_prob_diff": 3.774158477783203,
+          "changed_argmax_steps": 1,
+          "valid_steps": 223,
+          "decoded_equal": true,
+          "prediction_0px": "De Beschwerden oben usennmmen Uhe Kontrolle ist am 12.0.2024um 10 Uhr eorsehen.",
+          "prediction_8px": "De Beschwerden oben usennmmen Uhe Kontrolle ist am 12.0.2024um 10 Uhr eorsehen."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.00670733954757452,
+          "max_abs_log_prob_diff": 1.0664806365966797,
+          "changed_argmax_steps": 0,
+          "valid_steps": 223,
+          "decoded_equal": true,
+          "prediction_0px": "De Besherden oben usennmmen SUne iontrolle iot am 12.0.2024 um 1550 Uhr eorsehen.",
+          "prediction_8px": "De Besherden oben usennmmen SUne iontrolle iot am 12.0.2024 um 1550 Uhr eorsehen."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.014721966348588467,
+          "max_abs_log_prob_diff": 2.173769950866699,
+          "changed_argmax_steps": 1,
+          "valid_steps": 223,
+          "decoded_equal": true,
+          "prediction_0px": "Die BeschBerden oben ausenonmmen Zhe Kontrolle KsSt am 12.0..2024um 0 Uhr eorsehen.",
+          "prediction_8px": "Die BeschBerden oben ausenonmmen Zhe Kontrolle KsSt am 12.0..2024um 0 Uhr eorsehen."
+        }
+      }
+    },
+    {
+      "dataset_index": 928,
+      "role": "changed",
+      "original_width": 1424,
+      "valid_sequence_length": 356,
+      "reference": "Übergabe an den Frühdienst am 28.01.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.019041620194911957,
+          "max_abs_log_prob_diff": 3.000324249267578,
+          "changed_argmax_steps": 2,
+          "valid_steps": 356,
+          "decoded_equal": false,
+          "prediction_0px": "Terggge gn gegen Trghgiegngf gn gg122 gn gg15 hr lghrgnggfnghne eileeige erfgg;",
+          "prediction_8px": "Terggge gn gegen Trghgiegngf gn gg122 gn gg15 hr lghrgnggfnghne eileeige erfgg."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.004661655519157648,
+          "max_abs_log_prob_diff": 1.160501480102539,
+          "changed_argmax_steps": 1,
+          "valid_steps": 356,
+          "decoded_equal": false,
+          "prediction_0px": "Aeerggge gn gen Trfingieng gern 25.2.2 gumn g15. hr lgkhrgngggfnghne elileefige eermfglg;",
+          "prediction_8px": "Aeerggge gn gen Trfingieng gern 25.2.2 gumn g15. hr lgkhrgngggfnghne elileefige eermfglg"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.012754770927131176,
+          "max_abs_log_prob_diff": 2.150141716003418,
+          "changed_argmax_steps": 0,
+          "valid_steps": 356,
+          "decoded_equal": true,
+          "prediction_0px": "gerggge gn g1gn Trghgdiegngf gn gg1gggg n g1 hr ,ghr nggfhnghne gideeig rfgg.",
+          "prediction_8px": "gerggge gn g1gn Trghgdiegngf gn gg1gggg n g1 hr ,ghr nggfhnghne gideeig rfgg."
+        }
+      }
+    },
+    {
+      "dataset_index": 940,
+      "role": "changed",
+      "original_width": 464,
+      "valid_sequence_length": 116,
+      "reference": "Leon Schneider, Geburtsdatum 14.10.2026",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.10096094012260437,
+          "max_abs_log_prob_diff": 4.421690940856934,
+          "changed_argmax_steps": 2,
+          "valid_steps": 116,
+          "decoded_equal": false,
+          "prediction_0px": "Deosnscheider, seburtsedatum 14.10.2032",
+          "prediction_8px": "Deosnschmeider, seburtsedatum 14.1.2032"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.02958715707063675,
+          "max_abs_log_prob_diff": 1.8412303924560547,
+          "changed_argmax_steps": 0,
+          "valid_steps": 116,
+          "decoded_equal": true,
+          "prediction_0px": "Deen shmeider. Weburtsedatum 14.13.208.2",
+          "prediction_8px": "Deen shmeider. Weburtsedatum 14.13.208.2"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.041470032185316086,
+          "max_abs_log_prob_diff": 2.013364791870117,
+          "changed_argmax_steps": 4,
+          "valid_steps": 116,
+          "decoded_equal": false,
+          "prediction_0px": "BeocnWchheider, seburtsdsatumn14:1o.2o2/8",
+          "prediction_8px": "BeocnWchheider, seburtsdsatumn14:1o.2o2/d8"
+        }
+      }
+    },
+    {
+      "dataset_index": 1098,
+      "role": "changed",
+      "original_width": 1116,
+      "valid_sequence_length": 279,
+      "reference": "Rückmeldung im Frühdienst am 15.06.2024 um 06:00 Uhr: Allgemeinzustand unverändert.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.029278095811605453,
+          "max_abs_log_prob_diff": 3.286832571029663,
+          "changed_argmax_steps": 1,
+          "valid_steps": 279,
+          "decoded_equal": true,
+          "prediction_0px": "Tusckmeldungim Trühdienst am 15.0.2024 um 0800 Uhr: 4lgemeinzustand umwerandert.",
+          "prediction_8px": "Tusckmeldungim Trühdienst am 15.0.2024 um 0800 Uhr: 4lgemeinzustand umwerandert."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.005914677865803242,
+          "max_abs_log_prob_diff": 1.0695996284484863,
+          "changed_argmax_steps": 1,
+          "valid_steps": 279,
+          "decoded_equal": true,
+          "prediction_0px": "Plkmeldung inm Trilündienst am 15.0.2024 um 0800 Uhr: 4lgemeinzustarnd umnwerndert.",
+          "prediction_8px": "Plkmeldung inm Trilündienst am 15.0.2024 um 0800 Uhr: 4lgemeinzustarnd umnwerndert."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.019960464909672737,
+          "max_abs_log_prob_diff": 1.6999444961547852,
+          "changed_argmax_steps": 1,
+          "valid_steps": 279,
+          "decoded_equal": true,
+          "prediction_0px": "EüSsWkmedungm rüchdienst am 5.05.2024 um 0300 Uhr: 4lgemeinzustand um werandert.",
+          "prediction_8px": "EüSsWkmedungm rüchdienst am 5.05.2024 um 0300 Uhr: 4lgemeinzustand um werandert."
+        }
+      }
+    },
+    {
+      "dataset_index": 1140,
+      "role": "changed",
+      "original_width": 821,
+      "valid_sequence_length": 205,
+      "reference": "Verordnet wurde Bisoprolol 5 mg Tablette, Beginn am 06.05.2020.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.020049525424838066,
+          "max_abs_log_prob_diff": 2.9776487350463867,
+          "changed_argmax_steps": 1,
+          "valid_steps": 205,
+          "decoded_equal": true,
+          "prediction_0px": "Verordnet weurde isoprolol mg ablette, Beginn am 05.05.2020.",
+          "prediction_8px": "Verordnet weurde isoprolol mg ablette, Beginn am 05.05.2020."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.004539423156529665,
+          "max_abs_log_prob_diff": 0.8364753723144531,
+          "changed_argmax_steps": 0,
+          "valid_steps": 205,
+          "decoded_equal": true,
+          "prediction_0px": "Werordnet weurde isoprolol5 mg alette. eginn am 05.05.2020.",
+          "prediction_8px": "Werordnet weurde isoprolol5 mg alette. eginn am 05.05.2020."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.011030753143131733,
+          "max_abs_log_prob_diff": 1.5722761154174805,
+          "changed_argmax_steps": 1,
+          "valid_steps": 205,
+          "decoded_equal": true,
+          "prediction_0px": "erordhnet wurde isoprolod1 mg ablette Beginn am 05.0.2020.",
+          "prediction_8px": "erordhnet wurde isoprolod1 mg ablette Beginn am 05.0.2020."
+        }
+      }
+    },
+    {
+      "dataset_index": 1182,
+      "role": "changed",
+      "original_width": 1192,
+      "valid_sequence_length": 298,
+      "reference": "Im Vordergrund steht die Behandlung von Arthrose; eine ärztliche Rücksprache ist für den 23.02.2020 um 14:15 Uhr geplant.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.03494700416922569,
+          "max_abs_log_prob_diff": 3.2072877883911133,
+          "changed_argmax_steps": 2,
+          "valid_steps": 298,
+          "decoded_equal": true,
+          "prediction_0px": "Dm ardergrund teht die Behandlung an Krthrse eine rztiche üitlkesprache st ür den 20.02.2020 um 415 Uhr geplart.",
+          "prediction_8px": "Dm ardergrund teht die Behandlung an Krthrse eine rztiche üitlkesprache st ür den 20.02.2020 um 415 Uhr geplart."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.00576268183067441,
+          "max_abs_log_prob_diff": 0.9858551025390625,
+          "changed_argmax_steps": 2,
+          "valid_steps": 298,
+          "decoded_equal": true,
+          "prediction_0px": "Mm aordengrund teht die Behearndlung an erthrse eine inztihe Püikesprahe st ür der 2.02.2020 um 415 Uhr geplart.",
+          "prediction_8px": "Mm aordengrund teht die Behearndlung an erthrse eine inztihe Püikesprahe st ür der 2.02.2020 um 415 Uhr geplart."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.025866126641631126,
+          "max_abs_log_prob_diff": 1.9827916622161865,
+          "changed_argmax_steps": 2,
+          "valid_steps": 298,
+          "decoded_equal": false,
+          "prediction_0px": "m ardergrund Steht die Behandlung an Krtchrse, eine rztbiche uSdlKsprsche st ur dem 2 0.02.2020u um  :15 hr gepdlant.",
+          "prediction_8px": "m ardergrund Steht die Behandlung an Krtchrse, eine rztbiche uSdlKsprsche st ur dem 2 0.02.2020u um  :15 hr gepblant."
+        }
+      }
+    },
+    {
+      "dataset_index": 1266,
+      "role": "changed",
+      "original_width": 1053,
+      "valid_sequence_length": 263,
+      "reference": "Darreichungsform: Filmtablette für Simvastatin, dokumentiert am 12.08.2026",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.03415636345744133,
+          "max_abs_log_prob_diff": 5.895367622375488,
+          "changed_argmax_steps": 1,
+          "valid_steps": 263,
+          "decoded_equal": false,
+          "prediction_0px": "Sareichungsfomm: Filmtablette üur im astatin, dokumentient am12.038.2025",
+          "prediction_8px": "Sareichungsfomm: Filmtablette üur im astatin, dokumentient am12.038.20255"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.006641650106757879,
+          "max_abs_log_prob_diff": 1.7688846588134766,
+          "changed_argmax_steps": 0,
+          "valid_steps": 263,
+          "decoded_equal": true,
+          "prediction_0px": "Sarmreichlungsfomm: Filmtalette flnr im astatin, dokumentient am 1.2.08.2025",
+          "prediction_8px": "Sarmreichlungsfomm: Filmtalette flnr im astatin, dokumentient am 1.2.08.2025"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.02086574211716652,
+          "max_abs_log_prob_diff": 3.2284765243530273,
+          "changed_argmax_steps": 2,
+          "valid_steps": 263,
+          "decoded_equal": false,
+          "prediction_0px": "amreichungsfomm: Zilimtablette urim  astatin, dokumentiet am12.03.2025r",
+          "prediction_8px": "amreichungsfomm: Zilimtablette urim  astatin, dokumentiet am12.03.20255"
+        }
+      }
+    },
+    {
+      "dataset_index": 1300,
+      "role": "changed",
+      "original_width": 700,
+      "valid_sequence_length": 175,
+      "reference": "Versichertenstatus: Selbstzahler, Fall 993650",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0404127798974514,
+          "max_abs_log_prob_diff": 3.334916114807129,
+          "changed_argmax_steps": 2,
+          "valid_steps": 175,
+          "decoded_equal": true,
+          "prediction_0px": "Mersichertenstatus: Belbstzahler Tal 03330",
+          "prediction_8px": "Mersichertenstatus: Belbstzahler Tal 03330"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.020644651725888252,
+          "max_abs_log_prob_diff": 1.6853795051574707,
+          "changed_argmax_steps": 3,
+          "valid_steps": 175,
+          "decoded_equal": true,
+          "prediction_0px": "Mersicherteenstatus: Telstzahler Tal 088888",
+          "prediction_8px": "Mersicherteenstatus: Telstzahler Tal 088888"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.022456761449575424,
+          "max_abs_log_prob_diff": 1.6917510032653809,
+          "changed_argmax_steps": 2,
+          "valid_steps": 175,
+          "decoded_equal": false,
+          "prediction_0px": "ersichertenstatus: Bedlbstzahler adl 330",
+          "prediction_8px": "ersichertenstatus: Bedlbstzahler adl 3330"
+        }
+      }
+    },
+    {
+      "dataset_index": 1354,
+      "role": "changed",
+      "original_width": 464,
+      "valid_sequence_length": 116,
+      "reference": "Abzeichnung: Julia Lange, 22.02.2025",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0447140708565712,
+          "max_abs_log_prob_diff": 3.581801176071167,
+          "changed_argmax_steps": 1,
+          "valid_steps": 116,
+          "decoded_equal": true,
+          "prediction_0px": "Abzeichnung: ulisa uange.2.02.2025",
+          "prediction_8px": "Abzeichnung: ulisa uange.2.02.2025"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.018293682485818863,
+          "max_abs_log_prob_diff": 1.7710466384887695,
+          "changed_argmax_steps": 1,
+          "valid_steps": 116,
+          "decoded_equal": true,
+          "prediction_0px": "Abzeihnung: ulie uange.2.02.2025",
+          "prediction_8px": "Abzeihnung: ulie uange.2.02.2025"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.02890646457672119,
+          "max_abs_log_prob_diff": 2.355146884918213,
+          "changed_argmax_steps": 2,
+          "valid_steps": 116,
+          "decoded_equal": false,
+          "prediction_0px": "AbzbBeichnung: uliKa ange.2.02.2025",
+          "prediction_8px": "AbzbBeichnung: uliKa ange.2.022025"
+        }
+      }
+    },
+    {
+      "dataset_index": 1429,
+      "role": "changed",
+      "original_width": 1079,
+      "valid_sequence_length": 269,
+      "reference": "Die Untersuchung fand am 15.03.2024 um 13:15 Uhr in der Ambulanz statt.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0049570403061807156,
+          "max_abs_log_prob_diff": 0.5655241012573242,
+          "changed_argmax_steps": 2,
+          "valid_steps": 269,
+          "decoded_equal": false,
+          "prediction_0px": "Die ntersuchung foand am 15.03.2024 um 13: 15 hr in der mbulanz statt",
+          "prediction_8px": "Die ntersuchung foand am 15.03.2024 um 13: 15 hr in der mbulanz statt."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0015978383598849177,
+          "max_abs_log_prob_diff": 0.2717475891113281,
+          "changed_argmax_steps": 1,
+          "valid_steps": 269,
+          "decoded_equal": false,
+          "prediction_0px": "Die ntersuthung fond dam 15.03.20.24 um 13: 15 Uhr in der 4mbulanz statt",
+          "prediction_8px": "Die ntersuthung fond dam 15.03.20.24 um 13: 15 Uhr in der 4mbulanz statt."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0029823407530784607,
+          "max_abs_log_prob_diff": 0.257243275642395,
+          "changed_argmax_steps": 1,
+          "valid_steps": 269,
+          "decoded_equal": false,
+          "prediction_0px": "Die ntersuchung foand am 11.03.2024 um 13: 15 hr in der mbulanzstatt",
+          "prediction_8px": "Die ntersuchung foand am 11.03.2024 um 13: 15 hr in der mbulanzstatt."
+        }
+      }
+    },
+    {
+      "dataset_index": 1436,
+      "role": "changed",
+      "original_width": 730,
+      "valid_sequence_length": 182,
+      "reference": "Rückmeldung: Nahrungsaufnahme teilweise erfolgt, erfasst am 15.01.2022",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.05350533500313759,
+          "max_abs_log_prob_diff": 4.161162376403809,
+          "changed_argmax_steps": 3,
+          "valid_steps": 182,
+          "decoded_equal": false,
+          "prediction_0px": "Ku melung achrungsaufnachmre tel eise erfolgt, erfast am 10.202",
+          "prediction_8px": "Ku melung achrungsaufnachme tel eise erfolgt, erfast am 100.202."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0169893279671669,
+          "max_abs_log_prob_diff": 2.21517276763916,
+          "changed_argmax_steps": 2,
+          "valid_steps": 182,
+          "decoded_equal": true,
+          "prediction_0px": "Mou:hmelung ahrungsaufinahme teleise erflgt. erfast am 130.202.",
+          "prediction_8px": "Mou:hmelung ahrungsaufinahme teleise erflgt. erfast am 130.202."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0348159596323967,
+          "max_abs_log_prob_diff": 2.3756637573242188,
+          "changed_argmax_steps": 0,
+          "valid_steps": 182,
+          "decoded_equal": true,
+          "prediction_0px": " ucHmelung achrungsaufmachUe teil,eise erfolgSt, erfast am 00202",
+          "prediction_8px": " ucHmelung achrungsaufmachUe teil,eise erfolgSt, erfast am 00202"
+        }
+      }
+    },
+    {
+      "dataset_index": 1437,
+      "role": "changed",
+      "original_width": 1410,
+      "valid_sequence_length": 352,
+      "reference": "Nahrungsaufnahme: nicht erfolgt; Unterstützung angeboten, erfasst am 12.04.2022 um 02:00 Uhr",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.011265939101576805,
+          "max_abs_log_prob_diff": 0.9677886962890625,
+          "changed_argmax_steps": 1,
+          "valid_steps": 352,
+          "decoded_equal": false,
+          "prediction_0px": "Pahrungsaufahme: micht erfolgt: nterstützung angeboten, erfasst am 12.04.2022 um 0200  Uhr",
+          "prediction_8px": "Pahrungsaufahme: micht erfolgt: nterstützung angeboten, erfasst am 12.04.2022 um 0200 Uhr"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.002256859326735139,
+          "max_abs_log_prob_diff": 0.6211004257202148,
+          "changed_argmax_steps": 0,
+          "valid_steps": 352,
+          "decoded_equal": true,
+          "prediction_0px": "Miarungsaufahme: micht erfolgt: änterstützung angebten. erfasst am 12.04.20.22 um 0200 Uh",
+          "prediction_8px": "Miarungsaufahme: micht erfolgt: änterstützung angebten. erfasst am 12.04.20.22 um 0200 Uh"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.009696584194898605,
+          "max_abs_log_prob_diff": 0.9585208892822266,
+          "changed_argmax_steps": 1,
+          "valid_steps": 352,
+          "decoded_equal": false,
+          "prediction_0px": "Hahrungasaufahme: micht erfolgt: terstützung angeboten, erfasst am12.04.2022 um 0200 hr",
+          "prediction_8px": "Hahrungasaufahme: micht erfolgt: terstützung angeboten, erfasst am12.04.2022 um 0200 Uhr"
+        }
+      }
+    },
+    {
+      "dataset_index": 1442,
+      "role": "changed",
+      "original_width": 1410,
+      "valid_sequence_length": 352,
+      "reference": "Nahrungsaufnahme: nicht erfolgt; Unterstützung angeboten, erfasst am 20.06.2020 um 19:15 Uhr",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.011701948940753937,
+          "max_abs_log_prob_diff": 0.969273567199707,
+          "changed_argmax_steps": 1,
+          "valid_steps": 352,
+          "decoded_equal": false,
+          "prediction_0px": "Pahrungsaufahme: micht erfolgt: nterstützung angeboten, erfasst am 20.0.2020 um 11  Uhr",
+          "prediction_8px": "Pahrungsaufahme: micht erfolgt: nterstützung angeboten, erfasst am 20.0.2020 um 11 Uhr"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0028884082566946745,
+          "max_abs_log_prob_diff": 0.6072149276733398,
+          "changed_argmax_steps": 1,
+          "valid_steps": 352,
+          "decoded_equal": true,
+          "prediction_0px": "Miarungsaufahme: micht erfolgt: änterstützung angebten. erfasst am 20.0.20.20 um 11 Uh",
+          "prediction_8px": "Miarungsaufahme: micht erfolgt: änterstützung angebten. erfasst am 20.0.20.20 um 11 Uh"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.009748876094818115,
+          "max_abs_log_prob_diff": 0.9444637298583984,
+          "changed_argmax_steps": 0,
+          "valid_steps": 352,
+          "decoded_equal": true,
+          "prediction_0px": "Hahrungasaufahme: micht erfolgt: terstützung angeboten, erfasst am 20.0.2020 um1 Uhr",
+          "prediction_8px": "Hahrungasaufahme: micht erfolgt: terstützung angeboten, erfasst am 20.0.2020 um1 Uhr"
+        }
+      }
+    },
+    {
+      "dataset_index": 1494,
+      "role": "changed",
+      "original_width": 1224,
+      "valid_sequence_length": 306,
+      "reference": "Im Labor zeigte sich folgender Befund: Hämoglobin: 17,1 g/dl",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.016098055988550186,
+          "max_abs_log_prob_diff": 3.0124120712280273,
+          "changed_argmax_steps": 2,
+          "valid_steps": 306,
+          "decoded_equal": false,
+          "prediction_0px": "Gm uabor 2eigte sich folgender Befund: äinglobin : 11 1 g dll",
+          "prediction_8px": "Gm uabor 2eigte sich folgender Befund: äinglobin : 11 1 g dl."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.007345893420279026,
+          "max_abs_log_prob_diff": 1.4523334503173828,
+          "changed_argmax_steps": 1,
+          "valid_steps": 306,
+          "decoded_equal": true,
+          "prediction_0px": "Am uabor 24eigte sih Tfolgendeer Cefund: äinglobin :. 1 1. 1 g dl.",
+          "prediction_8px": "Am uabor 24eigte sih Tfolgendeer Cefund: äinglobin :. 1 1. 1 g dl."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.007085076533257961,
+          "max_abs_log_prob_diff": 2.0558836460113525,
+          "changed_argmax_steps": 2,
+          "valid_steps": 306,
+          "decoded_equal": false,
+          "prediction_0px": "n uabor eigte sich folgender efSund: äinglobin :11g dll",
+          "prediction_8px": "n uabor eigte sich folgender efSund: äinglobin :11g dl."
+        }
+      }
+    },
+    {
+      "dataset_index": 1516,
+      "role": "changed",
+      "original_width": 688,
+      "valid_sequence_length": 172,
+      "reference": "Der Laborwert Thrombozyten wurde am 01.05.2021 mit 254  /nl dokumentiert.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.06884744018316269,
+          "max_abs_log_prob_diff": 4.953775405883789,
+          "changed_argmax_steps": 1,
+          "valid_steps": 172,
+          "decoded_equal": false,
+          "prediction_0px": "Der bsrert hrombz ten wurde am 01.0.202mit 254 n dkumentiert.",
+          "prediction_8px": "Der bsrert hrombz ten wurde am 01.0.202mit 254 n dkumentier."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.011074160225689411,
+          "max_abs_log_prob_diff": 1.374380111694336,
+          "changed_argmax_steps": 0,
+          "valid_steps": 172,
+          "decoded_equal": true,
+          "prediction_0px": "Der ebsnrert mrmbz:; pen wurde am 00.0.2021mit 254 ml dkumentiert.",
+          "prediction_8px": "Der ebsnrert mrmbz:; pen wurde am 00.0.2021mit 254 ml dkumentiert."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.043688222765922546,
+          "max_abs_log_prob_diff": 2.8726730346679688,
+          "changed_argmax_steps": 2,
+          "valid_steps": 172,
+          "decoded_equal": true,
+          "prediction_0px": "Der sbsprer hrombz  ten wurde am 010.202 mit 254  nMdwkumentier.",
+          "prediction_8px": "Der sbsprer hrombz  ten wurde am 010.202 mit 254  nMdwkumentier."
+        }
+      }
+    },
+    {
+      "dataset_index": 1563,
+      "role": "changed",
+      "original_width": 576,
+      "valid_sequence_length": 144,
+      "reference": "Im Labor zeigte sich folgender Befund: Natrium: 141,5 mmol/l",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.12604255974292755,
+          "max_abs_log_prob_diff": 6.010215759277344,
+          "changed_argmax_steps": 1,
+          "valid_steps": 144,
+          "decoded_equal": true,
+          "prediction_0px": "Tn ur seiate i lugender efund atrun 141 m",
+          "prediction_8px": "Tn ur seiate i lugender efund atrun 141 m"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.03677894547581673,
+          "max_abs_log_prob_diff": 2.582834243774414,
+          "changed_argmax_steps": 1,
+          "valid_steps": 144,
+          "decoded_equal": false,
+          "prediction_0px": "Mn ur elgte nik :l:ender efun arun 14i.6 mu",
+          "prediction_8px": "Mn ur elgte nik :l:ender efun arun 14i. mu"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.07728515565395355,
+          "max_abs_log_prob_diff": 3.8244895935058594,
+          "changed_argmax_steps": 0,
+          "valid_steps": 144,
+          "decoded_equal": true,
+          "prediction_0px": " n abr seiate aia  zl,genBer Befund atrun 141 m",
+          "prediction_8px": " n abr seiate aia  zl,genBer Befund atrun 141 m"
+        }
+      }
+    },
+    {
+      "dataset_index": 88,
+      "role": "control",
+      "original_width": 547,
+      "valid_sequence_length": 136,
+      "reference": "Lisa Schwarz, Geburtsdatum 17.07.2024",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.009605453349649906,
+          "max_abs_log_prob_diff": 0.9779033660888672,
+          "changed_argmax_steps": 0,
+          "valid_steps": 136,
+          "decoded_equal": true,
+          "prediction_0px": "Muisa Schwearz, Beburtsdeatum 17.07.2024",
+          "prediction_8px": "Muisa Schwearz, Beburtsdeatum 17.07.2024"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0036393480841070414,
+          "max_abs_log_prob_diff": 0.5461869239807129,
+          "changed_argmax_steps": 0,
+          "valid_steps": 136,
+          "decoded_equal": true,
+          "prediction_0px": "Muisa Shwearz. C8eburtsdeatum 17.07.2024",
+          "prediction_8px": "Muisa Shwearz. C8eburtsdeatum 17.07.2024"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.004926716908812523,
+          "max_abs_log_prob_diff": 0.3632664680480957,
+          "changed_argmax_steps": 0,
+          "valid_steps": 136,
+          "decoded_equal": true,
+          "prediction_0px": "sa SchwKarz:, Geburtsdsatum 1.0.2024",
+          "prediction_8px": "sa SchwKarz:, Geburtsdsatum 1.0.2024"
+        }
+      }
+    },
+    {
+      "dataset_index": 142,
+      "role": "control",
+      "original_width": 486,
+      "valid_sequence_length": 121,
+      "reference": "David Richter, Geburtsdatum 13.10.2020",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.020797081291675568,
+          "max_abs_log_prob_diff": 1.3536767959594727,
+          "changed_argmax_steps": 0,
+          "valid_steps": 121,
+          "decoded_equal": true,
+          "prediction_0px": "Daid Pichter; Geburtsdatum 13.10.2020",
+          "prediction_8px": "Daid Pichter; Geburtsdatum 13.10.2020"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.007515384815633297,
+          "max_abs_log_prob_diff": 0.9998953342437744,
+          "changed_argmax_steps": 0,
+          "valid_steps": 121,
+          "decoded_equal": true,
+          "prediction_0px": "Slid Pfihter; Oeburtsdatum 13.10.2020",
+          "prediction_8px": "Slid Pfihter; Oeburtsdatum 13.10.2020"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.015830520540475845,
+          "max_abs_log_prob_diff": 0.6858549118041992,
+          "changed_argmax_steps": 1,
+          "valid_steps": 121,
+          "decoded_equal": true,
+          "prediction_0px": "Daid ichtBer, Geburtsdatum 3.10.2020",
+          "prediction_8px": "Daid ichtBer, Geburtsdatum 3.10.2020"
+        }
+      }
+    },
+    {
+      "dataset_index": 161,
+      "role": "control",
+      "original_width": 651,
+      "valid_sequence_length": 162,
+      "reference": "Im Labor zeigte sich folgender Befund: Glukose: 223 mg/dl",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.010509970597922802,
+          "max_abs_log_prob_diff": 0.4937314987182617,
+          "changed_argmax_steps": 0,
+          "valid_steps": 162,
+          "decoded_equal": true,
+          "prediction_0px": "Z ubor eüaste ch   asender efund oukoe 2 a 10.",
+          "prediction_8px": "Z ubor eüaste ch   asender efund oukoe 2 a 10."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.002913203788921237,
+          "max_abs_log_prob_diff": 0.22330379486083984,
+          "changed_argmax_steps": 0,
+          "valid_steps": 162,
+          "decoded_equal": true,
+          "prediction_0px": "D ubr euate oh m : aender efund 0uke 2  ma 10.",
+          "prediction_8px": "D ubr euate oh m : aender efund 0uke 2  ma 10."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0069896322675049305,
+          "max_abs_log_prob_diff": 0.32436513900756836,
+          "changed_argmax_steps": 1,
+          "valid_steps": 162,
+          "decoded_equal": false,
+          "prediction_0px": "Z abor Bebaste ch fK Gasender efund ouKkobe 22S 130",
+          "prediction_8px": "Z abor Bebaste ch fK Gasender efund ouKkobe 22S a130"
+        }
+      }
+    },
+    {
+      "dataset_index": 163,
+      "role": "control",
+      "original_width": 875,
+      "valid_sequence_length": 218,
+      "reference": "Verordnet wurde Ramipril 2,5 mg Tablette, Beginn am 15.07.2021.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.0035452183801680803,
+          "max_abs_log_prob_diff": 0.38955020904541016,
+          "changed_argmax_steps": 0,
+          "valid_steps": 218,
+          "decoded_equal": true,
+          "prediction_0px": "Berordnet wurde amiri 2,35 mg ablette, Beginn am 135.07.2021.",
+          "prediction_8px": "Berordnet wurde amiri 2,35 mg ablette, Beginn am 135.07.2021."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0010040963534265757,
+          "max_abs_log_prob_diff": 0.2107830047607422,
+          "changed_argmax_steps": 0,
+          "valid_steps": 218,
+          "decoded_equal": true,
+          "prediction_0px": "Berordnet ilurde mamiri 2.38 mg Fablette., BSeginn am 135.07.2021.",
+          "prediction_8px": "Berordnet ilurde mamiri 2.38 mg Fablette., BSeginn am 135.07.2021."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.0027967423666268587,
+          "max_abs_log_prob_diff": 0.23298883438110352,
+          "changed_argmax_steps": 0,
+          "valid_steps": 218,
+          "decoded_equal": true,
+          "prediction_0px": "BBerordHnet wurde amiSri 215 mg ablette, Beginn am 11.0.2021.",
+          "prediction_8px": "BBerordHnet wurde amiSri 215 mg ablette, Beginn am 11.0.2021."
+        }
+      }
+    },
+    {
+      "dataset_index": 189,
+      "role": "control",
+      "original_width": 1055,
+      "valid_sequence_length": 263,
+      "reference": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 21.03.2024 um 08:45 Uhr vorgesehen.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.00557721359655261,
+          "max_abs_log_prob_diff": 0.40857934951782227,
+          "changed_argmax_steps": 0,
+          "valid_steps": 263,
+          "decoded_equal": true,
+          "prediction_0px": "Die Beschwerden haben sdich gebesert, Sine Kontrole ist am 2.03.2024 um 8:45 Uhr rorgesehen.",
+          "prediction_8px": "Die Beschwerden haben sdich gebesert, Sine Kontrole ist am 2.03.2024 um 8:45 Uhr rorgesehen."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.001380060100927949,
+          "max_abs_log_prob_diff": 0.2112102508544922,
+          "changed_argmax_steps": 0,
+          "valid_steps": 263,
+          "decoded_equal": true,
+          "prediction_0px": "Die Beshwerden haben aich gebesert. Bine Kontrole ist am 2. 03.20.24 um 8:46 Uhr rorgesehen.",
+          "prediction_8px": "Die Beshwerden haben aich gebesert. Bine Kontrole ist am 2. 03.20.24 um 8:46 Uhr rorgesehen."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.004474007990211248,
+          "max_abs_log_prob_diff": 0.24942398071289062,
+          "changed_argmax_steps": 0,
+          "valid_steps": 263,
+          "decoded_equal": true,
+          "prediction_0px": "DieBeschwerden haben sdich gebesert, ine Kontroleist am 2.0.2024 um 8:45 Uhr orgesehen.",
+          "prediction_8px": "DieBeschwerden haben sdich gebesert, ine Kontroleist am 2.0.2024 um 8:45 Uhr orgesehen."
+        }
+      }
+    },
+    {
+      "dataset_index": 191,
+      "role": "control",
+      "original_width": 546,
+      "valid_sequence_length": 136,
+      "reference": "Versichertenstatus: gesetzlich versichert, Fall 693024",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.03001624345779419,
+          "max_abs_log_prob_diff": 1.2254352569580078,
+          "changed_argmax_steps": 0,
+          "valid_steps": 136,
+          "decoded_equal": true,
+          "prediction_0px": "Persichertenstatus: getdich ersichert, Pal03024",
+          "prediction_8px": "Persichertenstatus: getdich ersichert, Pal03024"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.013416535221040249,
+          "max_abs_log_prob_diff": 0.8649978637695312,
+          "changed_argmax_steps": 1,
+          "valid_steps": 136,
+          "decoded_equal": false,
+          "prediction_0px": "Derichertensttus: getdich ersichert. Pal.03024",
+          "prediction_8px": "Derichertensttus: get dich ersichert. Pal.03024"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.01873522810637951,
+          "max_abs_log_prob_diff": 0.7686257362365723,
+          "changed_argmax_steps": 0,
+          "valid_steps": 136,
+          "decoded_equal": true,
+          "prediction_0px": "ersichertenstatus: getdlich ersichert al03024",
+          "prediction_8px": "ersichertenstatus: getdlich ersichert al03024"
+        }
+      }
+    },
+    {
+      "dataset_index": 198,
+      "role": "control",
+      "original_width": 1316,
+      "valid_sequence_length": 329,
+      "reference": "Rückmeldung: Weitere Beobachtung erforderlich, erfasst am 25.02.2020",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.013219606131315231,
+          "max_abs_log_prob_diff": 2.3172101974487305,
+          "changed_argmax_steps": 0,
+          "valid_steps": 329,
+          "decoded_equal": true,
+          "prediction_0px": "Kiokmel dung: eitere Beobachtung erforderlich, erfasst am 25. 02.2020",
+          "prediction_8px": "Kiokmel dung: eitere Beobachtung erforderlich, erfasst am 25. 02.2020"
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.004820114467293024,
+          "max_abs_log_prob_diff": 1.1855783462524414,
+          "changed_argmax_steps": 0,
+          "valid_steps": 329,
+          "decoded_equal": true,
+          "prediction_0px": "Miiommel dung: eitere Beobahtung erforderlich. erfasst am 25. 02.2020",
+          "prediction_8px": "Miiommel dung: eitere Beobahtung erforderlich. erfasst am 25. 02.2020"
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.008260970003902912,
+          "max_abs_log_prob_diff": 1.4151453971862793,
+          "changed_argmax_steps": 0,
+          "valid_steps": 329,
+          "decoded_equal": true,
+          "prediction_0px": "KSokmeldung: eitere Bebachtung erforderlich, erfasst am 25.02.2020",
+          "prediction_8px": "KSokmeldung: eitere Bebachtung erforderlich, erfasst am 25.02.2020"
+        }
+      }
+    },
+    {
+      "dataset_index": 209,
+      "role": "control",
+      "original_width": 879,
+      "valid_sequence_length": 219,
+      "reference": "Die Beschwerden sind unverändert geblieben. Eine Kontrolle ist am 28.10.2026 um 09:00 Uhr vorgesehen.",
+      "modes": {
+        "full": {
+          "mean_abs_log_prob_diff": 0.009931739419698715,
+          "max_abs_log_prob_diff": 0.538999080657959,
+          "changed_argmax_steps": 0,
+          "valid_steps": 219,
+          "decoded_equal": true,
+          "prediction_0px": "De Bech erden indunerndert sebieben he ontroile st am 20.2026 um 090:0 hr soersehen.",
+          "prediction_8px": "De Bech erden indunerndert sebieben he ontroile st am 20.2026 um 090:0 hr soersehen."
+        },
+        "forward_only": {
+          "mean_abs_log_prob_diff": 0.0016900392947718501,
+          "max_abs_log_prob_diff": 0.32936573028564453,
+          "changed_argmax_steps": 0,
+          "valid_steps": 219,
+          "decoded_equal": true,
+          "prediction_0px": "De Besh erden aindunerdndert ebüieben Tne iontroie st am 260.2026 um 0980 Umr oergsehen.",
+          "prediction_8px": "De Besh erden aindunerdndert ebüieben Tne iontroie st am 260.2026 um 0980 Umr oergsehen."
+        },
+        "backward_only": {
+          "mean_abs_log_prob_diff": 0.007973396219313145,
+          "max_abs_log_prob_diff": 0.3091163635253906,
+          "changed_argmax_steps": 0,
+          "valid_steps": 219,
+          "decoded_equal": true,
+          "prediction_0px": "Die Bech erden chndunerndert sebieben he ontrzbilest am20.026 um 0:0 Uhr sersehe.",
+          "prediction_8px": "Die Bech erden chndunerndert sebieben he ontrzbilest am20.026 um 0:0 Uhr sersehe."
+        }
+      }
+    }
+  ]
+}

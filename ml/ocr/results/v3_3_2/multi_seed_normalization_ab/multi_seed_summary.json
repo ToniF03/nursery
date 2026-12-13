@@ -1,0 +1,207 @@
+{
+  "experiment": "multi_seed_normalization_ab",
+  "dataset_version": "v3_3_2",
+  "configuration": {
+    "seeds": [
+      42,
+      123,
+      456,
+      789
+    ],
+    "batch_size": 8,
+    "learning_rate": 0.0005,
+    "epochs": 3,
+    "gradient_clip_norm": 5.0,
+    "train_samples": 7139,
+    "validation_samples": 1570,
+    "steps_per_model_per_seed": 2679,
+    "test_split_used": false
+  },
+  "methodology": {
+    "same_full_train_split": true,
+    "same_full_validation_split": true,
+    "same_batch_sequence_within_each_seed_pair": true,
+    "shared_initialization_within_each_seed_pair": true,
+    "independent_initializations_between_seeds": true,
+    "seed_42_reused_from_existing_full_dataset_ab": true,
+    "group_and_template_family_leakage_checked": true,
+    "selection_metric": "minimum validation CER across epochs"
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "baseline": {
+        "best_epoch": 3,
+        "train_cer": 0.018187580459713637,
+        "validation_cer": 0.022967422165416175,
+        "validation_wer": 0.1499639509733237,
+        "validation_exact_matches": 419,
+        "validation_loss": 0.11434888776130737,
+        "validation_blank_ratio": 0.5981369163880003
+      },
+      "layer_norm": {
+        "best_epoch": 3,
+        "train_cer": 0.0009139240755117483,
+        "validation_cer": 0.003229488843140507,
+        "validation_wer": 0.02220620043258832,
+        "validation_exact_matches": 1295,
+        "validation_loss": 0.016703426941137786,
+        "validation_blank_ratio": 0.6030773231098561
+      },
+      "validation_cer_delta_layer_norm_minus_baseline": -0.019737933322275667,
+      "validation_wer_delta_layer_norm_minus_baseline": -0.1277577505407354
+    },
+    {
+      "seed": 123,
+      "baseline": {
+        "best_epoch": 3,
+        "train_cer": 0.984787586355998,
+        "validation_cer": 0.9828671226327652,
+        "validation_wer": 1.0,
+        "validation_exact_matches": 0,
+        "validation_loss": 3.462305263349205,
+        "validation_blank_ratio": 0.9904275840383139
+      },
+      "layer_norm": {
+        "best_epoch": 3,
+        "train_cer": 0.0012701579221493923,
+        "validation_cer": 0.003453894412301328,
+        "validation_wer": 0.024369142033165106,
+        "validation_exact_matches": 1274,
+        "validation_loss": 0.019375043782957232,
+        "validation_blank_ratio": 0.5836180466950069
+      },
+      "validation_cer_delta_layer_norm_minus_baseline": -0.9794132282204638,
+      "validation_wer_delta_layer_norm_minus_baseline": -0.9756308579668349
+    },
+    {
+      "seed": 456,
+      "baseline": {
+        "best_epoch": 2,
+        "train_cer": 0.9846745742391336,
+        "validation_cer": 0.9828573658688886,
+        "validation_wer": 1.0,
+        "validation_exact_matches": 0,
+        "validation_loss": 3.472790263716582,
+        "validation_blank_ratio": 0.990506195161183
+      },
+      "layer_norm": {
+        "best_epoch": 3,
+        "train_cer": 0.0005060977407403768,
+        "validation_cer": 0.0031904617876342776,
+        "validation_wer": 0.02357606344628695,
+        "validation_exact_matches": 1292,
+        "validation_loss": 0.013418911280596902,
+        "validation_blank_ratio": 0.5779278108011683
+      },
+      "validation_cer_delta_layer_norm_minus_baseline": -0.9796669040812543,
+      "validation_wer_delta_layer_norm_minus_baseline": -0.9764239365537131
+    },
+    {
+      "seed": 789,
+      "baseline": {
+        "best_epoch": 2,
+        "train_cer": 0.9847138828015213,
+        "validation_cer": 0.982915906452148,
+        "validation_wer": 1.0,
+        "validation_exact_matches": 0,
+        "validation_loss": 3.4715386855374475,
+        "validation_blank_ratio": 0.990506195161183
+      },
+      "layer_norm": {
+        "best_epoch": 3,
+        "train_cer": 0.002282353403630146,
+        "validation_cer": 0.004888138702155269,
+        "validation_wer": 0.0501802451333814,
+        "validation_exact_matches": 1192,
+        "validation_loss": 0.02066214340294053,
+        "validation_blank_ratio": 0.5912040200518833
+      },
+      "validation_cer_delta_layer_norm_minus_baseline": -0.9780277677499927,
+      "validation_wer_delta_layer_norm_minus_baseline": -0.9498197548666186
+    }
+  ],
+  "statistics": {
+    "baseline_validation_cer": {
+      "mean": 0.7429019542798045,
+      "std_population": 0.41565439650679226,
+      "std_sample": 0.47995635542609594,
+      "min": 0.022967422165416175,
+      "max": 0.982915906452148,
+      "values": [
+        0.022967422165416175,
+        0.9828671226327652,
+        0.9828573658688886,
+        0.982915906452148
+      ]
+    },
+    "layer_norm_validation_cer": {
+      "mean": 0.0036904959363078457,
+      "std_population": 0.0006987292332404542,
+      "std_sample": 0.0008068230218040741,
+      "min": 0.0031904617876342776,
+      "max": 0.004888138702155269,
+      "values": [
+        0.003229488843140507,
+        0.003453894412301328,
+        0.0031904617876342776,
+        0.004888138702155269
+      ]
+    },
+    "baseline_validation_wer": {
+      "mean": 0.7874909877433309,
+      "std_population": 0.3680764062948281,
+      "std_sample": 0.42501802451333814,
+      "min": 0.1499639509733237,
+      "max": 1.0,
+      "values": [
+        0.1499639509733237,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "layer_norm_validation_wer": {
+      "mean": 0.030082912761355444,
+      "std_population": 0.01162896845731777,
+      "std_sample": 0.013427976138460163,
+      "min": 0.02220620043258832,
+      "max": 0.0501802451333814,
+      "values": [
+        0.02220620043258832,
+        0.024369142033165106,
+        0.02357606344628695,
+        0.0501802451333814
+      ]
+    },
+    "paired_cer_delta_layer_norm_minus_baseline": {
+      "mean": -0.7392114583434966,
+      "std_population": 0.41538870184502247,
+      "std_sample": 0.4796495576571058,
+      "min": -0.9796669040812543,
+      "max": -0.019737933322275667,
+      "values": [
+        -0.019737933322275667,
+        -0.9794132282204638,
+        -0.9796669040812543,
+        -0.9780277677499927
+      ]
+    },
+    "paired_wer_delta_layer_norm_minus_baseline": {
+      "mean": -0.7574080749819756,
+      "std_population": 0.36368630585253575,
+      "std_sample": 0.4199487731690842,
+      "min": -0.9764239365537131,
+      "max": -0.1277577505407354,
+      "values": [
+        -0.1277577505407354,
+        -0.9756308579668349,
+        -0.9764239365537131,
+        -0.9498197548666186
+      ]
+    },
+    "layer_norm_cer_wins": 4,
+    "baseline_cer_wins": 0,
+    "ties": 0
+  }
+}

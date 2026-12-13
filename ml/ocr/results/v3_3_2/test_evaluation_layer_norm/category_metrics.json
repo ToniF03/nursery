@@ -1,22 +1,27 @@
 {
   "unknown": {
-    "samples": 1581,
-    "exact_matches": 6,
-    "exact_match_accuracy": 0.003795066413662239,
-    "reference_characters": 100555,
-    "character_errors": 19396,
-    "cer": 0.19288946347769878,
-    "substitutions": 8205,
-    "insertions": 1441,
-    "deletions": 9376,
-    "blank_steps": 119082,
-    "total_steps": 324661,
-    "blank_ratio": 0.36678874271932876,
+    "samples": 1570,
+    "exact_matches": 0,
+    "exact_match_accuracy": 0.0,
+    "reference_characters": 102493,
+    "character_errors": 20498,
+    "cer": 0.19999414594167406,
+    "substitutions": 9062,
+    "insertions": 1526,
+    "deletions": 9531,
+    "blank_steps": 122075,
+    "total_steps": 330742,
+    "blank_ratio": 0.36909433939445246,
     "confusions": [
       {
         "reference": "m",
         "prediction": "n",
-        "count": 235
+        "count": 213
+      },
+      {
+        "reference": "ü",
+        "prediction": "i",
+        "count": 206
       },
       {
         "reference": "n",
@@ -26,142 +31,137 @@
       {
         "reference": "6",
         "prediction": "5",
-        "count": 114
+        "count": 167
       },
       {
-        "reference": "ä",
-        "prediction": "i",
-        "count": 113
+        "reference": "c",
+        "prediction": "s",
+        "count": 133
       },
       {
-        "reference": "9",
-        "prediction": "0",
-        "count": 98
+        "reference": "ü",
+        "prediction": "u",
+        "count": 123
+      },
+      {
+        "reference": "a",
+        "prediction": "e",
+        "count": 115
       },
       {
         "reference": "n",
         "prediction": "r",
-        "count": 98
-      },
-      {
-        "reference": "p",
-        "prediction": "o",
-        "count": 93
+        "count": 112
       },
       {
         "reference": ".",
         "prediction": " ",
-        "count": 85
+        "count": 107
       },
       {
-        "reference": "ü",
-        "prediction": "i",
-        "count": 85
+        "reference": "9",
+        "prediction": "0",
+        "count": 100
       },
       {
-        "reference": "S",
-        "prediction": "E",
-        "count": 77
+        "reference": "g",
+        "prediction": "a",
+        "count": 87
       },
       {
-        "reference": "W",
-        "prediction": "M",
+        "reference": "o",
+        "prediction": "a",
         "count": 75
       },
       {
-        "reference": "a",
-        "prediction": "e",
-        "count": 74
-      },
-      {
-        "reference": "a",
+        "reference": "g",
         "prediction": "s",
         "count": 73
       },
       {
-        "reference": "M",
-        "prediction": "i",
-        "count": 70
+        "reference": ";",
+        "prediction": ":",
+        "count": 72
+      },
+      {
+        "reference": "F",
+        "prediction": "P",
+        "count": 68
+      },
+      {
+        "reference": "a",
+        "prediction": "g",
+        "count": 66
       },
       {
         "reference": "a",
         "prediction": "o",
-        "count": 67
+        "count": 65
       },
       {
-        "reference": "s",
-        "prediction": "e",
-        "count": 62
+        "reference": "8",
+        "prediction": "3",
+        "count": 63
       },
       {
-        "reference": "0",
-        "prediction": " ",
+        "reference": "e",
+        "prediction": "g",
         "count": 61
       },
       {
         "reference": "r",
         "prediction": "n",
-        "count": 60
+        "count": 59
       },
       {
-        "reference": "g",
-        "prediction": "s",
-        "count": 60
+        "reference": "I",
+        "prediction": "M",
+        "count": 59
+      },
+      {
+        "reference": "R",
+        "prediction": "P",
+        "count": 58
       },
       {
         "reference": "z",
         "prediction": "s",
+        "count": 57
+      },
+      {
+        "reference": "V",
+        "prediction": "B",
+        "count": 57
+      },
+      {
+        "reference": "s",
+        "prediction": "e",
         "count": 56
       },
       {
-        "reference": "ü",
+        "reference": "0",
+        "prediction": " ",
+        "count": 55
+      },
+      {
+        "reference": "L",
         "prediction": "u",
         "count": 55
       },
       {
-        "reference": "m",
-        "prediction": "r",
+        "reference": "U",
+        "prediction": "u",
         "count": 55
       },
       {
-        "reference": ".",
-        "prediction": ",",
-        "count": 50
+        "reference": "n",
+        "prediction": "h",
+        "count": 54
       },
       {
-        "reference": "z",
-        "prediction": "2",
-        "count": 49
-      },
-      {
-        "reference": ";",
-        "prediction": ":",
-        "count": 49
-      },
-      {
-        "reference": "8",
-        "prediction": "3",
-        "count": 49
-      },
-      {
-        "reference": "e",
-        "prediction": "s",
-        "count": 49
-      },
-      {
-        "reference": "o",
-        "prediction": "a",
-        "count": 47
-      },
-      {
-        "reference": "e",
-        "prediction": "g",
-        "count": 47
-      },
-      {
-        "reference": "t",
-        "prediction": "g",
-        "count": 45
+        "reference": "ä",
+        "prediction": "i",
+        "count": 53
       }
     ]
   }

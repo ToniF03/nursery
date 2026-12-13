@@ -1,0 +1,23 @@
+{
+  "seed": 456,
+  "baseline": {
+    "best_epoch": 2,
+    "train_cer": 0.9846745742391336,
+    "validation_cer": 0.9828573658688886,
+    "validation_wer": 1.0,
+    "validation_exact_matches": 0,
+    "validation_loss": 3.472790263716582,
+    "validation_blank_ratio": 0.990506195161183
+  },
+  "layer_norm": {
+    "best_epoch": 3,
+    "train_cer": 0.0005060977407403768,
+    "validation_cer": 0.0031904617876342776,
+    "validation_wer": 0.02357606344628695,
+    "validation_exact_matches": 1292,
+    "validation_loss": 0.013418911280596902,
+    "validation_blank_ratio": 0.5779278108011683
+  },
+  "validation_cer_delta_layer_norm_minus_baseline": -0.9796669040812543,
+  "validation_wer_delta_layer_norm_minus_baseline": -0.9764239365537131
+}

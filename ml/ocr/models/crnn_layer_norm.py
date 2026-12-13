@@ -67,6 +67,7 @@ class CRNNLayerNorm(nn.Module):
         self,
         images: torch.Tensor,
         widths: torch.Tensor | None = None,
+        right_padding: int = 0,
     ) -> torch.Tensor:
 
         if images.ndim != 4:
@@ -80,28 +81,43 @@ class CRNNLayerNorm(nn.Module):
                 f"Expected 1 input channel, got {images.shape[1]}"
             )
 
-        # 1. CNN feature extraction
+        # 1. Optional right-side padding before CNN feature extraction.
+        # White pixels are represented by 1.0.
+        if right_padding < 0:
+            raise ValueError(
+                f"right_padding must be >= 0, got {right_padding}"
+            )
+
+        if right_padding > 0:
+            images = F.pad(
+                images,
+                (0, right_padding, 0, 0),
+                mode="constant",
+                value=1.0,
+            )
+
+        # 2. CNN feature extraction
         features = self.cnn(images)
 
-        # 2. Projection:
+        # 3. Projection:
         # [B, 128, 16, W/4] -> [B, 256, 1, W/4]
         features = self.projection(features)
         features = self.projection_activation(features)
 
-        # 3. Remove height dimension
+        # 4. Remove height dimension
         # [B, 256, 1, T] -> [B, 256, T]
         features = features.squeeze(2)
 
-        # 4. Rearrange for sequence processing
+        # 5. Rearrange for sequence processing
         # [B, 256, T] -> [B, T, 256]
         sequence = features.permute(0, 2, 1)
 
-        # 5. Layer Normalization
+        # 6. Layer Normalization
         # Normalize the feature dimension independently
         # at every time step.
         sequence = self.sequence_norm(sequence)
 
-        # 6. Bidirectional LSTM
+        # 7. Bidirectional LSTM
         if widths is not None:
 
             sequence_lengths = self.output_lengths(widths)
@@ -125,13 +141,13 @@ class CRNNLayerNorm(nn.Module):
 
             sequence, _ = self.lstm(sequence)
 
-        # 7. Classification
+        # 8. Classification
         logits = self.classifier(sequence)
 
-        # 8. CTC format: [T, B, C]
+        # 9. CTC format: [T, B, C]
         logits = logits.permute(1, 0, 2)
 
-        # 9. Log probabilities
+        # 10. Log probabilities
         log_probs = F.log_softmax(
             logits,
             dim=2,

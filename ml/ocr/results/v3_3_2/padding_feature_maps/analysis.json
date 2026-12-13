@@ -1,0 +1,1492 @@
+{
+  "experiment": "padding_feature_map_analysis",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\normalization_ab\\layer_norm\\best_model.pt",
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+  "sample_indices": [
+    162,
+    271,
+    54
+  ],
+  "padding_deltas": [
+    0,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "padding_value": 1.0,
+  "device": "cpu",
+  "samples": [
+    {
+      "sample_index": 162,
+      "raw_text": "Übergabe an den Spätdienst am 03.01.2024 um 13:45 Uhr: Trinkmenge wird selbstständig aufgenommen.",
+      "normalized_text": "Übergabe an den Spätdienst am 03.01.2024 um 13:45 Uhr: Trinkmenge wird selbstständig aufgenommen.",
+      "original_width": 1244,
+      "valid_sequence_length": 311,
+      "conditions": [
+        {
+          "padding_pixels": 0,
+          "padded_width": 1244,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig aufgenammen.",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            }
+          }
+        },
+        {
+          "padding_pixels": 32,
+          "padded_width": 1276,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig ufgenammen.",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00018770243332255632,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 8.413659816142172e-05,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00011764962982852012,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002874592610169202,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 9.051752567756921e-05,
+              "max_absolute_difference": 0.43540680408477783,
+              "changed_positions": 1,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00026948514278046787,
+              "max_absolute_difference": 0.3061318099498749,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.573697853833437e-05,
+              "max_absolute_difference": 0.142985537648201,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0003182652872055769,
+              "max_absolute_difference": 0.29031652212142944,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.360182982869446e-05,
+              "max_absolute_difference": 0.26102834939956665,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0034241722896695137,
+              "max_absolute_difference": 7.690582752227783,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.009702293202280998,
+              "max_absolute_difference": 1.9228498935699463,
+              "changed_positions": 311,
+              "valid_length": 311
+            }
+          }
+        },
+        {
+          "padding_pixels": 64,
+          "padded_width": 1308,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig ufgenammen.",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00018770243332255632,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 8.413659816142172e-05,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00011764962982852012,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002874592610169202,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 9.051752567756921e-05,
+              "max_absolute_difference": 0.43540680408477783,
+              "changed_positions": 1,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00026948514278046787,
+              "max_absolute_difference": 0.3061318099498749,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.573697853833437e-05,
+              "max_absolute_difference": 0.142985537648201,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0003182652872055769,
+              "max_absolute_difference": 0.29031652212142944,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.360182982869446e-05,
+              "max_absolute_difference": 0.26102834939956665,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0034241722896695137,
+              "max_absolute_difference": 7.690582752227783,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.009702293202280998,
+              "max_absolute_difference": 1.9228498935699463,
+              "changed_positions": 311,
+              "valid_length": 311
+            }
+          }
+        },
+        {
+          "padding_pixels": 128,
+          "padded_width": 1372,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig ufgenammen.",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00018770243332255632,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 8.413659816142172e-05,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00011764962982852012,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002874592610169202,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 9.051752567756921e-05,
+              "max_absolute_difference": 0.43540680408477783,
+              "changed_positions": 1,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00026948514278046787,
+              "max_absolute_difference": 0.3061318099498749,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.573697853833437e-05,
+              "max_absolute_difference": 0.142985537648201,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0003182652872055769,
+              "max_absolute_difference": 0.29031652212142944,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.360182982869446e-05,
+              "max_absolute_difference": 0.26102834939956665,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0034241722896695137,
+              "max_absolute_difference": 7.690582752227783,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.009702293202280998,
+              "max_absolute_difference": 1.9228498935699463,
+              "changed_positions": 311,
+              "valid_length": 311
+            }
+          }
+        },
+        {
+          "padding_pixels": 256,
+          "padded_width": 1500,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig ufgenammen.",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00018770243332255632,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 8.413659816142172e-05,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00011764962982852012,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002874592610169202,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 9.051752567756921e-05,
+              "max_absolute_difference": 0.43540680408477783,
+              "changed_positions": 1,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00026948514278046787,
+              "max_absolute_difference": 0.3061318099498749,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.573697853833437e-05,
+              "max_absolute_difference": 0.142985537648201,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0003182652872055769,
+              "max_absolute_difference": 0.29031652212142944,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.360182982869446e-05,
+              "max_absolute_difference": 0.26102834939956665,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0034241722896695137,
+              "max_absolute_difference": 7.690582752227783,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.009702293202280998,
+              "max_absolute_difference": 1.9228498935699463,
+              "changed_positions": 311,
+              "valid_length": 311
+            }
+          }
+        },
+        {
+          "padding_pixels": 512,
+          "padded_width": 1756,
+          "prediction": "Dergge an den rpätdienst am 00.01.202  um S 5 Uhr Trinkmenge uird sebststindig ufgenammen.",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00018770243332255632,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 8.413659816142172e-05,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 1244
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00011764962982852012,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 622
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002874592610169202,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 622
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 311
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 9.051752567756921e-05,
+              "max_absolute_difference": 0.43540680408477783,
+              "changed_positions": 1,
+              "valid_length": 311
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00026948514278046787,
+              "max_absolute_difference": 0.3061318099498749,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.573697853833437e-05,
+              "max_absolute_difference": 0.142985537648201,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0003182652872055769,
+              "max_absolute_difference": 0.29031652212142944,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.360182982869446e-05,
+              "max_absolute_difference": 0.26102834939956665,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0034241722896695137,
+              "max_absolute_difference": 7.690582752227783,
+              "changed_positions": 2,
+              "valid_length": 311
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.009702293202280998,
+              "max_absolute_difference": 1.9228498935699463,
+              "changed_positions": 311,
+              "valid_length": 311
+            }
+          }
+        }
+      ],
+      "heatmap": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\padding_feature_maps\\sample_162_heatmaps.png"
+    },
+    {
+      "sample_index": 271,
+      "raw_text": "Fall angelegt am 09.06.2026 um 14:45 Uhr",
+      "normalized_text": "Fall angelegt am 09.06.2026 um 14:45 Uhr",
+      "original_width": 579,
+      "valid_sequence_length": 144,
+      "conditions": [
+        {
+          "padding_pixels": 0,
+          "padded_width": 579,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:4 Uhr",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            }
+          }
+        },
+        {
+          "padding_pixels": 32,
+          "padded_width": 611,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:45 Uhr",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00040328470640815794,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00018077016284223646,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002879628154914826,
+              "max_absolute_difference": 0.37139880657196045,
+              "changed_positions": 1,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 5.597410927293822e-05,
+              "max_absolute_difference": 0.08237577229738235,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.054211669630604e-06,
+              "max_absolute_difference": 0.02836052142083645,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 2.8547985493787564e-05,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.542625437257811e-06,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0009017093107104301,
+              "max_absolute_difference": 1.6522483825683594,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.006943749729543924,
+              "max_absolute_difference": 0.4814276695251465,
+              "changed_positions": 144,
+              "valid_length": 144
+            }
+          }
+        },
+        {
+          "padding_pixels": 64,
+          "padded_width": 643,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:45 Uhr",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00040328470640815794,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00018077016284223646,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002879628154914826,
+              "max_absolute_difference": 0.37139880657196045,
+              "changed_positions": 1,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 5.597410927293822e-05,
+              "max_absolute_difference": 0.08237577229738235,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.054211669630604e-06,
+              "max_absolute_difference": 0.02836052142083645,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 2.8547985493787564e-05,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.542625437257811e-06,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0009017093107104301,
+              "max_absolute_difference": 1.6522483825683594,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.006943749729543924,
+              "max_absolute_difference": 0.4814276695251465,
+              "changed_positions": 144,
+              "valid_length": 144
+            }
+          }
+        },
+        {
+          "padding_pixels": 128,
+          "padded_width": 707,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:45 Uhr",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00040328470640815794,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00018077016284223646,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002879628154914826,
+              "max_absolute_difference": 0.37139880657196045,
+              "changed_positions": 1,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 5.597410927293822e-05,
+              "max_absolute_difference": 0.08237577229738235,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.054211669630604e-06,
+              "max_absolute_difference": 0.02836052142083645,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 2.8547985493787564e-05,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.542625437257811e-06,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0009017093107104301,
+              "max_absolute_difference": 1.6522483825683594,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.006943749729543924,
+              "max_absolute_difference": 0.4814276695251465,
+              "changed_positions": 144,
+              "valid_length": 144
+            }
+          }
+        },
+        {
+          "padding_pixels": 256,
+          "padded_width": 835,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:45 Uhr",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00040328470640815794,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00018077016284223646,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002879628154914826,
+              "max_absolute_difference": 0.37139880657196045,
+              "changed_positions": 1,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 5.597410927293822e-05,
+              "max_absolute_difference": 0.08237577229738235,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.054211669630604e-06,
+              "max_absolute_difference": 0.02836052142083645,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 2.8547985493787564e-05,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.542625437257811e-06,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0009017093107104301,
+              "max_absolute_difference": 1.6522483825683594,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.006943749729543924,
+              "max_absolute_difference": 0.4814276695251465,
+              "changed_positions": 144,
+              "valid_length": 144
+            }
+          }
+        },
+        {
+          "padding_pixels": 512,
+          "padded_width": 1091,
+          "prediction": "Pall angelegt am 00.05.2025 um 14:45 Uhr",
+          "prediction_changed": true,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00040328470640815794,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00018077016284223646,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 579
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 289
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0002879628154914826,
+              "max_absolute_difference": 0.37139880657196045,
+              "changed_positions": 1,
+              "valid_length": 289
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 144
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 5.597410927293822e-05,
+              "max_absolute_difference": 0.08237577229738235,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 5.054211669630604e-06,
+              "max_absolute_difference": 0.02836052142083645,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection": {
+              "mean_absolute_difference": 2.8547985493787564e-05,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 8.542625437257811e-06,
+              "max_absolute_difference": 0.02039118856191635,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0009017093107104301,
+              "max_absolute_difference": 1.6522483825683594,
+              "changed_positions": 1,
+              "valid_length": 144
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.006943749729543924,
+              "max_absolute_difference": 0.4814276695251465,
+              "changed_positions": 144,
+              "valid_length": 144
+            }
+          }
+        }
+      ],
+      "heatmap": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\padding_feature_maps\\sample_271_heatmaps.png"
+    },
+    {
+      "sample_index": 54,
+      "raw_text": "Im Labor zeigte sich folgender Befund: Glukose: 209 mg/dl",
+      "normalized_text": "Im Labor zeigte sich folgender Befund: Glukose: 209 mg/dl",
+      "original_width": 606,
+      "valid_sequence_length": 151,
+      "conditions": [
+        {
+          "padding_pixels": 0,
+          "padded_width": 606,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            }
+          }
+        },
+        {
+          "padding_pixels": 32,
+          "padded_width": 638,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00038531655445694923,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00017271605611313134,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00024151177785824984,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0005900978576391935,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 8.733222057344392e-05,
+              "max_absolute_difference": 0.2857072055339813,
+              "changed_positions": 1,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00030469390912912786,
+              "max_absolute_difference": 0.17007485032081604,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 6.09602611802984e-05,
+              "max_absolute_difference": 0.09158521145582199,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0002472866326570511,
+              "max_absolute_difference": 0.10768098384141922,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 7.537708734162152e-05,
+              "max_absolute_difference": 0.07839281111955643,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.005798893049359322,
+              "max_absolute_difference": 4.5538649559021,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.03647076338529587,
+              "max_absolute_difference": 1.6089897155761719,
+              "changed_positions": 151,
+              "valid_length": 151
+            }
+          }
+        },
+        {
+          "padding_pixels": 64,
+          "padded_width": 670,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00038531655445694923,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00017271605611313134,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00024151177785824984,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0005900978576391935,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 8.733222057344392e-05,
+              "max_absolute_difference": 0.2857072055339813,
+              "changed_positions": 1,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00030469390912912786,
+              "max_absolute_difference": 0.17007485032081604,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 6.09602611802984e-05,
+              "max_absolute_difference": 0.09158521145582199,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0002472866326570511,
+              "max_absolute_difference": 0.10768098384141922,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 7.537708734162152e-05,
+              "max_absolute_difference": 0.07839281111955643,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.005798893049359322,
+              "max_absolute_difference": 4.5538649559021,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.03647076338529587,
+              "max_absolute_difference": 1.6089897155761719,
+              "changed_positions": 151,
+              "valid_length": 151
+            }
+          }
+        },
+        {
+          "padding_pixels": 128,
+          "padded_width": 734,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00038531655445694923,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00017271605611313134,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00024151177785824984,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0005900978576391935,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 8.733222057344392e-05,
+              "max_absolute_difference": 0.2857072055339813,
+              "changed_positions": 1,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00030469390912912786,
+              "max_absolute_difference": 0.17007485032081604,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 6.09602611802984e-05,
+              "max_absolute_difference": 0.09158521145582199,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0002472866326570511,
+              "max_absolute_difference": 0.10768098384141922,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 7.537708734162152e-05,
+              "max_absolute_difference": 0.07839281111955643,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.005798893049359322,
+              "max_absolute_difference": 4.5538649559021,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.03647076338529587,
+              "max_absolute_difference": 1.6089897155761719,
+              "changed_positions": 151,
+              "valid_length": 151
+            }
+          }
+        },
+        {
+          "padding_pixels": 256,
+          "padded_width": 862,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00038531655445694923,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00017271605611313134,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00024151177785824984,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0005900978576391935,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 8.733222057344392e-05,
+              "max_absolute_difference": 0.2857072055339813,
+              "changed_positions": 1,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00030469390912912786,
+              "max_absolute_difference": 0.17007485032081604,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 6.09602611802984e-05,
+              "max_absolute_difference": 0.09158521145582199,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0002472866326570511,
+              "max_absolute_difference": 0.10768098384141922,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 7.537708734162152e-05,
+              "max_absolute_difference": 0.07839281111955643,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.005798893049359322,
+              "max_absolute_difference": 4.5538649559021,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.03647076338529587,
+              "max_absolute_difference": 1.6089897155761719,
+              "changed_positions": 151,
+              "valid_length": 151
+            }
+          }
+        },
+        {
+          "padding_pixels": 512,
+          "padded_width": 1118,
+          "prediction": "Mm aborzeigte diochfolgender efund Slukose: 200 mg/dl",
+          "prediction_changed": false,
+          "layers": {
+            "cnn.features.0.Conv2d": {
+              "mean_absolute_difference": 0.00038531655445694923,
+              "max_absolute_difference": 0.6131273508071899,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.1.ReLU": {
+              "mean_absolute_difference": 0.00017271605611313134,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 606
+            },
+            "cnn.features.2.MaxPool2d": {
+              "mean_absolute_difference": 0.00024151177785824984,
+              "max_absolute_difference": 0.5462556481361389,
+              "changed_positions": 1,
+              "valid_length": 303
+            },
+            "cnn.features.3.Conv2d": {
+              "mean_absolute_difference": 0.0005900978576391935,
+              "max_absolute_difference": 0.4702257513999939,
+              "changed_positions": 2,
+              "valid_length": 303
+            },
+            "cnn.features.4.ReLU": {
+              "mean_absolute_difference": 0.0,
+              "max_absolute_difference": 0.0,
+              "changed_positions": 0,
+              "valid_length": 151
+            },
+            "cnn.features.5.MaxPool2d": {
+              "mean_absolute_difference": 8.733222057344392e-05,
+              "max_absolute_difference": 0.2857072055339813,
+              "changed_positions": 1,
+              "valid_length": 151
+            },
+            "cnn.features.6.Conv2d": {
+              "mean_absolute_difference": 0.00030469390912912786,
+              "max_absolute_difference": 0.17007485032081604,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "cnn.features.7.ReLU": {
+              "mean_absolute_difference": 6.09602611802984e-05,
+              "max_absolute_difference": 0.09158521145582199,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection": {
+              "mean_absolute_difference": 0.0002472866326570511,
+              "max_absolute_difference": 0.10768098384141922,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "projection_activation": {
+              "mean_absolute_difference": 7.537708734162152e-05,
+              "max_absolute_difference": 0.07839281111955643,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "sequence_norm": {
+              "mean_absolute_difference": 0.005798893049359322,
+              "max_absolute_difference": 4.5538649559021,
+              "changed_positions": 2,
+              "valid_length": 151
+            },
+            "classifier": {
+              "mean_absolute_difference": 0.03647076338529587,
+              "max_absolute_difference": 1.6089897155761719,
+              "changed_positions": 151,
+              "valid_length": 151
+            }
+          }
+        }
+      ],
+      "heatmap": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\padding_feature_maps\\sample_54_heatmaps.png"
+    }
+  ]
+}

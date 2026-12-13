@@ -36,7 +36,7 @@ RENDERED_DIR = (
     / "rendered"
 )
 
-LABELS_PATH = RENDERED_DIR / "test.jsonl"
+LABELS_PATH = RENDERED_DIR / "validation.jsonl"
 
 CHECKPOINT_PATH = (
     ROOT_DIR

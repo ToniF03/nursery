@@ -1,0 +1,40 @@
+{
+  "experiment": "full_dataset_normalization_ab",
+  "dataset_version": "v3_3_2",
+  "configuration": {
+    "seed": 42,
+    "batch_size": 8,
+    "learning_rate": 0.0005,
+    "epochs": 3,
+    "planned_steps_per_model": 2679,
+    "gradient_clip_norm": 5.0
+  },
+  "train_samples": 7139,
+  "validation_samples": 1570,
+  "same_full_train_split": true,
+  "same_full_validation_split": true,
+  "same_batch_sequence": true,
+  "shared_layer_initialization": true,
+  "test_split_used": false,
+  "baseline": {
+    "best_epoch": 3,
+    "train_cer": 0.018187580459713637,
+    "validation_cer": 0.022967422165416175,
+    "validation_wer": 0.1499639509733237,
+    "validation_exact_matches": 419,
+    "validation_blank_ratio": 0.5981369163880003,
+    "validation_loss": 0.11434888776130737,
+    "clipping_ratio": 0.0048525569242254575
+  },
+  "layer_norm": {
+    "best_epoch": 3,
+    "train_cer": 0.0009139240755117483,
+    "validation_cer": 0.003229488843140507,
+    "validation_wer": 0.02220620043258832,
+    "validation_exact_matches": 1295,
+    "validation_blank_ratio": 0.6030773231098561,
+    "validation_loss": 0.016703426941137786,
+    "clipping_ratio": 0.007465472191116088
+  },
+  "validation_cer_delta_layer_norm_minus_baseline": -0.019737933322275667
+}

@@ -1,0 +1,109 @@
+{
+  "experiment": "multi_seed_normalization_ab",
+  "variant": "layer_norm",
+  "dataset_version": "v3_3_2",
+  "seed": 123,
+  "learning_rate": 0.0005,
+  "batch_size": 8,
+  "epochs": 3,
+  "steps_completed": 2679,
+  "gradient_clip_norm": 5.0,
+  "clipped_steps": 22,
+  "clipping_ratio": 0.008212019410227697,
+  "best_epoch": 3,
+  "best_train": {
+    "samples": 7139,
+    "loss": 0.011813621431336565,
+    "cer": 0.0012701579221493923,
+    "wer": 0.008701825927072145,
+    "exact_matches": 6744,
+    "exact_match_rate": 0.9446701218658076,
+    "blank_ratio": 0.5866932980402014,
+    "character_errors": 517,
+    "reference_characters": 407036,
+    "word_errors": 478,
+    "reference_words": 54931
+  },
+  "best_validation": {
+    "samples": 1570,
+    "loss": 0.019375043782957232,
+    "cer": 0.003453894412301328,
+    "wer": 0.024369142033165106,
+    "exact_matches": 1274,
+    "exact_match_rate": 0.8114649681528663,
+    "blank_ratio": 0.5836180466950069,
+    "character_errors": 354,
+    "reference_characters": 102493,
+    "word_errors": 338,
+    "reference_words": 13870
+  },
+  "train_samples": 7139,
+  "validation_samples": 1570,
+  "best_checkpoint": "ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_123\\layer_norm\\best_model.pt",
+  "final_checkpoint": "ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_123\\layer_norm\\final_model.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "steps_completed": 893,
+      "train_loss": 3.2489717774471996,
+      "validation": {
+        "samples": 1570,
+        "loss": 1.5246761318984305,
+        "cer": 0.5289727103314372,
+        "wer": 0.8811103100216294,
+        "exact_matches": 0,
+        "exact_match_rate": 0.0,
+        "blank_ratio": 0.7493877402930381,
+        "character_errors": 54216,
+        "reference_characters": 102493,
+        "word_errors": 12221,
+        "reference_words": 13870
+      },
+      "best_validation_cer": 0.5289727103314372,
+      "best_epoch": 1,
+      "improved": true
+    },
+    {
+      "epoch": 2,
+      "steps_completed": 1786,
+      "train_loss": 0.30412277807578775,
+      "validation": {
+        "samples": 1570,
+        "loss": 0.04877525943147529,
+        "cer": 0.00920062833559365,
+        "wer": 0.06596971881759192,
+        "exact_matches": 939,
+        "exact_match_rate": 0.5980891719745223,
+        "blank_ratio": 0.6109747174534834,
+        "character_errors": 943,
+        "reference_characters": 102493,
+        "word_errors": 915,
+        "reference_words": 13870
+      },
+      "best_validation_cer": 0.00920062833559365,
+      "best_epoch": 2,
+      "improved": true
+    },
+    {
+      "epoch": 3,
+      "steps_completed": 2679,
+      "train_loss": 0.024781651087710587,
+      "validation": {
+        "samples": 1570,
+        "loss": 0.019375043782957232,
+        "cer": 0.003453894412301328,
+        "wer": 0.024369142033165106,
+        "exact_matches": 1274,
+        "exact_match_rate": 0.8114649681528663,
+        "blank_ratio": 0.5836180466950069,
+        "character_errors": 354,
+        "reference_characters": 102493,
+        "word_errors": 338,
+        "reference_words": 13870
+      },
+      "best_validation_cer": 0.003453894412301328,
+      "best_epoch": 3,
+      "improved": true
+    }
+  ]
+}

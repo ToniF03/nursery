@@ -1,0 +1,56 @@
+{
+  "dataset_version": "v3_3_2",
+  "validation_samples": 1570,
+  "batch_size": 16,
+  "checkpoint_metadata": {
+    "controlled_baseline": {
+      "path": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\normalization_ab\\baseline\\best_model.pt",
+      "architecture": "baseline"
+    },
+    "layer_norm": {
+      "path": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\normalization_ab\\layer_norm\\best_model.pt",
+      "architecture": "layer_norm"
+    }
+  },
+  "results": {
+    "controlled_baseline": {
+      "samples": 1570,
+      "character_errors": 32156,
+      "reference_characters": 102493,
+      "cer": 0.3137384992145805,
+      "word_errors": 11381,
+      "reference_words": 13870,
+      "wer": 0.8205479452054795,
+      "exact_matches": 0,
+      "exact_match_rate": 0.0,
+      "average_prediction_length": 57.47579617834395,
+      "average_reference_length": 65.28216560509554,
+      "blank_ratio": 0.46486687508692576,
+      "blank_steps": 153751,
+      "total_steps": 330742
+    },
+    "layer_norm": {
+      "samples": 1570,
+      "character_errors": 20498,
+      "reference_characters": 102493,
+      "cer": 0.19999414594167406,
+      "word_errors": 9836,
+      "reference_words": 13870,
+      "wer": 0.7091564527757751,
+      "exact_matches": 0,
+      "exact_match_rate": 0.0,
+      "average_prediction_length": 60.10254777070064,
+      "average_reference_length": 65.28216560509554,
+      "blank_ratio": 0.36909433939445246,
+      "blank_steps": 122075,
+      "total_steps": 330742
+    }
+  },
+  "per_sample_comparison": {
+    "layer_norm_improved_samples": 1487,
+    "layer_norm_worsened_samples": 47,
+    "equal_character_error_samples": 36
+  },
+  "cer_delta_layer_norm_minus_controlled_baseline": -0.11374435327290647,
+  "wer_delta_layer_norm_minus_controlled_baseline": -0.11139149242970436
+}
