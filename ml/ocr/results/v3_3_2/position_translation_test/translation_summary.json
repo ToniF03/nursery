@@ -1,0 +1,426 @@
+{
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_456\\layer_norm\\best_model.pt",
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+  "samples": 1570,
+  "shifts_px": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "note": "Rightward translation on a white canvas; image widths are increased by the same shift. Shifts are multiples of four to align with the CNN's horizontal stride. This is a diagnostic on the validation set.",
+  "results": {
+    "0": {
+      "samples": 1570,
+      "cer": 0.0031904617876342776,
+      "character_errors": 327,
+      "reference_characters": 102493,
+      "first_character_accuracy": 0.9375796178343949,
+      "ue_first_accuracy": 0.03614457831325301,
+      "ue_first_samples": 83,
+      "control_first_accuracy": 0.9902386117136659,
+      "control_first_samples": 922,
+      "by_template": {
+        "fragment_16": {
+          "samples": 83,
+          "cer": 0.0017254128666502342,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_17": {
+          "samples": 83,
+          "cer": 0.005225342913128674,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_20": {
+          "samples": 83,
+          "cer": 0.0010420284821118443,
+          "first_character_accuracy": 1.0
+        },
+        "laboratory_03": {
+          "samples": 84,
+          "cer": 0.003875968992248062,
+          "first_character_accuracy": 1.0
+        },
+        "laboratory_08": {
+          "samples": 83,
+          "cer": 0.0008257638315441783,
+          "first_character_accuracy": 0.963855421686747
+        },
+        "laboratory_17": {
+          "samples": 83,
+          "cer": 0.0008585533376261,
+          "first_character_accuracy": 1.0
+        },
+        "medication_02": {
+          "samples": 84,
+          "cer": 0.0005421033610408384,
+          "first_character_accuracy": 1.0
+        },
+        "medication_09": {
+          "samples": 83,
+          "cer": 0.0025497195308516064,
+          "first_character_accuracy": 1.0
+        },
+        "medication_18": {
+          "samples": 83,
+          "cer": 0.0011609008590666356,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_08": {
+          "samples": 90,
+          "cer": 0.008912879738890284,
+          "first_character_accuracy": 0.9888888888888889
+        },
+        "narrative_14": {
+          "samples": 122,
+          "cer": 0.002150537634408602,
+          "first_character_accuracy": 0.9508196721311475
+        },
+        "narrative_16": {
+          "samples": 83,
+          "cer": 0.0017982671244073892,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_10": {
+          "samples": 100,
+          "cer": 0.0018124150430448573,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_14": {
+          "samples": 87,
+          "cer": 0.0008151066431191414,
+          "first_character_accuracy": 0.9885057471264368
+        },
+        "nursing_20": {
+          "samples": 90,
+          "cer": 0.01384594703589192,
+          "first_character_accuracy": 0.1111111111111111
+        },
+        "patient_08": {
+          "samples": 83,
+          "cer": 0.002592352559948153,
+          "first_character_accuracy": 0.9156626506024096
+        },
+        "patient_17": {
+          "samples": 83,
+          "cer": 0.0006024096385542169,
+          "first_character_accuracy": 1.0
+        },
+        "patient_19": {
+          "samples": 83,
+          "cer": 0.0012171372930866603,
+          "first_character_accuracy": 1.0
+        }
+      }
+    },
+    "4": {
+      "samples": 1570,
+      "cer": 0.006683383255441835,
+      "character_errors": 685,
+      "reference_characters": 102493,
+      "first_character_accuracy": 0.9165605095541401,
+      "ue_first_accuracy": 0.20481927710843373,
+      "ue_first_samples": 83,
+      "control_first_accuracy": 0.9446854663774403,
+      "control_first_samples": 922,
+      "by_template": {
+        "fragment_16": {
+          "samples": 83,
+          "cer": 0.007641114123736751,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_17": {
+          "samples": 83,
+          "cer": 0.005225342913128674,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_20": {
+          "samples": 83,
+          "cer": 0.0055574852379298365,
+          "first_character_accuracy": 1.0
+        },
+        "laboratory_03": {
+          "samples": 84,
+          "cer": 0.006066734074823054,
+          "first_character_accuracy": 0.9880952380952381
+        },
+        "laboratory_08": {
+          "samples": 83,
+          "cer": 0.006399669694467382,
+          "first_character_accuracy": 0.7710843373493976
+        },
+        "laboratory_17": {
+          "samples": 83,
+          "cer": 0.0053659583601631256,
+          "first_character_accuracy": 0.9879518072289156
+        },
+        "medication_02": {
+          "samples": 84,
+          "cer": 0.005421033610408385,
+          "first_character_accuracy": 0.9880952380952381
+        },
+        "medication_09": {
+          "samples": 83,
+          "cer": 0.004759476457589665,
+          "first_character_accuracy": 1.0
+        },
+        "medication_18": {
+          "samples": 83,
+          "cer": 0.0055723241235198515,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_08": {
+          "samples": 90,
+          "cer": 0.011298016570424303,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_14": {
+          "samples": 122,
+          "cer": 0.005376344086021506,
+          "first_character_accuracy": 0.7950819672131147
+        },
+        "narrative_16": {
+          "samples": 83,
+          "cer": 0.005394801373222168,
+          "first_character_accuracy": 0.9879518072289156
+        },
+        "nursing_10": {
+          "samples": 100,
+          "cer": 0.003285002265518804,
+          "first_character_accuracy": 0.96
+        },
+        "nursing_14": {
+          "samples": 87,
+          "cer": 0.00380383100122266,
+          "first_character_accuracy": 0.9885057471264368
+        },
+        "nursing_20": {
+          "samples": 90,
+          "cer": 0.014652507057400187,
+          "first_character_accuracy": 0.26666666666666666
+        },
+        "patient_08": {
+          "samples": 83,
+          "cer": 0.007453013609850939,
+          "first_character_accuracy": 0.8795180722891566
+        },
+        "patient_17": {
+          "samples": 83,
+          "cer": 0.009036144578313253,
+          "first_character_accuracy": 1.0
+        },
+        "patient_19": {
+          "samples": 83,
+          "cer": 0.008519961051606621,
+          "first_character_accuracy": 0.9759036144578314
+        }
+      }
+    },
+    "8": {
+      "samples": 1570,
+      "cer": 0.017015796200716145,
+      "character_errors": 1744,
+      "reference_characters": 102493,
+      "first_character_accuracy": 0.9789808917197452,
+      "ue_first_accuracy": 0.891566265060241,
+      "ue_first_samples": 83,
+      "control_first_accuracy": 0.9750542299349241,
+      "control_first_samples": 922,
+      "by_template": {
+        "fragment_16": {
+          "samples": 83,
+          "cer": 0.022430367266453043,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_17": {
+          "samples": 83,
+          "cer": 0.03167864141084259,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_20": {
+          "samples": 83,
+          "cer": 0.015456755817992359,
+          "first_character_accuracy": 1.0
+        },
+        "laboratory_03": {
+          "samples": 84,
+          "cer": 0.01820020222446916,
+          "first_character_accuracy": 0.9880952380952381
+        },
+        "laboratory_08": {
+          "samples": 83,
+          "cer": 0.018166804293971925,
+          "first_character_accuracy": 0.9036144578313253
+        },
+        "laboratory_17": {
+          "samples": 83,
+          "cer": 0.0188881734277742,
+          "first_character_accuracy": 0.9879518072289156
+        },
+        "medication_02": {
+          "samples": 84,
+          "cer": 0.015720997470184316,
+          "first_character_accuracy": 0.9642857142857143
+        },
+        "medication_09": {
+          "samples": 83,
+          "cer": 0.016658167601563828,
+          "first_character_accuracy": 1.0
+        },
+        "medication_18": {
+          "samples": 83,
+          "cer": 0.020431855119572788,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_08": {
+          "samples": 90,
+          "cer": 0.019206628169721317,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_14": {
+          "samples": 122,
+          "cer": 0.010166177908113392,
+          "first_character_accuracy": 0.9508196721311475
+        },
+        "narrative_16": {
+          "samples": 83,
+          "cer": 0.0153670099722086,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_10": {
+          "samples": 100,
+          "cer": 0.011214318078840055,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_14": {
+          "samples": 87,
+          "cer": 0.011819046325227551,
+          "first_character_accuracy": 0.9885057471264368
+        },
+        "nursing_20": {
+          "samples": 90,
+          "cer": 0.015459067078908456,
+          "first_character_accuracy": 0.9
+        },
+        "patient_08": {
+          "samples": 83,
+          "cer": 0.027219701879455604,
+          "first_character_accuracy": 1.0
+        },
+        "patient_17": {
+          "samples": 83,
+          "cer": 0.025903614457831327,
+          "first_character_accuracy": 1.0
+        },
+        "patient_19": {
+          "samples": 83,
+          "cer": 0.021421616358325218,
+          "first_character_accuracy": 0.9518072289156626
+        }
+      }
+    },
+    "12": {
+      "samples": 1570,
+      "cer": 0.017035309728469263,
+      "character_errors": 1746,
+      "reference_characters": 102493,
+      "first_character_accuracy": 0.9840764331210191,
+      "ue_first_accuracy": 0.8795180722891566,
+      "ue_first_samples": 83,
+      "control_first_accuracy": 0.9848156182212582,
+      "control_first_samples": 922,
+      "by_template": {
+        "fragment_16": {
+          "samples": 83,
+          "cer": 0.022676854818831648,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_17": {
+          "samples": 83,
+          "cer": 0.03167864141084259,
+          "first_character_accuracy": 1.0
+        },
+        "fragment_20": {
+          "samples": 83,
+          "cer": 0.015456755817992359,
+          "first_character_accuracy": 1.0
+        },
+        "laboratory_03": {
+          "samples": 84,
+          "cer": 0.01820020222446916,
+          "first_character_accuracy": 0.9880952380952381
+        },
+        "laboratory_08": {
+          "samples": 83,
+          "cer": 0.017960363336085878,
+          "first_character_accuracy": 0.927710843373494
+        },
+        "laboratory_17": {
+          "samples": 83,
+          "cer": 0.0188881734277742,
+          "first_character_accuracy": 0.9879518072289156
+        },
+        "medication_02": {
+          "samples": 84,
+          "cer": 0.015720997470184316,
+          "first_character_accuracy": 1.0
+        },
+        "medication_09": {
+          "samples": 83,
+          "cer": 0.016658167601563828,
+          "first_character_accuracy": 1.0
+        },
+        "medication_18": {
+          "samples": 83,
+          "cer": 0.020431855119572788,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_08": {
+          "samples": 90,
+          "cer": 0.019206628169721317,
+          "first_character_accuracy": 1.0
+        },
+        "narrative_14": {
+          "samples": 122,
+          "cer": 0.010166177908113392,
+          "first_character_accuracy": 0.9590163934426229
+        },
+        "narrative_16": {
+          "samples": 83,
+          "cer": 0.0153670099722086,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_10": {
+          "samples": 100,
+          "cer": 0.011214318078840055,
+          "first_character_accuracy": 1.0
+        },
+        "nursing_14": {
+          "samples": 87,
+          "cer": 0.011819046325227551,
+          "first_character_accuracy": 0.9885057471264368
+        },
+        "nursing_20": {
+          "samples": 90,
+          "cer": 0.01572792041941121,
+          "first_character_accuracy": 0.8888888888888888
+        },
+        "patient_08": {
+          "samples": 83,
+          "cer": 0.027219701879455604,
+          "first_character_accuracy": 1.0
+        },
+        "patient_17": {
+          "samples": 83,
+          "cer": 0.025903614457831327,
+          "first_character_accuracy": 1.0
+        },
+        "patient_19": {
+          "samples": 83,
+          "cer": 0.021421616358325218,
+          "first_character_accuracy": 0.9879518072289156
+        }
+      }
+    }
+  }
+}
