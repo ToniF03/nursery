@@ -1,0 +1,48 @@
+{
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_456\\layer_norm\\best_model.pt",
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+  "template": "nursing_20",
+  "initial_ue_samples": 83,
+  "control_samples": 0,
+  "shifts_px": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "interpretation_note": "CNN/projection/sequence energy profiles and per-time-step Ü probabilities are diagnostics, not character-level localization. CTC time steps are not directly aligned to character boundaries.",
+  "results": {
+    "0": {
+      "initial_Ü": {
+        "samples": 83,
+        "first_char_accuracy": 0.03614457831325301,
+        "mean_max_ue_probability": 0.12891153870038238,
+        "mean_ue_probability": 0.0005179093929753829
+      }
+    },
+    "4": {
+      "initial_Ü": {
+        "samples": 83,
+        "first_char_accuracy": 0.20481927710843373,
+        "mean_max_ue_probability": 0.23698376361505094,
+        "mean_ue_probability": 0.0008498916082667658
+      }
+    },
+    "8": {
+      "initial_Ü": {
+        "samples": 83,
+        "first_char_accuracy": 0.891566265060241,
+        "mean_max_ue_probability": 0.6880242406244738,
+        "mean_ue_probability": 0.002511486559068358
+      }
+    },
+    "12": {
+      "initial_Ü": {
+        "samples": 83,
+        "first_char_accuracy": 0.8795180722891566,
+        "mean_max_ue_probability": 0.6950087553810284,
+        "mean_ue_probability": 0.0025429439054891825
+      }
+    }
+  }
+}
