@@ -1,0 +1,185 @@
+from __future__ import annotations
+
+import csv
+import json
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+# Run from repository root:
+# python -m ml.ocr.scripts.v3.analyze_ocr_cross_metadata
+
+OUTPUT_DIR = Path("ml/ocr/results/v3_3_2/error_analysis/seed_456_layer_norm")
+PREDICTIONS_PATH = OUTPUT_DIR / "predictions.jsonl"
+CHARACTER_CONFUSIONS_PATH = OUTPUT_DIR / "metadata_character_confusions.csv"
+
+MIN_GROUP_SAMPLES = 8
+TOP_N = 100
+
+
+def load_jsonl(path: Path) -> list[dict[str, Any]]:
+    if not path.is_file():
+        raise FileNotFoundError(f"Predictions file not found: {path}")
+    rows: list[dict[str, Any]] = []
+    with path.open("r", encoding="utf-8") as f:
+        for line_number, line in enumerate(f, start=1):
+            if not line.strip():
+                continue
+            try:
+                rows.append(json.loads(line))
+            except json.JSONDecodeError as exc:
+                raise ValueError(f"Invalid JSON at {path}:{line_number}: {exc}") from exc
+    return rows
+
+
+def safe_value(value: Any) -> str:
+    return str(value) if value is not None and str(value).strip() else "<MISSING>"
+
+
+def aggregate(records: list[dict[str, Any]], fields: tuple[str, ...]) -> list[dict[str, Any]]:
+    groups: dict[tuple[str, ...], dict[str, Any]] = {}
+    for record in records:
+        metadata = record.get("metadata") or {}
+        key = tuple(safe_value(metadata.get(field)) for field in fields)
+        group = groups.setdefault(key, {
+            "samples": 0, "reference_characters": 0, "character_errors": 0,
+            "reference_words": 0, "word_errors": 0, "exact_matches": 0,
+            "substitutions": 0, "deletions": 0, "insertions": 0,
+        })
+        group["samples"] += 1
+        group["reference_characters"] += int(record.get("reference_characters", 0))
+        group["character_errors"] += int(record.get("character_errors", 0))
+        group["reference_words"] += int(record.get("reference_words", 0))
+        group["word_errors"] += int(record.get("word_errors", 0))
+        group["exact_matches"] += int(bool(record.get("exact_match", False)))
+        operations = record.get("operations") or {}
+        for op in ("substitution", "deletion", "insertion"):
+            group[op + "s"] += int(operations.get(op, 0))
+
+    output = []
+    for key, values in groups.items():
+        row = {field: value for field, value in zip(fields, key)}
+        row.update(values)
+        row["cer"] = values["character_errors"] / max(values["reference_characters"], 1)
+        row["wer"] = values["word_errors"] / max(values["reference_words"], 1)
+        row["exact_match_rate"] = values["exact_matches"] / max(values["samples"], 1)
+        output.append(row)
+    return sorted(output, key=lambda r: (r["cer"], r["character_errors"]), reverse=True)
+
+
+def write_csv(path: Path, rows: list[dict[str, Any]]) -> None:
+    if not rows:
+        return
+    columns = list(dict.fromkeys(key for row in rows for key in row))
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main() -> None:
+    records = load_jsonl(PREDICTIONS_PATH)
+    if not records:
+        raise RuntimeError("predictions.jsonl is empty.")
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    field_sets = {
+        "template_font": ("template_family_id", "font"),
+        "template_size": ("template_family_id", "font_size"),
+        "font_size": ("font", "font_size"),
+        "template_font_size": ("template_family_id", "font", "font_size"),
+    }
+    summaries = {}
+    for name, fields in field_sets.items():
+        rows = [r for r in aggregate(records, fields) if r["samples"] >= MIN_GROUP_SAMPLES]
+        summaries[name] = rows
+        write_csv(OUTPUT_DIR / f"cross_{name}.csv", rows)
+
+    worst = sorted(
+        records,
+        key=lambda r: (float(r.get("cer", 0.0)), int(r.get("character_errors", 0))),
+        reverse=True,
+    )[:TOP_N]
+    worst_rows = []
+    for r in worst:
+        metadata = r.get("metadata") or {}
+        worst_rows.append({
+            "dataset_index": r.get("dataset_index"),
+            "image": r.get("image"),
+            "font": metadata.get("font"),
+            "font_size": metadata.get("font_size"),
+            "template_family_id": metadata.get("template_family_id"),
+            "character_errors": r.get("character_errors"),
+            "reference_characters": r.get("reference_characters"),
+            "cer": r.get("cer"),
+            "word_errors": r.get("word_errors"),
+            "reference_words": r.get("reference_words"),
+            "wer": r.get("wer"),
+            "reference": r.get("reference"),
+            "prediction": r.get("prediction"),
+        })
+    write_csv(OUTPUT_DIR / "worst_samples_by_metadata.csv", worst_rows)
+
+    # Joint substitution counts already generated by the metadata report script.
+    confusion_path = CHARACTER_CONFUSIONS_PATH
+    if confusion_path.is_file():
+        with confusion_path.open("r", encoding="utf-8-sig", newline="") as f:
+            confusion_rows = list(csv.DictReader(f))
+        by_template = Counter()
+        by_template_font = Counter()
+        for row in confusion_rows:
+            count = int(row.get("count") or 0)
+            if count <= 0:
+                continue
+            template = safe_value(row.get("template_family_id"))
+            font = safe_value(row.get("font"))
+            substitution = safe_value(row.get("substitution"))
+            by_template[(template, substitution)] += count
+            by_template_font[(template, font, substitution)] += count
+        write_csv(
+            OUTPUT_DIR / "confusions_by_template.csv",
+            [{"template_family_id": t, "substitution": s, "count": n}
+             for (t, s), n in by_template.most_common()],
+        )
+        write_csv(
+            OUTPUT_DIR / "confusions_by_template_font.csv",
+            [{"template_family_id": t, "font": font, "substitution": s, "count": n}
+             for (t, font, s), n in by_template_font.most_common()],
+        )
+
+    report = {
+        "experiment": "ocr_cross_metadata_analysis",
+        "source_predictions": str(PREDICTIONS_PATH),
+        "samples": len(records),
+        "minimum_group_samples": MIN_GROUP_SAMPLES,
+        "groupings": {
+            name: {"groups": len(rows), "top_10": rows[:10]}
+            for name, rows in summaries.items()
+        },
+        "notes": [
+            "Metrics are aggregated from existing predictions; no model inference is performed.",
+            "CER and WER are weighted by reference character and word counts.",
+            "Groups below minimum_group_samples are omitted from cross-analysis CSVs.",
+            "Associations do not establish causality; font, size, and template may be correlated.",
+            "Joint substitution analysis uses the existing metadata_character_confusions.csv.",
+        ],
+    }
+    with (OUTPUT_DIR / "cross_metadata_summary.json").open("w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    print("=" * 76)
+    print("NURSERY OCR - CROSS-METADATA ANALYSIS")
+    print("=" * 76)
+    print(f"Samples loaded: {len(records):,}")
+    print(f"Minimum group size: {MIN_GROUP_SAMPLES}")
+    for name, rows in summaries.items():
+        print(f"\n{name} (groups >= {MIN_GROUP_SAMPLES} samples)")
+        for row in rows[:5]:
+            labels = " | ".join(f"{field}={row[field]}" for field in field_sets[name])
+            print(f"  {labels} | n={row['samples']} | CER={row['cer']:.3%} "
+                  f"| WER={row['wer']:.3%} | exact={row['exact_match_rate']:.1%}")
+    print("\nReports written to:", OUTPUT_DIR)
+
+
+if __name__ == "__main__":
+    main()

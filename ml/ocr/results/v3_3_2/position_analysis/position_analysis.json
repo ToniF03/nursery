@@ -1,0 +1,4489 @@
+{
+  "samples": 1570,
+  "position_bins": [
+    {
+      "group": "00-10%",
+      "characters": 10872,
+      "errors": 110,
+      "error_rate_pct": 1.0118,
+      "correct": 10762,
+      "substitutions": 99,
+      "deletions": 11
+    },
+    {
+      "group": "10-25%",
+      "characters": 15313,
+      "errors": 17,
+      "error_rate_pct": 0.111,
+      "correct": 15296,
+      "substitutions": 7,
+      "deletions": 10
+    },
+    {
+      "group": "25-50%",
+      "characters": 25445,
+      "errors": 104,
+      "error_rate_pct": 0.4087,
+      "correct": 25341,
+      "substitutions": 85,
+      "deletions": 19
+    },
+    {
+      "group": "50-75%",
+      "characters": 25784,
+      "errors": 54,
+      "error_rate_pct": 0.2094,
+      "correct": 25730,
+      "substitutions": 16,
+      "deletions": 38
+    },
+    {
+      "group": "75-90%",
+      "characters": 15489,
+      "errors": 17,
+      "error_rate_pct": 0.1098,
+      "correct": 15472,
+      "substitutions": 4,
+      "deletions": 13
+    },
+    {
+      "group": "90-100%",
+      "characters": 9590,
+      "errors": 13,
+      "error_rate_pct": 0.1356,
+      "correct": 9577,
+      "substitutions": 3,
+      "deletions": 10
+    }
+  ],
+  "character_totals": [
+    {
+      "group": " ",
+      "characters": 12389,
+      "errors": 39,
+      "error_rate_pct": 0.3148,
+      "correct": 12350,
+      "substitutions": 1,
+      "deletions": 38
+    },
+    {
+      "group": ",",
+      "characters": 906,
+      "errors": 16,
+      "error_rate_pct": 1.766,
+      "correct": 890,
+      "substitutions": 11,
+      "deletions": 5
+    },
+    {
+      "group": ".",
+      "characters": 3160,
+      "errors": 66,
+      "error_rate_pct": 2.0886,
+      "correct": 3094,
+      "substitutions": 60,
+      "deletions": 6
+    },
+    {
+      "group": "/",
+      "characters": 250,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 250,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0",
+      "characters": 4161,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4161,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1",
+      "characters": 2024,
+      "errors": 1,
+      "error_rate_pct": 0.0494,
+      "correct": 2023,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "2",
+      "characters": 3782,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3782,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "3",
+      "characters": 842,
+      "errors": 1,
+      "error_rate_pct": 0.1188,
+      "correct": 841,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "4",
+      "characters": 831,
+      "errors": 3,
+      "error_rate_pct": 0.361,
+      "correct": 828,
+      "substitutions": 2,
+      "deletions": 1
+    },
+    {
+      "group": "5",
+      "characters": 1009,
+      "errors": 2,
+      "error_rate_pct": 0.1982,
+      "correct": 1007,
+      "substitutions": 2,
+      "deletions": 0
+    },
+    {
+      "group": "6",
+      "characters": 642,
+      "errors": 1,
+      "error_rate_pct": 0.1558,
+      "correct": 641,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "7",
+      "characters": 378,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 378,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8",
+      "characters": 419,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 419,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9",
+      "characters": 374,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 374,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ":",
+      "characters": 1660,
+      "errors": 5,
+      "error_rate_pct": 0.3012,
+      "correct": 1655,
+      "substitutions": 0,
+      "deletions": 5
+    },
+    {
+      "group": ";",
+      "characters": 166,
+      "errors": 21,
+      "error_rate_pct": 12.6506,
+      "correct": 145,
+      "substitutions": 21,
+      "deletions": 0
+    },
+    {
+      "group": "A",
+      "characters": 256,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 256,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B",
+      "characters": 521,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 521,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "C",
+      "characters": 80,
+      "errors": 1,
+      "error_rate_pct": 1.25,
+      "correct": 79,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "D",
+      "characters": 455,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 455,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E",
+      "characters": 192,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 192,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F",
+      "characters": 300,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 300,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "G",
+      "characters": 121,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 121,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "H",
+      "characters": 92,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 92,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "I",
+      "characters": 185,
+      "errors": 9,
+      "error_rate_pct": 4.8649,
+      "correct": 176,
+      "substitutions": 9,
+      "deletions": 0
+    },
+    {
+      "group": "J",
+      "characters": 28,
+      "errors": 8,
+      "error_rate_pct": 28.5714,
+      "correct": 20,
+      "substitutions": 8,
+      "deletions": 0
+    },
+    {
+      "group": "K",
+      "characters": 319,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 319,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L",
+      "characters": 239,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 239,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M",
+      "characters": 122,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 122,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N",
+      "characters": 268,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 268,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "O",
+      "characters": 39,
+      "errors": 2,
+      "error_rate_pct": 5.1282,
+      "correct": 37,
+      "substitutions": 1,
+      "deletions": 1
+    },
+    {
+      "group": "P",
+      "characters": 224,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 224,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R",
+      "characters": 244,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 244,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "S",
+      "characters": 255,
+      "errors": 5,
+      "error_rate_pct": 1.9608,
+      "correct": 250,
+      "substitutions": 5,
+      "deletions": 0
+    },
+    {
+      "group": "T",
+      "characters": 260,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 260,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U",
+      "characters": 850,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 850,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "V",
+      "characters": 292,
+      "errors": 1,
+      "error_rate_pct": 0.3425,
+      "correct": 291,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "W",
+      "characters": 56,
+      "errors": 1,
+      "error_rate_pct": 1.7857,
+      "correct": 55,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "Z",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a",
+      "characters": 4321,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4321,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b",
+      "characters": 1233,
+      "errors": 1,
+      "error_rate_pct": 0.0811,
+      "correct": 1232,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "c",
+      "characters": 1509,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1509,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d",
+      "characters": 2336,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2336,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e",
+      "characters": 8684,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 8684,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f",
+      "characters": 1311,
+      "errors": 1,
+      "error_rate_pct": 0.0763,
+      "correct": 1310,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "g",
+      "characters": 2852,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2852,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h",
+      "characters": 2551,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2551,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "i",
+      "characters": 3710,
+      "errors": 12,
+      "error_rate_pct": 0.3235,
+      "correct": 3698,
+      "substitutions": 0,
+      "deletions": 12
+    },
+    {
+      "group": "k",
+      "characters": 756,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 756,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "l",
+      "characters": 2940,
+      "errors": 11,
+      "error_rate_pct": 0.3741,
+      "correct": 2929,
+      "substitutions": 1,
+      "deletions": 10
+    },
+    {
+      "group": "m",
+      "characters": 3859,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3859,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n",
+      "characters": 5402,
+      "errors": 1,
+      "error_rate_pct": 0.0185,
+      "correct": 5401,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "o",
+      "characters": 2426,
+      "errors": 1,
+      "error_rate_pct": 0.0412,
+      "correct": 2425,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "p",
+      "characters": 386,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 386,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "r",
+      "characters": 5516,
+      "errors": 12,
+      "error_rate_pct": 0.2175,
+      "correct": 5504,
+      "substitutions": 2,
+      "deletions": 10
+    },
+    {
+      "group": "s",
+      "characters": 2804,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2804,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "t",
+      "characters": 4956,
+      "errors": 9,
+      "error_rate_pct": 0.1816,
+      "correct": 4947,
+      "substitutions": 0,
+      "deletions": 9
+    },
+    {
+      "group": "u",
+      "characters": 3269,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3269,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "v",
+      "characters": 629,
+      "errors": 4,
+      "error_rate_pct": 0.6359,
+      "correct": 625,
+      "substitutions": 3,
+      "deletions": 1
+    },
+    {
+      "group": "w",
+      "characters": 514,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 514,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "x",
+      "characters": 34,
+      "errors": 1,
+      "error_rate_pct": 2.9412,
+      "correct": 33,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "y",
+      "characters": 98,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 98,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z",
+      "characters": 686,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 686,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "Ü",
+      "characters": 83,
+      "errors": 80,
+      "error_rate_pct": 96.3855,
+      "correct": 3,
+      "substitutions": 80,
+      "deletions": 0
+    },
+    {
+      "group": "ß",
+      "characters": 107,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 107,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä",
+      "characters": 275,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 275,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ö",
+      "characters": 113,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 113,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü",
+      "characters": 709,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 709,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "μ",
+      "characters": 29,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 29,
+      "substitutions": 0,
+      "deletions": 0
+    }
+  ],
+  "character_by_position": [
+    {
+      "group": " \t00-10%",
+      "characters": 659,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 659,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": " \t10-25%",
+      "characters": 1906,
+      "errors": 6,
+      "error_rate_pct": 0.3148,
+      "correct": 1900,
+      "substitutions": 0,
+      "deletions": 6
+    },
+    {
+      "group": " \t25-50%",
+      "characters": 3525,
+      "errors": 6,
+      "error_rate_pct": 0.1702,
+      "correct": 3519,
+      "substitutions": 0,
+      "deletions": 6
+    },
+    {
+      "group": " \t50-75%",
+      "characters": 3438,
+      "errors": 19,
+      "error_rate_pct": 0.5526,
+      "correct": 3419,
+      "substitutions": 1,
+      "deletions": 18
+    },
+    {
+      "group": " \t75-90%",
+      "characters": 2315,
+      "errors": 5,
+      "error_rate_pct": 0.216,
+      "correct": 2310,
+      "substitutions": 0,
+      "deletions": 5
+    },
+    {
+      "group": " \t90-100%",
+      "characters": 546,
+      "errors": 3,
+      "error_rate_pct": 0.5495,
+      "correct": 543,
+      "substitutions": 0,
+      "deletions": 3
+    },
+    {
+      "group": ",\t25-50%",
+      "characters": 171,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 171,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ",\t50-75%",
+      "characters": 606,
+      "errors": 16,
+      "error_rate_pct": 2.6403,
+      "correct": 590,
+      "substitutions": 11,
+      "deletions": 5
+    },
+    {
+      "group": ",\t75-90%",
+      "characters": 129,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 129,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ".\t00-10%",
+      "characters": 8,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 8,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ".\t10-25%",
+      "characters": 14,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 14,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ".\t25-50%",
+      "characters": 1052,
+      "errors": 62,
+      "error_rate_pct": 5.8935,
+      "correct": 990,
+      "substitutions": 60,
+      "deletions": 2
+    },
+    {
+      "group": ".\t50-75%",
+      "characters": 377,
+      "errors": 4,
+      "error_rate_pct": 1.061,
+      "correct": 373,
+      "substitutions": 0,
+      "deletions": 4
+    },
+    {
+      "group": ".\t75-90%",
+      "characters": 863,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 863,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ".\t90-100%",
+      "characters": 846,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 846,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "/\t75-90%",
+      "characters": 84,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 84,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "/\t90-100%",
+      "characters": 166,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 166,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t00-10%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t10-25%",
+      "characters": 43,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 43,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t25-50%",
+      "characters": 1310,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1310,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t50-75%",
+      "characters": 1024,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1024,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t75-90%",
+      "characters": 1003,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1003,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "0\t90-100%",
+      "characters": 777,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 777,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1\t00-10%",
+      "characters": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 15,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1\t10-25%",
+      "characters": 33,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 33,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1\t25-50%",
+      "characters": 590,
+      "errors": 1,
+      "error_rate_pct": 0.1695,
+      "correct": 589,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "1\t50-75%",
+      "characters": 515,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 515,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1\t75-90%",
+      "characters": 650,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 650,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "1\t90-100%",
+      "characters": 221,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 221,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t00-10%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t10-25%",
+      "characters": 32,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 32,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t25-50%",
+      "characters": 1258,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1258,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t50-75%",
+      "characters": 817,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 817,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t75-90%",
+      "characters": 796,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 796,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "2\t90-100%",
+      "characters": 875,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 875,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "3\t10-25%",
+      "characters": 8,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 8,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "3\t25-50%",
+      "characters": 207,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 207,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "3\t50-75%",
+      "characters": 221,
+      "errors": 1,
+      "error_rate_pct": 0.4525,
+      "correct": 220,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "3\t75-90%",
+      "characters": 242,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 242,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "3\t90-100%",
+      "characters": 164,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 164,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "4\t10-25%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "4\t25-50%",
+      "characters": 199,
+      "errors": 2,
+      "error_rate_pct": 1.005,
+      "correct": 197,
+      "substitutions": 1,
+      "deletions": 1
+    },
+    {
+      "group": "4\t50-75%",
+      "characters": 242,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 242,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "4\t75-90%",
+      "characters": 232,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 232,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "4\t90-100%",
+      "characters": 154,
+      "errors": 1,
+      "error_rate_pct": 0.6494,
+      "correct": 153,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "5\t00-10%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "5\t10-25%",
+      "characters": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 5,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "5\t25-50%",
+      "characters": 223,
+      "errors": 1,
+      "error_rate_pct": 0.4484,
+      "correct": 222,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "5\t50-75%",
+      "characters": 306,
+      "errors": 1,
+      "error_rate_pct": 0.3268,
+      "correct": 305,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "5\t75-90%",
+      "characters": 279,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 279,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "5\t90-100%",
+      "characters": 195,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 195,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t00-10%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t10-25%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t25-50%",
+      "characters": 186,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 186,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t50-75%",
+      "characters": 125,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 125,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t75-90%",
+      "characters": 185,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 185,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "6\t90-100%",
+      "characters": 141,
+      "errors": 1,
+      "error_rate_pct": 0.7092,
+      "correct": 140,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "7\t00-10%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "7\t10-25%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "7\t25-50%",
+      "characters": 88,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 88,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "7\t50-75%",
+      "characters": 82,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 82,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "7\t75-90%",
+      "characters": 134,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 134,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "7\t90-100%",
+      "characters": 71,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 71,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t00-10%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t10-25%",
+      "characters": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 5,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t25-50%",
+      "characters": 113,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 113,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t50-75%",
+      "characters": 79,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 79,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t75-90%",
+      "characters": 150,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 150,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "8\t90-100%",
+      "characters": 69,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 69,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t00-10%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t10-25%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t25-50%",
+      "characters": 106,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 106,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t50-75%",
+      "characters": 51,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 51,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t75-90%",
+      "characters": 136,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 136,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "9\t90-100%",
+      "characters": 72,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 72,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ":\t10-25%",
+      "characters": 293,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 293,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ":\t25-50%",
+      "characters": 248,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 248,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ":\t50-75%",
+      "characters": 652,
+      "errors": 3,
+      "error_rate_pct": 0.4601,
+      "correct": 649,
+      "substitutions": 0,
+      "deletions": 3
+    },
+    {
+      "group": ":\t75-90%",
+      "characters": 371,
+      "errors": 2,
+      "error_rate_pct": 0.5391,
+      "correct": 369,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": ":\t90-100%",
+      "characters": 96,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 96,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": ";\t25-50%",
+      "characters": 140,
+      "errors": 21,
+      "error_rate_pct": 15.0,
+      "correct": 119,
+      "substitutions": 21,
+      "deletions": 0
+    },
+    {
+      "group": ";\t50-75%",
+      "characters": 26,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 26,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t00-10%",
+      "characters": 92,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 92,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t10-25%",
+      "characters": 24,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 24,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t25-50%",
+      "characters": 55,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 55,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t50-75%",
+      "characters": 50,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 50,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t75-90%",
+      "characters": 32,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 32,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "A\t90-100%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t00-10%",
+      "characters": 166,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 166,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t10-25%",
+      "characters": 82,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 82,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t25-50%",
+      "characters": 49,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 49,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t50-75%",
+      "characters": 204,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 204,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t75-90%",
+      "characters": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 17,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "B\t90-100%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "C\t00-10%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "C\t10-25%",
+      "characters": 10,
+      "errors": 1,
+      "error_rate_pct": 10.0,
+      "correct": 9,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "C\t25-50%",
+      "characters": 31,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 31,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "C\t50-75%",
+      "characters": 26,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 26,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "C\t75-90%",
+      "characters": 10,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 10,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "D\t00-10%",
+      "characters": 423,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 423,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "D\t25-50%",
+      "characters": 25,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 25,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "D\t75-90%",
+      "characters": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 7,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E\t00-10%",
+      "characters": 90,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 90,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E\t25-50%",
+      "characters": 95,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 95,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E\t50-75%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E\t75-90%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "E\t90-100%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F\t00-10%",
+      "characters": 84,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 84,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F\t10-25%",
+      "characters": 62,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 62,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F\t25-50%",
+      "characters": 36,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 36,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F\t50-75%",
+      "characters": 18,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 18,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "F\t75-90%",
+      "characters": 100,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 100,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "G\t10-25%",
+      "characters": 8,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 8,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "G\t25-50%",
+      "characters": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 83,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "G\t50-75%",
+      "characters": 23,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 23,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "G\t75-90%",
+      "characters": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 7,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "H\t10-25%",
+      "characters": 29,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 29,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "H\t25-50%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "H\t50-75%",
+      "characters": 36,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 36,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "H\t75-90%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "I\t00-10%",
+      "characters": 166,
+      "errors": 9,
+      "error_rate_pct": 5.4217,
+      "correct": 157,
+      "substitutions": 9,
+      "deletions": 0
+    },
+    {
+      "group": "I\t10-25%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "I\t25-50%",
+      "characters": 10,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 10,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "I\t50-75%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "J\t00-10%",
+      "characters": 7,
+      "errors": 7,
+      "error_rate_pct": 100.0,
+      "correct": 0,
+      "substitutions": 7,
+      "deletions": 0
+    },
+    {
+      "group": "J\t10-25%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "J\t25-50%",
+      "characters": 9,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 9,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "J\t50-75%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "J\t75-90%",
+      "characters": 9,
+      "errors": 1,
+      "error_rate_pct": 11.1111,
+      "correct": 8,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "K\t10-25%",
+      "characters": 34,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 34,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "K\t25-50%",
+      "characters": 87,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 87,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "K\t50-75%",
+      "characters": 120,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 120,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "K\t75-90%",
+      "characters": 78,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 78,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t00-10%",
+      "characters": 178,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 178,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t10-25%",
+      "characters": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 15,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t25-50%",
+      "characters": 14,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 14,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t50-75%",
+      "characters": 22,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 22,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t75-90%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "L\t90-100%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t00-10%",
+      "characters": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 17,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t10-25%",
+      "characters": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 15,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t25-50%",
+      "characters": 43,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 43,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t50-75%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t75-90%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "M\t90-100%",
+      "characters": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 5,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t00-10%",
+      "characters": 88,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 88,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t10-25%",
+      "characters": 96,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 96,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t25-50%",
+      "characters": 25,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 25,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t50-75%",
+      "characters": 43,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 43,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t75-90%",
+      "characters": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 15,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "N\t90-100%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "O\t25-50%",
+      "characters": 21,
+      "errors": 2,
+      "error_rate_pct": 9.5238,
+      "correct": 19,
+      "substitutions": 1,
+      "deletions": 1
+    },
+    {
+      "group": "O\t50-75%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "O\t75-90%",
+      "characters": 14,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 14,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t00-10%",
+      "characters": 86,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 86,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t10-25%",
+      "characters": 38,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 38,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t25-50%",
+      "characters": 31,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 31,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t50-75%",
+      "characters": 46,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 46,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t75-90%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "P\t90-100%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R\t00-10%",
+      "characters": 166,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 166,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R\t10-25%",
+      "characters": 13,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 13,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R\t25-50%",
+      "characters": 14,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 14,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R\t50-75%",
+      "characters": 38,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 38,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "R\t75-90%",
+      "characters": 13,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 13,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "S\t00-10%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "S\t10-25%",
+      "characters": 79,
+      "errors": 3,
+      "error_rate_pct": 3.7975,
+      "correct": 76,
+      "substitutions": 3,
+      "deletions": 0
+    },
+    {
+      "group": "S\t25-50%",
+      "characters": 137,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 137,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "S\t50-75%",
+      "characters": 16,
+      "errors": 1,
+      "error_rate_pct": 6.25,
+      "correct": 15,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "S\t75-90%",
+      "characters": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 7,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "S\t90-100%",
+      "characters": 10,
+      "errors": 1,
+      "error_rate_pct": 10.0,
+      "correct": 9,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "T\t00-10%",
+      "characters": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 7,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "T\t10-25%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "T\t25-50%",
+      "characters": 67,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 67,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "T\t50-75%",
+      "characters": 104,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 104,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "T\t75-90%",
+      "characters": 59,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 59,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "T\t90-100%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U\t00-10%",
+      "characters": 89,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 89,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U\t25-50%",
+      "characters": 106,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 106,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U\t50-75%",
+      "characters": 350,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 350,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U\t75-90%",
+      "characters": 114,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 114,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "U\t90-100%",
+      "characters": 191,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 191,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "V\t00-10%",
+      "characters": 250,
+      "errors": 1,
+      "error_rate_pct": 0.4,
+      "correct": 249,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "V\t25-50%",
+      "characters": 21,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 21,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "V\t50-75%",
+      "characters": 20,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 20,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "V\t75-90%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "W\t10-25%",
+      "characters": 25,
+      "errors": 1,
+      "error_rate_pct": 4.0,
+      "correct": 24,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "W\t25-50%",
+      "characters": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 5,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "W\t50-75%",
+      "characters": 26,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 26,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "Z\t10-25%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "Z\t25-50%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t00-10%",
+      "characters": 754,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 754,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t10-25%",
+      "characters": 660,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 660,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t25-50%",
+      "characters": 1006,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1006,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t50-75%",
+      "characters": 941,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 941,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t75-90%",
+      "characters": 698,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 698,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "a\t90-100%",
+      "characters": 262,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 262,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b\t00-10%",
+      "characters": 417,
+      "errors": 1,
+      "error_rate_pct": 0.2398,
+      "correct": 416,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "b\t10-25%",
+      "characters": 65,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 65,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b\t25-50%",
+      "characters": 305,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 305,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b\t50-75%",
+      "characters": 240,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 240,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b\t75-90%",
+      "characters": 164,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 164,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "b\t90-100%",
+      "characters": 42,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 42,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t00-10%",
+      "characters": 444,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 444,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t10-25%",
+      "characters": 341,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 341,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t25-50%",
+      "characters": 320,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 320,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t50-75%",
+      "characters": 279,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 279,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t75-90%",
+      "characters": 66,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 66,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "c\t90-100%",
+      "characters": 59,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 59,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t00-10%",
+      "characters": 288,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 288,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t10-25%",
+      "characters": 780,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 780,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t25-50%",
+      "characters": 402,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 402,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t50-75%",
+      "characters": 492,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 492,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t75-90%",
+      "characters": 263,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 263,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "d\t90-100%",
+      "characters": 111,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 111,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t00-10%",
+      "characters": 1362,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1362,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t10-25%",
+      "characters": 1670,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1670,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t25-50%",
+      "characters": 2056,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2056,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t50-75%",
+      "characters": 2086,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2086,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t75-90%",
+      "characters": 768,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 768,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "e\t90-100%",
+      "characters": 742,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 742,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f\t00-10%",
+      "characters": 55,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 55,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f\t10-25%",
+      "characters": 289,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 289,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f\t25-50%",
+      "characters": 343,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 343,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f\t50-75%",
+      "characters": 468,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 468,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "f\t75-90%",
+      "characters": 106,
+      "errors": 1,
+      "error_rate_pct": 0.9434,
+      "correct": 105,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "f\t90-100%",
+      "characters": 50,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 50,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t00-10%",
+      "characters": 249,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 249,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t10-25%",
+      "characters": 795,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 795,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t25-50%",
+      "characters": 769,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 769,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t50-75%",
+      "characters": 518,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 518,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t75-90%",
+      "characters": 213,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 213,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "g\t90-100%",
+      "characters": 308,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 308,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t00-10%",
+      "characters": 202,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 202,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t10-25%",
+      "characters": 763,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 763,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t25-50%",
+      "characters": 324,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 324,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t50-75%",
+      "characters": 698,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 698,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t75-90%",
+      "characters": 205,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 205,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "h\t90-100%",
+      "characters": 359,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 359,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "i\t00-10%",
+      "characters": 462,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 462,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "i\t10-25%",
+      "characters": 706,
+      "errors": 2,
+      "error_rate_pct": 0.2833,
+      "correct": 704,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": "i\t25-50%",
+      "characters": 786,
+      "errors": 4,
+      "error_rate_pct": 0.5089,
+      "correct": 782,
+      "substitutions": 0,
+      "deletions": 4
+    },
+    {
+      "group": "i\t50-75%",
+      "characters": 1249,
+      "errors": 3,
+      "error_rate_pct": 0.2402,
+      "correct": 1246,
+      "substitutions": 0,
+      "deletions": 3
+    },
+    {
+      "group": "i\t75-90%",
+      "characters": 302,
+      "errors": 2,
+      "error_rate_pct": 0.6623,
+      "correct": 300,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": "i\t90-100%",
+      "characters": 205,
+      "errors": 1,
+      "error_rate_pct": 0.4878,
+      "correct": 204,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "k\t00-10%",
+      "characters": 250,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 250,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "k\t10-25%",
+      "characters": 27,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 27,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "k\t25-50%",
+      "characters": 142,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 142,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "k\t50-75%",
+      "characters": 205,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 205,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "k\t75-90%",
+      "characters": 110,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 110,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "k\t90-100%",
+      "characters": 22,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 22,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "l\t00-10%",
+      "characters": 347,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 347,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "l\t10-25%",
+      "characters": 196,
+      "errors": 2,
+      "error_rate_pct": 1.0204,
+      "correct": 194,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": "l\t25-50%",
+      "characters": 655,
+      "errors": 1,
+      "error_rate_pct": 0.1527,
+      "correct": 654,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "l\t50-75%",
+      "characters": 810,
+      "errors": 3,
+      "error_rate_pct": 0.3704,
+      "correct": 807,
+      "substitutions": 0,
+      "deletions": 3
+    },
+    {
+      "group": "l\t75-90%",
+      "characters": 538,
+      "errors": 4,
+      "error_rate_pct": 0.7435,
+      "correct": 534,
+      "substitutions": 1,
+      "deletions": 3
+    },
+    {
+      "group": "l\t90-100%",
+      "characters": 394,
+      "errors": 1,
+      "error_rate_pct": 0.2538,
+      "correct": 393,
+      "substitutions": 0,
+      "deletions": 1
+    },
+    {
+      "group": "m\t00-10%",
+      "characters": 361,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 361,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "m\t10-25%",
+      "characters": 476,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 476,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "m\t25-50%",
+      "characters": 1089,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1089,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "m\t50-75%",
+      "characters": 939,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 939,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "m\t75-90%",
+      "characters": 723,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 723,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "m\t90-100%",
+      "characters": 271,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 271,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n\t00-10%",
+      "characters": 489,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 489,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n\t10-25%",
+      "characters": 1394,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1394,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n\t25-50%",
+      "characters": 1484,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1484,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n\t50-75%",
+      "characters": 1125,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1125,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "n\t75-90%",
+      "characters": 540,
+      "errors": 1,
+      "error_rate_pct": 0.1852,
+      "correct": 539,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "n\t90-100%",
+      "characters": 370,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 370,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "o\t00-10%",
+      "characters": 238,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 238,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "o\t10-25%",
+      "characters": 423,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 423,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "o\t25-50%",
+      "characters": 637,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 637,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "o\t50-75%",
+      "characters": 722,
+      "errors": 1,
+      "error_rate_pct": 0.1385,
+      "correct": 721,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "o\t75-90%",
+      "characters": 283,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 283,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "o\t90-100%",
+      "characters": 123,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 123,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t00-10%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t10-25%",
+      "characters": 60,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 60,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t25-50%",
+      "characters": 113,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 113,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t50-75%",
+      "characters": 112,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 112,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t75-90%",
+      "characters": 42,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 42,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "p\t90-100%",
+      "characters": 58,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 58,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "r\t00-10%",
+      "characters": 1093,
+      "errors": 10,
+      "error_rate_pct": 0.9149,
+      "correct": 1083,
+      "substitutions": 0,
+      "deletions": 10
+    },
+    {
+      "group": "r\t10-25%",
+      "characters": 938,
+      "errors": 2,
+      "error_rate_pct": 0.2132,
+      "correct": 936,
+      "substitutions": 2,
+      "deletions": 0
+    },
+    {
+      "group": "r\t25-50%",
+      "characters": 845,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 845,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "r\t50-75%",
+      "characters": 1591,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1591,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "r\t75-90%",
+      "characters": 509,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 509,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "r\t90-100%",
+      "characters": 540,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 540,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t00-10%",
+      "characters": 257,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 257,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t10-25%",
+      "characters": 515,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 515,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t25-50%",
+      "characters": 711,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 711,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t50-75%",
+      "characters": 756,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 756,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t75-90%",
+      "characters": 366,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 366,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "s\t90-100%",
+      "characters": 199,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 199,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "t\t00-10%",
+      "characters": 174,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 174,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "t\t10-25%",
+      "characters": 763,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 763,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "t\t25-50%",
+      "characters": 1329,
+      "errors": 2,
+      "error_rate_pct": 0.1505,
+      "correct": 1327,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": "t\t50-75%",
+      "characters": 1476,
+      "errors": 2,
+      "error_rate_pct": 0.1355,
+      "correct": 1474,
+      "substitutions": 0,
+      "deletions": 2
+    },
+    {
+      "group": "t\t75-90%",
+      "characters": 512,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 512,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "t\t90-100%",
+      "characters": 702,
+      "errors": 5,
+      "error_rate_pct": 0.7123,
+      "correct": 697,
+      "substitutions": 0,
+      "deletions": 5
+    },
+    {
+      "group": "u\t00-10%",
+      "characters": 398,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 398,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "u\t10-25%",
+      "characters": 712,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 712,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "u\t25-50%",
+      "characters": 933,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 933,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "u\t50-75%",
+      "characters": 741,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 741,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "u\t75-90%",
+      "characters": 434,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 434,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "u\t90-100%",
+      "characters": 51,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 51,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "v\t00-10%",
+      "characters": 11,
+      "errors": 1,
+      "error_rate_pct": 9.0909,
+      "correct": 10,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "v\t10-25%",
+      "characters": 195,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 195,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "v\t25-50%",
+      "characters": 154,
+      "errors": 2,
+      "error_rate_pct": 1.2987,
+      "correct": 152,
+      "substitutions": 1,
+      "deletions": 1
+    },
+    {
+      "group": "v\t50-75%",
+      "characters": 167,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 167,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "v\t75-90%",
+      "characters": 96,
+      "errors": 1,
+      "error_rate_pct": 1.0417,
+      "correct": 95,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "v\t90-100%",
+      "characters": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 6,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t00-10%",
+      "characters": 66,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 66,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t10-25%",
+      "characters": 214,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 214,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t25-50%",
+      "characters": 125,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 125,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t50-75%",
+      "characters": 49,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 49,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t75-90%",
+      "characters": 59,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 59,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "w\t90-100%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "x\t00-10%",
+      "characters": 4,
+      "errors": 1,
+      "error_rate_pct": 25.0,
+      "correct": 3,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "group": "x\t10-25%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "x\t25-50%",
+      "characters": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 17,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "x\t50-75%",
+      "characters": 9,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 9,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "x\t90-100%",
+      "characters": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 3,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "y\t10-25%",
+      "characters": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 2,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "y\t25-50%",
+      "characters": 42,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 42,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "y\t50-75%",
+      "characters": 13,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 13,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "y\t75-90%",
+      "characters": 41,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 41,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t00-10%",
+      "characters": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 83,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t10-25%",
+      "characters": 99,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 99,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t25-50%",
+      "characters": 174,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 174,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t50-75%",
+      "characters": 161,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 161,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t75-90%",
+      "characters": 168,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 168,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "z\t90-100%",
+      "characters": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 1,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "Ü\t00-10%",
+      "characters": 83,
+      "errors": 80,
+      "error_rate_pct": 96.3855,
+      "correct": 3,
+      "substitutions": 80,
+      "deletions": 0
+    },
+    {
+      "group": "ß\t10-25%",
+      "characters": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 83,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ß\t50-75%",
+      "characters": 10,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 10,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ß\t90-100%",
+      "characters": 14,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 14,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä\t10-25%",
+      "characters": 86,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 86,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä\t25-50%",
+      "characters": 53,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 53,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä\t50-75%",
+      "characters": 62,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 62,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä\t75-90%",
+      "characters": 37,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 37,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ä\t90-100%",
+      "characters": 37,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 37,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ö\t10-25%",
+      "characters": 86,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 86,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ö\t25-50%",
+      "characters": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 4,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ö\t50-75%",
+      "characters": 12,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 12,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ö\t90-100%",
+      "characters": 11,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 11,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t00-10%",
+      "characters": 166,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 166,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t10-25%",
+      "characters": 62,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 62,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t25-50%",
+      "characters": 225,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 225,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t50-75%",
+      "characters": 116,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 116,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t75-90%",
+      "characters": 128,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 128,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "ü\t90-100%",
+      "characters": 12,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 12,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "μ\t75-90%",
+      "characters": 12,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 12,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "group": "μ\t90-100%",
+      "characters": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "correct": 17,
+      "substitutions": 0,
+      "deletions": 0
+    }
+  ],
+  "first_non_whitespace_character": [
+    {
+      "character": "D",
+      "lines": 423,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "V",
+      "lines": 167,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "I",
+      "lines": 166,
+      "errors": 9,
+      "error_rate_pct": 5.4217,
+      "substitutions": 9,
+      "deletions": 0
+    },
+    {
+      "character": "R",
+      "lines": 166,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "A",
+      "lines": 92,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "E",
+      "lines": 90,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "N",
+      "lines": 88,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "P",
+      "lines": 86,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "F",
+      "lines": 84,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "Ü",
+      "lines": 83,
+      "errors": 80,
+      "error_rate_pct": 96.3855,
+      "substitutions": 80,
+      "deletions": 0
+    },
+    {
+      "character": "M",
+      "lines": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "1",
+      "lines": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "U",
+      "lines": 13,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "g",
+      "lines": 12,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "L",
+      "lines": 11,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "J",
+      "lines": 7,
+      "errors": 7,
+      "error_rate_pct": 100.0,
+      "substitutions": 7,
+      "deletions": 0
+    },
+    {
+      "character": "S",
+      "lines": 7,
+      "errors": 1,
+      "error_rate_pct": 14.2857,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "character": "T",
+      "lines": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "v",
+      "lines": 6,
+      "errors": 1,
+      "error_rate_pct": 16.6667,
+      "substitutions": 1,
+      "deletions": 0
+    },
+    {
+      "character": "0",
+      "lines": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "2",
+      "lines": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "a",
+      "lines": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "u",
+      "lines": 4,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "C",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "r",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "d",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "b",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "e",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "i",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    },
+    {
+      "character": "m",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "substitutions": 0,
+      "deletions": 0
+    }
+  ],
+  "first_character_by_template": [
+    {
+      "character": "0",
+      "template_family_id": "narrative_14",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "0",
+      "template_family_id": "nursing_10",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "1",
+      "template_family_id": "narrative_08",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "1",
+      "template_family_id": "narrative_14",
+      "lines": 11,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "1",
+      "template_family_id": "nursing_10",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "2",
+      "template_family_id": "narrative_14",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "2",
+      "template_family_id": "nursing_10",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "A",
+      "template_family_id": "fragment_17",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "A",
+      "template_family_id": "patient_08",
+      "lines": 9,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "C",
+      "template_family_id": "patient_08",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "laboratory_03",
+      "lines": 84,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "laboratory_17",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "medication_09",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "narrative_08",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "narrative_16",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "D",
+      "template_family_id": "patient_08",
+      "lines": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "E",
+      "template_family_id": "fragment_16",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "E",
+      "template_family_id": "patient_08",
+      "lines": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "F",
+      "template_family_id": "patient_08",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "F",
+      "template_family_id": "patient_17",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "I",
+      "template_family_id": "laboratory_08",
+      "lines": 83,
+      "errors": 3,
+      "error_rate_pct": 3.6145
+    },
+    {
+      "character": "I",
+      "template_family_id": "narrative_14",
+      "lines": 83,
+      "errors": 6,
+      "error_rate_pct": 7.2289
+    },
+    {
+      "character": "J",
+      "template_family_id": "patient_08",
+      "lines": 7,
+      "errors": 7,
+      "error_rate_pct": 100.0
+    },
+    {
+      "character": "L",
+      "template_family_id": "patient_08",
+      "lines": 11,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "M",
+      "template_family_id": "patient_08",
+      "lines": 17,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "N",
+      "template_family_id": "nursing_10",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "N",
+      "template_family_id": "patient_08",
+      "lines": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "P",
+      "template_family_id": "medication_18",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "P",
+      "template_family_id": "patient_08",
+      "lines": 3,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "R",
+      "template_family_id": "fragment_20",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "R",
+      "template_family_id": "nursing_14",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "S",
+      "template_family_id": "nursing_14",
+      "lines": 1,
+      "errors": 1,
+      "error_rate_pct": 100.0
+    },
+    {
+      "character": "S",
+      "template_family_id": "patient_08",
+      "lines": 6,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "T",
+      "template_family_id": "patient_08",
+      "lines": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "U",
+      "template_family_id": "narrative_14",
+      "lines": 5,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "U",
+      "template_family_id": "nursing_10",
+      "lines": 7,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "U",
+      "template_family_id": "nursing_20",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "V",
+      "template_family_id": "medication_02",
+      "lines": 84,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "V",
+      "template_family_id": "patient_19",
+      "lines": 83,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "a",
+      "template_family_id": "nursing_10",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "a",
+      "template_family_id": "nursing_14",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "a",
+      "template_family_id": "nursing_20",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "b",
+      "template_family_id": "nursing_20",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "d",
+      "template_family_id": "narrative_14",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "e",
+      "template_family_id": "nursing_20",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "g",
+      "template_family_id": "narrative_14",
+      "lines": 12,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "i",
+      "template_family_id": "narrative_14",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "m",
+      "template_family_id": "nursing_14",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "r",
+      "template_family_id": "nursing_14",
+      "lines": 1,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "r",
+      "template_family_id": "nursing_20",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "u",
+      "template_family_id": "narrative_14",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "u",
+      "template_family_id": "nursing_10",
+      "lines": 2,
+      "errors": 0,
+      "error_rate_pct": 0.0
+    },
+    {
+      "character": "v",
+      "template_family_id": "narrative_08",
+      "lines": 6,
+      "errors": 1,
+      "error_rate_pct": 16.6667
+    },
+    {
+      "character": "Ü",
+      "template_family_id": "nursing_20",
+      "lines": 83,
+      "errors": 80,
+      "error_rate_pct": 96.3855
+    }
+  ],
+  "notes": [
+    "Character error rate counts substitutions and deletions over reference characters.",
+    "Insertions are reported separately by position bin.",
+    "First-character analysis uses the first non-whitespace character.",
+    "Alignment ties are resolved diagonal, deletion, insertion; inspect ambiguous repeated-character cases cautiously."
+  ]
+}

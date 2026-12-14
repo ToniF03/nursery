@@ -1,0 +1,6614 @@
+{
+  "dataset_index": 59,
+  "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_456\\layer_norm\\best_model.pt",
+  "checkpoint_epoch": 3,
+  "checkpoint_step": 2679,
+  "checkpoint_seed": 456,
+  "original_width": 1152,
+  "constant_canvas_width": 1168,
+  "offsets": [
+    0,
+    4,
+    8,
+    16
+  ],
+  "constant_valid_timesteps": 292,
+  "top_k": 5,
+  "early_timesteps": 32,
+  "results": [
+    {
+      "dataset_index": 59,
+      "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+      "prediction": "Übergabe an den spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren schlaf. ",
+      "left_offset_px": 0,
+      "right_padding_px": 16,
+      "original_width": 1152,
+      "canvas_width": 1168,
+      "valid_timesteps": 292,
+      "greedy_exact": false,
+      "edit_distance": 3,
+      "cer": 0.031914893617021274,
+      "blank_argmax_ratio": 0.5376712328767124,
+      "timestep_zero_tracked_probabilities": {
+        "Ü": 0.20627005398273468,
+        "G": 0.17642110586166382,
+        "I": 0.19646839797496796,
+        "V": 0.11775470525026321,
+        " ": 0.00014319187903311104
+      },
+      "first_reference_character_alignment": {
+        "target_position": 0,
+        "character": "Ü",
+        "timestep": 0,
+        "character_probability": 0.20627005398273468
+      },
+      "first_reference_character_top_k": [
+        {
+          "token_id": 55,
+          "token": "Ü",
+          "probability": 0.20627005398273468
+        },
+        {
+          "token_id": 9,
+          "token": "I",
+          "probability": 0.19646839797496796
+        },
+        {
+          "token_id": 7,
+          "token": "G",
+          "probability": 0.17642110586166382
+        },
+        {
+          "token_id": 12,
+          "token": "L",
+          "probability": 0.13402743637561798
+        },
+        {
+          "token_id": 22,
+          "token": "V",
+          "probability": 0.11775470525026321
+        }
+      ],
+      "early_timesteps": [
+        {
+          "timestep": 0,
+          "argmax": "Ü",
+          "argmax_probability": 0.20627005398273468,
+          "top_k": [
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.20627005398273468
+            },
+            {
+              "token_id": 9,
+              "token": "I",
+              "probability": 0.19646839797496796
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.17642110586166382
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 0.13402743637561798
+            },
+            {
+              "token_id": 22,
+              "token": "V",
+              "probability": 0.11775470525026321
+            }
+          ]
+        },
+        {
+          "timestep": 1,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997681975364685,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997681975364685
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 3.540565012372099e-05
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 2.9374494260991924e-05
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 2.274296639370732e-05
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 1.6530546417925507e-05
+            }
+          ]
+        },
+        {
+          "timestep": 2,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999523162841797,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999523162841797
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 9.47128046391299e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 6.608413514186395e-06
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 4.734915364679182e-06
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 3.446294840614428e-06
+            }
+          ]
+        },
+        {
+          "timestep": 3,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999899864196777,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999899864196777
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 2.796303078866913e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 8.287135528917133e-07
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 6.441010782509693e-07
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 6.154800757940393e-07
+            }
+          ]
+        },
+        {
+          "timestep": 4,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9953643083572388,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9953643083572388
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 0.0028912993147969246
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 0.0007006325758993626
+            },
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.00025580788496881723
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00011905886640306562
+            }
+          ]
+        },
+        {
+          "timestep": 5,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999861717224121,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999861717224121
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 4.463087861950044e-06
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 1.1375213944120333e-06
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 1.111729375224968e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 9.7923657449428e-07
+            }
+          ]
+        },
+        {
+          "timestep": 6,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999935626983643,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999935626983643
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 1.2464976180126541e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.0132899888048996e-06
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 9.299455996369943e-07
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 6.055878429833683e-07
+            }
+          ]
+        },
+        {
+          "timestep": 7,
+          "argmax": "b",
+          "argmax_probability": 0.9930864572525024,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9930864572525024
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.0037927511148154736
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00113531609531492
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00025112845469266176
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.00022544458624906838
+            }
+          ]
+        },
+        {
+          "timestep": 8,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999651908874512,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999651908874512
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 1.6854379282449372e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 4.385471129353391e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 3.4062516078847693e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.6322902613173937e-06
+            }
+          ]
+        },
+        {
+          "timestep": 9,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999581575393677,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999581575393677
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.750616113189608e-05
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 3.305809514131397e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 2.25650001084432e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 1.3716573903366225e-06
+            }
+          ]
+        },
+        {
+          "timestep": 10,
+          "argmax": "e",
+          "argmax_probability": 0.9995311498641968,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995311498641968
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0001893367589218542
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.9804562877397984e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.943857129546814e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.2468916944926605e-05
+            }
+          ]
+        },
+        {
+          "timestep": 11,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9792393445968628,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9792393445968628
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.020571524277329445
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 7.984830881468952e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 2.6921074095298536e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.815968607843388e-05
+            }
+          ]
+        },
+        {
+          "timestep": 12,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9998946189880371,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9998946189880371
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 8.557776891393587e-05
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.256516593974084e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.1799877433513757e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.2286587864073226e-06
+            }
+          ]
+        },
+        {
+          "timestep": 13,
+          "argmax": "r",
+          "argmax_probability": 0.999359667301178,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.999359667301178
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00026719027664512396
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.000135418216814287
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.208354120142758e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.47851881897077e-05
+            }
+          ]
+        },
+        {
+          "timestep": 14,
+          "argmax": "r",
+          "argmax_probability": 0.758381724357605,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.758381724357605
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.2401602566242218
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00035810330882668495
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.00032702760654501617
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.00028942551580257714
+            }
+          ]
+        },
+        {
+          "timestep": 15,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999257326126099,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999257326126099
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 3.5382327041588724e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.4420877353986725e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.546233635162935e-06
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 5.256069925962947e-06
+            }
+          ]
+        },
+        {
+          "timestep": 16,
+          "argmax": "g",
+          "argmax_probability": 0.9983776807785034,
+          "top_k": [
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.9983776807785034
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0004584397538565099
+            },
+            {
+              "token_id": 42,
+              "token": "p",
+              "probability": 0.00041096939821727574
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.0002140951546607539
+            },
+            {
+              "token_id": 52,
+              "token": "z",
+              "probability": 0.00017047143774107099
+            }
+          ]
+        },
+        {
+          "timestep": 17,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9994091987609863,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9994091987609863
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.0005459511885419488
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 6.4724486037448514e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 4.752047061629128e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 3.7569457163044717e-06
+            }
+          ]
+        },
+        {
+          "timestep": 18,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999617338180542,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999617338180542
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.0911789104284253e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 1.0376623322372325e-05
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 4.706211711891228e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 1.5860752000662615e-06
+            }
+          ]
+        },
+        {
+          "timestep": 19,
+          "argmax": "a",
+          "argmax_probability": 0.9990248680114746,
+          "top_k": [
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.9990248680114746
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00019856537983287126
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00019707651517819613
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00015812634956091642
+            },
+            {
+              "token_id": 56,
+              "token": "ä",
+              "probability": 0.00012249100836925209
+            }
+          ]
+        },
+        {
+          "timestep": 20,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997239708900452,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997239708900452
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.00022980757057666779
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.573667032062076e-05
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 8.897750376490876e-06
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 3.4549595966382185e-06
+            }
+          ]
+        },
+        {
+          "timestep": 21,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999983549118042,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999983549118042
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.721170631048153e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.3179954951046966e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.184319100706489e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.6423792885689181e-06
+            }
+          ]
+        },
+        {
+          "timestep": 22,
+          "argmax": "b",
+          "argmax_probability": 0.9951059818267822,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9951059818267822
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.0029046896379441023
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00032099851523526013
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00018112287216354162
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0001418137107975781
+            }
+          ]
+        },
+        {
+          "timestep": 23,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999537467956543,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999537467956543
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.246081749035511e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.3645411501056515e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 4.278721007722197e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 3.045227913389681e-06
+            }
+          ]
+        },
+        {
+          "timestep": 24,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999591112136841,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999591112136841
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.5415349227841944e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.0566684472432826e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.9527777769544628e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.067685272777453e-06
+            }
+          ]
+        },
+        {
+          "timestep": 25,
+          "argmax": "e",
+          "argmax_probability": 0.9995255470275879,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995255470275879
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00019836229330394417
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.455400994629599e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.4213360524736345e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.321519736549817e-05
+            }
+          ]
+        },
+        {
+          "timestep": 26,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9783859848976135,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9783859848976135
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.021396443247795105
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.721169898402877e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 4.104609615751542e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.109374872816261e-05
+            }
+          ]
+        },
+        {
+          "timestep": 27,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9994444251060486,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9994444251060486
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.0005266298539936543
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.012440048332792e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 4.664766947826138e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 3.101752781731193e-06
+            }
+          ]
+        },
+        {
+          "timestep": 28,
+          "argmax": " ",
+          "argmax_probability": 0.9994433522224426,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9994433522224426
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0005331006250344217
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 9.951246283890214e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 2.3456034341506893e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 1.9671147128974553e-06
+            }
+          ]
+        },
+        {
+          "timestep": 29,
+          "argmax": " ",
+          "argmax_probability": 0.999901294708252,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.999901294708252
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 8.904392598196864e-05
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 3.934099822799908e-06
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 7.835312203496869e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.292320904321969e-07
+            }
+          ]
+        },
+        {
+          "timestep": 30,
+          "argmax": " ",
+          "argmax_probability": 0.9892528653144836,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9892528653144836
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0104902982711792
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.0001259891432709992
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 4.621375774149783e-05
+            },
+            {
+              "token_id": 48,
+              "token": "v",
+              "probability": 9.067749488167465e-06
+            }
+          ]
+        },
+        {
+          "timestep": 31,
+          "argmax": "a",
+          "argmax_probability": 0.9994893074035645,
+          "top_k": [
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.9994893074035645
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.0001588904851814732
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 7.738366548437625e-05
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 5.85103225603234e-05
+            },
+            {
+              "token_id": 56,
+              "token": "ä",
+              "probability": 4.463200457394123e-05
+            }
+          ]
+        }
+      ],
+      "forced_alignment": [
+        {
+          "target_position": 0,
+          "character": "Ü",
+          "timestep": 0,
+          "character_probability": 0.20627005398273468
+        },
+        {
+          "target_position": 1,
+          "character": "b",
+          "timestep": 7,
+          "character_probability": 0.9930864572525024
+        },
+        {
+          "target_position": 2,
+          "character": "e",
+          "timestep": 10,
+          "character_probability": 0.9995311498641968
+        },
+        {
+          "target_position": 3,
+          "character": "r",
+          "timestep": 13,
+          "character_probability": 0.999359667301178
+        },
+        {
+          "target_position": 4,
+          "character": "g",
+          "timestep": 16,
+          "character_probability": 0.9983776807785034
+        },
+        {
+          "target_position": 5,
+          "character": "a",
+          "timestep": 19,
+          "character_probability": 0.9990248680114746
+        },
+        {
+          "target_position": 6,
+          "character": "b",
+          "timestep": 22,
+          "character_probability": 0.9951059818267822
+        },
+        {
+          "target_position": 7,
+          "character": "e",
+          "timestep": 25,
+          "character_probability": 0.9995255470275879
+        },
+        {
+          "target_position": 8,
+          "character": " ",
+          "timestep": 29,
+          "character_probability": 0.999901294708252
+        },
+        {
+          "target_position": 9,
+          "character": "a",
+          "timestep": 31,
+          "character_probability": 0.9994893074035645
+        },
+        {
+          "target_position": 10,
+          "character": "n",
+          "timestep": 34,
+          "character_probability": 0.9991723299026489
+        },
+        {
+          "target_position": 11,
+          "character": " ",
+          "timestep": 38,
+          "character_probability": 0.9999202489852905
+        },
+        {
+          "target_position": 12,
+          "character": "d",
+          "timestep": 40,
+          "character_probability": 0.999395489692688
+        },
+        {
+          "target_position": 13,
+          "character": "e",
+          "timestep": 43,
+          "character_probability": 0.9995001554489136
+        },
+        {
+          "target_position": 14,
+          "character": "n",
+          "timestep": 46,
+          "character_probability": 0.9993232488632202
+        },
+        {
+          "target_position": 15,
+          "character": " ",
+          "timestep": 50,
+          "character_probability": 0.9998204112052917
+        },
+        {
+          "target_position": 16,
+          "character": "S",
+          "timestep": 52,
+          "character_probability": 0.14067764580249786
+        },
+        {
+          "target_position": 17,
+          "character": "p",
+          "timestep": 55,
+          "character_probability": 0.994461715221405
+        },
+        {
+          "target_position": 18,
+          "character": "ä",
+          "timestep": 58,
+          "character_probability": 0.9930526614189148
+        },
+        {
+          "target_position": 19,
+          "character": "t",
+          "timestep": 61,
+          "character_probability": 0.9990707039833069
+        },
+        {
+          "target_position": 20,
+          "character": "d",
+          "timestep": 64,
+          "character_probability": 0.9977126121520996
+        },
+        {
+          "target_position": 21,
+          "character": "i",
+          "timestep": 67,
+          "character_probability": 0.992363691329956
+        },
+        {
+          "target_position": 22,
+          "character": "e",
+          "timestep": 70,
+          "character_probability": 0.999503493309021
+        },
+        {
+          "target_position": 23,
+          "character": "n",
+          "timestep": 73,
+          "character_probability": 0.9993441700935364
+        },
+        {
+          "target_position": 24,
+          "character": "s",
+          "timestep": 76,
+          "character_probability": 0.9992771744728088
+        },
+        {
+          "target_position": 25,
+          "character": "t",
+          "timestep": 79,
+          "character_probability": 0.9986685514450073
+        },
+        {
+          "target_position": 26,
+          "character": " ",
+          "timestep": 83,
+          "character_probability": 0.9998953342437744
+        },
+        {
+          "target_position": 27,
+          "character": "a",
+          "timestep": 85,
+          "character_probability": 0.9994157552719116
+        },
+        {
+          "target_position": 28,
+          "character": "m",
+          "timestep": 88,
+          "character_probability": 0.9964246153831482
+        },
+        {
+          "target_position": 29,
+          "character": " ",
+          "timestep": 92,
+          "character_probability": 0.9988623857498169
+        },
+        {
+          "target_position": 30,
+          "character": "1",
+          "timestep": 94,
+          "character_probability": 0.9985374212265015
+        },
+        {
+          "target_position": 31,
+          "character": "5",
+          "timestep": 97,
+          "character_probability": 0.9538037776947021
+        },
+        {
+          "target_position": 32,
+          "character": ".",
+          "timestep": 100,
+          "character_probability": 0.998143196105957
+        },
+        {
+          "target_position": 33,
+          "character": "1",
+          "timestep": 103,
+          "character_probability": 0.9980599284172058
+        },
+        {
+          "target_position": 34,
+          "character": "2",
+          "timestep": 106,
+          "character_probability": 0.9972963929176331
+        },
+        {
+          "target_position": 35,
+          "character": ".",
+          "timestep": 109,
+          "character_probability": 0.999004065990448
+        },
+        {
+          "target_position": 36,
+          "character": "2",
+          "timestep": 112,
+          "character_probability": 0.9983687996864319
+        },
+        {
+          "target_position": 37,
+          "character": "0",
+          "timestep": 115,
+          "character_probability": 0.9922598004341125
+        },
+        {
+          "target_position": 38,
+          "character": "2",
+          "timestep": 118,
+          "character_probability": 0.9983066320419312
+        },
+        {
+          "target_position": 39,
+          "character": "4",
+          "timestep": 121,
+          "character_probability": 0.9967595934867859
+        },
+        {
+          "target_position": 40,
+          "character": " ",
+          "timestep": 125,
+          "character_probability": 0.9998712539672852
+        },
+        {
+          "target_position": 41,
+          "character": "u",
+          "timestep": 127,
+          "character_probability": 0.9964939951896667
+        },
+        {
+          "target_position": 42,
+          "character": "m",
+          "timestep": 130,
+          "character_probability": 0.9961177110671997
+        },
+        {
+          "target_position": 43,
+          "character": " ",
+          "timestep": 134,
+          "character_probability": 0.9985843896865845
+        },
+        {
+          "target_position": 44,
+          "character": "1",
+          "timestep": 136,
+          "character_probability": 0.9986257553100586
+        },
+        {
+          "target_position": 45,
+          "character": "4",
+          "timestep": 139,
+          "character_probability": 0.9904539585113525
+        },
+        {
+          "target_position": 46,
+          "character": ":",
+          "timestep": 142,
+          "character_probability": 0.9990217685699463
+        },
+        {
+          "target_position": 47,
+          "character": "0",
+          "timestep": 145,
+          "character_probability": 0.9922682642936707
+        },
+        {
+          "target_position": 48,
+          "character": "0",
+          "timestep": 148,
+          "character_probability": 0.9713069796562195
+        },
+        {
+          "target_position": 49,
+          "character": " ",
+          "timestep": 152,
+          "character_probability": 0.9998458623886108
+        },
+        {
+          "target_position": 50,
+          "character": "U",
+          "timestep": 154,
+          "character_probability": 0.9938461184501648
+        },
+        {
+          "target_position": 51,
+          "character": "h",
+          "timestep": 157,
+          "character_probability": 0.9986903071403503
+        },
+        {
+          "target_position": 52,
+          "character": "r",
+          "timestep": 160,
+          "character_probability": 0.9990257024765015
+        },
+        {
+          "target_position": 53,
+          "character": ":",
+          "timestep": 163,
+          "character_probability": 0.9986116886138916
+        },
+        {
+          "target_position": 54,
+          "character": " ",
+          "timestep": 166,
+          "character_probability": 0.9997434020042419
+        },
+        {
+          "target_position": 55,
+          "character": "P",
+          "timestep": 169,
+          "character_probability": 0.9950792789459229
+        },
+        {
+          "target_position": 56,
+          "character": "a",
+          "timestep": 172,
+          "character_probability": 0.9993360638618469
+        },
+        {
+          "target_position": 57,
+          "character": "t",
+          "timestep": 175,
+          "character_probability": 0.9987039566040039
+        },
+        {
+          "target_position": 58,
+          "character": "i",
+          "timestep": 178,
+          "character_probability": 0.9956425428390503
+        },
+        {
+          "target_position": 59,
+          "character": "e",
+          "timestep": 181,
+          "character_probability": 0.9995259046554565
+        },
+        {
+          "target_position": 60,
+          "character": "n",
+          "timestep": 184,
+          "character_probability": 0.9993067979812622
+        },
+        {
+          "target_position": 61,
+          "character": "t",
+          "timestep": 187,
+          "character_probability": 0.998595654964447
+        },
+        {
+          "target_position": 62,
+          "character": " ",
+          "timestep": 190,
+          "character_probability": 0.9999295473098755
+        },
+        {
+          "target_position": 63,
+          "character": "b",
+          "timestep": 193,
+          "character_probability": 0.9944873452186584
+        },
+        {
+          "target_position": 64,
+          "character": "e",
+          "timestep": 196,
+          "character_probability": 0.999472439289093
+        },
+        {
+          "target_position": 65,
+          "character": "r",
+          "timestep": 199,
+          "character_probability": 0.9994388222694397
+        },
+        {
+          "target_position": 66,
+          "character": "i",
+          "timestep": 202,
+          "character_probability": 0.9946328401565552
+        },
+        {
+          "target_position": 67,
+          "character": "c",
+          "timestep": 205,
+          "character_probability": 0.9982894062995911
+        },
+        {
+          "target_position": 68,
+          "character": "h",
+          "timestep": 208,
+          "character_probability": 0.9985628724098206
+        },
+        {
+          "target_position": 69,
+          "character": "t",
+          "timestep": 211,
+          "character_probability": 0.998638927936554
+        },
+        {
+          "target_position": 70,
+          "character": "e",
+          "timestep": 214,
+          "character_probability": 0.9995311498641968
+        },
+        {
+          "target_position": 71,
+          "character": "t",
+          "timestep": 217,
+          "character_probability": 0.9986388087272644
+        },
+        {
+          "target_position": 72,
+          "character": " ",
+          "timestep": 221,
+          "character_probability": 0.9998785257339478
+        },
+        {
+          "target_position": 73,
+          "character": "ü",
+          "timestep": 223,
+          "character_probability": 0.8455440402030945
+        },
+        {
+          "target_position": 74,
+          "character": "b",
+          "timestep": 226,
+          "character_probability": 0.994151771068573
+        },
+        {
+          "target_position": 75,
+          "character": "e",
+          "timestep": 229,
+          "character_probability": 0.9995417594909668
+        },
+        {
+          "target_position": 76,
+          "character": "r",
+          "timestep": 232,
+          "character_probability": 0.9994664788246155
+        },
+        {
+          "target_position": 77,
+          "character": " ",
+          "timestep": 236,
+          "character_probability": 0.9999223947525024
+        },
+        {
+          "target_position": 78,
+          "character": "b",
+          "timestep": 238,
+          "character_probability": 0.9945238828659058
+        },
+        {
+          "target_position": 79,
+          "character": "e",
+          "timestep": 241,
+          "character_probability": 0.999470055103302
+        },
+        {
+          "target_position": 80,
+          "character": "s",
+          "timestep": 244,
+          "character_probability": 0.9993603825569153
+        },
+        {
+          "target_position": 81,
+          "character": "s",
+          "timestep": 247,
+          "character_probability": 0.9993451237678528
+        },
+        {
+          "target_position": 82,
+          "character": "e",
+          "timestep": 250,
+          "character_probability": 0.9995040893554688
+        },
+        {
+          "target_position": 83,
+          "character": "r",
+          "timestep": 253,
+          "character_probability": 0.9995037317276001
+        },
+        {
+          "target_position": 84,
+          "character": "e",
+          "timestep": 256,
+          "character_probability": 0.9993746876716614
+        },
+        {
+          "target_position": 85,
+          "character": "n",
+          "timestep": 259,
+          "character_probability": 0.9992591738700867
+        },
+        {
+          "target_position": 86,
+          "character": " ",
+          "timestep": 263,
+          "character_probability": 0.9997896552085876
+        },
+        {
+          "target_position": 87,
+          "character": "S",
+          "timestep": 265,
+          "character_probability": 0.12247217446565628
+        },
+        {
+          "target_position": 88,
+          "character": "c",
+          "timestep": 268,
+          "character_probability": 0.9984064698219299
+        },
+        {
+          "target_position": 89,
+          "character": "h",
+          "timestep": 271,
+          "character_probability": 0.9984413981437683
+        },
+        {
+          "target_position": 90,
+          "character": "l",
+          "timestep": 274,
+          "character_probability": 0.9979185461997986
+        },
+        {
+          "target_position": 91,
+          "character": "a",
+          "timestep": 277,
+          "character_probability": 0.9980892539024353
+        },
+        {
+          "target_position": 92,
+          "character": "f",
+          "timestep": 280,
+          "character_probability": 0.9671332240104675
+        },
+        {
+          "target_position": 93,
+          "character": ".",
+          "timestep": 283,
+          "character_probability": 0.9986648559570312
+        }
+      ]
+    },
+    {
+      "dataset_index": 59,
+      "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+      "prediction": "Gbergabe an den spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren schlaf. ",
+      "left_offset_px": 4,
+      "right_padding_px": 12,
+      "original_width": 1152,
+      "canvas_width": 1168,
+      "valid_timesteps": 292,
+      "greedy_exact": false,
+      "edit_distance": 4,
+      "cer": 0.0425531914893617,
+      "blank_argmax_ratio": 0.5376712328767124,
+      "timestep_zero_tracked_probabilities": {
+        "Ü": 0.15640152990818024,
+        "G": 0.21788360178470612,
+        "I": 0.1503148078918457,
+        "V": 0.19863176345825195,
+        " ": 0.0002491518098395318
+      },
+      "first_reference_character_alignment": {
+        "target_position": 0,
+        "character": "Ü",
+        "timestep": 0,
+        "character_probability": 0.15640152990818024
+      },
+      "first_reference_character_top_k": [
+        {
+          "token_id": 7,
+          "token": "G",
+          "probability": 0.21788360178470612
+        },
+        {
+          "token_id": 22,
+          "token": "V",
+          "probability": 0.19863176345825195
+        },
+        {
+          "token_id": 55,
+          "token": "Ü",
+          "probability": 0.15640152990818024
+        },
+        {
+          "token_id": 9,
+          "token": "I",
+          "probability": 0.1503148078918457
+        },
+        {
+          "token_id": 12,
+          "token": "L",
+          "probability": 0.09615956246852875
+        }
+      ],
+      "early_timesteps": [
+        {
+          "timestep": 0,
+          "argmax": "G",
+          "argmax_probability": 0.21788360178470612,
+          "top_k": [
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.21788360178470612
+            },
+            {
+              "token_id": 22,
+              "token": "V",
+              "probability": 0.19863176345825195
+            },
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.15640152990818024
+            },
+            {
+              "token_id": 9,
+              "token": "I",
+              "probability": 0.1503148078918457
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 0.09615956246852875
+            }
+          ]
+        },
+        {
+          "timestep": 1,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997904896736145,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997904896736145
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 3.1701725674793124e-05
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 1.9371393136680126e-05
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 1.8911830920842476e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.4557261238223873e-05
+            }
+          ]
+        },
+        {
+          "timestep": 2,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999696016311646,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999696016311646
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 4.659920705307741e-06
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 3.6778308185603237e-06
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 2.436942168060341e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 2.391519501543371e-06
+            }
+          ]
+        },
+        {
+          "timestep": 3,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999722242355347,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999722242355347
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 8.686694854986854e-06
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 3.729095624294132e-06
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 1.8265174048792687e-06
+            },
+            {
+              "token_id": 12,
+              "token": "L",
+              "probability": 1.5455734683200717e-06
+            }
+          ]
+        },
+        {
+          "timestep": 4,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999992847442627,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999992847442627
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 1.8161408661399037e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 5.452830578178691e-07
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 5.418838782134117e-07
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 4.5740819132333854e-07
+            }
+          ]
+        },
+        {
+          "timestep": 5,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9964422583580017,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9964422583580017
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 0.0020589064806699753
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 0.0006111897528171539
+            },
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.0002059867838397622
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00010026077507063746
+            }
+          ]
+        },
+        {
+          "timestep": 6,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999876022338867,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999876022338867
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.843175363726914e-06
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 1.0468900200066855e-06
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 9.871785096038366e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 8.749830158194527e-07
+            }
+          ]
+        },
+        {
+          "timestep": 7,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999934434890747,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999934434890747
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 1.1367037586751394e-06
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 1.0189579597863485e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 9.744064755068393e-07
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 5.972331109660445e-07
+            }
+          ]
+        },
+        {
+          "timestep": 8,
+          "argmax": "b",
+          "argmax_probability": 0.9934636950492859,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9934636950492859
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.003563588485121727
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.001092447666451335
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00023531721672043204
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0002055125223705545
+            }
+          ]
+        },
+        {
+          "timestep": 9,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999649524688721,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999649524688721
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 1.7162610674859025e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 4.3271797949273605e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 3.262706059103948e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.652712964845705e-06
+            }
+          ]
+        },
+        {
+          "timestep": 10,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999582767486572,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999582767486572
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.7454532755655237e-05
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 3.2273710530716926e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 2.2471197098639095e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 1.3669797453985666e-06
+            }
+          ]
+        },
+        {
+          "timestep": 11,
+          "argmax": "e",
+          "argmax_probability": 0.9995242357254028,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995242357254028
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0001946223055711016
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 5.0555303459987044e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.884284135187045e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.315716796554625e-05
+            }
+          ]
+        },
+        {
+          "timestep": 12,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.979300856590271,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.979300856590271
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.02050905115902424
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 8.029479795368388e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 2.73865425697295e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.870421510830056e-05
+            }
+          ]
+        },
+        {
+          "timestep": 13,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9998952150344849,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9998952150344849
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 8.575513493269682e-05
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.184618309314828e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.8872800612589344e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.1776008907181676e-06
+            }
+          ]
+        },
+        {
+          "timestep": 14,
+          "argmax": "r",
+          "argmax_probability": 0.9993643164634705,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.9993643164634705
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0002706839586608112
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.00013106109690852463
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.109343616524711e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.331640517804772e-05
+            }
+          ]
+        },
+        {
+          "timestep": 15,
+          "argmax": "r",
+          "argmax_probability": 0.7587482333183289,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.7587482333183289
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.23981435596942902
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00036240433109924197
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.00032020846265368164
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0002829926379490644
+            }
+          ]
+        },
+        {
+          "timestep": 16,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999260902404785,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999260902404785
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 3.48917928931769e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.429840479744598e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.668633432127535e-06
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 5.19265540788183e-06
+            }
+          ]
+        },
+        {
+          "timestep": 17,
+          "argmax": "g",
+          "argmax_probability": 0.9983593821525574,
+          "top_k": [
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.9983593821525574
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0004700463905464858
+            },
+            {
+              "token_id": 42,
+              "token": "p",
+              "probability": 0.0004117196367587894
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00021607641247101128
+            },
+            {
+              "token_id": 52,
+              "token": "z",
+              "probability": 0.0001693443045951426
+            }
+          ]
+        },
+        {
+          "timestep": 18,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9994124174118042,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9994124174118042
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.000542589055839926
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 6.544079951709136e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 4.704686034529004e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 3.7995966977177886e-06
+            }
+          ]
+        },
+        {
+          "timestep": 19,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999616146087646,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999616146087646
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.116989369620569e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 9.996369954023976e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 4.771228304889519e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 1.60532692916604e-06
+            }
+          ]
+        },
+        {
+          "timestep": 20,
+          "argmax": "a",
+          "argmax_probability": 0.999021053314209,
+          "top_k": [
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.999021053314209
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00019953426090069115
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00019691682246048003
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0001602673000888899
+            },
+            {
+              "token_id": 56,
+              "token": "ä",
+              "probability": 0.00012380127736832947
+            }
+          ]
+        },
+        {
+          "timestep": 21,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997190833091736,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997190833091736
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.00023430392320733517
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.584964593348559e-05
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 8.951540621637832e-06
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 3.4925064937851857e-06
+            }
+          ]
+        },
+        {
+          "timestep": 22,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999983549118042,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999983549118042
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.7530263650987763e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.2346628156810766e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.1594989902951056e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.6621243048575707e-06
+            }
+          ]
+        },
+        {
+          "timestep": 23,
+          "argmax": "b",
+          "argmax_probability": 0.9950606226921082,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9950606226921082
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.002939451951533556
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0003259248042013496
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00018326872668694705
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.00014201996964402497
+            }
+          ]
+        },
+        {
+          "timestep": 24,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999536275863647,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999536275863647
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.2676218577544205e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.381917955877725e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 4.279516815586248e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 3.078633426412125e-06
+            }
+          ]
+        },
+        {
+          "timestep": 25,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999589920043945,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999589920043945
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.567925548646599e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.0791736662649782e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.947378789031063e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.0723618945339695e-06
+            }
+          ]
+        },
+        {
+          "timestep": 26,
+          "argmax": "e",
+          "argmax_probability": 0.9995261430740356,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995261430740356
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00019903936481568962
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.4498767238110304e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.411909685586579e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.323139728512615e-05
+            }
+          ]
+        },
+        {
+          "timestep": 27,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9782381057739258,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9782381057739258
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.02154463715851307
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.745663682115264e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 4.086288026883267e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.0799721824005246e-05
+            }
+          ]
+        },
+        {
+          "timestep": 28,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999459445476532,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999459445476532
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.000511923513840884
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 7.98304517957149e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 4.531897047854727e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 3.1166973712970503e-06
+            }
+          ]
+        },
+        {
+          "timestep": 29,
+          "argmax": " ",
+          "argmax_probability": 0.9994288086891174,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9994288086891174
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0005475261132232845
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 1.0037466381618287e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 2.423784053462441e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 1.978642558242427e-06
+            }
+          ]
+        },
+        {
+          "timestep": 30,
+          "argmax": " ",
+          "argmax_probability": 0.9998999834060669,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9998999834060669
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 9.036839765030891e-05
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 3.973624188802205e-06
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 7.897917839727597e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.414394420062308e-07
+            }
+          ]
+        },
+        {
+          "timestep": 31,
+          "argmax": " ",
+          "argmax_probability": 0.9889744520187378,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9889744520187378
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.010764113627374172
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.0001289976789848879
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 4.693153459811583e-05
+            },
+            {
+              "token_id": 48,
+              "token": "v",
+              "probability": 9.286202839575708e-06
+            }
+          ]
+        }
+      ],
+      "forced_alignment": [
+        {
+          "target_position": 0,
+          "character": "Ü",
+          "timestep": 0,
+          "character_probability": 0.15640152990818024
+        },
+        {
+          "target_position": 1,
+          "character": "b",
+          "timestep": 8,
+          "character_probability": 0.9934636950492859
+        },
+        {
+          "target_position": 2,
+          "character": "e",
+          "timestep": 11,
+          "character_probability": 0.9995242357254028
+        },
+        {
+          "target_position": 3,
+          "character": "r",
+          "timestep": 14,
+          "character_probability": 0.9993643164634705
+        },
+        {
+          "target_position": 4,
+          "character": "g",
+          "timestep": 17,
+          "character_probability": 0.9983593821525574
+        },
+        {
+          "target_position": 5,
+          "character": "a",
+          "timestep": 20,
+          "character_probability": 0.999021053314209
+        },
+        {
+          "target_position": 6,
+          "character": "b",
+          "timestep": 23,
+          "character_probability": 0.9950606226921082
+        },
+        {
+          "target_position": 7,
+          "character": "e",
+          "timestep": 26,
+          "character_probability": 0.9995261430740356
+        },
+        {
+          "target_position": 8,
+          "character": " ",
+          "timestep": 30,
+          "character_probability": 0.9998999834060669
+        },
+        {
+          "target_position": 9,
+          "character": "a",
+          "timestep": 32,
+          "character_probability": 0.9994885921478271
+        },
+        {
+          "target_position": 10,
+          "character": "n",
+          "timestep": 35,
+          "character_probability": 0.9991713762283325
+        },
+        {
+          "target_position": 11,
+          "character": " ",
+          "timestep": 39,
+          "character_probability": 0.9999194145202637
+        },
+        {
+          "target_position": 12,
+          "character": "d",
+          "timestep": 41,
+          "character_probability": 0.9993934631347656
+        },
+        {
+          "target_position": 13,
+          "character": "e",
+          "timestep": 44,
+          "character_probability": 0.9995005130767822
+        },
+        {
+          "target_position": 14,
+          "character": "n",
+          "timestep": 47,
+          "character_probability": 0.9993220567703247
+        },
+        {
+          "target_position": 15,
+          "character": " ",
+          "timestep": 51,
+          "character_probability": 0.9998182654380798
+        },
+        {
+          "target_position": 16,
+          "character": "S",
+          "timestep": 53,
+          "character_probability": 0.12814007699489594
+        },
+        {
+          "target_position": 17,
+          "character": "p",
+          "timestep": 56,
+          "character_probability": 0.994464099407196
+        },
+        {
+          "target_position": 18,
+          "character": "ä",
+          "timestep": 59,
+          "character_probability": 0.9930764436721802
+        },
+        {
+          "target_position": 19,
+          "character": "t",
+          "timestep": 62,
+          "character_probability": 0.9990671277046204
+        },
+        {
+          "target_position": 20,
+          "character": "d",
+          "timestep": 65,
+          "character_probability": 0.9976953864097595
+        },
+        {
+          "target_position": 21,
+          "character": "i",
+          "timestep": 68,
+          "character_probability": 0.9923532605171204
+        },
+        {
+          "target_position": 22,
+          "character": "e",
+          "timestep": 71,
+          "character_probability": 0.9995046854019165
+        },
+        {
+          "target_position": 23,
+          "character": "n",
+          "timestep": 74,
+          "character_probability": 0.9993430972099304
+        },
+        {
+          "target_position": 24,
+          "character": "s",
+          "timestep": 77,
+          "character_probability": 0.9992768168449402
+        },
+        {
+          "target_position": 25,
+          "character": "t",
+          "timestep": 80,
+          "character_probability": 0.9986659288406372
+        },
+        {
+          "target_position": 26,
+          "character": " ",
+          "timestep": 84,
+          "character_probability": 0.9998953342437744
+        },
+        {
+          "target_position": 27,
+          "character": "a",
+          "timestep": 86,
+          "character_probability": 0.9994148015975952
+        },
+        {
+          "target_position": 28,
+          "character": "m",
+          "timestep": 89,
+          "character_probability": 0.9964358806610107
+        },
+        {
+          "target_position": 29,
+          "character": " ",
+          "timestep": 93,
+          "character_probability": 0.9988577365875244
+        },
+        {
+          "target_position": 30,
+          "character": "1",
+          "timestep": 95,
+          "character_probability": 0.9985332489013672
+        },
+        {
+          "target_position": 31,
+          "character": "5",
+          "timestep": 98,
+          "character_probability": 0.9531343579292297
+        },
+        {
+          "target_position": 32,
+          "character": ".",
+          "timestep": 101,
+          "character_probability": 0.9981416463851929
+        },
+        {
+          "target_position": 33,
+          "character": "1",
+          "timestep": 104,
+          "character_probability": 0.9980560541152954
+        },
+        {
+          "target_position": 34,
+          "character": "2",
+          "timestep": 107,
+          "character_probability": 0.9972841739654541
+        },
+        {
+          "target_position": 35,
+          "character": ".",
+          "timestep": 110,
+          "character_probability": 0.9990026354789734
+        },
+        {
+          "target_position": 36,
+          "character": "2",
+          "timestep": 113,
+          "character_probability": 0.9983637928962708
+        },
+        {
+          "target_position": 37,
+          "character": "0",
+          "timestep": 116,
+          "character_probability": 0.9922336339950562
+        },
+        {
+          "target_position": 38,
+          "character": "2",
+          "timestep": 119,
+          "character_probability": 0.9983042478561401
+        },
+        {
+          "target_position": 39,
+          "character": "4",
+          "timestep": 122,
+          "character_probability": 0.9967482089996338
+        },
+        {
+          "target_position": 40,
+          "character": " ",
+          "timestep": 126,
+          "character_probability": 0.9998708963394165
+        },
+        {
+          "target_position": 41,
+          "character": "u",
+          "timestep": 128,
+          "character_probability": 0.996494710445404
+        },
+        {
+          "target_position": 42,
+          "character": "m",
+          "timestep": 131,
+          "character_probability": 0.9961268305778503
+        },
+        {
+          "target_position": 43,
+          "character": " ",
+          "timestep": 135,
+          "character_probability": 0.9985748529434204
+        },
+        {
+          "target_position": 44,
+          "character": "1",
+          "timestep": 137,
+          "character_probability": 0.9986239671707153
+        },
+        {
+          "target_position": 45,
+          "character": "4",
+          "timestep": 140,
+          "character_probability": 0.9904159307479858
+        },
+        {
+          "target_position": 46,
+          "character": ":",
+          "timestep": 143,
+          "character_probability": 0.9990231990814209
+        },
+        {
+          "target_position": 47,
+          "character": "0",
+          "timestep": 146,
+          "character_probability": 0.9922617077827454
+        },
+        {
+          "target_position": 48,
+          "character": "0",
+          "timestep": 149,
+          "character_probability": 0.9712604880332947
+        },
+        {
+          "target_position": 49,
+          "character": " ",
+          "timestep": 153,
+          "character_probability": 0.9998459815979004
+        },
+        {
+          "target_position": 50,
+          "character": "U",
+          "timestep": 155,
+          "character_probability": 0.9938350915908813
+        },
+        {
+          "target_position": 51,
+          "character": "h",
+          "timestep": 158,
+          "character_probability": 0.9986913800239563
+        },
+        {
+          "target_position": 52,
+          "character": "r",
+          "timestep": 161,
+          "character_probability": 0.9990262985229492
+        },
+        {
+          "target_position": 53,
+          "character": ":",
+          "timestep": 164,
+          "character_probability": 0.9986119270324707
+        },
+        {
+          "target_position": 54,
+          "character": " ",
+          "timestep": 167,
+          "character_probability": 0.9997435212135315
+        },
+        {
+          "target_position": 55,
+          "character": "P",
+          "timestep": 170,
+          "character_probability": 0.9950778484344482
+        },
+        {
+          "target_position": 56,
+          "character": "a",
+          "timestep": 173,
+          "character_probability": 0.9993366599082947
+        },
+        {
+          "target_position": 57,
+          "character": "t",
+          "timestep": 176,
+          "character_probability": 0.9987034797668457
+        },
+        {
+          "target_position": 58,
+          "character": "i",
+          "timestep": 179,
+          "character_probability": 0.99565589427948
+        },
+        {
+          "target_position": 59,
+          "character": "e",
+          "timestep": 182,
+          "character_probability": 0.9995260238647461
+        },
+        {
+          "target_position": 60,
+          "character": "n",
+          "timestep": 185,
+          "character_probability": 0.9993069171905518
+        },
+        {
+          "target_position": 61,
+          "character": "t",
+          "timestep": 188,
+          "character_probability": 0.9985950589179993
+        },
+        {
+          "target_position": 62,
+          "character": " ",
+          "timestep": 191,
+          "character_probability": 0.9999294281005859
+        },
+        {
+          "target_position": 63,
+          "character": "b",
+          "timestep": 194,
+          "character_probability": 0.9944888353347778
+        },
+        {
+          "target_position": 64,
+          "character": "e",
+          "timestep": 197,
+          "character_probability": 0.9994725584983826
+        },
+        {
+          "target_position": 65,
+          "character": "r",
+          "timestep": 200,
+          "character_probability": 0.999439537525177
+        },
+        {
+          "target_position": 66,
+          "character": "i",
+          "timestep": 203,
+          "character_probability": 0.9946513772010803
+        },
+        {
+          "target_position": 67,
+          "character": "c",
+          "timestep": 206,
+          "character_probability": 0.9982901215553284
+        },
+        {
+          "target_position": 68,
+          "character": "h",
+          "timestep": 209,
+          "character_probability": 0.9985658526420593
+        },
+        {
+          "target_position": 69,
+          "character": "t",
+          "timestep": 212,
+          "character_probability": 0.9986397624015808
+        },
+        {
+          "target_position": 70,
+          "character": "e",
+          "timestep": 215,
+          "character_probability": 0.9995311498641968
+        },
+        {
+          "target_position": 71,
+          "character": "t",
+          "timestep": 218,
+          "character_probability": 0.9986390471458435
+        },
+        {
+          "target_position": 72,
+          "character": " ",
+          "timestep": 222,
+          "character_probability": 0.9998784065246582
+        },
+        {
+          "target_position": 73,
+          "character": "ü",
+          "timestep": 224,
+          "character_probability": 0.84490567445755
+        },
+        {
+          "target_position": 74,
+          "character": "b",
+          "timestep": 227,
+          "character_probability": 0.9941656589508057
+        },
+        {
+          "target_position": 75,
+          "character": "e",
+          "timestep": 230,
+          "character_probability": 0.999542236328125
+        },
+        {
+          "target_position": 76,
+          "character": "r",
+          "timestep": 233,
+          "character_probability": 0.9994674324989319
+        },
+        {
+          "target_position": 77,
+          "character": " ",
+          "timestep": 237,
+          "character_probability": 0.9999223947525024
+        },
+        {
+          "target_position": 78,
+          "character": "b",
+          "timestep": 239,
+          "character_probability": 0.9945293068885803
+        },
+        {
+          "target_position": 79,
+          "character": "e",
+          "timestep": 242,
+          "character_probability": 0.9994701743125916
+        },
+        {
+          "target_position": 80,
+          "character": "s",
+          "timestep": 245,
+          "character_probability": 0.9993589520454407
+        },
+        {
+          "target_position": 81,
+          "character": "s",
+          "timestep": 248,
+          "character_probability": 0.9993448853492737
+        },
+        {
+          "target_position": 82,
+          "character": "e",
+          "timestep": 251,
+          "character_probability": 0.9995046854019165
+        },
+        {
+          "target_position": 83,
+          "character": "r",
+          "timestep": 254,
+          "character_probability": 0.9995040893554688
+        },
+        {
+          "target_position": 84,
+          "character": "e",
+          "timestep": 257,
+          "character_probability": 0.9993752837181091
+        },
+        {
+          "target_position": 85,
+          "character": "n",
+          "timestep": 260,
+          "character_probability": 0.9992606043815613
+        },
+        {
+          "target_position": 86,
+          "character": " ",
+          "timestep": 264,
+          "character_probability": 0.9997912049293518
+        },
+        {
+          "target_position": 87,
+          "character": "S",
+          "timestep": 266,
+          "character_probability": 0.12550710141658783
+        },
+        {
+          "target_position": 88,
+          "character": "c",
+          "timestep": 269,
+          "character_probability": 0.9983925223350525
+        },
+        {
+          "target_position": 89,
+          "character": "h",
+          "timestep": 272,
+          "character_probability": 0.9984311461448669
+        },
+        {
+          "target_position": 90,
+          "character": "l",
+          "timestep": 275,
+          "character_probability": 0.9979658126831055
+        },
+        {
+          "target_position": 91,
+          "character": "a",
+          "timestep": 278,
+          "character_probability": 0.9981564879417419
+        },
+        {
+          "target_position": 92,
+          "character": "f",
+          "timestep": 281,
+          "character_probability": 0.9699587821960449
+        },
+        {
+          "target_position": 93,
+          "character": ".",
+          "timestep": 284,
+          "character_probability": 0.9986086487770081
+        }
+      ]
+    },
+    {
+      "dataset_index": 59,
+      "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+      "prediction": " Übergabe an den spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren schlaf. ",
+      "left_offset_px": 8,
+      "right_padding_px": 8,
+      "original_width": 1152,
+      "canvas_width": 1168,
+      "valid_timesteps": 292,
+      "greedy_exact": false,
+      "edit_distance": 4,
+      "cer": 0.0425531914893617,
+      "blank_argmax_ratio": 0.5273972602739726,
+      "timestep_zero_tracked_probabilities": {
+        "Ü": 0.00011394269677111879,
+        "G": 0.0006405268795788288,
+        "I": 0.00023841438814997673,
+        "V": 0.00024829054018482566,
+        " ": 1.0278615263814572e-05
+      },
+      "first_reference_character_alignment": {
+        "target_position": 0,
+        "character": "Ü",
+        "timestep": 6,
+        "character_probability": 0.7857392430305481
+      },
+      "first_reference_character_top_k": [
+        {
+          "token_id": 55,
+          "token": "Ü",
+          "probability": 0.7857392430305481
+        },
+        {
+          "token_id": 58,
+          "token": "ü",
+          "probability": 0.11691886186599731
+        },
+        {
+          "token_id": 21,
+          "token": "U",
+          "probability": 0.02352888509631157
+        },
+        {
+          "token_id": 7,
+          "token": "G",
+          "probability": 0.021906498819589615
+        },
+        {
+          "token_id": 10,
+          "token": "J",
+          "probability": 0.011283006519079208
+        }
+      ],
+      "early_timesteps": [
+        {
+          "timestep": 0,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9938826560974121,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9938826560974121
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 0.000687717052642256
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.0006405268795788288
+            },
+            {
+              "token_id": 26,
+              "token": "Z",
+              "probability": 0.0005701532354578376
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 0.0004710598732344806
+            }
+          ]
+        },
+        {
+          "timestep": 1,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999951124191284,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999951124191284
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 8.955139492172748e-07
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 8.546325034330948e-07
+            },
+            {
+              "token_id": 26,
+              "token": "Z",
+              "probability": 4.428425199876074e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.337088910233433e-07
+            }
+          ]
+        },
+        {
+          "timestep": 2,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999940395355225,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999940395355225
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.4980266718775965e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 7.318471944017801e-07
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 2.2099881391568488e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 1.6893997667466465e-07
+            }
+          ]
+        },
+        {
+          "timestep": 3,
+          "argmax": " ",
+          "argmax_probability": 0.9821696877479553,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9821696877479553
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.017610114067792892
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 0.00014284039207268506
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 1.6139270883286372e-05
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 8.42751524032792e-06
+            }
+          ]
+        },
+        {
+          "timestep": 4,
+          "argmax": " ",
+          "argmax_probability": 0.9996272325515747,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9996272325515747
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.000334163720253855
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 1.969619916053489e-05
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 2.6248051199218025e-06
+            },
+            {
+              "token_id": 111,
+              "token": "/",
+              "probability": 2.046006329692318e-06
+            }
+          ]
+        },
+        {
+          "timestep": 5,
+          "argmax": " ",
+          "argmax_probability": 0.8784602880477905,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.8784602880477905
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.12083916366100311
+            },
+            {
+              "token_id": 111,
+              "token": "/",
+              "probability": 0.00012120499013690278
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 0.00011749529221560806
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 4.3183557863812894e-05
+            }
+          ]
+        },
+        {
+          "timestep": 6,
+          "argmax": "Ü",
+          "argmax_probability": 0.7857392430305481,
+          "top_k": [
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.7857392430305481
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 0.11691886186599731
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 0.02352888509631157
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.021906498819589615
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 0.011283006519079208
+            }
+          ]
+        },
+        {
+          "timestep": 7,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999414682388306,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999414682388306
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.0041268069471698e-05
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 6.308571300905896e-06
+            },
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 6.155361461424036e-06
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 4.868316864303779e-06
+            }
+          ]
+        },
+        {
+          "timestep": 8,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999943971633911,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999943971633911
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 7.507895816161181e-07
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.068013362892088e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 5.572795203079295e-07
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.3598880122553965e-07
+            }
+          ]
+        },
+        {
+          "timestep": 9,
+          "argmax": "b",
+          "argmax_probability": 0.9948986172676086,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9948986172676086
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.002757568610832095
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0006352989585138857
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.0002764157543424517
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.0001961665111593902
+            }
+          ]
+        },
+        {
+          "timestep": 10,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999632835388184,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999632835388184
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.0979674445698038e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.4316544770263135e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.424493914077175e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.2431095203501172e-06
+            }
+          ]
+        },
+        {
+          "timestep": 11,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999639987945557,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999639987945557
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.382501588726882e-05
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.377212240389781e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.6890204506125883e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 1.4757574717805255e-06
+            }
+          ]
+        },
+        {
+          "timestep": 12,
+          "argmax": "e",
+          "argmax_probability": 0.9995638728141785,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995638728141785
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00018174144497606903
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 5.322423385223374e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.4656742829829454e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 3.566619488992728e-05
+            }
+          ]
+        },
+        {
+          "timestep": 13,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9776450395584106,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9776450395584106
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.022170258685946465
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 8.430155867245048e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 2.2631280444329605e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.601489566382952e-05
+            }
+          ]
+        },
+        {
+          "timestep": 14,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9998898506164551,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9998898506164551
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 9.023904567584395e-05
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.930112926464062e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.0193261864042142e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.3228794816532172e-06
+            }
+          ]
+        },
+        {
+          "timestep": 15,
+          "argmax": "r",
+          "argmax_probability": 0.9993682503700256,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.9993682503700256
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0002680956094991416
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.00012559746392071247
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.591271034674719e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.239910337375477e-05
+            }
+          ]
+        },
+        {
+          "timestep": 16,
+          "argmax": "r",
+          "argmax_probability": 0.7437552213668823,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.7437552213668823
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.2548381984233856
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.0003683847899083048
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.0002990098437294364
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0002778450434561819
+            }
+          ]
+        },
+        {
+          "timestep": 17,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999266862869263,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999266862869263
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 3.489847949822433e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.342348908423446e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.762792509107385e-06
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 5.128480097482679e-06
+            }
+          ]
+        },
+        {
+          "timestep": 18,
+          "argmax": "g",
+          "argmax_probability": 0.9983536005020142,
+          "top_k": [
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.9983536005020142
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0004857098974753171
+            },
+            {
+              "token_id": 42,
+              "token": "p",
+              "probability": 0.0004073496675118804
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00021337786165531725
+            },
+            {
+              "token_id": 52,
+              "token": "z",
+              "probability": 0.0001688453630777076
+            }
+          ]
+        },
+        {
+          "timestep": 19,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9993984699249268,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9993984699249268
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.0005559553974308074
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 6.643312644882826e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 4.723243364423979e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 3.881801148963859e-06
+            }
+          ]
+        },
+        {
+          "timestep": 20,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999619722366333,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999619722366333
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.123940364777809e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 9.55121959123062e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 4.792963864019839e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 1.6139432545969612e-06
+            }
+          ]
+        },
+        {
+          "timestep": 21,
+          "argmax": "a",
+          "argmax_probability": 0.9990116357803345,
+          "top_k": [
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.9990116357803345
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00020039929950144142
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00019838367006741464
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00016600445087533444
+            },
+            {
+              "token_id": 56,
+              "token": "ä",
+              "probability": 0.0001242456492036581
+            }
+          ]
+        },
+        {
+          "timestep": 22,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997138381004333,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997138381004333
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.00023933085321914405
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.5975449059624225e-05
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 9.09333994059125e-06
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 3.526100726958248e-06
+            }
+          ]
+        },
+        {
+          "timestep": 23,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999837875366211,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999837875366211
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.810491423588246e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.1108910459588515e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.107246473315172e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.6840039052112843e-06
+            }
+          ]
+        },
+        {
+          "timestep": 24,
+          "argmax": "b",
+          "argmax_probability": 0.9949917197227478,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9949917197227478
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.0029875615146011114
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0003358819813001901
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00018697268387768418
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0001436863822164014
+            }
+          ]
+        },
+        {
+          "timestep": 25,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999529123306274,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999529123306274
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.3120930563891307e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.42127724859165e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 4.2841106733249035e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 3.1337872314907145e-06
+            }
+          ]
+        },
+        {
+          "timestep": 26,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999583959579468,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999583959579468
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.6059451556648128e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.1178567496681353e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.940421609309851e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.092986505886074e-06
+            }
+          ]
+        },
+        {
+          "timestep": 27,
+          "argmax": "e",
+          "argmax_probability": 0.9995265007019043,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995265007019043
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00020102866983506829
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.425432052812539e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.3967844248982146e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.3330375774530694e-05
+            }
+          ]
+        },
+        {
+          "timestep": 28,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9779637455940247,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9779637455940247
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.021820083260536194
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.790823004441336e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 4.054290911881253e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.0215265976730734e-05
+            }
+          ]
+        },
+        {
+          "timestep": 29,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9994876384735107,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9994876384735107
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.00048437007353641093
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 7.917687980807386e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 4.310729309509043e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 3.1411118470714428e-06
+            }
+          ]
+        },
+        {
+          "timestep": 30,
+          "argmax": " ",
+          "argmax_probability": 0.9994076490402222,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9994076490402222
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0005685321521013975
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 1.0039103472081479e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 2.5254687443521107e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 1.9789520138147054e-06
+            }
+          ]
+        },
+        {
+          "timestep": 31,
+          "argmax": " ",
+          "argmax_probability": 0.9998980760574341,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9998980760574341
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 9.228478302247822e-05
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 3.981871032010531e-06
+            },
+            {
+              "token_id": 39,
+              "token": "m",
+              "probability": 7.972959679136693e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 6.573757218575338e-07
+            }
+          ]
+        }
+      ],
+      "forced_alignment": [
+        {
+          "target_position": 0,
+          "character": "Ü",
+          "timestep": 6,
+          "character_probability": 0.7857392430305481
+        },
+        {
+          "target_position": 1,
+          "character": "b",
+          "timestep": 9,
+          "character_probability": 0.9948986172676086
+        },
+        {
+          "target_position": 2,
+          "character": "e",
+          "timestep": 12,
+          "character_probability": 0.9995638728141785
+        },
+        {
+          "target_position": 3,
+          "character": "r",
+          "timestep": 15,
+          "character_probability": 0.9993682503700256
+        },
+        {
+          "target_position": 4,
+          "character": "g",
+          "timestep": 18,
+          "character_probability": 0.9983536005020142
+        },
+        {
+          "target_position": 5,
+          "character": "a",
+          "timestep": 21,
+          "character_probability": 0.9990116357803345
+        },
+        {
+          "target_position": 6,
+          "character": "b",
+          "timestep": 24,
+          "character_probability": 0.9949917197227478
+        },
+        {
+          "target_position": 7,
+          "character": "e",
+          "timestep": 27,
+          "character_probability": 0.9995265007019043
+        },
+        {
+          "target_position": 8,
+          "character": " ",
+          "timestep": 31,
+          "character_probability": 0.9998980760574341
+        },
+        {
+          "target_position": 9,
+          "character": "a",
+          "timestep": 33,
+          "character_probability": 0.9994865655899048
+        },
+        {
+          "target_position": 10,
+          "character": "n",
+          "timestep": 36,
+          "character_probability": 0.9991699457168579
+        },
+        {
+          "target_position": 11,
+          "character": " ",
+          "timestep": 40,
+          "character_probability": 0.9999179840087891
+        },
+        {
+          "target_position": 12,
+          "character": "d",
+          "timestep": 42,
+          "character_probability": 0.9993897676467896
+        },
+        {
+          "target_position": 13,
+          "character": "e",
+          "timestep": 45,
+          "character_probability": 0.99950110912323
+        },
+        {
+          "target_position": 14,
+          "character": "n",
+          "timestep": 48,
+          "character_probability": 0.9993194341659546
+        },
+        {
+          "target_position": 15,
+          "character": " ",
+          "timestep": 52,
+          "character_probability": 0.9998142123222351
+        },
+        {
+          "target_position": 16,
+          "character": "S",
+          "timestep": 54,
+          "character_probability": 0.10977515578269958
+        },
+        {
+          "target_position": 17,
+          "character": "p",
+          "timestep": 57,
+          "character_probability": 0.9944630265235901
+        },
+        {
+          "target_position": 18,
+          "character": "ä",
+          "timestep": 60,
+          "character_probability": 0.993109941482544
+        },
+        {
+          "target_position": 19,
+          "character": "t",
+          "timestep": 63,
+          "character_probability": 0.9990609288215637
+        },
+        {
+          "target_position": 20,
+          "character": "d",
+          "timestep": 66,
+          "character_probability": 0.9976657629013062
+        },
+        {
+          "target_position": 21,
+          "character": "i",
+          "timestep": 69,
+          "character_probability": 0.9923338890075684
+        },
+        {
+          "target_position": 22,
+          "character": "e",
+          "timestep": 72,
+          "character_probability": 0.9995064735412598
+        },
+        {
+          "target_position": 23,
+          "character": "n",
+          "timestep": 75,
+          "character_probability": 0.9993409514427185
+        },
+        {
+          "target_position": 24,
+          "character": "s",
+          "timestep": 78,
+          "character_probability": 0.9992758631706238
+        },
+        {
+          "target_position": 25,
+          "character": "t",
+          "timestep": 81,
+          "character_probability": 0.9986615180969238
+        },
+        {
+          "target_position": 26,
+          "character": " ",
+          "timestep": 85,
+          "character_probability": 0.9998953342437744
+        },
+        {
+          "target_position": 27,
+          "character": "a",
+          "timestep": 87,
+          "character_probability": 0.9994133710861206
+        },
+        {
+          "target_position": 28,
+          "character": "m",
+          "timestep": 90,
+          "character_probability": 0.9964542388916016
+        },
+        {
+          "target_position": 29,
+          "character": " ",
+          "timestep": 94,
+          "character_probability": 0.998849630355835
+        },
+        {
+          "target_position": 30,
+          "character": "1",
+          "timestep": 96,
+          "character_probability": 0.9985262751579285
+        },
+        {
+          "target_position": 31,
+          "character": "5",
+          "timestep": 99,
+          "character_probability": 0.951972246170044
+        },
+        {
+          "target_position": 32,
+          "character": ".",
+          "timestep": 102,
+          "character_probability": 0.9981392621994019
+        },
+        {
+          "target_position": 33,
+          "character": "1",
+          "timestep": 105,
+          "character_probability": 0.9980491399765015
+        },
+        {
+          "target_position": 34,
+          "character": "2",
+          "timestep": 108,
+          "character_probability": 0.9972635507583618
+        },
+        {
+          "target_position": 35,
+          "character": ".",
+          "timestep": 111,
+          "character_probability": 0.9990032315254211
+        },
+        {
+          "target_position": 36,
+          "character": "2",
+          "timestep": 114,
+          "character_probability": 0.9983548521995544
+        },
+        {
+          "target_position": 37,
+          "character": "0",
+          "timestep": 117,
+          "character_probability": 0.9922165870666504
+        },
+        {
+          "target_position": 38,
+          "character": "2",
+          "timestep": 120,
+          "character_probability": 0.9983056783676147
+        },
+        {
+          "target_position": 39,
+          "character": "4",
+          "timestep": 123,
+          "character_probability": 0.9967398047447205
+        },
+        {
+          "target_position": 40,
+          "character": " ",
+          "timestep": 127,
+          "character_probability": 0.9998713731765747
+        },
+        {
+          "target_position": 41,
+          "character": "u",
+          "timestep": 129,
+          "character_probability": 0.9965069890022278
+        },
+        {
+          "target_position": 42,
+          "character": "m",
+          "timestep": 132,
+          "character_probability": 0.9961276650428772
+        },
+        {
+          "target_position": 43,
+          "character": " ",
+          "timestep": 136,
+          "character_probability": 0.9985724687576294
+        },
+        {
+          "target_position": 44,
+          "character": "1",
+          "timestep": 138,
+          "character_probability": 0.9986207485198975
+        },
+        {
+          "target_position": 45,
+          "character": "4",
+          "timestep": 141,
+          "character_probability": 0.9903640151023865
+        },
+        {
+          "target_position": 46,
+          "character": ":",
+          "timestep": 144,
+          "character_probability": 0.999026894569397
+        },
+        {
+          "target_position": 47,
+          "character": "0",
+          "timestep": 147,
+          "character_probability": 0.992249608039856
+        },
+        {
+          "target_position": 48,
+          "character": "0",
+          "timestep": 150,
+          "character_probability": 0.9711511135101318
+        },
+        {
+          "target_position": 49,
+          "character": " ",
+          "timestep": 154,
+          "character_probability": 0.9998461008071899
+        },
+        {
+          "target_position": 50,
+          "character": "U",
+          "timestep": 156,
+          "character_probability": 0.9938037395477295
+        },
+        {
+          "target_position": 51,
+          "character": "h",
+          "timestep": 159,
+          "character_probability": 0.99869304895401
+        },
+        {
+          "target_position": 52,
+          "character": "r",
+          "timestep": 162,
+          "character_probability": 0.9990262985229492
+        },
+        {
+          "target_position": 53,
+          "character": ":",
+          "timestep": 165,
+          "character_probability": 0.9986129999160767
+        },
+        {
+          "target_position": 54,
+          "character": " ",
+          "timestep": 168,
+          "character_probability": 0.999743640422821
+        },
+        {
+          "target_position": 55,
+          "character": "P",
+          "timestep": 171,
+          "character_probability": 0.9950751662254333
+        },
+        {
+          "target_position": 56,
+          "character": "a",
+          "timestep": 174,
+          "character_probability": 0.9993370175361633
+        },
+        {
+          "target_position": 57,
+          "character": "t",
+          "timestep": 177,
+          "character_probability": 0.9987026453018188
+        },
+        {
+          "target_position": 58,
+          "character": "i",
+          "timestep": 180,
+          "character_probability": 0.9956698417663574
+        },
+        {
+          "target_position": 59,
+          "character": "e",
+          "timestep": 183,
+          "character_probability": 0.9995260238647461
+        },
+        {
+          "target_position": 60,
+          "character": "n",
+          "timestep": 186,
+          "character_probability": 0.9993075132369995
+        },
+        {
+          "target_position": 61,
+          "character": "t",
+          "timestep": 189,
+          "character_probability": 0.9985941052436829
+        },
+        {
+          "target_position": 62,
+          "character": " ",
+          "timestep": 192,
+          "character_probability": 0.9999294281005859
+        },
+        {
+          "target_position": 63,
+          "character": "b",
+          "timestep": 195,
+          "character_probability": 0.9944933652877808
+        },
+        {
+          "target_position": 64,
+          "character": "e",
+          "timestep": 198,
+          "character_probability": 0.999472439289093
+        },
+        {
+          "target_position": 65,
+          "character": "r",
+          "timestep": 201,
+          "character_probability": 0.9994403719902039
+        },
+        {
+          "target_position": 66,
+          "character": "i",
+          "timestep": 204,
+          "character_probability": 0.9946697354316711
+        },
+        {
+          "target_position": 67,
+          "character": "c",
+          "timestep": 207,
+          "character_probability": 0.9982911944389343
+        },
+        {
+          "target_position": 68,
+          "character": "h",
+          "timestep": 210,
+          "character_probability": 0.9985686540603638
+        },
+        {
+          "target_position": 69,
+          "character": "t",
+          "timestep": 213,
+          "character_probability": 0.998640239238739
+        },
+        {
+          "target_position": 70,
+          "character": "e",
+          "timestep": 216,
+          "character_probability": 0.9995311498641968
+        },
+        {
+          "target_position": 71,
+          "character": "t",
+          "timestep": 219,
+          "character_probability": 0.9986390471458435
+        },
+        {
+          "target_position": 72,
+          "character": " ",
+          "timestep": 223,
+          "character_probability": 0.9998781681060791
+        },
+        {
+          "target_position": 73,
+          "character": "ü",
+          "timestep": 225,
+          "character_probability": 0.8444494605064392
+        },
+        {
+          "target_position": 74,
+          "character": "b",
+          "timestep": 228,
+          "character_probability": 0.994179368019104
+        },
+        {
+          "target_position": 75,
+          "character": "e",
+          "timestep": 231,
+          "character_probability": 0.9995425939559937
+        },
+        {
+          "target_position": 76,
+          "character": "r",
+          "timestep": 234,
+          "character_probability": 0.9994683861732483
+        },
+        {
+          "target_position": 77,
+          "character": " ",
+          "timestep": 238,
+          "character_probability": 0.9999223947525024
+        },
+        {
+          "target_position": 78,
+          "character": "b",
+          "timestep": 240,
+          "character_probability": 0.9945356845855713
+        },
+        {
+          "target_position": 79,
+          "character": "e",
+          "timestep": 243,
+          "character_probability": 0.9994701743125916
+        },
+        {
+          "target_position": 80,
+          "character": "s",
+          "timestep": 246,
+          "character_probability": 0.9993575215339661
+        },
+        {
+          "target_position": 81,
+          "character": "s",
+          "timestep": 249,
+          "character_probability": 0.999344527721405
+        },
+        {
+          "target_position": 82,
+          "character": "e",
+          "timestep": 252,
+          "character_probability": 0.9995054006576538
+        },
+        {
+          "target_position": 83,
+          "character": "r",
+          "timestep": 255,
+          "character_probability": 0.999504566192627
+        },
+        {
+          "target_position": 84,
+          "character": "e",
+          "timestep": 258,
+          "character_probability": 0.9993758797645569
+        },
+        {
+          "target_position": 85,
+          "character": "n",
+          "timestep": 261,
+          "character_probability": 0.9992623925209045
+        },
+        {
+          "target_position": 86,
+          "character": " ",
+          "timestep": 265,
+          "character_probability": 0.9997929930686951
+        },
+        {
+          "target_position": 87,
+          "character": "S",
+          "timestep": 267,
+          "character_probability": 0.12884658575057983
+        },
+        {
+          "target_position": 88,
+          "character": "c",
+          "timestep": 270,
+          "character_probability": 0.9983775615692139
+        },
+        {
+          "target_position": 89,
+          "character": "h",
+          "timestep": 273,
+          "character_probability": 0.9984242916107178
+        },
+        {
+          "target_position": 90,
+          "character": "l",
+          "timestep": 276,
+          "character_probability": 0.9980207681655884
+        },
+        {
+          "target_position": 91,
+          "character": "a",
+          "timestep": 279,
+          "character_probability": 0.9982335567474365
+        },
+        {
+          "target_position": 92,
+          "character": "f",
+          "timestep": 282,
+          "character_probability": 0.9734213948249817
+        },
+        {
+          "target_position": 93,
+          "character": ".",
+          "timestep": 285,
+          "character_probability": 0.9985581040382385
+        }
+      ]
+    },
+    {
+      "dataset_index": 59,
+      "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+      "prediction": " Übergabe an den spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren schlaf. ",
+      "left_offset_px": 16,
+      "right_padding_px": 0,
+      "original_width": 1152,
+      "canvas_width": 1168,
+      "valid_timesteps": 292,
+      "greedy_exact": false,
+      "edit_distance": 4,
+      "cer": 0.0425531914893617,
+      "blank_argmax_ratio": 0.5273972602739726,
+      "timestep_zero_tracked_probabilities": {
+        "Ü": 1.7056232763934531e-06,
+        "G": 6.995416242716601e-06,
+        "I": 7.721186193521135e-06,
+        "V": 8.984254236565903e-06,
+        " ": 8.68686470312241e-07
+      },
+      "first_reference_character_alignment": {
+        "target_position": 0,
+        "character": "Ü",
+        "timestep": 8,
+        "character_probability": 0.7700799107551575
+      },
+      "first_reference_character_top_k": [
+        {
+          "token_id": 55,
+          "token": "Ü",
+          "probability": 0.7700799107551575
+        },
+        {
+          "token_id": 58,
+          "token": "ü",
+          "probability": 0.13460302352905273
+        },
+        {
+          "token_id": 7,
+          "token": "G",
+          "probability": 0.02614372782409191
+        },
+        {
+          "token_id": 21,
+          "token": "U",
+          "probability": 0.019578423351049423
+        },
+        {
+          "token_id": 10,
+          "token": "J",
+          "probability": 0.011620137840509415
+        }
+      ],
+      "early_timesteps": [
+        {
+          "timestep": 0,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9993782043457031,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9993782043457031
+            },
+            {
+              "token_id": 26,
+              "token": "Z",
+              "probability": 8.387533307541162e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.221368676051497e-05
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 6.025180118740536e-05
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 4.00946919398848e-05
+            }
+          ]
+        },
+        {
+          "timestep": 1,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999983310699463,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999983310699463
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 3.4915257174361614e-07
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 2.1753207590791135e-07
+            },
+            {
+              "token_id": 26,
+              "token": "Z",
+              "probability": 1.320922109471212e-07
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 1.1903075858299417e-07
+            }
+          ]
+        },
+        {
+          "timestep": 2,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999998927116394,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999998927116394
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.56508195409333e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 1.3103390017477068e-07
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 8.752738267503446e-08
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 7.35537710738754e-08
+            }
+          ]
+        },
+        {
+          "timestep": 3,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999948740005493,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999948740005493
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.942772309528664e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.2917755870821566e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 1.4552152549640596e-07
+            },
+            {
+              "token_id": 47,
+              "token": "u",
+              "probability": 1.4387443059149518e-07
+            }
+          ]
+        },
+        {
+          "timestep": 4,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999051094055176,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999051094055176
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 9.045306796906516e-05
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 6.816773066020687e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 6.394221259142796e-07
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 5.573055545937677e-07
+            }
+          ]
+        },
+        {
+          "timestep": 5,
+          "argmax": " ",
+          "argmax_probability": 0.9994264841079712,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.9994264841079712
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0005151256336830556
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 3.852795634884387e-05
+            },
+            {
+              "token_id": 111,
+              "token": "/",
+              "probability": 3.3250016713282093e-06
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 2.1068426576675847e-06
+            }
+          ]
+        },
+        {
+          "timestep": 6,
+          "argmax": " ",
+          "argmax_probability": 0.999862790107727,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.999862790107727
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00010895645391428843
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 1.4454668416874483e-05
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 2.2834865376353264e-06
+            },
+            {
+              "token_id": 111,
+              "token": "/",
+              "probability": 1.8647335764399031e-06
+            }
+          ]
+        },
+        {
+          "timestep": 7,
+          "argmax": " ",
+          "argmax_probability": 0.978421688079834,
+          "top_k": [
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.978421688079834
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.02130579575896263
+            },
+            {
+              "token_id": 111,
+              "token": "/",
+              "probability": 4.9398557166568935e-05
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 4.848983371630311e-05
+            },
+            {
+              "token_id": 72,
+              "token": ",",
+              "probability": 3.807125176535919e-05
+            }
+          ]
+        },
+        {
+          "timestep": 8,
+          "argmax": "Ü",
+          "argmax_probability": 0.7700799107551575,
+          "top_k": [
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 0.7700799107551575
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 0.13460302352905273
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.02614372782409191
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 0.019578423351049423
+            },
+            {
+              "token_id": 10,
+              "token": "J",
+              "probability": 0.011620137840509415
+            }
+          ]
+        },
+        {
+          "timestep": 9,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999300241470337,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999300241470337
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.2298020919843111e-05
+            },
+            {
+              "token_id": 58,
+              "token": "ü",
+              "probability": 8.432145477854647e-06
+            },
+            {
+              "token_id": 55,
+              "token": "Ü",
+              "probability": 7.45603983887122e-06
+            },
+            {
+              "token_id": 21,
+              "token": "U",
+              "probability": 5.7242509683419485e-06
+            }
+          ]
+        },
+        {
+          "timestep": 10,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999945163726807,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999945163726807
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 6.65888762796385e-07
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 5.971875225441181e-07
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 5.241456051408022e-07
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 3.365641418895393e-07
+            }
+          ]
+        },
+        {
+          "timestep": 11,
+          "argmax": "b",
+          "argmax_probability": 0.9948069453239441,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9948069453239441
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.0028058853931725025
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.000638392404653132
+            },
+            {
+              "token_id": 7,
+              "token": "G",
+              "probability": 0.00026836906909011304
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00020803262304980308
+            }
+          ]
+        },
+        {
+          "timestep": 12,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999650716781616,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999650716781616
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 1.9499413610901684e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.331727839395171e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.4901094093365828e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.1689168079319643e-06
+            }
+          ]
+        },
+        {
+          "timestep": 13,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999642372131348,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999642372131348
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.3780978153808974e-05
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.2993733637122205e-06
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 1.6975468497548718e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 1.464334445699933e-06
+            }
+          ]
+        },
+        {
+          "timestep": 14,
+          "argmax": "e",
+          "argmax_probability": 0.9995599389076233,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995599389076233
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00018748246657196432
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 5.4529140470549464e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.385975262266584e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 3.5389752156334e-05
+            }
+          ]
+        },
+        {
+          "timestep": 15,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9778066277503967,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9778066277503967
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.0220091063529253
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 8.535020606359467e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 2.2187055947142653e-05
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.6301695723086596e-05
+            }
+          ]
+        },
+        {
+          "timestep": 16,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9998899698257446,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9998899698257446
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 9.042977762874216e-05
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.927601811592467e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 2.7623443656921154e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.345370830880711e-06
+            }
+          ]
+        },
+        {
+          "timestep": 17,
+          "argmax": "r",
+          "argmax_probability": 0.9993646740913391,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.9993646740913391
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0002752724685706198
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.00012243261153344065
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 8.625636110082269e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.214408833533525e-05
+            }
+          ]
+        },
+        {
+          "timestep": 18,
+          "argmax": "r",
+          "argmax_probability": 0.7369455099105835,
+          "top_k": [
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 0.7369455099105835
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.2616741955280304
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00037488070665858686
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 0.0002877683728002012
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0002728038525674492
+            }
+          ]
+        },
+        {
+          "timestep": 19,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999262094497681,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999262094497681
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 3.519323217915371e-05
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 7.3843630161718465e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 7.020197244855808e-06
+            },
+            {
+              "token_id": 40,
+              "token": "n",
+              "probability": 5.1470647122187074e-06
+            }
+          ]
+        },
+        {
+          "timestep": 20,
+          "argmax": "g",
+          "argmax_probability": 0.9983408451080322,
+          "top_k": [
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.9983408451080322
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.0005068963509984314
+            },
+            {
+              "token_id": 42,
+              "token": "p",
+              "probability": 0.0004012975259684026
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.000211310078157112
+            },
+            {
+              "token_id": 52,
+              "token": "z",
+              "probability": 0.0001684431335888803
+            }
+          ]
+        },
+        {
+          "timestep": 21,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999386191368103,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999386191368103
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 0.0005675316206179559
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 6.7924734139523935e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 4.731688022729941e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 3.997558451374061e-06
+            }
+          ]
+        },
+        {
+          "timestep": 22,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999962568283081,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999962568283081
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 1.141918619396165e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 8.828204045130406e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 4.855894530919613e-06
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 1.6301003142871195e-06
+            }
+          ]
+        },
+        {
+          "timestep": 23,
+          "argmax": "a",
+          "argmax_probability": 0.9989950060844421,
+          "top_k": [
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.9989950060844421
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.00020294706337153912
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 0.00020082382252439857
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00017538196698296815
+            },
+            {
+              "token_id": 56,
+              "token": "ä",
+              "probability": 0.00012536733993329108
+            }
+          ]
+        },
+        {
+          "timestep": 24,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9997046589851379,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9997046589851379
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 0.00024825596483424306
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.615425389900338e-05
+            },
+            {
+              "token_id": 33,
+              "token": "g",
+              "probability": 9.265361768484581e-06
+            },
+            {
+              "token_id": 41,
+              "token": "o",
+              "probability": 3.6042642932443414e-06
+            }
+          ]
+        },
+        {
+          "timestep": 25,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999836683273315,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999836683273315
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.8769536584150046e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.0244774532329757e-06
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 1.9271806195320096e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 1.7233833204954863e-06
+            }
+          ]
+        },
+        {
+          "timestep": 26,
+          "argmax": "b",
+          "argmax_probability": 0.9948797225952148,
+          "top_k": [
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 0.9948797225952148
+            },
+            {
+              "token_id": 57,
+              "token": "ö",
+              "probability": 0.0030638643074780703
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00035122502595186234
+            },
+            {
+              "token_id": 30,
+              "token": "d",
+              "probability": 0.00019309078925289214
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 0.0001461882930016145
+            }
+          ]
+        },
+        {
+          "timestep": 27,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9999520778656006,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9999520778656006
+            },
+            {
+              "token_id": 28,
+              "token": "b",
+              "probability": 2.375051553826779e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 6.487483915407211e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 4.275600531400414e-06
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 3.220007783966139e-06
+            }
+          ]
+        },
+        {
+          "timestep": 28,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.999957799911499,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.999957799911499
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 2.6693060135585256e-05
+            },
+            {
+              "token_id": 35,
+              "token": "i",
+              "probability": 3.1714621400169563e-06
+            },
+            {
+              "token_id": 38,
+              "token": "l",
+              "probability": 2.9099448966007913e-06
+            },
+            {
+              "token_id": 46,
+              "token": "t",
+              "probability": 2.118350721502793e-06
+            }
+          ]
+        },
+        {
+          "timestep": 29,
+          "argmax": "e",
+          "argmax_probability": 0.9995275735855103,
+          "top_k": [
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.9995275735855103
+            },
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.00020365104137454182
+            },
+            {
+              "token_id": 27,
+              "token": "a",
+              "probability": 4.407393134897575e-05
+            },
+            {
+              "token_id": 37,
+              "token": "k",
+              "probability": 4.3686257413355634e-05
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.341670501162298e-05
+            }
+          ]
+        },
+        {
+          "timestep": 30,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9774948954582214,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9774948954582214
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 0.02229052409529686
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 4.87024626636412e-05
+            },
+            {
+              "token_id": 45,
+              "token": "s",
+              "probability": 3.999444379587658e-05
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 1.941379923664499e-05
+            }
+          ]
+        },
+        {
+          "timestep": 31,
+          "argmax": "<BLANK>",
+          "argmax_probability": 0.9995279312133789,
+          "top_k": [
+            {
+              "token_id": 0,
+              "token": "<BLANK>",
+              "probability": 0.9995279312133789
+            },
+            {
+              "token_id": 70,
+              "token": " ",
+              "probability": 0.0004448213439900428
+            },
+            {
+              "token_id": 31,
+              "token": "e",
+              "probability": 7.82544429966947e-06
+            },
+            {
+              "token_id": 74,
+              "token": ":",
+              "probability": 3.9462820495828055e-06
+            },
+            {
+              "token_id": 44,
+              "token": "r",
+              "probability": 3.188627260897192e-06
+            }
+          ]
+        }
+      ],
+      "forced_alignment": [
+        {
+          "target_position": 0,
+          "character": "Ü",
+          "timestep": 8,
+          "character_probability": 0.7700799107551575
+        },
+        {
+          "target_position": 1,
+          "character": "b",
+          "timestep": 11,
+          "character_probability": 0.9948069453239441
+        },
+        {
+          "target_position": 2,
+          "character": "e",
+          "timestep": 14,
+          "character_probability": 0.9995599389076233
+        },
+        {
+          "target_position": 3,
+          "character": "r",
+          "timestep": 17,
+          "character_probability": 0.9993646740913391
+        },
+        {
+          "target_position": 4,
+          "character": "g",
+          "timestep": 20,
+          "character_probability": 0.9983408451080322
+        },
+        {
+          "target_position": 5,
+          "character": "a",
+          "timestep": 23,
+          "character_probability": 0.9989950060844421
+        },
+        {
+          "target_position": 6,
+          "character": "b",
+          "timestep": 26,
+          "character_probability": 0.9948797225952148
+        },
+        {
+          "target_position": 7,
+          "character": "e",
+          "timestep": 29,
+          "character_probability": 0.9995275735855103
+        },
+        {
+          "target_position": 8,
+          "character": " ",
+          "timestep": 33,
+          "character_probability": 0.9998942613601685
+        },
+        {
+          "target_position": 9,
+          "character": "a",
+          "timestep": 35,
+          "character_probability": 0.9994825124740601
+        },
+        {
+          "target_position": 10,
+          "character": "n",
+          "timestep": 38,
+          "character_probability": 0.9991658926010132
+        },
+        {
+          "target_position": 11,
+          "character": " ",
+          "timestep": 42,
+          "character_probability": 0.9999152421951294
+        },
+        {
+          "target_position": 12,
+          "character": "d",
+          "timestep": 44,
+          "character_probability": 0.9993815422058105
+        },
+        {
+          "target_position": 13,
+          "character": "e",
+          "timestep": 47,
+          "character_probability": 0.9995019435882568
+        },
+        {
+          "target_position": 14,
+          "character": "n",
+          "timestep": 50,
+          "character_probability": 0.9993140697479248
+        },
+        {
+          "target_position": 15,
+          "character": " ",
+          "timestep": 54,
+          "character_probability": 0.9998064637184143
+        },
+        {
+          "target_position": 16,
+          "character": "S",
+          "timestep": 56,
+          "character_probability": 0.08173400908708572
+        },
+        {
+          "target_position": 17,
+          "character": "p",
+          "timestep": 59,
+          "character_probability": 0.9944517016410828
+        },
+        {
+          "target_position": 18,
+          "character": "ä",
+          "timestep": 62,
+          "character_probability": 0.9931634664535522
+        },
+        {
+          "target_position": 19,
+          "character": "t",
+          "timestep": 65,
+          "character_probability": 0.9990479350090027
+        },
+        {
+          "target_position": 20,
+          "character": "d",
+          "timestep": 68,
+          "character_probability": 0.9976040720939636
+        },
+        {
+          "target_position": 21,
+          "character": "i",
+          "timestep": 71,
+          "character_probability": 0.9922866821289062
+        },
+        {
+          "target_position": 22,
+          "character": "e",
+          "timestep": 74,
+          "character_probability": 0.9995099306106567
+        },
+        {
+          "target_position": 23,
+          "character": "n",
+          "timestep": 77,
+          "character_probability": 0.9993361830711365
+        },
+        {
+          "target_position": 24,
+          "character": "s",
+          "timestep": 80,
+          "character_probability": 0.9992738366127014
+        },
+        {
+          "target_position": 25,
+          "character": "t",
+          "timestep": 83,
+          "character_probability": 0.9986523985862732
+        },
+        {
+          "target_position": 26,
+          "character": " ",
+          "timestep": 87,
+          "character_probability": 0.999895453453064
+        },
+        {
+          "target_position": 27,
+          "character": "a",
+          "timestep": 89,
+          "character_probability": 0.9994105100631714
+        },
+        {
+          "target_position": 28,
+          "character": "m",
+          "timestep": 92,
+          "character_probability": 0.9964889287948608
+        },
+        {
+          "target_position": 29,
+          "character": " ",
+          "timestep": 96,
+          "character_probability": 0.9988324046134949
+        },
+        {
+          "target_position": 30,
+          "character": "1",
+          "timestep": 98,
+          "character_probability": 0.9985112547874451
+        },
+        {
+          "target_position": 31,
+          "character": "5",
+          "timestep": 101,
+          "character_probability": 0.9495648741722107
+        },
+        {
+          "target_position": 32,
+          "character": ".",
+          "timestep": 104,
+          "character_probability": 0.9981335997581482
+        },
+        {
+          "target_position": 33,
+          "character": "1",
+          "timestep": 107,
+          "character_probability": 0.9980353713035583
+        },
+        {
+          "target_position": 34,
+          "character": "2",
+          "timestep": 110,
+          "character_probability": 0.9972226619720459
+        },
+        {
+          "target_position": 35,
+          "character": ".",
+          "timestep": 113,
+          "character_probability": 0.9990033507347107
+        },
+        {
+          "target_position": 36,
+          "character": "2",
+          "timestep": 116,
+          "character_probability": 0.9983373880386353
+        },
+        {
+          "target_position": 37,
+          "character": "0",
+          "timestep": 119,
+          "character_probability": 0.992171049118042
+        },
+        {
+          "target_position": 38,
+          "character": "2",
+          "timestep": 122,
+          "character_probability": 0.998306155204773
+        },
+        {
+          "target_position": 39,
+          "character": "4",
+          "timestep": 125,
+          "character_probability": 0.9967197775840759
+        },
+        {
+          "target_position": 40,
+          "character": " ",
+          "timestep": 129,
+          "character_probability": 0.9998718500137329
+        },
+        {
+          "target_position": 41,
+          "character": "u",
+          "timestep": 131,
+          "character_probability": 0.9965253472328186
+        },
+        {
+          "target_position": 42,
+          "character": "m",
+          "timestep": 134,
+          "character_probability": 0.9961315393447876
+        },
+        {
+          "target_position": 43,
+          "character": " ",
+          "timestep": 138,
+          "character_probability": 0.9985645413398743
+        },
+        {
+          "target_position": 44,
+          "character": "1",
+          "timestep": 140,
+          "character_probability": 0.9986143112182617
+        },
+        {
+          "target_position": 45,
+          "character": "4",
+          "timestep": 143,
+          "character_probability": 0.9902618527412415
+        },
+        {
+          "target_position": 46,
+          "character": ":",
+          "timestep": 146,
+          "character_probability": 0.9990334510803223
+        },
+        {
+          "target_position": 47,
+          "character": "0",
+          "timestep": 149,
+          "character_probability": 0.9922248125076294
+        },
+        {
+          "target_position": 48,
+          "character": "0",
+          "timestep": 152,
+          "character_probability": 0.9709435105323792
+        },
+        {
+          "target_position": 49,
+          "character": " ",
+          "timestep": 156,
+          "character_probability": 0.999846339225769
+        },
+        {
+          "target_position": 50,
+          "character": "U",
+          "timestep": 158,
+          "character_probability": 0.9937469959259033
+        },
+        {
+          "target_position": 51,
+          "character": "h",
+          "timestep": 161,
+          "character_probability": 0.9986957907676697
+        },
+        {
+          "target_position": 52,
+          "character": "r",
+          "timestep": 164,
+          "character_probability": 0.9990265369415283
+        },
+        {
+          "target_position": 53,
+          "character": ":",
+          "timestep": 167,
+          "character_probability": 0.9986145496368408
+        },
+        {
+          "target_position": 54,
+          "character": " ",
+          "timestep": 170,
+          "character_probability": 0.9997437596321106
+        },
+        {
+          "target_position": 55,
+          "character": "P",
+          "timestep": 173,
+          "character_probability": 0.9950705766677856
+        },
+        {
+          "target_position": 56,
+          "character": "a",
+          "timestep": 176,
+          "character_probability": 0.9993374943733215
+        },
+        {
+          "target_position": 57,
+          "character": "t",
+          "timestep": 179,
+          "character_probability": 0.9987009763717651
+        },
+        {
+          "target_position": 58,
+          "character": "i",
+          "timestep": 182,
+          "character_probability": 0.9956961870193481
+        },
+        {
+          "target_position": 59,
+          "character": "e",
+          "timestep": 185,
+          "character_probability": 0.9995261430740356
+        },
+        {
+          "target_position": 60,
+          "character": "n",
+          "timestep": 188,
+          "character_probability": 0.9993083477020264
+        },
+        {
+          "target_position": 61,
+          "character": "t",
+          "timestep": 191,
+          "character_probability": 0.9985923171043396
+        },
+        {
+          "target_position": 62,
+          "character": " ",
+          "timestep": 194,
+          "character_probability": 0.9999295473098755
+        },
+        {
+          "target_position": 63,
+          "character": "b",
+          "timestep": 197,
+          "character_probability": 0.9945002794265747
+        },
+        {
+          "target_position": 64,
+          "character": "e",
+          "timestep": 200,
+          "character_probability": 0.9994723200798035
+        },
+        {
+          "target_position": 65,
+          "character": "r",
+          "timestep": 203,
+          "character_probability": 0.9994416832923889
+        },
+        {
+          "target_position": 66,
+          "character": "i",
+          "timestep": 206,
+          "character_probability": 0.9947047829627991
+        },
+        {
+          "target_position": 67,
+          "character": "c",
+          "timestep": 209,
+          "character_probability": 0.9982934594154358
+        },
+        {
+          "target_position": 68,
+          "character": "h",
+          "timestep": 212,
+          "character_probability": 0.9985741376876831
+        },
+        {
+          "target_position": 69,
+          "character": "t",
+          "timestep": 215,
+          "character_probability": 0.9986411929130554
+        },
+        {
+          "target_position": 70,
+          "character": "e",
+          "timestep": 218,
+          "character_probability": 0.9995311498641968
+        },
+        {
+          "target_position": 71,
+          "character": "t",
+          "timestep": 221,
+          "character_probability": 0.9986388087272644
+        },
+        {
+          "target_position": 72,
+          "character": " ",
+          "timestep": 225,
+          "character_probability": 0.9998779296875
+        },
+        {
+          "target_position": 73,
+          "character": "ü",
+          "timestep": 227,
+          "character_probability": 0.8435081839561462
+        },
+        {
+          "target_position": 74,
+          "character": "b",
+          "timestep": 230,
+          "character_probability": 0.9942055344581604
+        },
+        {
+          "target_position": 75,
+          "character": "e",
+          "timestep": 233,
+          "character_probability": 0.9995433688163757
+        },
+        {
+          "target_position": 76,
+          "character": "r",
+          "timestep": 236,
+          "character_probability": 0.9994701743125916
+        },
+        {
+          "target_position": 77,
+          "character": " ",
+          "timestep": 240,
+          "character_probability": 0.9999220371246338
+        },
+        {
+          "target_position": 78,
+          "character": "b",
+          "timestep": 242,
+          "character_probability": 0.9945470094680786
+        },
+        {
+          "target_position": 79,
+          "character": "e",
+          "timestep": 245,
+          "character_probability": 0.999470055103302
+        },
+        {
+          "target_position": 80,
+          "character": "s",
+          "timestep": 248,
+          "character_probability": 0.9993540644645691
+        },
+        {
+          "target_position": 81,
+          "character": "s",
+          "timestep": 251,
+          "character_probability": 0.9993438124656677
+        },
+        {
+          "target_position": 82,
+          "character": "e",
+          "timestep": 254,
+          "character_probability": 0.9995068311691284
+        },
+        {
+          "target_position": 83,
+          "character": "r",
+          "timestep": 257,
+          "character_probability": 0.9995055198669434
+        },
+        {
+          "target_position": 84,
+          "character": "e",
+          "timestep": 260,
+          "character_probability": 0.9993773102760315
+        },
+        {
+          "target_position": 85,
+          "character": "n",
+          "timestep": 263,
+          "character_probability": 0.9992668032646179
+        },
+        {
+          "target_position": 86,
+          "character": " ",
+          "timestep": 267,
+          "character_probability": 0.9997963309288025
+        },
+        {
+          "target_position": 87,
+          "character": "S",
+          "timestep": 269,
+          "character_probability": 0.13553817570209503
+        },
+        {
+          "target_position": 88,
+          "character": "c",
+          "timestep": 272,
+          "character_probability": 0.9983481168746948
+        },
+        {
+          "target_position": 89,
+          "character": "h",
+          "timestep": 275,
+          "character_probability": 0.9984203577041626
+        },
+        {
+          "target_position": 90,
+          "character": "l",
+          "timestep": 278,
+          "character_probability": 0.9981385469436646
+        },
+        {
+          "target_position": 91,
+          "character": "a",
+          "timestep": 281,
+          "character_probability": 0.9984039664268494
+        },
+        {
+          "target_position": 92,
+          "character": "f",
+          "timestep": 284,
+          "character_probability": 0.9801459908485413
+        },
+        {
+          "target_position": 93,
+          "character": ".",
+          "timestep": 287,
+          "character_probability": 0.9986233711242676
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Inference only; model weights are not modified.",
+    "Every variant has exactly the same input canvas width.",
+    "Every variant is passed the same width to the model, so packed BiLSTM sequence length is constant.",
+    "The original image is shifted right by the selected offset; remaining canvas pixels are white.",
+    "Offsets are multiples of four to preserve alignment with the CNN's total horizontal downsampling factor.",
+    "Forced alignment is a Viterbi best path constrained to the reference, not a posterior marginal.",
+    "This isolates horizontal image position from changes in input width/sequence length, but does not by itself identify which CNN or recurrent operation causes any remaining position sensitivity."
+  ]
+}

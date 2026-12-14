@@ -1,0 +1,6068 @@
+[
+  {
+    "dataset_index": 428,
+    "image": "images/validation/v3_3_2_002747_line_001.png",
+    "reference": " Schlaf.",
+    "raw_reference": " Schlaf.",
+    "prediction": " schlaf.",
+    "character_errors": 1,
+    "reference_characters": 8,
+    "cer": 0.125,
+    "word_errors": 1,
+    "reference_words": 1,
+    "wer": 1.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 7,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "S",
+        "prediction": "s",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002747_line_001",
+      "group_id": "b3f0d93dc172a85caa96",
+      "template_family_id": "nursing_14",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 30
+    }
+  },
+  {
+    "dataset_index": 223,
+    "image": "images/validation/v3_3_2_001279_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 15.08.2024 um 13:45 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Spätdienst am 15.08.2024 um 13:45 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Gbergabe an den spätdienst am s.08.202 um 1::4s Uhr: Allgemeinzsustand unwerändert.",
+    "character_errors": 9,
+    "reference_characters": 84,
+    "cer": 0.10714285714285714,
+    "word_errors": 6,
+    "reference_words": 11,
+    "wer": 0.5454545454545454,
+    "exact_match": false,
+    "operations": {
+      "substitution": 6,
+      "correct": 76,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      },
+      {
+        "reference": "S",
+        "prediction": "s",
+        "count": 1
+      },
+      {
+        "reference": "5",
+        "prediction": "s",
+        "count": 2
+      },
+      {
+        "reference": "3",
+        "prediction": ":",
+        "count": 1
+      },
+      {
+        "reference": "v",
+        "prediction": "w",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001279_line_000",
+      "group_id": "ca3a154c4dc3452613df",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 8,
+    "image": "images/validation/v3_3_2_000037_line_001.png",
+    "reference": " vorgesehen.",
+    "raw_reference": " vorgesehen.",
+    "prediction": " Vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 12,
+    "cer": 0.08333333333333333,
+    "word_errors": 1,
+    "reference_words": 1,
+    "wer": 1.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 11,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "v",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000037_line_001",
+      "group_id": "2fb09571d069d97ab641",
+      "template_family_id": "narrative_08",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 555,
+    "image": "images/validation/v3_3_2_003664_line_000.png",
+    "reference": "Abzeichnung: Andreas Schneider, 02.08.2025",
+    "raw_reference": "Abzeichnung: Andreas Schneider, 02.08.2025",
+    "prediction": "Azeichnung: Andreas Schneider.02.08.2025",
+    "character_errors": 3,
+    "reference_characters": 42,
+    "cer": 0.07142857142857142,
+    "word_errors": 3,
+    "reference_words": 4,
+    "wer": 0.75,
+    "exact_match": false,
+    "operations": {
+      "correct": 39,
+      "deletion": 2,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": " ",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003664_line_000",
+      "group_id": "46aa69f4b1ede023666a",
+      "template_family_id": "fragment_17",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1556,
+    "image": "images/validation/v3_3_2_009917_line_001.png",
+    "reference": " besseren Schlaf.",
+    "raw_reference": " besseren Schlaf.",
+    "prediction": " besseren schlaf.",
+    "character_errors": 1,
+    "reference_characters": 17,
+    "cer": 0.058823529411764705,
+    "word_errors": 1,
+    "reference_words": 2,
+    "wer": 0.5,
+    "exact_match": false,
+    "operations": {
+      "correct": 16,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "S",
+        "prediction": "s",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009917_line_001",
+      "group_id": "904f9e7f0199b9f845c1",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 1178,
+    "image": "images/validation/v3_3_2_007568_line_000.png",
+    "reference": "Fall angelegt am 21.02.2021 um 11:15 Uhr",
+    "raw_reference": "Fall angelegt am 21.02.2021 um 11:15 Uhr",
+    "prediction": "Fall angelegt am 21.022021 um 1115 Uhr",
+    "character_errors": 2,
+    "reference_characters": 40,
+    "cer": 0.05,
+    "word_errors": 2,
+    "reference_words": 7,
+    "wer": 0.2857142857142857,
+    "exact_match": false,
+    "operations": {
+      "correct": 38,
+      "deletion": 2
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007568_line_000",
+      "group_id": "fc8d48f4945f551cf495",
+      "template_family_id": "patient_17",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 505,
+    "image": "images/validation/v3_3_2_003297_line_000.png",
+    "reference": "Die Untersuchung fand am 10.04.2026 um 20:30 Uhr in der Onkologie statt.",
+    "raw_reference": "Die Untersuchung fand am 10.04.2026 um 20:30 Uhr in der Onkologie statt.",
+    "prediction": "Die Untersuchung fand am 10.04.2026 um 2030 Uhr n der Onkologe statt.",
+    "character_errors": 3,
+    "reference_characters": 72,
+    "cer": 0.041666666666666664,
+    "word_errors": 3,
+    "reference_words": 12,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 69,
+      "deletion": 3
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003297_line_000",
+      "group_id": "efd09e49cff0d5a59364",
+      "template_family_id": "narrative_16",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1443,
+    "image": "images/validation/v3_3_2_009260_line_000.png",
+    "reference": "Eintrag vom 08.09.2025 um 02:00 Uhr, Kürzel Jonas",
+    "raw_reference": "Eintrag vom 08.09.2025 um 02:00 Uhr, Kürzel Jonas",
+    "prediction": "Eintrag vom 08.09.2025 um 02:00 Uhr, Kürzellonas",
+    "character_errors": 2,
+    "reference_characters": 49,
+    "cer": 0.04081632653061224,
+    "word_errors": 2,
+    "reference_words": 8,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 47,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "l",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009260_line_000",
+      "group_id": "f4d2e513a438181a7e82",
+      "template_family_id": "fragment_16",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 888,
+    "image": "images/validation/v3_3_2_005783_line_000.png",
+    "reference": "Packungsgröße: 100 Stück, Ramipril 2,5 mg Tablette",
+    "raw_reference": "Packungsgröße: 100 Stück, Ramipril 2,5 mg Tablette",
+    "prediction": "Packungsgröße: 100Stück, Ramipril 2,5 mg Tablete",
+    "character_errors": 2,
+    "reference_characters": 50,
+    "cer": 0.04,
+    "word_errors": 3,
+    "reference_words": 7,
+    "wer": 0.42857142857142855,
+    "exact_match": false,
+    "operations": {
+      "correct": 48,
+      "deletion": 2
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005783_line_000",
+      "group_id": "5339f0d33d256f552b90",
+      "template_family_id": "medication_18",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 560,
+    "image": "images/validation/v3_3_2_003708_line_000.png",
+    "reference": "Versichertenstatus: gesetzlich versichert, Fall 803904",
+    "raw_reference": "Versichertenstatus: gesetzlich versichert, Fall 803904",
+    "prediction": "Versichertenstatus: gesetzich versichert, Fail 803904",
+    "character_errors": 2,
+    "reference_characters": 54,
+    "cer": 0.037037037037037035,
+    "word_errors": 2,
+    "reference_words": 5,
+    "wer": 0.4,
+    "exact_match": false,
+    "operations": {
+      "correct": 52,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "l",
+        "prediction": "i",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003708_line_000",
+      "group_id": "21aca98dd435d621d12a",
+      "template_family_id": "patient_19",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 221,
+    "image": "images/validation/v3_3_2_001272_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 23.10.2023 um 22:15 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Nachtdienst am 23.10.2023 um 22:15 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Gbergabe an den Nachtdienst am 23.10.2023 um 22:15 Uhr: Atmungruhig undregelmäßig.",
+    "character_errors": 3,
+    "reference_characters": 84,
+    "cer": 0.03571428571428571,
+    "word_errors": 5,
+    "reference_words": 13,
+    "wer": 0.38461538461538464,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 81,
+      "deletion": 2
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001272_line_000",
+      "group_id": "2725cd6f25b7c2551846",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 708,
+    "image": "images/validation/v3_3_2_004642_line_000.png",
+    "reference": "Der Befund vom 09.05.2023 liegt vor: Thrombozyten: 304 /nl",
+    "raw_reference": "Der Befund vom 09.05.2023 liegt vor: Thrombozyten: 304 /nl",
+    "prediction": "Der Befund vom 09.05.2023 lieg vor: Thrombozyten: 30l /nl",
+    "character_errors": 2,
+    "reference_characters": 58,
+    "cer": 0.034482758620689655,
+    "word_errors": 2,
+    "reference_words": 9,
+    "wer": 0.2222222222222222,
+    "exact_match": false,
+    "operations": {
+      "correct": 56,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "4",
+        "prediction": "l",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004642_line_000",
+      "group_id": "c42e196b9980946c010b",
+      "template_family_id": "laboratory_17",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 303,
+    "image": "images/validation/v3_3_2_001804_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 15.09.2026 um 14:00 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Spätdienst am 15.09.2026 um 14:00 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ibergabe an den Spätdenst am 15.09.2026 um 14:00 Uhr: Weitere Beobachtung erforderlch.",
+    "character_errors": 3,
+    "reference_characters": 88,
+    "cer": 0.03409090909090909,
+    "word_errors": 3,
+    "reference_words": 12,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 85,
+      "deletion": 2
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001804_line_000",
+      "group_id": "3e4950de5be5e38a6342",
+      "template_family_id": "nursing_20",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 534,
+    "image": "images/validation/v3_3_2_003536_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 20.04.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Frühdienst am 20.04.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Frühdienst am 20.04.2022 um 06:15 Uhr: Nahrungsaufnahmeteiweise erfolgt.",
+    "character_errors": 3,
+    "reference_characters": 90,
+    "cer": 0.03333333333333333,
+    "word_errors": 3,
+    "reference_words": 12,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87,
+      "deletion": 2
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003536_line_000",
+      "group_id": "b30910012e6555319f42",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1551,
+    "image": "images/validation/v3_3_2_009893_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 15.01.2026 um 21:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Übergabe an den Nachtdienst am 15.01.2026 um 21:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Ibergabe an den Nachtdienst am 15.01.2026 um 21:45 Uhr: Haut ahne sichtbare Auffaälligkeiten.",
+    "character_errors": 3,
+    "reference_characters": 92,
+    "cer": 0.03260869565217391,
+    "word_errors": 3,
+    "reference_words": 13,
+    "wer": 0.23076923076923078,
+    "exact_match": false,
+    "operations": {
+      "substitution": 2,
+      "correct": 90,
+      "insertion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      },
+      {
+        "reference": "o",
+        "prediction": "a",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009893_line_000",
+      "group_id": "b2ba4a0dafea83753127",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 23,
+    "image": "images/validation/v3_3_2_000124_line_000.png",
+    "reference": "Der Laborwert CRP wurde am 18.12.2022 mit 56,3 mg/l dokumentiert.",
+    "raw_reference": "Der Laborwert CRP wurde am 18.12.2022 mit 56,3 mg/l dokumentiert.",
+    "prediction": "Der Labonwert :RP wurde am 18.12.2022 mit 56,3 mg/l dokumentiert.",
+    "character_errors": 2,
+    "reference_characters": 65,
+    "cer": 0.03076923076923077,
+    "word_errors": 2,
+    "reference_words": 10,
+    "wer": 0.2,
+    "exact_match": false,
+    "operations": {
+      "correct": 63,
+      "substitution": 2
+    },
+    "substitutions": [
+      {
+        "reference": "r",
+        "prediction": "n",
+        "count": 1
+      },
+      {
+        "reference": "C",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000124_line_000",
+      "group_id": "4b9835b9ba572d8389fe",
+      "template_family_id": "laboratory_03",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 877,
+    "image": "images/validation/v3_3_2_005695_line_000.png",
+    "reference": "Darreichungsform: Kapsel für Omeprazol, dokumentiert am 11.07.2022",
+    "raw_reference": "Darreichungsform: Kapsel für Omeprazol, dokumentiert am 11.07.2022",
+    "prediction": "Dareichungsform: Kapselfür Omeprazol, dokumentiert am 11.07.2022",
+    "character_errors": 2,
+    "reference_characters": 66,
+    "cer": 0.030303030303030304,
+    "word_errors": 3,
+    "reference_words": 7,
+    "wer": 0.42857142857142855,
+    "exact_match": false,
+    "operations": {
+      "correct": 64,
+      "deletion": 2
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005695_line_000",
+      "group_id": "e993cd01088e148404be",
+      "template_family_id": "medication_09",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 1484,
+    "image": "images/validation/v3_3_2_009508_line_000.png",
+    "reference": "Darreichungsform: Tablette für Amlodipin, dokumentiert am 16.08.2022",
+    "raw_reference": "Darreichungsform: Tablette für Amlodipin, dokumentiert am 16.08.2022",
+    "prediction": "Dareichungsform: Tablete für Amlodipin, dokumentiert am 16.08.2022",
+    "character_errors": 2,
+    "reference_characters": 68,
+    "cer": 0.029411764705882353,
+    "word_errors": 2,
+    "reference_words": 7,
+    "wer": 0.2857142857142857,
+    "exact_match": false,
+    "operations": {
+      "correct": 66,
+      "deletion": 2
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009508_line_000",
+      "group_id": "3032f3352341575a93b0",
+      "template_family_id": "medication_09",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 76,
+    "image": "images/validation/v3_3_2_000420_line_000.png",
+    "reference": "Abzeichnung: Emma Wolf, 20.09.2024",
+    "raw_reference": "Abzeichnung: Emma Wolf, 20.09.2024",
+    "prediction": "Abzeichnung: Emma Wolf. 20.09.2024",
+    "character_errors": 1,
+    "reference_characters": 34,
+    "cer": 0.029411764705882353,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 33,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000420_line_000",
+      "group_id": "cd3444b02a2d4a287e8d",
+      "template_family_id": "fragment_17",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 266,
+    "image": "images/validation/v3_3_2_001546_line_000.png",
+    "reference": "Abzeichnung: Ben Berger, 05.06.2022",
+    "raw_reference": "Abzeichnung: Ben Berger, 05.06.2022",
+    "prediction": "Abzeichnung: Ben Berger. 05.06.2022",
+    "character_errors": 1,
+    "reference_characters": 35,
+    "cer": 0.02857142857142857,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 34,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001546_line_000",
+      "group_id": "7021f5292c4423fb781a",
+      "template_family_id": "fragment_17",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 700,
+    "image": "images/validation/v3_3_2_004585_line_000.png",
+    "reference": "Jonas Böhm, Geburtsdatum 19.01.2026",
+    "raw_reference": "Jonas Böhm, Geburtsdatum 19.01.2026",
+    "prediction": "Uonas Böhm, Geburtsdatum 19.01.2026",
+    "character_errors": 1,
+    "reference_characters": 35,
+    "cer": 0.02857142857142857,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 34
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004585_line_000",
+      "group_id": "29ff7c6cdf09792e368b",
+      "template_family_id": "patient_08",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 777,
+    "image": "images/validation/v3_3_2_005114_line_000.png",
+    "reference": "Abzeichnung: Anna Weber, 17.06.2024",
+    "raw_reference": "Abzeichnung: Anna Weber, 17.06.2024",
+    "prediction": "Abzeichnung: Anna Weber. 17.06.2024",
+    "character_errors": 1,
+    "reference_characters": 35,
+    "cer": 0.02857142857142857,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 34,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005114_line_000",
+      "group_id": "beb877510b5cad6af8f3",
+      "template_family_id": "fragment_17",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1242,
+    "image": "images/validation/v3_3_2_007929_line_000.png",
+    "reference": "Abzeichnung: Julia Böhm, 06.12.2020",
+    "raw_reference": "Abzeichnung: Julia Böhm, 06.12.2020",
+    "prediction": "Abzeichnung: Julia Böhm. 06.12.2020",
+    "character_errors": 1,
+    "reference_characters": 35,
+    "cer": 0.02857142857142857,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 34,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007929_line_000",
+      "group_id": "27c8c6b6190b0e134b42",
+      "template_family_id": "fragment_17",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 94,
+    "image": "images/validation/v3_3_2_000527_line_000.png",
+    "reference": "Jonas Braun, Geburtsdatum 12.03.2021",
+    "raw_reference": "Jonas Braun, Geburtsdatum 12.03.2021",
+    "prediction": "Lonas Braun, Geburtsdatum 12.03.2021",
+    "character_errors": 1,
+    "reference_characters": 36,
+    "cer": 0.027777777777777776,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 35
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "L",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000527_line_000",
+      "group_id": "5dc6fadbd42a65253b89",
+      "template_family_id": "patient_08",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 29
+    }
+  },
+  {
+    "dataset_index": 499,
+    "image": "images/validation/v3_3_2_003279_line_000.png",
+    "reference": "Max Schwarz, Geburtsdatum 21.09.2022",
+    "raw_reference": "Max Schwarz, Geburtsdatum 21.09.2022",
+    "prediction": "Ma: Schwarz, Geburtsdatum 21.09.2022",
+    "character_errors": 1,
+    "reference_characters": 36,
+    "cer": 0.027777777777777776,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 35,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "x",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003279_line_000",
+      "group_id": "b824025a65b439457074",
+      "template_family_id": "patient_08",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 1312,
+    "image": "images/validation/v3_3_2_008431_line_000.png",
+    "reference": "Julia Weber, Geburtsdatum 04.07.2022",
+    "raw_reference": "Julia Weber, Geburtsdatum 04.07.2022",
+    "prediction": "Uulia Weber, Geburtsdatum 04.07.2022",
+    "character_errors": 1,
+    "reference_characters": 36,
+    "cer": 0.027777777777777776,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 35
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008431_line_000",
+      "group_id": "9994f4aa3616c10b4cf3",
+      "template_family_id": "patient_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 740,
+    "image": "images/validation/v3_3_2_004892_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 12.06.2025 mit 378  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 12.06.2025 mit 378  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 12.06.2025 mit 378 /nldokumentiert.",
+    "character_errors": 2,
+    "reference_characters": 73,
+    "cer": 0.0273972602739726,
+    "word_errors": 2,
+    "reference_words": 10,
+    "wer": 0.2,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 2
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_004892_line_000",
+      "group_id": "0edae1a58c5bde8ccb4e",
+      "template_family_id": "laboratory_03",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 157,
+    "image": "images/validation/v3_3_2_000870_line_000.png",
+    "reference": "Rückmeldung: Patient berichtet über besseren Schlaf, erfasst am 04.02.2026",
+    "raw_reference": "Rückmeldung: Patient berichtet über besseren Schlaf, erfasst am 04.02.2026",
+    "prediction": "Rückmeldung: Patient berichtet über besseren Schlaf erfasst am 04.02.202s",
+    "character_errors": 2,
+    "reference_characters": 74,
+    "cer": 0.02702702702702703,
+    "word_errors": 2,
+    "reference_words": 9,
+    "wer": 0.2222222222222222,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "6",
+        "prediction": "s",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000870_line_000",
+      "group_id": "c438259833e24ca215b3",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 117,
+    "image": "images/validation/v3_3_2_000647_line_000.png",
+    "reference": "Julia Wagner, Geburtsdatum 26.03.2021",
+    "raw_reference": "Julia Wagner, Geburtsdatum 26.03.2021",
+    "prediction": "Uulia Wagner, Geburtsdatum 26.03.2021",
+    "character_errors": 1,
+    "reference_characters": 37,
+    "cer": 0.02702702702702703,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 36
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000647_line_000",
+      "group_id": "3d712bd4bcb85e063772",
+      "template_family_id": "patient_08",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 30
+    }
+  },
+  {
+    "dataset_index": 822,
+    "image": "images/validation/v3_3_2_005397_line_000.png",
+    "reference": "Julia Berger, Geburtsdatum 12.07.2023",
+    "raw_reference": "Julia Berger, Geburtsdatum 12.07.2023",
+    "prediction": "Uulia Berger, Geburtsdatum 12.07.2023",
+    "character_errors": 1,
+    "reference_characters": 37,
+    "cer": 0.02702702702702703,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 36
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005397_line_000",
+      "group_id": "33a0bef50c1146780a71",
+      "template_family_id": "patient_08",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 1126,
+    "image": "images/validation/v3_3_2_007299_line_000.png",
+    "reference": "Jonas Werner, Geburtsdatum 04.07.2024",
+    "raw_reference": "Jonas Werner, Geburtsdatum 04.07.2024",
+    "prediction": "Lonas Werner, Geburtsdatum 04.07.2024",
+    "character_errors": 1,
+    "reference_characters": 37,
+    "cer": 0.02702702702702703,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 36
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "L",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007299_line_000",
+      "group_id": "874a0bd4091db1110fda",
+      "template_family_id": "patient_08",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 43,
+    "image": "images/validation/v3_3_2_000214_line_000.png",
+    "reference": "Nahrungsaufnahme: teilweise aufgenommen; Unterstützung teilweise erforderlich, erfasst am 09.04.2023 um 11:00 Uhr",
+    "raw_reference": "Nahrungsaufnahme: teilweise aufgenommen; Unterstützung teilweise erforderlich, erfasst am 09.04.2023 um 11:00 Uhr",
+    "prediction": "Nahrungsaufnahme: teiweise aufgenommen: Unterstützung teiweise erforderlich, erfasst am 09.04.2023 um 11:00 Uhr",
+    "character_errors": 3,
+    "reference_characters": 113,
+    "cer": 0.02654867256637168,
+    "word_errors": 3,
+    "reference_words": 12,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 110,
+      "deletion": 2,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ";",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000214_line_000",
+      "group_id": "704c4bcf37c246557db2",
+      "template_family_id": "nursing_10",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 143,
+    "image": "images/validation/v3_3_2_000782_line_000.png",
+    "reference": "Abzeichnung: Monika Werner, 13.08.2025",
+    "raw_reference": "Abzeichnung: Monika Werner, 13.08.2025",
+    "prediction": "Abzeichnung: Monika Werner. 13.08.2025",
+    "character_errors": 1,
+    "reference_characters": 38,
+    "cer": 0.02631578947368421,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 37,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000782_line_000",
+      "group_id": "2990fcf0c8dda52d64b8",
+      "template_family_id": "fragment_17",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 343,
+    "image": "images/validation/v3_3_2_002099_line_000.png",
+    "reference": "Abzeichnung: Stefan Müller, 06.02.2026",
+    "raw_reference": "Abzeichnung: Stefan Müller, 06.02.2026",
+    "prediction": "Abzeichnung: Stefan Müller., 06.02.2026",
+    "character_errors": 1,
+    "reference_characters": 38,
+    "cer": 0.02631578947368421,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 38,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002099_line_000",
+      "group_id": "03f98c33c152f8d5a58e",
+      "template_family_id": "fragment_17",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 861,
+    "image": "images/validation/v3_3_2_005594_line_000.png",
+    "reference": "Abzeichnung: Thomas Müller, 08.04.2025",
+    "raw_reference": "Abzeichnung: Thomas Müller, 08.04.2025",
+    "prediction": "Abzeichnung: Thomas Müller. 08.04.2025",
+    "character_errors": 1,
+    "reference_characters": 38,
+    "cer": 0.02631578947368421,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 37,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005594_line_000",
+      "group_id": "2d99d82e0542ea73c329",
+      "template_family_id": "fragment_17",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 1173,
+    "image": "images/validation/v3_3_2_007542_line_000.png",
+    "reference": "Abzeichnung: Stefan Schulz, 21.02.2023",
+    "raw_reference": "Abzeichnung: Stefan Schulz, 21.02.2023",
+    "prediction": "Abzeichnung: Stefan Schulz. 21.02.2023",
+    "character_errors": 1,
+    "reference_characters": 38,
+    "cer": 0.02631578947368421,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 37,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007542_line_000",
+      "group_id": "a4fdf8e27323baa41f0c",
+      "template_family_id": "fragment_17",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 144,
+    "image": "images/validation/v3_3_2_000786_line_000.png",
+    "reference": "Abzeichnung: Michael Wagner, 02.09.2022",
+    "raw_reference": "Abzeichnung: Michael Wagner, 02.09.2022",
+    "prediction": "Abzeichnung: Michael Wagner. 02.09.2022",
+    "character_errors": 1,
+    "reference_characters": 39,
+    "cer": 0.02564102564102564,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 38,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000786_line_000",
+      "group_id": "06050f96536177e575ae",
+      "template_family_id": "fragment_17",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 669,
+    "image": "images/validation/v3_3_2_004396_line_000.png",
+    "reference": "Julia Hoffmann, Geburtsdatum 25.05.2025",
+    "raw_reference": "Julia Hoffmann, Geburtsdatum 25.05.2025",
+    "prediction": "Uulia Hoffmann, Geburtsdatum 25.05.2025",
+    "character_errors": 1,
+    "reference_characters": 39,
+    "cer": 0.02564102564102564,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 38
+    },
+    "substitutions": [
+      {
+        "reference": "J",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004396_line_000",
+      "group_id": "14a8e8f66e8d18e0bb2f",
+      "template_family_id": "patient_08",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 723,
+    "image": "images/validation/v3_3_2_004761_line_000.png",
+    "reference": "Abzeichnung: Andreas Wagner, 04.06.2023",
+    "raw_reference": "Abzeichnung: Andreas Wagner, 04.06.2023",
+    "prediction": "Abzeichnung: Andreas Wagner. 04.06.2023",
+    "character_errors": 1,
+    "reference_characters": 39,
+    "cer": 0.02564102564102564,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 38,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004761_line_000",
+      "group_id": "424d70ff59f3c9b74c8a",
+      "template_family_id": "fragment_17",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 1385,
+    "image": "images/validation/v3_3_2_008844_line_000.png",
+    "reference": "Abzeichnung: Miriam Fischer, 13.04.2022",
+    "raw_reference": "Abzeichnung: Miriam Fischer, 13.04.2022",
+    "prediction": "Abzeichnung: Miriam Fischer. 13.04.2022",
+    "character_errors": 1,
+    "reference_characters": 39,
+    "cer": 0.02564102564102564,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 38,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008844_line_000",
+      "group_id": "04da65831ad8d016d40e",
+      "template_family_id": "fragment_17",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 314,
+    "image": "images/validation/v3_3_2_001888_line_000.png",
+    "reference": "Die Untersuchung fand am 26.11.2025 um 12:15 Uhr in der Allgemeinmedizin statt.",
+    "raw_reference": "Die Untersuchung fand am 26.11.2025 um 12:15 Uhr in der Allgemeinmedizin statt.",
+    "prediction": "Die Untersuchung fand am 26.11.2025 um 12:15 Uhrin der Allgemeimmedizin statt.",
+    "character_errors": 2,
+    "reference_characters": 79,
+    "cer": 0.02531645569620253,
+    "word_errors": 3,
+    "reference_words": 12,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 77,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "n",
+        "prediction": "m",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001888_line_000",
+      "group_id": "972fcadb4d302ac7ca4c",
+      "template_family_id": "narrative_16",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1237,
+    "image": "images/validation/v3_3_2_007918_line_000.png",
+    "reference": "Im Vordergrund steht die Behandlung von Demenz; eine ärztliche Rücksprache ist für den 24.02.2024 um 15:30 Uhr geplant.",
+    "raw_reference": "Im Vordergrund steht die Behandlung von Demenz; eine ärztliche Rücksprache ist für den 24.02.2024 um 15:30 Uhr geplant.",
+    "prediction": "Im Wordergrund steht die Behandlung von Demenz: eine ärzliche Rücksprache ist für den 24.02.2024 um 15:30 Uhr geplant.",
+    "character_errors": 3,
+    "reference_characters": 119,
+    "cer": 0.025210084033613446,
+    "word_errors": 3,
+    "reference_words": 18,
+    "wer": 0.16666666666666666,
+    "exact_match": false,
+    "operations": {
+      "correct": 116,
+      "substitution": 2,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "V",
+        "prediction": "W",
+        "count": 1
+      },
+      {
+        "reference": ";",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007918_line_000",
+      "group_id": "2cc6240f55e268c31322",
+      "template_family_id": "narrative_14",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 696,
+    "image": "images/validation/v3_3_2_004556_line_000.png",
+    "reference": "Abzeichnung: Nina Zimmermann, 04.05.2020",
+    "raw_reference": "Abzeichnung: Nina Zimmermann, 04.05.2020",
+    "prediction": "Abzeichnung: Nna Zimmermann, 04.05.2020",
+    "character_errors": 1,
+    "reference_characters": 40,
+    "cer": 0.025,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 39,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_004556_line_000",
+      "group_id": "82194f1fe9945b0c2a6e",
+      "template_family_id": "fragment_17",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1121,
+    "image": "images/validation/v3_3_2_007240_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 22.06.2026 um 22:00 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Nachtdienst am 22.06.2026 um 22:00 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Nachtdienst am 22.06.2026 um 22:00 Uhr: Atmung ruhig und regelmdäßig.",
+    "character_errors": 2,
+    "reference_characters": 84,
+    "cer": 0.023809523809523808,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 83,
+      "insertion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007240_line_000",
+      "group_id": "ef23e5337830a9a729b9",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 1414,
+    "image": "images/validation/v3_3_2_009052_line_000.png",
+    "reference": "Abzeichnung: Andreas Schneider, 09.11.2026",
+    "raw_reference": "Abzeichnung: Andreas Schneider, 09.11.2026",
+    "prediction": "Abzeichnung: Andreas Schneider. 09.11.2026",
+    "character_errors": 1,
+    "reference_characters": 42,
+    "cer": 0.023809523809523808,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 41,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ",",
+        "prediction": ".",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009052_line_000",
+      "group_id": "6e000aaf6409188ab330",
+      "template_family_id": "fragment_17",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1332,
+    "image": "images/validation/v3_3_2_008587_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 23.09.2024 um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 23.09.2024 um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Spätdienst am 23.09.202l um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 2,
+    "reference_characters": 88,
+    "cer": 0.022727272727272728,
+    "word_errors": 2,
+    "reference_words": 14,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "substitution": 2,
+      "correct": 86
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      },
+      {
+        "reference": "4",
+        "prediction": "l",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008587_line_000",
+      "group_id": "790fd5bcc69dfac050c0",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 370,
+    "image": "images/validation/v3_3_2_002347_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 25.12.2023 um 18:30 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 25.12.2023 um 18:30 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 2512.2023 um 18:30 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 90,
+    "cer": 0.022222222222222223,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "substitution": 1,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002347_line_000",
+      "group_id": "0dbf71b69dc0607f31e5",
+      "template_family_id": "narrative_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 425,
+    "image": "images/validation/v3_3_2_002732_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.06.2024 um 09:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.06.2024 um 09:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sindrückläufig, Eine Kontrolle ist am 12.06.2024 um 09:00 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 90,
+    "cer": 0.022222222222222223,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002732_line_000",
+      "group_id": "e934e6456f7f40a416af",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 900,
+    "image": "images/validation/v3_3_2_005847_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 01.06.2025 um 11:30 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 01.06.2025 um 11:30 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 01.06.2025 um 1130 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 90,
+    "cer": 0.022222222222222223,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "substitution": 1,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005847_line_000",
+      "group_id": "3803f26963bdfb048544",
+      "template_family_id": "narrative_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 1085,
+    "image": "images/validation/v3_3_2_007039_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 08.12.2023 um 09:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 08.12.2023 um 09:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sindrückläufig, Eine Kontrolle ist am 08.12.2023 um 09:00 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 90,
+    "cer": 0.022222222222222223,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007039_line_000",
+      "group_id": "19e5b1681efb7d018fe3",
+      "template_family_id": "narrative_08",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 801,
+    "image": "images/validation/v3_3_2_005277_line_000.png",
+    "reference": "Versichertenstatus: Selbstzahler, Fall 350484",
+    "raw_reference": "Versichertenstatus: Selbstzahler, Fall 350484",
+    "prediction": "Versichertenstatus: Selbstzahler, Fal 350484",
+    "character_errors": 1,
+    "reference_characters": 45,
+    "cer": 0.022222222222222223,
+    "word_errors": 1,
+    "reference_words": 4,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 44,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005277_line_000",
+      "group_id": "dc39e8e0502a6988ee63",
+      "template_family_id": "patient_19",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 705,
+    "image": "images/validation/v3_3_2_004611_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 24.11.2022 um 13:45 Uhr: Mobilität mit Unterstützung möglich.",
+    "raw_reference": "Übergabe an den Spätdienst am 24.11.2022 um 13:45 Uhr: Mobilität mit Unterstützung möglich.",
+    "prediction": "Gbergabe an den Spätdienst am 24.11.2022 um 13:45 Uhr: Mobilität mit Unterstützungmöglich.",
+    "character_errors": 2,
+    "reference_characters": 91,
+    "cer": 0.02197802197802198,
+    "word_errors": 3,
+    "reference_words": 13,
+    "wer": 0.23076923076923078,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004611_line_000",
+      "group_id": "e9a3c03d45301fc8a9b9",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1481,
+    "image": "images/validation/v3_3_2_009468_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 18.01.2022 um 06:30 Uhr: Mobilität mit Unterstützung möglich.",
+    "raw_reference": "Übergabe an den Frühdienst am 18.01.2022 um 06:30 Uhr: Mobilität mit Unterstützung möglich.",
+    "prediction": "Gbergabe an den Frühdienst am 18.01.2022 um 06:30 Uhr: Mobiität mit Unterstützung möglich.",
+    "character_errors": 2,
+    "reference_characters": 91,
+    "cer": 0.02197802197802198,
+    "word_errors": 2,
+    "reference_words": 13,
+    "wer": 0.15384615384615385,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009468_line_000",
+      "group_id": "d85bd6c7ab4165048585",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 59,
+    "image": "images/validation/v3_3_2_000315_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+    "raw_reference": "Übergabe an den Spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren Schlaf.",
+    "prediction": "Übergabe an den spätdienst am 15.12.2024 um 14:00 Uhr: Patient berichtet über besseren schlaf.",
+    "character_errors": 2,
+    "reference_characters": 94,
+    "cer": 0.02127659574468085,
+    "word_errors": 2,
+    "reference_words": 14,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 92,
+      "substitution": 2
+    },
+    "substitutions": [
+      {
+        "reference": "S",
+        "prediction": "s",
+        "count": 2
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000315_line_000",
+      "group_id": "cf9bbbdec6f17a651178",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1026,
+    "image": "images/validation/v3_3_2_006686_line_000.png",
+    "reference": "Eintrag vom 09.02.2020 um 22:00 Uhr, Kürzel Max",
+    "raw_reference": "Eintrag vom 09.02.2020 um 22:00 Uhr, Kürzel Max",
+    "prediction": "Eintragvom 09.02.2020 um 22:00 Uhr, Kürzel Max",
+    "character_errors": 1,
+    "reference_characters": 47,
+    "cer": 0.02127659574468085,
+    "word_errors": 2,
+    "reference_words": 8,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 46,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006686_line_000",
+      "group_id": "8c7d0ed63c66dfa88c33",
+      "template_family_id": "fragment_16",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1326,
+    "image": "images/validation/v3_3_2_008551_line_000.png",
+    "reference": "Packungsgröße: 30 Stück, Ramipril 5 mg Tablette",
+    "raw_reference": "Packungsgröße: 30 Stück, Ramipril 5 mg Tablette",
+    "prediction": "Packungsgröße: 30 Stück, Ramiprl 5 mg Tablette",
+    "character_errors": 1,
+    "reference_characters": 47,
+    "cer": 0.02127659574468085,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 46,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_008551_line_000",
+      "group_id": "08e72c7764ec0e23f67b",
+      "template_family_id": "medication_18",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 109,
+    "image": "images/validation/v3_3_2_000606_line_000.png",
+    "reference": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 22.10.2024 um 17:45 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 22.10.2024 um 17:45 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben sich gebessert, Eine Kontrolle ist am 2210.2024 um 17:45 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 95,
+    "cer": 0.021052631578947368,
+    "word_errors": 2,
+    "reference_words": 14,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 93,
+      "substitution": 1,
+      "deletion": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000606_line_000",
+      "group_id": "d70c5dff61d9d54940b7",
+      "template_family_id": "narrative_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 394,
+    "image": "images/validation/v3_3_2_002508_line_000.png",
+    "reference": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 09.04.2026 um 18:30 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben sich gebessert. Eine Kontrolle ist am 09.04.2026 um 18:30 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben sich gebessert , Eine Kontrolle ist am 09.04.2026 um 18:30 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 95,
+    "cer": 0.021052631578947368,
+    "word_errors": 2,
+    "reference_words": 14,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 94,
+      "insertion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002508_line_000",
+      "group_id": "91d94573469d8eb0f8d9",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 154,
+    "image": "images/validation/v3_3_2_000847_line_000.png",
+    "reference": "Eintrag vom 18.11.2026 um 07:15 Uhr, Kürzel Clara",
+    "raw_reference": "Eintrag vom 18.11.2026 um 07:15 Uhr, Kürzel Clara",
+    "prediction": "Eintrag vom 18.112026 um 07:15 Uhr, Kürzel Clara",
+    "character_errors": 1,
+    "reference_characters": 49,
+    "cer": 0.02040816326530612,
+    "word_errors": 1,
+    "reference_words": 8,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "correct": 48,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000847_line_000",
+      "group_id": "5e0ec3da869fef0b1765",
+      "template_family_id": "fragment_16",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 366,
+    "image": "images/validation/v3_3_2_002309_line_000.png",
+    "reference": "Eintrag vom 26.03.2021 um 18:15 Uhr, Kürzel Laura",
+    "raw_reference": "Eintrag vom 26.03.2021 um 18:15 Uhr, Kürzel Laura",
+    "prediction": "Eintrag vom 26.03.2021 um 1815 Uhr, Kürzel Laura",
+    "character_errors": 1,
+    "reference_characters": 49,
+    "cer": 0.02040816326530612,
+    "word_errors": 1,
+    "reference_words": 8,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "correct": 48,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002309_line_000",
+      "group_id": "75badfed8ac7796930ea",
+      "template_family_id": "fragment_16",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 554,
+    "image": "images/validation/v3_3_2_003650_line_000.png",
+    "reference": "Eintrag vom 07.08.2025 um 01:00 Uhr, Kürzel Elisa",
+    "raw_reference": "Eintrag vom 07.08.2025 um 01:00 Uhr, Kürzel Elisa",
+    "prediction": "Eintrag vom 07.08.2025 um 01:00 Uhr Kürzel Elisa",
+    "character_errors": 1,
+    "reference_characters": 49,
+    "cer": 0.02040816326530612,
+    "word_errors": 1,
+    "reference_words": 8,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "correct": 48,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003650_line_000",
+      "group_id": "6e2607d858b8a4491346",
+      "template_family_id": "fragment_16",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1423,
+    "image": "images/validation/v3_3_2_009125_line_000.png",
+    "reference": "Eintrag vom 16.09.2025 um 10:45 Uhr, Kürzel Sarah",
+    "raw_reference": "Eintrag vom 16.09.2025 um 10:45 Uhr, Kürzel Sarah",
+    "prediction": "Eintrag vom 16.09.2025 um 10:45 Uhr Kürzel Sarah",
+    "character_errors": 1,
+    "reference_characters": 49,
+    "cer": 0.02040816326530612,
+    "word_errors": 1,
+    "reference_words": 8,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "correct": 48,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009125_line_000",
+      "group_id": "935245e57a26a1a5fdcd",
+      "template_family_id": "fragment_16",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1202,
+    "image": "images/validation/v3_3_2_007716_line_000.png",
+    "reference": "Die Beschwerden haben sich verschlechtert. Eine Kontrolle ist am 07.07.2025 um 09:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben sich verschlechtert. Eine Kontrolle ist am 07.07.2025 um 09:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben sich werschlechtert: Eine Kontrolle ist am 07.07.2025 um 09:00 Uhr vorgesehen.",
+    "character_errors": 2,
+    "reference_characters": 100,
+    "cer": 0.02,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "correct": 98,
+      "substitution": 2
+    },
+    "substitutions": [
+      {
+        "reference": "v",
+        "prediction": "w",
+        "count": 1
+      },
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007716_line_000",
+      "group_id": "bb4859effd3f018b18bc",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 951,
+    "image": "images/validation/v3_3_2_006232_line_000.png",
+    "reference": "Versichertenstatus: privat versichert, Fall 481540",
+    "raw_reference": "Versichertenstatus: privat versichert, Fall 481540",
+    "prediction": "Versichertenstatus: priat versichert, Fall 481540",
+    "character_errors": 1,
+    "reference_characters": 50,
+    "cer": 0.02,
+    "word_errors": 1,
+    "reference_words": 5,
+    "wer": 0.2,
+    "exact_match": false,
+    "operations": {
+      "correct": 49,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006232_line_000",
+      "group_id": "f2f0b111140abe5384cb",
+      "template_family_id": "patient_19",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 998,
+    "image": "images/validation/v3_3_2_006496_line_000.png",
+    "reference": "Versichertenstatus: privat versichert, Fall 746281",
+    "raw_reference": "Versichertenstatus: privat versichert, Fall 746281",
+    "prediction": "Versichertenstatus: privat versichert, Fall746281",
+    "character_errors": 1,
+    "reference_characters": 50,
+    "cer": 0.02,
+    "word_errors": 2,
+    "reference_words": 5,
+    "wer": 0.4,
+    "exact_match": false,
+    "operations": {
+      "correct": 49,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006496_line_000",
+      "group_id": "15985d4674df799b48fb",
+      "template_family_id": "patient_19",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 582,
+    "image": "images/validation/v3_3_2_003802_line_000.png",
+    "reference": "Im Vordergrund steht die Behandlung von COPD; eine ärztliche Rücksprache ist für den 19.03.2022 um 15:30",
+    "raw_reference": "Im Vordergrund steht die Behandlung von COPD; eine ärztliche Rücksprache ist für den 19.03.2022 um 15:30",
+    "prediction": "Zm Vordergrund steht die Behandlung von C0PD; eine ärztliche Rücksprache ist für den 19.03.2022 um 15:30",
+    "character_errors": 2,
+    "reference_characters": 104,
+    "cer": 0.019230769230769232,
+    "word_errors": 2,
+    "reference_words": 16,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "substitution": 2,
+      "correct": 102
+    },
+    "substitutions": [
+      {
+        "reference": "I",
+        "prediction": "Z",
+        "count": 1
+      },
+      {
+        "reference": "O",
+        "prediction": "0",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003802_line_000",
+      "group_id": "d4f8dbca6445a1b7aa95",
+      "template_family_id": "narrative_14",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 392,
+    "image": "images/validation/v3_3_2_002504_line_000.png",
+    "reference": "Im Labor zeigte sich folgender Befund: CRP: 87,6 mg/l",
+    "raw_reference": "Im Labor zeigte sich folgender Befund: CRP: 87,6 mg/l",
+    "prediction": "Gm Labor zeigte sich folgender Befund: CRP: 87,6 mg/l",
+    "character_errors": 1,
+    "reference_characters": 53,
+    "cer": 0.018867924528301886,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 52
+    },
+    "substitutions": [
+      {
+        "reference": "I",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002504_line_000",
+      "group_id": "3263ca509a642768f896",
+      "template_family_id": "laboratory_08",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 297,
+    "image": "images/validation/v3_3_2_001755_line_000.png",
+    "reference": "Packungsgröße: 100 Stück, Paracetamol 1000 mg Tablette",
+    "raw_reference": "Packungsgröße: 100 Stück, Paracetamol 1000 mg Tablette",
+    "prediction": "Packungsgröße: 100Stück, Paracetamol 1000 mg Tablette",
+    "character_errors": 1,
+    "reference_characters": 54,
+    "cer": 0.018518518518518517,
+    "word_errors": 2,
+    "reference_words": 7,
+    "wer": 0.2857142857142857,
+    "exact_match": false,
+    "operations": {
+      "correct": 53,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001755_line_000",
+      "group_id": "f552d5ffb78f4bb9ec05",
+      "template_family_id": "medication_18",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 726,
+    "image": "images/validation/v3_3_2_004801_line_000.png",
+    "reference": "Packungsgröße: 20 Stück, Ibuprofen 600 mg Filmtablette",
+    "raw_reference": "Packungsgröße: 20 Stück, Ibuprofen 600 mg Filmtablette",
+    "prediction": "Packungsgröße: 20 Stück, Ibuprofen 600 mg Flmtablette",
+    "character_errors": 1,
+    "reference_characters": 54,
+    "cer": 0.018518518518518517,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 53,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_004801_line_000",
+      "group_id": "3479540b2014efabc74f",
+      "template_family_id": "medication_18",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 956,
+    "image": "images/validation/v3_3_2_006257_line_000.png",
+    "reference": "Der Befund vom 26.03.2023 liegt vor: Kalium: 4,6 mmol/l",
+    "raw_reference": "Der Befund vom 26.03.2023 liegt vor: Kalium: 4,6 mmol/l",
+    "prediction": "Der Befund vom 26.03.2023 legt vor: Kalium: 4,6 mmol/l",
+    "character_errors": 1,
+    "reference_characters": 55,
+    "cer": 0.01818181818181818,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "correct": 54,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006257_line_000",
+      "group_id": "90c266e6e134b37b7fec",
+      "template_family_id": "laboratory_17",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 161,
+    "image": "images/validation/v3_3_2_000901_line_000.png",
+    "reference": "Im Labor zeigte sich folgender Befund: Glukose: 223 mg/dl",
+    "raw_reference": "Im Labor zeigte sich folgender Befund: Glukose: 223 mg/dl",
+    "prediction": "Zm Labor zeigte sich folgender Befund: Glukose: 223 mg/dl",
+    "character_errors": 1,
+    "reference_characters": 57,
+    "cer": 0.017543859649122806,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 56
+    },
+    "substitutions": [
+      {
+        "reference": "I",
+        "prediction": "Z",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000901_line_000",
+      "group_id": "3277132373bf39f7f626",
+      "template_family_id": "laboratory_08",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 232,
+    "image": "images/validation/v3_3_2_001347_line_000.png",
+    "reference": "Im Labor zeigte sich folgender Befund: Glukose: 186 mg/dl",
+    "raw_reference": "Im Labor zeigte sich folgender Befund: Glukose: 186 mg/dl",
+    "prediction": "Im Labor zeligte sich folgender Befund: Glukose: 186 mg/dl",
+    "character_errors": 1,
+    "reference_characters": 57,
+    "cer": 0.017543859649122806,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "correct": 57,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001347_line_000",
+      "group_id": "71ea7c952eee9b7c836e",
+      "template_family_id": "laboratory_08",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 387,
+    "image": "images/validation/v3_3_2_002473_line_000.png",
+    "reference": "Im Labor zeigte sich folgender Befund: Glukose: 181 mg/dl",
+    "raw_reference": "Im Labor zeigte sich folgender Befund: Glukose: 181 mg/dl",
+    "prediction": "Zm Labor zeigte sich folgender Befund: Glukose: 181 mg/dl",
+    "character_errors": 1,
+    "reference_characters": 57,
+    "cer": 0.017543859649122806,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 56
+    },
+    "substitutions": [
+      {
+        "reference": "I",
+        "prediction": "Z",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002473_line_000",
+      "group_id": "a71c916516fc2c3031c5",
+      "template_family_id": "laboratory_08",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 1395,
+    "image": "images/validation/v3_3_2_008954_line_000.png",
+    "reference": "Der Befund vom 23.05.2023 liegt vor: Thrombozyten: 395 /nl",
+    "raw_reference": "Der Befund vom 23.05.2023 liegt vor: Thrombozyten: 395 /nl",
+    "prediction": "Der Befund vom 23.05.2023 liegt vor: Thrombozyten: 395/nl",
+    "character_errors": 1,
+    "reference_characters": 58,
+    "cer": 0.017241379310344827,
+    "word_errors": 2,
+    "reference_words": 9,
+    "wer": 0.2222222222222222,
+    "exact_match": false,
+    "operations": {
+      "correct": 57,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_008954_line_000",
+      "group_id": "4b09cad91e1fbd059074",
+      "template_family_id": "laboratory_17",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 497,
+    "image": "images/validation/v3_3_2_003264_line_000.png",
+    "reference": "Rückmeldung: Atmung ruhig und regelmäßig, erfasst am 12.10.2021",
+    "raw_reference": "Rückmeldung: Atmung ruhig und regelmäßig, erfasst am 12.10.2021",
+    "prediction": "Rückmeldung: Atmungruhig und regelmäßig, erfasst am 12.10.2021",
+    "character_errors": 1,
+    "reference_characters": 63,
+    "cer": 0.015873015873015872,
+    "word_errors": 2,
+    "reference_words": 8,
+    "wer": 0.25,
+    "exact_match": false,
+    "operations": {
+      "correct": 62,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003264_line_000",
+      "group_id": "8c28f9b29b557175e5b0",
+      "template_family_id": "fragment_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 523,
+    "image": "images/validation/v3_3_2_003411_line_000.png",
+    "reference": "Verordnet wurde Cetirizin 10 mg Tablette, Beginn am 02.05.2026.",
+    "raw_reference": "Verordnet wurde Cetirizin 10 mg Tablette, Beginn am 02.05.2026.",
+    "prediction": "Verordnet wurde Cetirfizin 10 mg Tablette, Beginn am 02.05.2026.",
+    "character_errors": 1,
+    "reference_characters": 63,
+    "cer": 0.015873015873015872,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "correct": 63,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003411_line_000",
+      "group_id": "2ce88d0d996b39aafea6",
+      "template_family_id": "medication_02",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 456,
+    "image": "images/validation/v3_3_2_002927_line_000.png",
+    "reference": "Rückmeldung: Allgemeinzustand unverändert, erfasst am 06.08.2022",
+    "raw_reference": "Rückmeldung: Allgemeinzustand unverändert, erfasst am 06.08.2022",
+    "prediction": "Rückmeldung: Algemeinzustand unverändert, erfasst am 06.08.2022",
+    "character_errors": 1,
+    "reference_characters": 64,
+    "cer": 0.015625,
+    "word_errors": 1,
+    "reference_words": 6,
+    "wer": 0.16666666666666666,
+    "exact_match": false,
+    "operations": {
+      "correct": 63,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002927_line_000",
+      "group_id": "f28b1b7417fdbdffe773",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 502,
+    "image": "images/validation/v3_3_2_003290_line_000.png",
+    "reference": "Der Laborwert CRP wurde am 03.11.2024 mit 48,2 mg/l dokumentiert.",
+    "raw_reference": "Der Laborwert CRP wurde am 03.11.2024 mit 48,2 mg/l dokumentiert.",
+    "prediction": "Der Laborwert CRP wurde am 03.11.2024 mit: 48,2 mg/l dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 65,
+    "cer": 0.015384615384615385,
+    "word_errors": 1,
+    "reference_words": 10,
+    "wer": 0.1,
+    "exact_match": false,
+    "operations": {
+      "correct": 65,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003290_line_000",
+      "group_id": "8e126f501689660b3f6c",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1206,
+    "image": "images/validation/v3_3_2_007739_line_000.png",
+    "reference": "Verordnet wurde Pantoprazol 40 mg Tablette, Beginn am 03.05.2026.",
+    "raw_reference": "Verordnet wurde Pantoprazol 40 mg Tablette, Beginn am 03.05.2026.",
+    "prediction": "Verordnet wurde Pantoprazol 40 mg Tablete, Beginn am 03.05.2026.",
+    "character_errors": 1,
+    "reference_characters": 65,
+    "cer": 0.015384615384615385,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "correct": 64,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007739_line_000",
+      "group_id": "fe0e063ce119e6a902b7",
+      "template_family_id": "medication_02",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1000,
+    "image": "images/validation/v3_3_2_006522_line_000.png",
+    "reference": "Darreichungsform: Kapsel für Omeprazol, dokumentiert am 25.05.2021",
+    "raw_reference": "Darreichungsform: Kapsel für Omeprazol, dokumentiert am 25.05.2021",
+    "prediction": "Darreichungsform: Kapselfür Omeprazol, dokumentiert am 25.05.2021",
+    "character_errors": 1,
+    "reference_characters": 66,
+    "cer": 0.015151515151515152,
+    "word_errors": 2,
+    "reference_words": 7,
+    "wer": 0.2857142857142857,
+    "exact_match": false,
+    "operations": {
+      "correct": 65,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006522_line_000",
+      "group_id": "65d4eb51ec6c3980b1f1",
+      "template_family_id": "medication_09",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1230,
+    "image": "images/validation/v3_3_2_007877_line_000.png",
+    "reference": "Darreichungsform: Tablette für Ramipril, dokumentiert am 17.12.2025",
+    "raw_reference": "Darreichungsform: Tablette für Ramipril, dokumentiert am 17.12.2025",
+    "prediction": "Dareichungsform: Tablette für Ramipril, dokumentiert am 17.12.2025",
+    "character_errors": 1,
+    "reference_characters": 67,
+    "cer": 0.014925373134328358,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 66,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007877_line_000",
+      "group_id": "95acdf3560bd6e0031cc",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 1419,
+    "image": "images/validation/v3_3_2_009084_line_000.png",
+    "reference": "Darreichungsform: Tablette für Ramipril, dokumentiert am 22.05.2020",
+    "raw_reference": "Darreichungsform: Tablette für Ramipril, dokumentiert am 22.05.2020",
+    "prediction": "Darreichungsform: Tablette für Ramiprl, dokumentiert am 22.05.2020",
+    "character_errors": 1,
+    "reference_characters": 67,
+    "cer": 0.014925373134328358,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 66,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009084_line_000",
+      "group_id": "068aeca1baf09d587652",
+      "template_family_id": "medication_09",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 1467,
+    "image": "images/validation/v3_3_2_009378_line_000.png",
+    "reference": "Im Vordergrund steht die Behandlung von Diabetes mellitus Typ 2; eine ärztliche Rücksprache ist für den 08.01.2020 um 18:45 Uhr geplant.",
+    "raw_reference": "Im Vordergrund steht die Behandlung von Diabetes mellitus Typ 2; eine ärztliche Rücksprache ist für den 08.01.2020 um 18:45 Uhr geplant.",
+    "prediction": "Im Vordergrund steht die Behandlung von Diabetes melltus Typ 2: eine ärztliche Rücksprache ist für den 08.01.2020 um 18:45 Uhr geplant.",
+    "character_errors": 2,
+    "reference_characters": 136,
+    "cer": 0.014705882352941176,
+    "word_errors": 2,
+    "reference_words": 21,
+    "wer": 0.09523809523809523,
+    "exact_match": false,
+    "operations": {
+      "correct": 134,
+      "deletion": 1,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ";",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009378_line_000",
+      "group_id": "ade28283ba694e6f7ada",
+      "template_family_id": "narrative_14",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 551,
+    "image": "images/validation/v3_3_2_003616_line_000.png",
+    "reference": "Darreichungsform: Tablette für Cetirizin, dokumentiert am 11.04.2023",
+    "raw_reference": "Darreichungsform: Tablette für Cetirizin, dokumentiert am 11.04.2023",
+    "prediction": "Dareichungsform: Tablette für Cetirizin, dokumentiert am 11.04.2023",
+    "character_errors": 1,
+    "reference_characters": 68,
+    "cer": 0.014705882352941176,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 67,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_003616_line_000",
+      "group_id": "d5e13e45bd275bf4e441",
+      "template_family_id": "medication_09",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1080,
+    "image": "images/validation/v3_3_2_007007_line_000.png",
+    "reference": "Rückmeldung: Weitere Beobachtung erforderlich, erfasst am 21.04.2025",
+    "raw_reference": "Rückmeldung: Weitere Beobachtung erforderlich, erfasst am 21.04.2025",
+    "prediction": "Rückmeldung: weitere Beobachtung erforderlich, erfasst am 21.04.2025",
+    "character_errors": 1,
+    "reference_characters": 68,
+    "cer": 0.014705882352941176,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 67,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "W",
+        "prediction": "w",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007007_line_000",
+      "group_id": "bed2ac8c8458d7a43a8e",
+      "template_family_id": "fragment_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1483,
+    "image": "images/validation/v3_3_2_009484_line_000.png",
+    "reference": "Darreichungsform: Tablette für Amlodipin, dokumentiert am 24.08.2026",
+    "raw_reference": "Darreichungsform: Tablette für Amlodipin, dokumentiert am 24.08.2026",
+    "prediction": "Dareichungsform: Tablette für Amlodipin, dokumentiert am 24.08.2026",
+    "character_errors": 1,
+    "reference_characters": 68,
+    "cer": 0.014705882352941176,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 67,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009484_line_000",
+      "group_id": "2288dcc95b35d4c94760",
+      "template_family_id": "medication_09",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 212,
+    "image": "images/validation/v3_3_2_001153_line_000.png",
+    "reference": "Der Laborwert Kalium wurde am 11.10.2021 mit 4,8 mmol/l dokumentiert.",
+    "raw_reference": "Der Laborwert Kalium wurde am 11.10.2021 mit 4,8 mmol/l dokumentiert.",
+    "prediction": "Der Laborwert Kalum wurde am 11.10.2021 mit 4,8 mmol/l dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 69,
+    "cer": 0.014492753623188406,
+    "word_errors": 1,
+    "reference_words": 10,
+    "wer": 0.1,
+    "exact_match": false,
+    "operations": {
+      "correct": 68,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001153_line_000",
+      "group_id": "9ad1a834d3e070b695ff",
+      "template_family_id": "laboratory_03",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 960,
+    "image": "images/validation/v3_3_2_006286_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 04.09.2026 um 22:15 Uhr: Mobilität mit",
+    "raw_reference": "Übergabe an den Nachtdienst am 04.09.2026 um 22:15 Uhr: Mobilität mit",
+    "prediction": "Ibergabe an den Nachtdienst am 04.09.2026 um 22:15 Uhr: Mobilität mit",
+    "character_errors": 1,
+    "reference_characters": 69,
+    "cer": 0.014492753623188406,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 68
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006286_line_000",
+      "group_id": "080036e0578792c6a001",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 377,
+    "image": "images/validation/v3_3_2_002376_line_000.png",
+    "reference": "Darreichungsform: Tablette für Paracetamol, dokumentiert am 07.12.2025",
+    "raw_reference": "Darreichungsform: Tablette für Paracetamol, dokumentiert am 07.12.2025",
+    "prediction": "Dareichungsform: Tablette für Paracetamol, dokumentiert am 07.12.2025",
+    "character_errors": 1,
+    "reference_characters": 70,
+    "cer": 0.014285714285714285,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 69,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002376_line_000",
+      "group_id": "d9991578524814fee1d4",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1042,
+    "image": "images/validation/v3_3_2_006783_line_000.png",
+    "reference": "Darreichungsform: Tablette für Amoxicillin, dokumentiert am 23.07.2022",
+    "raw_reference": "Darreichungsform: Tablette für Amoxicillin, dokumentiert am 23.07.2022",
+    "prediction": "Dareichungsform: Tablette für Amoxicillin, dokumentiert am 23.07.2022",
+    "character_errors": 1,
+    "reference_characters": 70,
+    "cer": 0.014285714285714285,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 69,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006783_line_000",
+      "group_id": "ab9480a7dbc6e8dcd067",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 228,
+    "image": "images/validation/v3_3_2_001310_line_000.png",
+    "reference": "Die Untersuchung fand am 15.11.2021 um 08:45 Uhr in der Ambulanz statt.",
+    "raw_reference": "Die Untersuchung fand am 15.11.2021 um 08:45 Uhr in der Ambulanz statt.",
+    "prediction": "Die Untersuchung fand am 15.11.2021 um 08:45 Uhr in der Ambulanz stat.",
+    "character_errors": 1,
+    "reference_characters": 71,
+    "cer": 0.014084507042253521,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 70,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001310_line_000",
+      "group_id": "6daf8b917287f2c499c8",
+      "template_family_id": "narrative_16",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 531,
+    "image": "images/validation/v3_3_2_003457_line_000.png",
+    "reference": "Der Laborwert Leukozyten wurde am 06.08.2020 mit 7075 /μl dokumentiert.",
+    "raw_reference": "Der Laborwert Leukozyten wurde am 06.08.2020 mit 7075 /μl dokumentiert.",
+    "prediction": "Der Labonwert Leukozyten wurde am 06.08.2020 mit 7075 /μl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 71,
+    "cer": 0.014084507042253521,
+    "word_errors": 1,
+    "reference_words": 10,
+    "wer": 0.1,
+    "exact_match": false,
+    "operations": {
+      "correct": 70,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": "r",
+        "prediction": "n",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003457_line_000",
+      "group_id": "fe74e0ac54d9dd0e7c63",
+      "template_family_id": "laboratory_03",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1152,
+    "image": "images/validation/v3_3_2_007456_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 26.04.2021 um 06:30 Uhr: Atmung ruhig und",
+    "raw_reference": "Übergabe an den Frühdienst am 26.04.2021 um 06:30 Uhr: Atmung ruhig und",
+    "prediction": "Ibergabe an den Frühdienst am 26.04.2021 um 06:30 Uhr: Atmung ruhig und",
+    "character_errors": 1,
+    "reference_characters": 71,
+    "cer": 0.014084507042253521,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 70
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007456_line_000",
+      "group_id": "039b9b220e23cadc6209",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 1517,
+    "image": "images/validation/v3_3_2_009719_line_000.png",
+    "reference": "Verordnet wurde Paracetamol 1000 mg Filmtablette, Beginn am 22.02.2024.",
+    "raw_reference": "Verordnet wurde Paracetamol 1000 mg Filmtablette, Beginn am 22.02.2024.",
+    "prediction": "Verordnet wurde Paracetamol1000 mg Filmtablette, Beginn am 22.02.2024.",
+    "character_errors": 1,
+    "reference_characters": 71,
+    "cer": 0.014084507042253521,
+    "word_errors": 2,
+    "reference_words": 9,
+    "wer": 0.2222222222222222,
+    "exact_match": false,
+    "operations": {
+      "correct": 70,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009719_line_000",
+      "group_id": "0c5e4c01f9a82f1ea451",
+      "template_family_id": "medication_02",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 84,
+    "image": "images/validation/v3_3_2_000454_line_000.png",
+    "reference": "Darreichungsform: Filmtablette für Ibuprofen, dokumentiert am 08.10.2023",
+    "raw_reference": "Darreichungsform: Filmtablette für Ibuprofen, dokumentiert am 08.10.2023",
+    "prediction": "Darreichungsform: Flmtablette für Ibuprofen, dokumentiert am 08.10.2023",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000454_line_000",
+      "group_id": "1a3d23ad2f09bae42977",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 277,
+    "image": "images/validation/v3_3_2_001598_line_000.png",
+    "reference": "Der Laborwert Hämoglobin wurde am 06.06.2024 mit 15,7 g/dl dokumentiert.",
+    "raw_reference": "Der Laborwert Hämoglobin wurde am 06.06.2024 mit 15,7 g/dl dokumentiert.",
+    "prediction": "Der Laborwert Hämoglobin wurde am 06.06.2024 mit 15,7 g/d dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 10,
+    "wer": 0.1,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001598_line_000",
+      "group_id": "bd6c3b9f5c0a6262dc43",
+      "template_family_id": "laboratory_03",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 401,
+    "image": "images/validation/v3_3_2_002562_line_000.png",
+    "reference": "Darreichungsform: Tablette für Novaminsulfon, dokumentiert am 24.10.2024",
+    "raw_reference": "Darreichungsform: Tablette für Novaminsulfon, dokumentiert am 24.10.2024",
+    "prediction": "Dareichungsform: Tablette für Novaminsulfon, dokumentiert am 24.10.2024",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002562_line_000",
+      "group_id": "114d46ba3761ef095d18",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 640,
+    "image": "images/validation/v3_3_2_004220_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 18.05.2022 um 22:15 Uhr: Atmung ruhig und",
+    "raw_reference": "Übergabe an den Nachtdienst am 18.05.2022 um 22:15 Uhr: Atmung ruhig und",
+    "prediction": "Ibergabe an den Nachtdienst am 18.05.2022 um 22:15 Uhr: Atmung ruhig und",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 71
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004220_line_000",
+      "group_id": "56bb7c8ef7728c10e4a2",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 999,
+    "image": "images/validation/v3_3_2_006509_line_000.png",
+    "reference": "Der Laborwert Hämoglobin wurde am 20.12.2020 mit 11,7 g/dl dokumentiert.",
+    "raw_reference": "Der Laborwert Hämoglobin wurde am 20.12.2020 mit 11,7 g/dl dokumentiert.",
+    "prediction": "Der Laborwert Hämoglobin wurde am 20.122020 mit 11,7 g/dl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 10,
+    "wer": 0.1,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006509_line_000",
+      "group_id": "9deef93e22eaf83dea0f",
+      "template_family_id": "laboratory_03",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1090,
+    "image": "images/validation/v3_3_2_007056_line_000.png",
+    "reference": "Darreichungsform: Tablette für Novaminsulfon, dokumentiert am 12.03.2020",
+    "raw_reference": "Darreichungsform: Tablette für Novaminsulfon, dokumentiert am 12.03.2020",
+    "prediction": "Dareichungsform: Tablette für Novaminsulfon, dokumentiert am 12.03.2020",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 7,
+    "wer": 0.14285714285714285,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007056_line_000",
+      "group_id": "85c3d0d7e9e8d14c27e1",
+      "template_family_id": "medication_09",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1110,
+    "image": "images/validation/v3_3_2_007179_line_000.png",
+    "reference": "Die Untersuchung fand am 25.02.2024 um 05:30 Uhr in der Onkologie statt.",
+    "raw_reference": "Die Untersuchung fand am 25.02.2024 um 05:30 Uhr in der Onkologie statt.",
+    "prediction": "Die Untersuchung fand am 25.02.2024 um 05:30 Uhrin der Onkologie statt.",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 2,
+    "reference_words": 12,
+    "wer": 0.16666666666666666,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007179_line_000",
+      "group_id": "ae17649c26375e634eb4",
+      "template_family_id": "narrative_16",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1284,
+    "image": "images/validation/v3_3_2_008219_line_000.png",
+    "reference": "Die Untersuchung fand am 17.06.2025 um 10:45 Uhr in der Onkologie statt.",
+    "raw_reference": "Die Untersuchung fand am 17.06.2025 um 10:45 Uhr in der Onkologie statt.",
+    "prediction": "Die Untersuchung fand am 17.06.2025 um 10:45 Uhr in der Onkologie stat.",
+    "character_errors": 1,
+    "reference_characters": 72,
+    "cer": 0.013888888888888888,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 71,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_008219_line_000",
+      "group_id": "d79a76b0049e38d13566",
+      "template_family_id": "narrative_16",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 48,
+    "image": "images/validation/v3_3_2_000254_line_000.png",
+    "reference": "Die Untersuchung fand am 19.01.2022 um 22:45 Uhr in der Neurologie statt.",
+    "raw_reference": "Die Untersuchung fand am 19.01.2022 um 22:45 Uhr in der Neurologie statt.",
+    "prediction": "Die Untersuchung fand am 19.01.2022 um 22:45 Uhr in der Neurologie stat.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000254_line_000",
+      "group_id": "98de0b8ec4e722b78f81",
+      "template_family_id": "narrative_16",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 87,
+    "image": "images/validation/v3_3_2_000483_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 13.09.2022 mit 381  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 13.09.2022 mit 381  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 13.09.2022 mit 381 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000483_line_000",
+      "group_id": "5292df136cd703337d87",
+      "template_family_id": "laboratory_03",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 156,
+    "image": "images/validation/v3_3_2_000864_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 20.08.2022 mit 373  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 20.08.2022 mit 373  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 20.08.2022 mit 373 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000864_line_000",
+      "group_id": "5157b2dd5df2963d0613",
+      "template_family_id": "laboratory_03",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 290,
+    "image": "images/validation/v3_3_2_001691_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 10.06.2023 mit 413  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 10.06.2023 mit 413  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 10.06.2023 mit 413 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_001691_line_000",
+      "group_id": "b82224254a5fe7a37abb",
+      "template_family_id": "laboratory_03",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 333,
+    "image": "images/validation/v3_3_2_002019_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 20.06.2026 mit 109  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 20.06.2026 mit 109  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 20.06.2026 mit 109 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002019_line_000",
+      "group_id": "a541281a4baeb60d1fd0",
+      "template_family_id": "laboratory_03",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 899,
+    "image": "images/validation/v3_3_2_005846_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 17.12.2021 mit 267  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 17.12.2021 mit 267  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 17.12.2021 mit 267 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005846_line_000",
+      "group_id": "d2342155259b5875f7df",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 911,
+    "image": "images/validation/v3_3_2_005918_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 09.06.2024 mit 170  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 09.06.2024 mit 170  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 09.06.2024 mit 170 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005918_line_000",
+      "group_id": "2706526c130ecc0270c5",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 916,
+    "image": "images/validation/v3_3_2_005936_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 22.12.2023 mit 125  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 22.12.2023 mit 125  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 22.12.2023 mit 125 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005936_line_000",
+      "group_id": "b5d4ea225b8edfa59171",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 943,
+    "image": "images/validation/v3_3_2_006124_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 24.09.2023 mit 385  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 24.09.2023 mit 385  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 24.09.2023 mit 385 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006124_line_000",
+      "group_id": "372d5d050ad52bf9e07a",
+      "template_family_id": "laboratory_03",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 1115,
+    "image": "images/validation/v3_3_2_007206_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 17.03.2023 mit 135  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 17.03.2023 mit 135  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 17.03.2023 mit 135 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007206_line_000",
+      "group_id": "7bd26adaaeb48cd06832",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 1301,
+    "image": "images/validation/v3_3_2_008351_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 01.06.2025 mit 247  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 01.06.2025 mit 247  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 01.06.2025 mit 247 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_008351_line_000",
+      "group_id": "373eeec589880abd2d3d",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 1438,
+    "image": "images/validation/v3_3_2_009219_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 01.07.2024 mit 442  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 01.07.2024 mit 442  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 01.07.2024 mit 442 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009219_line_000",
+      "group_id": "4b11ff8359bde8f6f889",
+      "template_family_id": "laboratory_03",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 1487,
+    "image": "images/validation/v3_3_2_009533_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 02.08.2022 mit 148  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 02.08.2022 mit 148  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 02.08.2022 mit 148 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009533_line_000",
+      "group_id": "e09e099989a7d1e52274",
+      "template_family_id": "laboratory_03",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 1516,
+    "image": "images/validation/v3_3_2_009713_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 01.05.2021 mit 254  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 01.05.2021 mit 254  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 01.05.2021 mit 254 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009713_line_000",
+      "group_id": "ed6d836157c659fc7f77",
+      "template_family_id": "laboratory_03",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1550,
+    "image": "images/validation/v3_3_2_009892_line_000.png",
+    "reference": "Der Laborwert Thrombozyten wurde am 03.08.2024 mit 272  /nl dokumentiert.",
+    "raw_reference": "Der Laborwert Thrombozyten wurde am 03.08.2024 mit 272  /nl dokumentiert.",
+    "prediction": "Der Laborwert Thrombozyten wurde am 03.08.2024 mit 272 /nl dokumentiert.",
+    "character_errors": 1,
+    "reference_characters": 73,
+    "cer": 0.0136986301369863,
+    "word_errors": 0,
+    "reference_words": 10,
+    "wer": 0.0,
+    "exact_match": false,
+    "operations": {
+      "correct": 72,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009892_line_000",
+      "group_id": "8b3fc9f0bd3bc7e58f63",
+      "template_family_id": "laboratory_03",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 39,
+    "image": "images/validation/v3_3_2_000196_line_000.png",
+    "reference": "Rückmeldung: Patient berichtet über besseren Schlaf, erfasst am 22.07.2026",
+    "raw_reference": "Rückmeldung: Patient berichtet über besseren Schlaf, erfasst am 22.07.2026",
+    "prediction": "Rückmeldung: Patient berichtet über besseren Schlaf erfasst am 22.07.2026",
+    "character_errors": 1,
+    "reference_characters": 74,
+    "cer": 0.013513513513513514,
+    "word_errors": 1,
+    "reference_words": 9,
+    "wer": 0.1111111111111111,
+    "exact_match": false,
+    "operations": {
+      "correct": 73,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_000196_line_000",
+      "group_id": "b693af9937ff616c413f",
+      "template_family_id": "fragment_20",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 857,
+    "image": "images/validation/v3_3_2_005569_line_000.png",
+    "reference": "Die Untersuchung fand am 22.02.2021 um 06:45 Uhr in der Kardiologie statt.",
+    "raw_reference": "Die Untersuchung fand am 22.02.2021 um 06:45 Uhr in der Kardiologie statt.",
+    "prediction": "Die Untersuchung fand am 22.02.2021 um 06:45 Uhr in der Kardiologie stat.",
+    "character_errors": 1,
+    "reference_characters": 74,
+    "cer": 0.013513513513513514,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 73,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005569_line_000",
+      "group_id": "59604cd3de4ada0c51b7",
+      "template_family_id": "narrative_16",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1404,
+    "image": "images/validation/v3_3_2_008996_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 24.02.2021 um 22:00 Uhr: Patient ist wach und",
+    "raw_reference": "Übergabe an den Nachtdienst am 24.02.2021 um 22:00 Uhr: Patient ist wach und",
+    "prediction": "Ibergabe an den Nachtdienst am 24.02.2021 um 22:00 Uhr: Patient ist wach und",
+    "character_errors": 1,
+    "reference_characters": 76,
+    "cer": 0.013157894736842105,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 75
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008996_line_000",
+      "group_id": "e94270998e0768ef90f6",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 30
+    }
+  },
+  {
+    "dataset_index": 1555,
+    "image": "images/validation/v3_3_2_009917_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 14.11.2026 um 13:45 Uhr: Patient berichtet über",
+    "raw_reference": "Übergabe an den Spätdienst am 14.11.2026 um 13:45 Uhr: Patient berichtet über",
+    "prediction": "Ibergabe an den Spätdienst am 14.11.2026 um 13:45 Uhr: Patient berichtet über",
+    "character_errors": 1,
+    "reference_characters": 77,
+    "cer": 0.012987012987012988,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 76
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009917_line_000",
+      "group_id": "904f9e7f0199b9f845c1",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 944,
+    "image": "images/validation/v3_3_2_006133_line_000.png",
+    "reference": "Die Untersuchung fand am 28.03.2026 um 05:15 Uhr in der Allgemeinmedizin statt.",
+    "raw_reference": "Die Untersuchung fand am 28.03.2026 um 05:15 Uhr in der Allgemeinmedizin statt.",
+    "prediction": "Die Untersuchung fand am 28.03.2026 um 05:15 Uhr in der Algemeinmedizin statt.",
+    "character_errors": 1,
+    "reference_characters": 79,
+    "cer": 0.012658227848101266,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 78,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006133_line_000",
+      "group_id": "5879b6976cc012463e08",
+      "template_family_id": "narrative_16",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 1488,
+    "image": "images/validation/v3_3_2_009536_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 07.08.2025 um 22:30 Uhr: Nahrungsaufnahme teilweise",
+    "raw_reference": "Übergabe an den Nachtdienst am 07.08.2025 um 22:30 Uhr: Nahrungsaufnahme teilweise",
+    "prediction": "Ibergabe an den Nachtdienst am 07.08.2025 um 22:30 Uhr: Nahrungsaufnahme teilweise",
+    "character_errors": 1,
+    "reference_characters": 82,
+    "cer": 0.012195121951219513,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 81
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009536_line_000",
+      "group_id": "d5b135169f1e9b2b6126",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 471,
+    "image": "images/validation/v3_3_2_003038_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 04.02.2021 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Spätdienst am 04.02.2021 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Gbergabe an den Spätdienst am 04.02.2021 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003038_line_000",
+      "group_id": "1a2b2ed2c30a88435000",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 575,
+    "image": "images/validation/v3_3_2_003787_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 21.05.2025 um 06:00 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Frühdienst am 21.05.2025 um 06:00 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Vbergabe an den Frühdienst am 21.05.2025 um 06:00 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003787_line_000",
+      "group_id": "1bf96e230cde6375ac7c",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 697,
+    "image": "images/validation/v3_3_2_004558_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 01.09.2024 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Spätdienst am 01.09.2024 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Spätdienst am 01.09.2024 um 14:15 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004558_line_000",
+      "group_id": "d7c70e48440c7c247ca4",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 909,
+    "image": "images/validation/v3_3_2_005906_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 24.11.2024 um 14:30 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Spätdienst am 24.11.2024 um 14:30 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Spätdienst am 24.11.2024 um 14:30 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005906_line_000",
+      "group_id": "dbda48eb736c98f17c54",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1054,
+    "image": "images/validation/v3_3_2_006887_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 14.07.2024 um 06:30 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Frühdienst am 14.07.2024 um 06:30 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Frühdienst am 14.07.2024 um 06:30 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006887_line_000",
+      "group_id": "2907c0d15224ddd1efa8",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 1218,
+    "image": "images/validation/v3_3_2_007799_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 08.02.2023 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Frühdienst am 08.02.2023 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Frühdienst am 08.02.2023 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007799_line_000",
+      "group_id": "0a9c739a1f9412949e8a",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 1474,
+    "image": "images/validation/v3_3_2_009441_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 22.09.2020 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "raw_reference": "Übergabe an den Frühdienst am 22.09.2020 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "prediction": "Ibergabe an den Frühdienst am 22.09.2020 um 06:15 Uhr: Atmung ruhig und regelmäßig.",
+    "character_errors": 1,
+    "reference_characters": 83,
+    "cer": 0.012048192771084338,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 82
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009441_line_000",
+      "group_id": "341c6396cdb777d8b969",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 174,
+    "image": "images/validation/v3_3_2_000969_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 28.05.2022 um 13:45 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Spätdienst am 28.05.2022 um 13:45 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Vbergabe an den Spätdienst am 28.05.2022 um 13:45 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 84,
+    "cer": 0.011904761904761904,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 83
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000969_line_000",
+      "group_id": "a054872e9a8fd2ec41cf",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 201,
+    "image": "images/validation/v3_3_2_001079_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 11.10.2025 um 06:00 Uhr: Trinkmenge wird selbstständig",
+    "raw_reference": "Übergabe an den Frühdienst am 11.10.2025 um 06:00 Uhr: Trinkmenge wird selbstständig",
+    "prediction": "Ibergabe an den Frühdienst am 11.10.2025 um 06:00 Uhr: Trinkmenge wird selbstständig",
+    "character_errors": 1,
+    "reference_characters": 84,
+    "cer": 0.011904761904761904,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 83
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001079_line_000",
+      "group_id": "688c1592dada42bc8605",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 1210,
+    "image": "images/validation/v3_3_2_007761_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 20.10.2025 um 14:30 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Spätdienst am 20.10.2025 um 14:30 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Ibergabe an den Spätdienst am 20.10.2025 um 14:30 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 84,
+    "cer": 0.011904761904761904,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 83
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007761_line_000",
+      "group_id": "e45b0e654626986fb046",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 1506,
+    "image": "images/validation/v3_3_2_009602_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 22.12.2024 um 14:00 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Spätdienst am 22.12.2024 um 14:00 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Ubergabe an den Spätdienst am 22.12.2024 um 14:00 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 84,
+    "cer": 0.011904761904761904,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 83
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009602_line_000",
+      "group_id": "79e46653908e2ffab819",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 436,
+    "image": "images/validation/v3_3_2_002804_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 26.09.2020 um 22:30 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Nachtdienst am 26.09.2020 um 22:30 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Gbergabe an den Nachtdienst am 26.09.2020 um 22:30 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 85,
+    "cer": 0.011764705882352941,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 84
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002804_line_000",
+      "group_id": "0080c0d200bd776384ca",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 552,
+    "image": "images/validation/v3_3_2_003632_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 16.05.2023 um 21:45 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Nachtdienst am 16.05.2023 um 21:45 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Ubergabe an den Nachtdienst am 16.05.2023 um 21:45 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 85,
+    "cer": 0.011764705882352941,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 84
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003632_line_000",
+      "group_id": "fc57b8c8aac8c68b93ca",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 1382,
+    "image": "images/validation/v3_3_2_008825_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 01.10.2021 um 22:15 Uhr: Allgemeinzustand unverändert.",
+    "raw_reference": "Übergabe an den Nachtdienst am 01.10.2021 um 22:15 Uhr: Allgemeinzustand unverändert.",
+    "prediction": "Gbergabe an den Nachtdienst am 01.10.2021 um 22:15 Uhr: Allgemeinzustand unverändert.",
+    "character_errors": 1,
+    "reference_characters": 85,
+    "cer": 0.011764705882352941,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 84
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008825_line_000",
+      "group_id": "9a632b7f88fa2e576bd7",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1294,
+    "image": "images/validation/v3_3_2_008310_line_000.png",
+    "reference": "Rückmeldung im Frühdienst am 16.10.2023 um 12:30 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Rückmeldung im Frühdienst am 16.10.2023 um 12:30 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Rüickmeldung im Frühdienst am 16.10.2023 um 12:30 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 87,
+    "cer": 0.011494252873563218,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "correct": 87,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_008310_line_000",
+      "group_id": "0f8345240a486f3555af",
+      "template_family_id": "nursing_14",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1560,
+    "image": "images/validation/v3_3_2_009932_line_000.png",
+    "reference": "Rückmeldung im Spätdienst am 19.04.2026 um 19:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Rückmeldung im Spätdienst am 19.04.2026 um 19:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Rüickmeldung im Spätdienst am 19.04.2026 um 19:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 87,
+    "cer": 0.011494252873563218,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 87,
+      "insertion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_009932_line_000",
+      "group_id": "29b60029c5ea1bd4e69a",
+      "template_family_id": "nursing_14",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 179,
+    "image": "images/validation/v3_3_2_000998_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 08.03.2026 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 08.03.2026 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Spätdienst am 08.03.2026 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000998_line_000",
+      "group_id": "6a74f822c510d586c9a3",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 180,
+    "image": "images/validation/v3_3_2_001000_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 24.03.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 24.03.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Vbergabe an den Spätdienst am 24.03.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001000_line_000",
+      "group_id": "f09be6cb2909a0c3efff",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 402,
+    "image": "images/validation/v3_3_2_002563_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 18.06.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 18.06.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Vbergabe an den Spätdienst am 18.06.2021 um 14:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002563_line_000",
+      "group_id": "c966bd8b078fa93c7f0e",
+      "template_family_id": "nursing_20",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 550,
+    "image": "images/validation/v3_3_2_003612_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 04.06.2025 um 05:45 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Frühdienst am 04.06.2025 um 05:45 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ibergabe an den Frühdienst am 04.06.2025 um 05:45 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003612_line_000",
+      "group_id": "8f10f01aff0acb163bf0",
+      "template_family_id": "nursing_20",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 895,
+    "image": "images/validation/v3_3_2_005827_line_000.png",
+    "reference": "Die Beschwerden haben sich verschlechtert. Eine Kontrolle ist am 19.12.2024 um 10:00 Uhr",
+    "raw_reference": "Die Beschwerden haben sich verschlechtert. Eine Kontrolle ist am 19.12.2024 um 10:00 Uhr",
+    "prediction": "Die Beschwerden haben sich verschlechtert: Eine Kontrolle ist am 19.12.2024 um 10:00 Uhr",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 87,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005827_line_000",
+      "group_id": "c3d521e823bc52d5d465",
+      "template_family_id": "narrative_08",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 953,
+    "image": "images/validation/v3_3_2_006242_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 24.06.2024 um 14:30 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Spätdienst am 24.06.2024 um 14:30 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ibergabe an den Spätdienst am 24.06.2024 um 14:30 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006242_line_000",
+      "group_id": "2d4484d1c26a63b52627",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 1040,
+    "image": "images/validation/v3_3_2_006748_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 09.10.2023 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 09.10.2023 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Spätdienst am 09.10.2023 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006748_line_000",
+      "group_id": "f294ad37fedf2b2a518a",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 1068,
+    "image": "images/validation/v3_3_2_006952_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 03.11.2025 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 03.11.2025 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Spätdienst am 03.11.2025 um 13:45 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006952_line_000",
+      "group_id": "360d9faf10020085123a",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 1325,
+    "image": "images/validation/v3_3_2_008544_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 05.01.2020 um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Spätdienst am 05.01.2020 um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Spätdienst am 05.01.2020 um 14:30 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008544_line_000",
+      "group_id": "14639ec02856151e2a6e",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 1545,
+    "image": "images/validation/v3_3_2_009851_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 14.03.2021 um 05:45 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Frühdienst am 14.03.2021 um 05:45 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Gbergabe an den Frühdienst am 14.03.2021 um 05:45 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 88,
+    "cer": 0.011363636363636364,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 87
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009851_line_000",
+      "group_id": "da7f2d1fc72172b506ea",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 200,
+    "image": "images/validation/v3_3_2_001076_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 19.01.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Nachtdienst am 19.01.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ibergabe an den Nachtdienst am 19.01.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001076_line_000",
+      "group_id": "f488e1d8514758bee864",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 489,
+    "image": "images/validation/v3_3_2_003174_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 15.07.2025 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Nachtdienst am 15.07.2025 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Nachtdienst am 15.07.2025 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003174_line_000",
+      "group_id": "8a7fe74107fc4d52c841",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 760,
+    "image": "images/validation/v3_3_2_005018_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 24.06.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Nachtdienst am 24.06.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Vbergabe an den Nachtdienst am 24.06.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005018_line_000",
+      "group_id": "df0730e2feae9800408d",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 791,
+    "image": "images/validation/v3_3_2_005237_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 07.08.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Nachtdienst am 07.08.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Nachtdienst am 07.08.2024 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005237_line_000",
+      "group_id": "6216efdc1867fa217c70",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 910,
+    "image": "images/validation/v3_3_2_005908_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 03.07.2025 um 22:00 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Nachtdienst am 03.07.2025 um 22:00 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ibergabe an den Nachtdienst am 03.07.2025 um 22:00 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005908_line_000",
+      "group_id": "5af82bfc8b21e9a12d44",
+      "template_family_id": "nursing_20",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 1007,
+    "image": "images/validation/v3_3_2_006564_line_000.png",
+    "reference": "Rückmeldung im Spätdienst am 02.10.2022 um 15:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Rückmeldung im Spätdienst am 02.10.2022 um 15:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Rückmeldung im Spätdienst am 02.10.2022 um 15:15 Uhr: Nahrungsaufnahme teilweise erfogt.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_006564_line_000",
+      "group_id": "10931da45ac5110626ae",
+      "template_family_id": "nursing_14",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1149,
+    "image": "images/validation/v3_3_2_007437_line_000.png",
+    "reference": "Die Beschwerden sind unverändert geblieben. Eine Kontrolle ist am 07.06.2021 um 13:30 Uhr",
+    "raw_reference": "Die Beschwerden sind unverändert geblieben. Eine Kontrolle ist am 07.06.2021 um 13:30 Uhr",
+    "prediction": "Die Beschwerden sind unverändert geblieben, Eine Kontrolle ist am 07.06.2021 um 13:30 Uhr",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 88,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007437_line_000",
+      "group_id": "48b2e90c8c7ce556518b",
+      "template_family_id": "narrative_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 1406,
+    "image": "images/validation/v3_3_2_008998_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 02.08.2026 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "raw_reference": "Übergabe an den Nachtdienst am 02.08.2026 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "prediction": "Ibergabe an den Nachtdienst am 02.08.2026 um 22:00 Uhr: Patient ist wach und ansprechbar.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 14,
+    "wer": 0.07142857142857142,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008998_line_000",
+      "group_id": "b5a401e06617bc376d6b",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1454,
+    "image": "images/validation/v3_3_2_009296_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 11.11.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "raw_reference": "Übergabe an den Nachtdienst am 11.11.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "prediction": "Ubergabe an den Nachtdienst am 11.11.2025 um 21:45 Uhr: Weitere Beobachtung erforderlich.",
+    "character_errors": 1,
+    "reference_characters": 89,
+    "cer": 0.011235955056179775,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 88
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009296_line_000",
+      "group_id": "533b556edebacc66afeb",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 287,
+    "image": "images/validation/v3_3_2_001678_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 17.05.2026 um 14:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Spätdienst am 17.05.2026 um 14:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Spätdienst am 17.05.2026 um 14:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001678_line_000",
+      "group_id": "9c429890640142168373",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 445,
+    "image": "images/validation/v3_3_2_002841_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 16.10.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Frühdienst am 16.10.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Frühdienst am 16.10.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002841_line_000",
+      "group_id": "1d32afa8f84651c6bd6a",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 30
+    }
+  },
+  {
+    "dataset_index": 460,
+    "image": "images/validation/v3_3_2_002952_line_000.png",
+    "reference": "Rückmeldung im Frühdienst am 06.05.2024 um 12:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Rückmeldung im Frühdienst am 06.05.2024 um 12:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Rückmeldung im Frühdienst am 06.05.2024 um 12:45 Uhr: Haut ohne sichtbare Aufälligkeiten.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_002952_line_000",
+      "group_id": "cff62e0438a094b4234c",
+      "template_family_id": "nursing_14",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 839,
+    "image": "images/validation/v3_3_2_005513_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 12.05.2025 um 05:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Frühdienst am 12.05.2025 um 05:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Gbergabe an den Frühdienst am 12.05.2025 um 05:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005513_line_000",
+      "group_id": "8835f64b8bd55156bb36",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 843,
+    "image": "images/validation/v3_3_2_005529_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 14.01.2023 um 06:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Frühdienst am 14.01.2023 um 06:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Ubergabe an den Frühdienst am 14.01.2023 um 06:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005529_line_000",
+      "group_id": "9c5ef4d94a2f884a8ad5",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-BoldItalic.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 850,
+    "image": "images/validation/v3_3_2_005550_line_000.png",
+    "reference": "Rückmeldung im Nachtdienst am 24.01.2024 um 05:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Rückmeldung im Nachtdienst am 24.01.2024 um 05:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Rückmeldung im Nachtdienst am 24.01.2024 um 0530 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_005550_line_000",
+      "group_id": "72c328f77035c9b05c5a",
+      "template_family_id": "nursing_14",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 25
+    }
+  },
+  {
+    "dataset_index": 884,
+    "image": "images/validation/v3_3_2_005762_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 23.09.2026 um 14:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Spätdienst am 23.09.2026 um 14:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Ibergabe an den Spätdienst am 23.09.2026 um 14:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005762_line_000",
+      "group_id": "3addb27e3280bddb4f8d",
+      "template_family_id": "nursing_20",
+      "font": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 928,
+    "image": "images/validation/v3_3_2_005991_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 28.01.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Frühdienst am 28.01.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Frühdienst am 28.01.2022 um 06:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005991_line_000",
+      "group_id": "cedd728c61aeeafc0914",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 1078,
+    "image": "images/validation/v3_3_2_006986_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 15.11.2025 um 14:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Spätdienst am 15.11.2025 um 14:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Spätdienst am 15.11.2025 um 14:15 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_006986_line_000",
+      "group_id": "39477983a665dd7840cb",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 1106,
+    "image": "images/validation/v3_3_2_007141_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 22.03.2026 um 07:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 22.03.2026 um 07:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 22.03.2026 um 07:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007141_line_000",
+      "group_id": "493a5a2c258522824de4",
+      "template_family_id": "narrative_08",
+      "font": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 1123,
+    "image": "images/validation/v3_3_2_007261_line_000.png",
+    "reference": "Darreichungsform: magensaftresistente Tablette für Pantoprazol, dokumentiert am 19.09.2020",
+    "raw_reference": "Darreichungsform: magensaftresistente Tablette für Pantoprazol, dokumentiert am 19.09.2020",
+    "prediction": "Dareichungsform: magensaftresistente Tablette für Pantoprazol, dokumentiert am 19.09.2020",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 8,
+    "wer": 0.125,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "deletion": 1
+    },
+    "substitutions": [],
+    "metadata": {
+      "sample_id": "v3_3_2_007261_line_000",
+      "group_id": "017e8369b34e8b875ac4",
+      "template_family_id": "medication_09",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1141,
+    "image": "images/validation/v3_3_2_007375_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 15.06.2023 um 16:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 15.06.2023 um 16:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 15.06.2023 um 16:00 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007375_line_000",
+      "group_id": "37d34f45e4ed8ba29ada",
+      "template_family_id": "narrative_08",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 1174,
+    "image": "images/validation/v3_3_2_007548_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 27.06.2022 um 06:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Frühdienst am 27.06.2022 um 06:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Ubergabe an den Frühdienst am 27.06.2022 um 06:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007548_line_000",
+      "group_id": "c98cd5f36d10d2a40e33",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Italic.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 1190,
+    "image": "images/validation/v3_3_2_007645_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 11.08.2023 um 16:30 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 11.08.2023 um 16:30 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 11.08.2023 um 16:30 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007645_line_000",
+      "group_id": "09a15b0fe3348c5ad89d",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 1231,
+    "image": "images/validation/v3_3_2_007888_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 06.01.2020 um 09:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 06.01.2020 um 09:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 06.01.2020 um 09:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007888_line_000",
+      "group_id": "f64ceac434579b676010",
+      "template_family_id": "narrative_08",
+      "font": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 27
+    }
+  },
+  {
+    "dataset_index": 1298,
+    "image": "images/validation/v3_3_2_008343_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.03.2025 um 08:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.03.2025 um 08:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig, Eine Kontrolle ist am 12.03.2025 um 08:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008343_line_000",
+      "group_id": "b30d9fb68d15a80d11f7",
+      "template_family_id": "narrative_08",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1336,
+    "image": "images/validation/v3_3_2_008600_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 10.03.2024 um 14:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Spätdienst am 10.03.2024 um 14:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Gbergabe an den Spätdienst am 10.03.2024 um 14:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 89
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008600_line_000",
+      "group_id": "95665e8fe7f72eee37ec",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 1453,
+    "image": "images/validation/v3_3_2_009287_line_000.png",
+    "reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.10.2024 um 18:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden sind rückläufig. Eine Kontrolle ist am 12.10.2024 um 18:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden sind rückläufig: Eine Kontrolle ist am 12.10.2024 um 18:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 90,
+    "cer": 0.011111111111111112,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 89,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009287_line_000",
+      "group_id": "e08ec6fe38d8fa1e5696",
+      "template_family_id": "narrative_08",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 33
+    }
+  },
+  {
+    "dataset_index": 151,
+    "image": "images/validation/v3_3_2_000837_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 11.06.2021 um 22:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Nachtdienst am 11.06.2021 um 22:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Gbergabe an den Nachtdienst am 11.06.2021 um 22:00 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000837_line_000",
+      "group_id": "55ab79d50acdd1a91f0e",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 173,
+    "image": "images/validation/v3_3_2_000964_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 02.02.2020 um 13:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Übergabe an den Spätdienst am 02.02.2020 um 13:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Ibergabe an den Spätdienst am 02.02.2020 um 13:45 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000964_line_000",
+      "group_id": "5f5273f2aa92c50955dd",
+      "template_family_id": "nursing_20",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 22
+    }
+  },
+  {
+    "dataset_index": 197,
+    "image": "images/validation/v3_3_2_001061_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 14.03.2025 um 10:30 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 14.03.2025 um 10:30 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 14.03.2025 um 10:30 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001061_line_000",
+      "group_id": "a936957e3d17595fbdef",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 327,
+    "image": "images/validation/v3_3_2_001975_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 01.05.2025 um 12:45 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 01.05.2025 um 12:45 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 01.05.2025 um 12:45 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_001975_line_000",
+      "group_id": "ced5cb95796c373c670c",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 376,
+    "image": "images/validation/v3_3_2_002374_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 07.11.2022 um 22:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Nachtdienst am 07.11.2022 um 22:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Ibergabe an den Nachtdienst am 07.11.2022 um 22:00 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_002374_line_000",
+      "group_id": "2138333b677a864a7129",
+      "template_family_id": "nursing_20",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 491,
+    "image": "images/validation/v3_3_2_003205_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 11.10.2022 um 15:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 11.10.2022 um 15:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 11.10.2022 um 15:00 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003205_line_000",
+      "group_id": "fabf6a7a3d09d4352d3a",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 549,
+    "image": "images/validation/v3_3_2_003603_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 10.06.2023 um 22:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Nachtdienst am 10.06.2023 um 22:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Ubergabe an den Nachtdienst am 10.06.2023 um 22:30 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "U",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003603_line_000",
+      "group_id": "8a9db90f7a002afefb46",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-LightItalic.ttf",
+      "font_size": 26
+    }
+  },
+  {
+    "dataset_index": 591,
+    "image": "images/validation/v3_3_2_003871_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 28.07.2025 um 06:30 Uhr: Mobilität mit Unterstützung möglich.",
+    "raw_reference": "Übergabe an den Frühdienst am 28.07.2025 um 06:30 Uhr: Mobilität mit Unterstützung möglich.",
+    "prediction": "Ibergabe an den Frühdienst am 28.07.2025 um 06:30 Uhr: Mobilität mit Unterstützung möglich.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_003871_line_000",
+      "group_id": "7af8eb2e1229a7689711",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 654,
+    "image": "images/validation/v3_3_2_004294_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 21.08.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Übergabe an den Frühdienst am 21.08.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Vbergabe an den Frühdienst am 21.08.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004294_line_000",
+      "group_id": "307af9cd51c5033dda16",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 29
+    }
+  },
+  {
+    "dataset_index": 692,
+    "image": "images/validation/v3_3_2_004538_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 10.09.2021 um 17:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 10.09.2021 um 17:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen: Eine Kontrolle ist am 10.09.2021 um 17:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004538_line_000",
+      "group_id": "0df7ff61c0756fda4657",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Medium.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 731,
+    "image": "images/validation/v3_3_2_004835_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 03.07.2022 um 07:45 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 03.07.2022 um 07:45 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen: Eine Kontrolle ist am 03.07.2022 um 07:45 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004835_line_000",
+      "group_id": "f17a4340a03152f438fa",
+      "template_family_id": "narrative_08",
+      "font": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 32
+    }
+  },
+  {
+    "dataset_index": 813,
+    "image": "images/validation/v3_3_2_005359_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 02.11.2023 um 20:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 02.11.2023 um 20:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 02.11.2023 um 20:00 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005359_line_000",
+      "group_id": "fe4fc6a382c22e5a26d8",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 18
+    }
+  },
+  {
+    "dataset_index": 837,
+    "image": "images/validation/v3_3_2_005500_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 14.02.2026 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Nachtdienst am 14.02.2026 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Ibergabe an den Nachtdienst am 14.02.2026 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005500_line_000",
+      "group_id": "cdca9dad3fe24f3c7985",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 860,
+    "image": "images/validation/v3_3_2_005593_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 04.12.2023 um 21:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Nachtdienst am 04.12.2023 um 21:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Gbergabe an den Nachtdienst am 04.12.2023 um 21:45 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005593_line_000",
+      "group_id": "c81caeddcbba69812377",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 21
+    }
+  },
+  {
+    "dataset_index": 863,
+    "image": "images/validation/v3_3_2_005608_line_000.png",
+    "reference": "Übergabe an den Spätdienst am 03.03.2024 um 14:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Übergabe an den Spätdienst am 03.03.2024 um 14:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Lbergabe an den Spätdienst am 03.03.2024 um 14:15 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "L",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005608_line_000",
+      "group_id": "88a72f5ef7889ccf0750",
+      "template_family_id": "nursing_20",
+      "font": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 865,
+    "image": "images/validation/v3_3_2_005637_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 12.06.2024 um 15:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 12.06.2024 um 15:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 12.06.2024 um 15:00 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_005637_line_000",
+      "group_id": "c84d550977038abf68e3",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-MediumItalic.ttf",
+      "font_size": 20
+    }
+  },
+  {
+    "dataset_index": 1084,
+    "image": "images/validation/v3_3_2_007025_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 13.03.2023 um 10:15 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 13.03.2023 um 10:15 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 13.03.2023 um 10:15 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007025_line_000",
+      "group_id": "cbc0bc31912ceac7a704",
+      "template_family_id": "narrative_08",
+      "font": "ShareTech-Regular.ttf",
+      "font_size": 24
+    }
+  },
+  {
+    "dataset_index": 1156,
+    "image": "images/validation/v3_3_2_007463_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 11.10.2025 um 14:45 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 11.10.2025 um 14:45 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen, Eine Kontrolle ist am 11.10.2025 um 14:45 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007463_line_000",
+      "group_id": "93bec515bce4da4f9195",
+      "template_family_id": "narrative_08",
+      "font": "Ubuntu-Bold.ttf",
+      "font_size": 31
+    }
+  },
+  {
+    "dataset_index": 1158,
+    "image": "images/validation/v3_3_2_007469_line_000.png",
+    "reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 18.04.2021 um 19:00 Uhr vorgesehen.",
+    "raw_reference": "Die Beschwerden haben zugenommen. Eine Kontrolle ist am 18.04.2021 um 19:00 Uhr vorgesehen.",
+    "prediction": "Die Beschwerden haben zugenommen: Eine Kontrolle ist am 18.04.2021 um 19:00 Uhr vorgesehen.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "correct": 90,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ".",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007469_line_000",
+      "group_id": "d17865368cd4f02d2b7c",
+      "template_family_id": "narrative_08",
+      "font": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 19
+    }
+  },
+  {
+    "dataset_index": 1211,
+    "image": "images/validation/v3_3_2_007766_line_000.png",
+    "reference": "Übergabe an den Frühdienst am 24.07.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "raw_reference": "Übergabe an den Frühdienst am 24.07.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "prediction": "Ibergabe an den Frühdienst am 24.07.2021 um 06:30 Uhr: Haut ohne sichtbare Auffälligkeiten.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "I",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_007766_line_000",
+      "group_id": "b13d42cacbdeac80f191",
+      "template_family_id": "nursing_20",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 34
+    }
+  },
+  {
+    "dataset_index": 1384,
+    "image": "images/validation/v3_3_2_008841_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 24.04.2020 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "raw_reference": "Übergabe an den Nachtdienst am 24.04.2020 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "prediction": "Vbergabe an den Nachtdienst am 24.04.2020 um 22:15 Uhr: Keine akuten Beschwerden angegeben.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_008841_line_000",
+      "group_id": "b9c74fa542657a060f5c",
+      "template_family_id": "nursing_20",
+      "font": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 1415,
+    "image": "images/validation/v3_3_2_009062_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 10.03.2024 um 22:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "raw_reference": "Übergabe an den Nachtdienst am 10.03.2024 um 22:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "prediction": "Vbergabe an den Nachtdienst am 10.03.2024 um 22:30 Uhr: Nahrungsaufnahme teilweise erfolgt.",
+    "character_errors": 1,
+    "reference_characters": 91,
+    "cer": 0.01098901098901099,
+    "word_errors": 1,
+    "reference_words": 12,
+    "wer": 0.08333333333333333,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 90
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "V",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_009062_line_000",
+      "group_id": "67a5312a0c453ff1cf03",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Regular.ttf",
+      "font_size": 28
+    }
+  },
+  {
+    "dataset_index": 169,
+    "image": "images/validation/v3_3_2_000959_line_000.png",
+    "reference": "Übergabe an den Nachtdienst am 06.03.2020 um 22:00 Uhr: Mobilität mit Unterstützung möglich.",
+    "raw_reference": "Übergabe an den Nachtdienst am 06.03.2020 um 22:00 Uhr: Mobilität mit Unterstützung möglich.",
+    "prediction": "Gbergabe an den Nachtdienst am 06.03.2020 um 22:00 Uhr: Mobilität mit Unterstützung möglich.",
+    "character_errors": 1,
+    "reference_characters": 92,
+    "cer": 0.010869565217391304,
+    "word_errors": 1,
+    "reference_words": 13,
+    "wer": 0.07692307692307693,
+    "exact_match": false,
+    "operations": {
+      "substitution": 1,
+      "correct": 91
+    },
+    "substitutions": [
+      {
+        "reference": "Ü",
+        "prediction": "G",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_000959_line_000",
+      "group_id": "d501f7f1d6b59dfd66b6",
+      "template_family_id": "nursing_20",
+      "font": "Ubuntu-Light.ttf",
+      "font_size": 23
+    }
+  },
+  {
+    "dataset_index": 616,
+    "image": "images/validation/v3_3_2_004066_line_000.png",
+    "reference": "Nahrungsaufnahme: nicht erfolgt; Unterstützung angeboten, erfasst am 12.12.2024 um 04:15 Uhr",
+    "raw_reference": "Nahrungsaufnahme: nicht erfolgt; Unterstützung angeboten, erfasst am 12.12.2024 um 04:15 Uhr",
+    "prediction": "Nahrungsaufnahme: nicht erfolgt: Unterstützung angeboten, erfasst am 12.12.2024 um 04:15 Uhr",
+    "character_errors": 1,
+    "reference_characters": 92,
+    "cer": 0.010869565217391304,
+    "word_errors": 1,
+    "reference_words": 11,
+    "wer": 0.09090909090909091,
+    "exact_match": false,
+    "operations": {
+      "correct": 91,
+      "substitution": 1
+    },
+    "substitutions": [
+      {
+        "reference": ";",
+        "prediction": ":",
+        "count": 1
+      }
+    ],
+    "metadata": {
+      "sample_id": "v3_3_2_004066_line_000",
+      "group_id": "7d4d451f72589cd960d3",
+      "template_family_id": "nursing_10",
+      "font": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 19
+    }
+  }
+]

@@ -1,0 +1,297 @@
+{
+  "experiment": "ocr_error_analysis",
+  "dataset_version": "v3_3_2",
+  "checkpoint": "ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_456\\layer_norm\\best_model.pt",
+  "checkpoint_seed": 456,
+  "checkpoint_epoch": 3,
+  "samples": 1570,
+  "reference_characters": 102493,
+  "character_errors": 327,
+  "cer": 0.0031904617876342776,
+  "reference_words": 13870,
+  "word_errors": 327,
+  "wer": 0.02357606344628695,
+  "exact_matches": 1292,
+  "exact_match_rate": 0.8229299363057325,
+  "alignment_operations": {
+    "correct": 102178,
+    "substitution": 214,
+    "deletion": 101,
+    "insertion": 12,
+    "total_edit_operations": 327
+  },
+  "top_substitutions": [
+    {
+      "reference": "Ü",
+      "prediction": "I",
+      "count": 49
+    },
+    {
+      "reference": ".",
+      "prediction": ",",
+      "count": 43
+    },
+    {
+      "reference": ";",
+      "prediction": ":",
+      "count": 21
+    },
+    {
+      "reference": ".",
+      "prediction": ":",
+      "count": 17
+    },
+    {
+      "reference": "Ü",
+      "prediction": "G",
+      "count": 14
+    },
+    {
+      "reference": ",",
+      "prediction": ".",
+      "count": 11
+    },
+    {
+      "reference": "Ü",
+      "prediction": "V",
+      "count": 9
+    },
+    {
+      "reference": "Ü",
+      "prediction": "U",
+      "count": 7
+    },
+    {
+      "reference": "S",
+      "prediction": "s",
+      "count": 5
+    },
+    {
+      "reference": "J",
+      "prediction": "U",
+      "count": 5
+    },
+    {
+      "reference": "I",
+      "prediction": "Z",
+      "count": 5
+    },
+    {
+      "reference": "I",
+      "prediction": "G",
+      "count": 2
+    },
+    {
+      "reference": "r",
+      "prediction": "n",
+      "count": 2
+    },
+    {
+      "reference": "J",
+      "prediction": "L",
+      "count": 2
+    },
+    {
+      "reference": "5",
+      "prediction": "s",
+      "count": 2
+    },
+    {
+      "reference": "v",
+      "prediction": "w",
+      "count": 2
+    },
+    {
+      "reference": "4",
+      "prediction": "l",
+      "count": 2
+    },
+    {
+      "reference": "I",
+      "prediction": "T",
+      "count": 2
+    },
+    {
+      "reference": "v",
+      "prediction": "V",
+      "count": 1
+    },
+    {
+      "reference": "C",
+      "prediction": ":",
+      "count": 1
+    },
+    {
+      "reference": "6",
+      "prediction": "s",
+      "count": 1
+    },
+    {
+      "reference": "3",
+      "prediction": ":",
+      "count": 1
+    },
+    {
+      "reference": "n",
+      "prediction": "m",
+      "count": 1
+    },
+    {
+      "reference": "x",
+      "prediction": ":",
+      "count": 1
+    },
+    {
+      "reference": " ",
+      "prediction": ".",
+      "count": 1
+    },
+    {
+      "reference": "l",
+      "prediction": "i",
+      "count": 1
+    },
+    {
+      "reference": "O",
+      "prediction": "0",
+      "count": 1
+    },
+    {
+      "reference": "Ü",
+      "prediction": "L",
+      "count": 1
+    },
+    {
+      "reference": "W",
+      "prediction": "w",
+      "count": 1
+    },
+    {
+      "reference": "V",
+      "prediction": "W",
+      "count": 1
+    },
+    {
+      "reference": "J",
+      "prediction": "l",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "a",
+      "count": 1
+    }
+  ],
+  "top_deletions": [
+    {
+      "reference": " ",
+      "count": 38
+    },
+    {
+      "reference": "i",
+      "count": 12
+    },
+    {
+      "reference": "l",
+      "count": 10
+    },
+    {
+      "reference": "r",
+      "count": 10
+    },
+    {
+      "reference": "t",
+      "count": 9
+    },
+    {
+      "reference": ".",
+      "count": 6
+    },
+    {
+      "reference": ",",
+      "count": 5
+    },
+    {
+      "reference": ":",
+      "count": 5
+    },
+    {
+      "reference": "1",
+      "count": 1
+    },
+    {
+      "reference": "4",
+      "count": 1
+    },
+    {
+      "reference": "O",
+      "count": 1
+    },
+    {
+      "reference": "f",
+      "count": 1
+    },
+    {
+      "reference": "b",
+      "count": 1
+    },
+    {
+      "reference": "v",
+      "count": 1
+    }
+  ],
+  "top_insertions": [
+    {
+      "prediction": ":",
+      "count": 2
+    },
+    {
+      "prediction": "i",
+      "count": 2
+    },
+    {
+      "prediction": "s",
+      "count": 1
+    },
+    {
+      "prediction": "l",
+      "count": 1
+    },
+    {
+      "prediction": ".",
+      "count": 1
+    },
+    {
+      "prediction": " ",
+      "count": 1
+    },
+    {
+      "prediction": "f",
+      "count": 1
+    },
+    {
+      "prediction": ",",
+      "count": 1
+    },
+    {
+      "prediction": "d",
+      "count": 1
+    },
+    {
+      "prediction": "a",
+      "count": 1
+    }
+  ],
+  "outputs": {
+    "predictions": "ml\\ocr\\results\\v3_3_2\\error_analysis\\seed_456_layer_norm\\predictions.jsonl",
+    "top_errors": "ml\\ocr\\results\\v3_3_2\\error_analysis\\seed_456_layer_norm\\top_errors.json",
+    "character_confusions": "ml\\ocr\\results\\v3_3_2\\error_analysis\\seed_456_layer_norm\\character_confusions.csv"
+  },
+  "notes": [
+    "References use the same canonical normalization as OCRDataset.",
+    "CER and WER are computed over the complete validation split.",
+    "Character confusion counts come from Levenshtein alignment.",
+    "Ambiguous edit alignments can have multiple optimal solutions.",
+    "Greedy CTC decoding matches the current inference decoder."
+  ]
+}
