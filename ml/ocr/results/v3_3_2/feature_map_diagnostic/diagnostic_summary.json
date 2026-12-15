@@ -1,0 +1,51 @@
+{
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_2\\multi_seed_normalization_ab\\seed_456\\layer_norm\\best_model.pt",
+  "dataset": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\dataset\\v3_3_2\\rendered\\validation.jsonl",
+  "target_template": "nursing_20",
+  "shifts_px": [
+    0,
+    8
+  ],
+  "groups": {
+    "A_nursing20_initial_UE": 83,
+    "B_other_templates_initial_UE": 0,
+    "C_nursing20_control_initial": 0,
+    "D_other_templates_control_initial": 922
+  },
+  "selected_per_group": {
+    "A_nursing20_initial_UE": 8,
+    "B_other_templates_initial_UE": 0,
+    "C_nursing20_control_initial": 0,
+    "D_other_templates_control_initial": 8
+  },
+  "results": {
+    "A_nursing20_initial_UE": {
+      "0": {
+        "samples": 8,
+        "first_char_accuracy": 0.0
+      },
+      "8": {
+        "samples": 8,
+        "first_char_accuracy": 0.75
+      }
+    },
+    "B_other_templates_initial_UE": {},
+    "C_nursing20_control_initial": {},
+    "D_other_templates_control_initial": {
+      "0": {
+        "samples": 8,
+        "first_char_accuracy": 1.0
+      },
+      "8": {
+        "samples": 8,
+        "first_char_accuracy": 1.0
+      }
+    }
+  },
+  "files": {
+    "feature_tensors": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\feature_map_diagnostic\\full_feature_tensors.npz",
+    "predictions": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\feature_map_diagnostic\\sample_predictions.csv",
+    "heatmaps": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_3_2\\feature_map_diagnostic\\heatmaps"
+  },
+  "note": "Feature tensors are stored in full. CNN heatmaps average absolute activation across channels for spatial overview; NPZ preserves all channels. CTC time steps are not exact character alignments."
+}

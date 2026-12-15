@@ -1,0 +1,23 @@
+{
+  "group_counts": {
+    "A_nursing20_initial_UE": 83,
+    "B_other_templates_initial_UE": 0,
+    "C_nursing20_control_initial": 0,
+    "D_other_templates_control_initial": 922
+  },
+  "nursing20_first_character_counts": {
+    "U": 1,
+    "a": 2,
+    "b": 1,
+    "e": 1,
+    "r": 2,
+    "Ü": 83
+  },
+  "control_characters": [
+    "D",
+    "I",
+    "R",
+    "V"
+  ],
+  "target_template": "nursing_20"
+}
