@@ -1,0 +1,76 @@
+{
+  "dataset_version": "v3_3_3",
+  "seed": 33342,
+  "base_dataset_version": "v3_3_2",
+  "image_mode": "L",
+  "image_height": 64,
+  "max_image_width": 1600,
+  "horizontal_padding": 12,
+  "source_samples": 11200,
+  "targeted_train_samples": 1200,
+  "split_integrity": "validated_before_rendering",
+  "annotation_format": "Document->Block->Line->Word->Character",
+  "splits": {
+    "train": {
+      "source_samples": 8203,
+      "rendered_lines": 8347,
+      "categories": {
+        "laboratory": 1166,
+        "medical_narrative": 1239,
+        "medication": 1186,
+        "nursing": 1212,
+        "patient_data": 1168,
+        "short_fields": 1168,
+        "targeted_initial_control": 305,
+        "targeted_initial_g": 100,
+        "targeted_initial_i": 100,
+        "targeted_initial_ä": 202,
+        "targeted_initial_ö": 201,
+        "targeted_initial_ü": 300
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_3\\rendered\\train.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_3\\rendered\\images\\train"
+    },
+    "validation": {
+      "source_samples": 1496,
+      "rendered_lines": 1569,
+      "categories": {
+        "laboratory": 250,
+        "medical_narrative": 299,
+        "medication": 250,
+        "nursing": 272,
+        "patient_data": 249,
+        "short_fields": 249
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_3\\rendered\\validation.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_3\\rendered\\images\\validation"
+    },
+    "test": {
+      "source_samples": 1501,
+      "rendered_lines": 1598,
+      "categories": {
+        "laboratory": 251,
+        "medical_narrative": 337,
+        "medication": 252,
+        "nursing": 259,
+        "patient_data": 250,
+        "short_fields": 249
+      },
+      "labels_file": "ml\\ocr\\dataset\\v3_3_3\\rendered\\test.jsonl",
+      "images_dir": "ml\\ocr\\dataset\\v3_3_3\\rendered\\images\\test"
+    }
+  },
+  "font_size_range": [
+    18,
+    34
+  ],
+  "fonts_with_readable_character_maps": 18,
+  "total_rendered_lines": 11514,
+  "targeted_rendering_verification": {
+    "source_samples": 1200,
+    "rendered_fragments": 1208,
+    "multi_line_samples": 8,
+    "missing_samples": 0,
+    "status": "passed"
+  }
+}

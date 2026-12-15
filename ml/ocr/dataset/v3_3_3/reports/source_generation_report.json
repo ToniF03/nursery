@@ -1,0 +1,79 @@
+{
+  "dataset_version": "v3_3_3",
+  "seed": 33342,
+  "base_dataset_version": "v3_3_2",
+  "base_splits_dir": "ml\\ocr\\dataset\\v3_3_2\\splits",
+  "source_splits_dir": "ml\\ocr\\dataset\\v3_3_3\\source_splits",
+  "requested_target_counts": {
+    "Ü": 300,
+    "Ä": 200,
+    "Ö": 200,
+    "I": 100,
+    "G": 100,
+    "CONTROL": 300
+  },
+  "generated_target_counts": {
+    "Ü": 300,
+    "Ä": 200,
+    "Ö": 200,
+    "I": 100,
+    "G": 100,
+    "CONTROL": 300
+  },
+  "generated_data_checks": {
+    "generated_samples": 1200,
+    "first_character_counts": {
+      "K": 27,
+      "S": 28,
+      "Ä": 200,
+      "Ö": 200,
+      "V": 25,
+      "G": 100,
+      "Ü": 300,
+      "I": 100,
+      "B": 19,
+      "P": 29,
+      "D": 29,
+      "A": 25,
+      "M": 27,
+      "R": 25,
+      "T": 25,
+      "N": 22,
+      "F": 19
+    },
+    "target_character_counts": {
+      "Ä": 200,
+      "Ö": 200,
+      "G": 100,
+      "Ü": 300,
+      "I": 100
+    },
+    "unique_texts": 1200,
+    "unique_sample_ids": 1200
+  },
+  "excluded_characters": {
+    "ẞ": "Not included: uppercase sharp S is absent from the current CHARACTERS vocabulary in ml/ocr/config/charset.py. Adding it requires a separate vocabulary migration and model retraining."
+  },
+  "splits": {
+    "train": 8203,
+    "validation": 1496,
+    "test": 1501
+  },
+  "split_integrity": "passed",
+  "rendering": "completed",
+  "rendered_splits": {
+    "train": {
+      "source_samples": 8203,
+      "rendered_lines": 8347
+    },
+    "validation": {
+      "source_samples": 1496,
+      "rendered_lines": 1569
+    },
+    "test": {
+      "source_samples": 1501,
+      "rendered_lines": 1598
+    }
+  },
+  "render_manifest": "ml\\ocr\\dataset\\v3_3_3\\rendered\\render_manifest.json"
+}
