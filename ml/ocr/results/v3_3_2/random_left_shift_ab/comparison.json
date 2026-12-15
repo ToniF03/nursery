@@ -1,0 +1,437 @@
+{
+  "experiment": "random_left_shift_ab",
+  "seed": 456,
+  "configuration": {
+    "dataset_version": "v3_3_2",
+    "train_samples": 7139,
+    "validation_samples": 1570,
+    "batch_size": 8,
+    "learning_rate": 0.0005,
+    "epochs": 3,
+    "steps_per_model": 2679,
+    "max_left_shift_px": 8,
+    "model": "CRNNLayerNorm",
+    "selection_metric": "validation CER"
+  },
+  "baseline": {
+    "samples": 1570,
+    "loss": 0.013418911280596902,
+    "cer": 0.0031904617876342776,
+    "wer": 0.02357606344628695,
+    "exact_matches": 1292,
+    "exact_match_rate": 0.8229299363057325,
+    "first_character_accuracy": 0.9375796178343949,
+    "blank_ratio": 0.5779278108011683,
+    "character_errors": 327,
+    "reference_characters": 102493,
+    "word_errors": 327,
+    "reference_words": 13870,
+    "per_template": {
+      "fragment_16": {
+        "samples": 83,
+        "cer": 0.0017254128666502342,
+        "wer": 0.012048192771084338,
+        "exact_match_rate": 0.927710843373494,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "fragment_17": {
+        "samples": 83,
+        "cer": 0.005225342913128674,
+        "wer": 0.04819277108433735,
+        "exact_match_rate": 0.8313253012048193,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "fragment_20": {
+        "samples": 83,
+        "cer": 0.0010420284821118443,
+        "wer": 0.010954616588419406,
+        "exact_match_rate": 0.9397590361445783,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_03": {
+        "samples": 84,
+        "cer": 0.003875968992248062,
+        "wer": 0.010714285714285714,
+        "exact_match_rate": 0.75,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_08": {
+        "samples": 83,
+        "cer": 0.0008257638315441783,
+        "wer": 0.00535475234270415,
+        "exact_match_rate": 0.9518072289156626,
+        "first_character_accuracy": 0.963855421686747,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_17": {
+        "samples": 83,
+        "cer": 0.0008585533376261,
+        "wer": 0.006693440428380187,
+        "exact_match_rate": 0.963855421686747,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_02": {
+        "samples": 84,
+        "cer": 0.0005421033610408384,
+        "wer": 0.005277044854881266,
+        "exact_match_rate": 0.9642857142857143,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_09": {
+        "samples": 83,
+        "cer": 0.0025497195308516064,
+        "wer": 0.02901023890784983,
+        "exact_match_rate": 0.8433734939759037,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_18": {
+        "samples": 83,
+        "cer": 0.0011609008590666356,
+        "wer": 0.012006861063464836,
+        "exact_match_rate": 0.9518072289156626,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_08": {
+        "samples": 90,
+        "cer": 0.008912879738890284,
+        "wer": 0.06172839506172839,
+        "exact_match_rate": 0.28888888888888886,
+        "first_character_accuracy": 0.9888888888888889,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_14": {
+        "samples": 122,
+        "cer": 0.002150537634408602,
+        "wer": 0.01742627345844504,
+        "exact_match_rate": 0.8524590163934426,
+        "first_character_accuracy": 0.9508196721311475,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_16": {
+        "samples": 83,
+        "cer": 0.0017982671244073892,
+        "wer": 0.013026052104208416,
+        "exact_match_rate": 0.9036144578313253,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_10": {
+        "samples": 100,
+        "cer": 0.0018124150430448573,
+        "wer": 0.01582591493570722,
+        "exact_match_rate": 0.86,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_14": {
+        "samples": 87,
+        "cer": 0.0008151066431191414,
+        "wer": 0.006172839506172839,
+        "exact_match_rate": 0.9310344827586207,
+        "first_character_accuracy": 0.9885057471264368,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_20": {
+        "samples": 90,
+        "cer": 0.01384594703589192,
+        "wer": 0.09635173058933583,
+        "exact_match_rate": 0.08888888888888889,
+        "first_character_accuracy": 0.1111111111111111,
+        "initial_ue_samples": 83,
+        "initial_ue_correct": 3,
+        "initial_ue_accuracy": 0.03614457831325301
+      },
+      "patient_08": {
+        "samples": 83,
+        "cer": 0.002592352559948153,
+        "wer": 0.024096385542168676,
+        "exact_match_rate": 0.9036144578313253,
+        "first_character_accuracy": 0.9156626506024096,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "patient_17": {
+        "samples": 83,
+        "cer": 0.0006024096385542169,
+        "wer": 0.0034423407917383822,
+        "exact_match_rate": 0.9879518072289156,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "patient_19": {
+        "samples": 83,
+        "cer": 0.0012171372930866603,
+        "wer": 0.015584415584415584,
+        "exact_match_rate": 0.9518072289156626,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      }
+    }
+  },
+  "random_left_shift": {
+    "samples": 1570,
+    "loss": 0.01750044659355501,
+    "cer": 0.003688056745338706,
+    "wer": 0.02516222062004326,
+    "exact_matches": 1262,
+    "exact_match_rate": 0.8038216560509555,
+    "first_character_accuracy": 0.9280254777070064,
+    "blank_ratio": 0.6145938526101916,
+    "character_errors": 378,
+    "reference_characters": 102493,
+    "word_errors": 349,
+    "reference_words": 13870,
+    "per_template": {
+      "fragment_16": {
+        "samples": 83,
+        "cer": 0.0007394626571358146,
+        "wer": 0.004518072289156626,
+        "exact_match_rate": 0.963855421686747,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "fragment_17": {
+        "samples": 83,
+        "cer": 0.004245591116917048,
+        "wer": 0.0391566265060241,
+        "exact_match_rate": 0.891566265060241,
+        "first_character_accuracy": 0.9879518072289156,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "fragment_20": {
+        "samples": 83,
+        "cer": 0.0005210142410559222,
+        "wer": 0.004694835680751174,
+        "exact_match_rate": 0.963855421686747,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_03": {
+        "samples": 84,
+        "cer": 0.003370407819346141,
+        "wer": 0.005952380952380952,
+        "exact_match_rate": 0.7619047619047619,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_08": {
+        "samples": 83,
+        "cer": 0.001032204789430223,
+        "wer": 0.006693440428380187,
+        "exact_match_rate": 0.9397590361445783,
+        "first_character_accuracy": 0.963855421686747,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "laboratory_17": {
+        "samples": 83,
+        "cer": 0.0010731916720326251,
+        "wer": 0.008032128514056224,
+        "exact_match_rate": 0.963855421686747,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_02": {
+        "samples": 84,
+        "cer": 0.0018070112034694614,
+        "wer": 0.013192612137203167,
+        "exact_match_rate": 0.9166666666666666,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_09": {
+        "samples": 83,
+        "cer": 0.0018697943226245112,
+        "wer": 0.01877133105802048,
+        "exact_match_rate": 0.8795180722891566,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "medication_18": {
+        "samples": 83,
+        "cer": 0.0027861620617599257,
+        "wer": 0.02058319039451115,
+        "exact_match_rate": 0.8554216867469879,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_08": {
+        "samples": 90,
+        "cer": 0.012302284710017574,
+        "wer": 0.0837742504409171,
+        "exact_match_rate": 0.044444444444444446,
+        "first_character_accuracy": 0.9333333333333333,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_14": {
+        "samples": 122,
+        "cer": 0.002932551319648094,
+        "wer": 0.018096514745308313,
+        "exact_match_rate": 0.8032786885245902,
+        "first_character_accuracy": 0.8852459016393442,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "narrative_16": {
+        "samples": 83,
+        "cer": 0.0011443518064410659,
+        "wer": 0.006012024048096192,
+        "exact_match_rate": 0.9397590361445783,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_10": {
+        "samples": 100,
+        "cer": 0.0012460353420933393,
+        "wer": 0.010880316518298714,
+        "exact_match_rate": 0.92,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_14": {
+        "samples": 87,
+        "cer": 0.000950957750305665,
+        "wer": 0.00720164609053498,
+        "exact_match_rate": 0.9195402298850575,
+        "first_character_accuracy": 0.9885057471264368,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "nursing_20": {
+        "samples": 90,
+        "cer": 0.01451808038714881,
+        "wer": 0.09354536950420954,
+        "exact_match_rate": 0.1111111111111111,
+        "first_character_accuracy": 0.1111111111111111,
+        "initial_ue_samples": 83,
+        "initial_ue_correct": 3,
+        "initial_ue_accuracy": 0.03614457831325301
+      },
+      "patient_08": {
+        "samples": 83,
+        "cer": 0.0035644847699287103,
+        "wer": 0.03313253012048193,
+        "exact_match_rate": 0.8795180722891566,
+        "first_character_accuracy": 0.9036144578313253,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "patient_17": {
+        "samples": 83,
+        "cer": 0.0006024096385542169,
+        "wer": 0.0034423407917383822,
+        "exact_match_rate": 0.9879518072289156,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      },
+      "patient_19": {
+        "samples": 83,
+        "cer": 0.005355404089581304,
+        "wer": 0.05714285714285714,
+        "exact_match_rate": 0.8192771084337349,
+        "first_character_accuracy": 1.0,
+        "initial_ue_samples": 0,
+        "initial_ue_correct": 0,
+        "initial_ue_accuracy": null
+      }
+    }
+  },
+  "deltas_augmented_minus_baseline": {
+    "cer": 0.0004975949577044284,
+    "wer": 0.0015861571737563092,
+    "exact_match_rate": -0.019108280254777066,
+    "first_character_accuracy": -0.009554140127388533
+  },
+  "nursing_20": {
+    "baseline": {
+      "samples": 90,
+      "cer": 0.01384594703589192,
+      "wer": 0.09635173058933583,
+      "exact_match_rate": 0.08888888888888889,
+      "first_character_accuracy": 0.1111111111111111,
+      "initial_ue_samples": 83,
+      "initial_ue_correct": 3,
+      "initial_ue_accuracy": 0.03614457831325301
+    },
+    "random_left_shift": {
+      "samples": 90,
+      "cer": 0.01451808038714881,
+      "wer": 0.09354536950420954,
+      "exact_match_rate": 0.1111111111111111,
+      "first_character_accuracy": 0.1111111111111111,
+      "initial_ue_samples": 83,
+      "initial_ue_correct": 3,
+      "initial_ue_accuracy": 0.03614457831325301
+    }
+  },
+  "note": "Single-seed controlled experiment. Positive or negative results are preliminary and should be repeated across additional seeds before drawing a general conclusion. Validation is used for checkpoint selection; the test split is intentionally untouched."
+}
