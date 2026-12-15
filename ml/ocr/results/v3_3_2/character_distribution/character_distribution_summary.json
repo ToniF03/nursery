@@ -1,0 +1,456 @@
+{
+  "dataset_version": "v3_3_2",
+  "splits": {
+    "train": {
+      "samples": 7139,
+      "text_characters_including_whitespace": 407036,
+      "unique_non_whitespace_characters": 73,
+      "character_counts": {
+        "P": 2460,
+        "f": 4627,
+        "l": 12234,
+        "e": 36697,
+        "g": 9560,
+        "b": 4864,
+        "r": 22055,
+        "i": 18810,
+        "c": 4864,
+        "h": 9092,
+        "t": 23247,
+        "F": 771,
+        "ü": 2405,
+        "d": 9082,
+        "n": 21739,
+        "s": 10491,
+        "a": 16311,
+        "m": 14044,
+        "1": 8013,
+        "4": 3213,
+        ".": 9612,
+        "2": 11786,
+        "0": 13385,
+        "u": 12260,
+        "6": 2336,
+        ":": 6463,
+        "5": 3636,
+        "U": 2412,
+        "K": 1384,
+        "k": 3930,
+        "B": 2126,
+        "w": 2315,
+        "M": 1852,
+        "ß": 326,
+        "7": 1881,
+        "V": 631,
+        "z": 3118,
+        "E": 1200,
+        "o": 10124,
+        "v": 951,
+        "9": 1798,
+        "3": 3128,
+        "L": 514,
+        "y": 363,
+        "8": 1833,
+        "/": 1659,
+        "μ": 127,
+        "D": 2106,
+        "A": 1235,
+        ";": 962,
+        "T": 1300,
+        "-": 1222,
+        "I": 191,
+        "N": 1112,
+        ",": 4608,
+        "C": 504,
+        "ä": 2279,
+        "p": 2215,
+        "H": 609,
+        "R": 739,
+        "(": 97,
+        ")": 97,
+        "Z": 571,
+        "S": 1163,
+        "x": 178,
+        "W": 522,
+        "G": 682,
+        "O": 263,
+        "ö": 361,
+        "Ü": 120,
+        "%": 84,
+        "°": 84,
+        "J": 61
+      },
+      "line_initial_counts": {
+        "P": 928,
+        "M": 603,
+        "E": 444,
+        "D": 1365,
+        "L": 187,
+        "I": 100,
+        "H": 99,
+        "K": 314,
+        "U": 108,
+        "R": 90,
+        "N": 276,
+        "C": 123,
+        "Z": 332,
+        "B": 699,
+        "V": 249,
+        "F": 185,
+        "A": 274,
+        "T": 193,
+        "S": 259,
+        "a": 14,
+        "W": 20,
+        "u": 10,
+        "G": 186,
+        "0": 18,
+        "1": 24,
+        "2": 16,
+        "O": 11,
+        "f": 2,
+        "ü": 6,
+        "r": 1,
+        "m": 2,
+        "Ü": 1
+      }
+    },
+    "validation": {
+      "samples": 1570,
+      "text_characters_including_whitespace": 102493,
+      "unique_non_whitespace_characters": 68,
+      "character_counts": {
+        "V": 292,
+        "e": 8684,
+        "r": 5516,
+        "s": 2804,
+        "i": 3710,
+        "c": 1509,
+        "h": 2551,
+        "t": 4956,
+        "n": 5402,
+        "a": 4321,
+        "u": 3269,
+        ":": 1660,
+        "g": 2852,
+        "z": 686,
+        "l": 2940,
+        "v": 629,
+        ",": 906,
+        "F": 300,
+        "8": 419,
+        "6": 642,
+        "2": 3782,
+        "7": 378,
+        "0": 4161,
+        "R": 244,
+        "ü": 709,
+        "k": 756,
+        "m": 3859,
+        "d": 2336,
+        "A": 256,
+        "ä": 275,
+        "f": 1311,
+        "1": 2024,
+        ".": 3160,
+        "D": 455,
+        "B": 521,
+        "o": 2426,
+        "4": 831,
+        "5": 1009,
+        "C": 80,
+        "P": 224,
+        "/": 250,
+        "K": 319,
+        "ß": 107,
+        "3": 842,
+        "E": 192,
+        "9": 374,
+        "U": 850,
+        "M": 122,
+        "x": 34,
+        "w": 514,
+        "b": 1233,
+        "L": 239,
+        "I": 185,
+        "H": 92,
+        "y": 98,
+        "p": 386,
+        ";": 166,
+        "G": 121,
+        "S": 255,
+        "N": 268,
+        "T": 260,
+        "ö": 113,
+        "W": 56,
+        "J": 28,
+        "O": 39,
+        "Ü": 83,
+        "μ": 29,
+        "Z": 4
+      },
+      "line_initial_counts": {
+        "V": 167,
+        "R": 166,
+        "D": 423,
+        "E": 90,
+        "v": 6,
+        "I": 166,
+        "N": 88,
+        "P": 86,
+        "g": 12,
+        "A": 92,
+        "F": 84,
+        "T": 7,
+        "S": 7,
+        "Ü": 83,
+        "M": 17,
+        "u": 4,
+        "L": 11,
+        "J": 7,
+        "1": 15,
+        "2": 5,
+        "U": 13,
+        "a": 4,
+        "0": 5,
+        "m": 1,
+        "r": 3,
+        "C": 3,
+        "d": 2,
+        "i": 1,
+        "e": 1,
+        "b": 1
+      }
+    }
+  },
+  "focus_characters": {
+    "Ü": {
+      "train": {
+        "total_occurrences": 120,
+        "samples_containing_character": 120,
+        "line_initial_occurrences": 1,
+        "positions": {
+          "word_initial": 119,
+          "line_initial": 1
+        },
+        "top_contexts": [
+          [
+            " ·Ü·b",
+            120
+          ]
+        ]
+      },
+      "validation": {
+        "total_occurrences": 83,
+        "samples_containing_character": 83,
+        "line_initial_occurrences": 83,
+        "positions": {
+          "line_initial": 83
+        },
+        "top_contexts": [
+          [
+            "<BOS>·Ü·b",
+            83
+          ]
+        ]
+      }
+    },
+    "Ä": {
+      "train": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      },
+      "validation": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      }
+    },
+    "Ö": {
+      "train": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      },
+      "validation": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      }
+    },
+    "ẞ": {
+      "train": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      },
+      "validation": {
+        "total_occurrences": 0,
+        "samples_containing_character": 0,
+        "line_initial_occurrences": 0,
+        "positions": {},
+        "top_contexts": []
+      }
+    },
+    "ß": {
+      "train": {
+        "total_occurrences": 326,
+        "samples_containing_character": 326,
+        "line_initial_occurrences": 0,
+        "positions": {
+          "word_middle": 326
+        },
+        "top_contexts": [
+          [
+            "a·ß·n",
+            167
+          ],
+          [
+            "ö·ß·e",
+            84
+          ],
+          [
+            "ä·ß·i",
+            75
+          ]
+        ]
+      },
+      "validation": {
+        "total_occurrences": 107,
+        "samples_containing_character": 107,
+        "line_initial_occurrences": 0,
+        "positions": {
+          "word_middle": 107
+        },
+        "top_contexts": [
+          [
+            "ö·ß·e",
+            83
+          ],
+          [
+            "ä·ß·i",
+            24
+          ]
+        ]
+      }
+    },
+    "I": {
+      "train": {
+        "total_occurrences": 191,
+        "samples_containing_character": 185,
+        "line_initial_occurrences": 100,
+        "positions": {
+          "line_initial": 100,
+          "word_initial": 91
+        },
+        "top_contexts": [
+          [
+            "<BOS>·I·n",
+            83
+          ],
+          [
+            " ·I·b",
+            47
+          ],
+          [
+            " ·I·n",
+            44
+          ],
+          [
+            "<BOS>·I·m",
+            13
+          ],
+          [
+            "<BOS>·I·b",
+            4
+          ]
+        ]
+      },
+      "validation": {
+        "total_occurrences": 185,
+        "samples_containing_character": 185,
+        "line_initial_occurrences": 166,
+        "positions": {
+          "line_initial": 166,
+          "word_initial": 19
+        },
+        "top_contexts": [
+          [
+            "<BOS>·I·m",
+            166
+          ],
+          [
+            " ·I·b",
+            14
+          ],
+          [
+            " ·I·n",
+            5
+          ]
+        ]
+      }
+    },
+    "G": {
+      "train": {
+        "total_occurrences": 682,
+        "samples_containing_character": 596,
+        "line_initial_occurrences": 186,
+        "positions": {
+          "word_initial": 496,
+          "line_initial": 186
+        },
+        "top_contexts": [
+          [
+            " ·G·e",
+            233
+          ],
+          [
+            " ·G·l",
+            179
+          ],
+          [
+            "<BOS>·G·e",
+            168
+          ],
+          [
+            " ·G·r",
+            84
+          ],
+          [
+            "<BOS>·G·l",
+            18
+          ]
+        ]
+      },
+      "validation": {
+        "total_occurrences": 121,
+        "samples_containing_character": 121,
+        "line_initial_occurrences": 0,
+        "positions": {
+          "word_initial": 121
+        },
+        "top_contexts": [
+          [
+            " ·G·e",
+            90
+          ],
+          [
+            " ·G·l",
+            31
+          ]
+        ]
+      }
+    }
+  }
+}
