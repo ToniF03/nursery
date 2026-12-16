@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
-import 'package:nursery/data/demo_patient_data_generator.dart';
+import 'package:nursery/data/demo_data_generator.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/models/shift_handover_note.dart';
 import 'package:nursery/widgets/not_implemented_dialog.dart';
@@ -25,7 +25,7 @@ class _DashboardShiftHandoverState extends State<DashboardShiftHandover> {
   @override
   void initState() {
     super.initState();
-    _handoverNotes = DemoPatientDataGenerator().generateShiftHandoverNotes(12);
+    _handoverNotes = DemoDataGenerator.instance.handoverNotes();
     _scrollController.addListener(_updateFadeStops);
     WidgetsBinding.instance.addPostFrameCallback((_) => _updateFadeStops());
   }

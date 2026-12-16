@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
-import 'package:nursery/data/demo_patient_data_generator.dart';
+import 'package:nursery/data/demo_data_generator.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/models/priority_patient_row.dart';
 import 'package:nursery/widgets/not_implemented_dialog.dart';
@@ -46,8 +46,10 @@ class _DashboardPriorityPatientsTableState
 
   void _generateDemoPatients() {
     _demoPatients =
-        DemoPatientDataGenerator().generatePriorityPatients(
-          widget.demoPatientCount,
+        List.of(
+          DemoDataGenerator.instance.priorityPatients(
+            count: widget.demoPatientCount,
+          ),
         )..sort(
           (first, second) =>
               second.statusPriority.compareTo(first.statusPriority),
@@ -63,7 +65,7 @@ class _DashboardPriorityPatientsTableState
       padding: EdgeInsets.all(layoutPadding),
       child: TableView<PriorityPatientRow>(
         title: localizations.priorityPatients,
-        itemsPerPage: 7,  
+        itemsPerPage: 7,
         onViewAll: () {
           showDialog<void>(
             context: context,
