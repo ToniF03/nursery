@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
-import 'package:nursery/core/logout_helper.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/screens/user_menu.dart';
 
@@ -88,7 +88,7 @@ class UserButton extends StatelessWidget {
               switch (value) {
                 case 'logout':
                   if (context.mounted) {
-                    logoutAndNavigate(context);
+                    DatabaseService.instance.logoutAndNavigate(context);
                   }
               }
             }

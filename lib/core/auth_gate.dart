@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/core/globals.dart';
 import 'package:nursery/screens/dashboard.dart';
 import 'package:nursery/screens/login/login_screen.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 // Routes between the dashboard and login screen based on the auth session.
 class AuthGate extends StatefulWidget {
@@ -17,7 +17,7 @@ class AuthGate extends StatefulWidget {
 }
 
 class _AuthGateState extends State<AuthGate> {
-  StreamSubscription<AuthState>? _authSubscription;
+  StreamSubscription<AuthenticatedUser?>? _authSubscription;
   String? _profileUserId;
   int _profileRequest = 0;
   bool _hasSyncedProfile = false;
@@ -26,32 +26,25 @@ class _AuthGateState extends State<AuthGate> {
   void initState() {
     super.initState();
 
-    final auth = Supabase.instance.client.auth;
-    _authSubscription = auth.onAuthStateChange.listen((authState) {
-      _syncProfile(authState.session?.user);
-    });
-    _syncProfile(auth.currentUser);
+    final database = DatabaseService.instance;
+    _authSubscription = database.authUserChanges.listen(_syncProfile);
+    _syncProfile(database.currentUser);
 
     // Report the initial session after the first frame, when the parent is ready.
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
-      widget.onAuthStateChanged(auth.currentSession != null);
+      widget.onAuthStateChanged(database.hasCurrentSession);
     });
   }
 
-  void _syncProfile(User? user) {
+  void _syncProfile(AuthenticatedUser? user) {
     final userId = user?.id;
     if (_hasSyncedProfile && _profileUserId == userId) return;
 
     _hasSyncedProfile = true;
     _profileUserId = userId;
     final request = ++_profileRequest;
-    final metadata = user?.userMetadata;
-    final displayNameValue =
-        metadata?['displayName'] ?? metadata?['display_name'];
-    final displayName = displayNameValue is String
-        ? displayNameValue.trim()
-        : '';
+    final displayName = user?.displayName ?? '';
     final metadataFirstName = displayName.isEmpty
         ? ''
         : displayName.split(RegExp(r'\s+')).first;
@@ -73,16 +66,12 @@ class _AuthGateState extends State<AuthGate> {
     String metadataName,
   ) async {
     try {
-      final supabase = Supabase.instance.client;
-      final userData = await supabase
-          .from('userData')
-          .select('first_name, last_name')
-          .eq('id', userId)
-          .maybeSingle();
+      final database = DatabaseService.instance;
+      final userData = await database.getUserProfile(userId);
 
       if (!mounted ||
           request != _profileRequest ||
-          supabase.auth.currentUser?.id != userId) {
+          database.currentUser?.id != userId) {
         return;
       }
 
@@ -116,15 +105,16 @@ class _AuthGateState extends State<AuthGate> {
 
   @override
   Widget build(BuildContext context) {
-    final auth = Supabase.instance.client.auth;
+    final database = DatabaseService.instance;
 
-    // Authentication changes rebuild this gate and switch the visible screen.
-    return StreamBuilder<AuthState>(
-      stream: auth.onAuthStateChange,
+    return StreamBuilder<AuthenticatedUser?>(
+      stream: database.authUserChanges,
       builder: (context, snapshot) {
-        final session = snapshot.data?.session ?? auth.currentSession;
+        final user = snapshot.connectionState == ConnectionState.waiting
+            ? database.currentUser
+            : snapshot.data;
 
-        if (session != null) {
+        if (user != null) {
           return const Dashboard();
         }
 

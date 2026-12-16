@@ -2,8 +2,8 @@ import 'dart:ui';
 
 import 'package:flutter_svg/svg.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/l10n/app_localizations.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 class RegisterPage extends StatefulWidget {
   const RegisterPage({super.key, required this.onLoginSuccess});
@@ -22,8 +22,6 @@ class _LoginScreenState extends State<RegisterPage> {
   final TextEditingController _organizationNameController =
       TextEditingController();
 
-  final supabase = Supabase.instance.client;
-
   bool _obscureText = true;
 
   void _showErrorSnackBar(String message) {
@@ -39,25 +37,18 @@ class _LoginScreenState extends State<RegisterPage> {
     String name,
   ) async {
     try {
-      // Create the auth account and include the person's display name.
-      await supabase.auth.signUp(
+      await DatabaseService.instance.registerUser(
         email: email,
         password: password,
-        data: {"displayName": name},
+        name: name,
+        organization: organization,
       );
-
-      final userId = supabase.auth.currentSession!.user.id;
-      // Store the organization separately in the application user profile.
-      await supabase.from('userData').insert({
-        "id": userId,
-        'company': organization,
-      });
 
       widget.onLoginSuccess();
       // IT DOES NOT REDIRECT CURRENTLY!
-    } on AuthException catch (e) {
-      debugPrint('Auth-Exception: ${e.message}');
-      _showErrorSnackBar(e.message);
+    } on DatabaseAuthException catch (error) {
+      debugPrint('Auth-Exception: ${error.message}');
+      _showErrorSnackBar(error.message);
     } catch (e) {
       debugPrint('Unexpected Error: $e');
       _showErrorSnackBar(e.toString());

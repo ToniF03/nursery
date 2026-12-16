@@ -3,16 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import 'package:nursery/core/app_layout_state.dart';
 import 'package:nursery/core/app_locale.dart';
 import 'package:nursery/core/auth_gate.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/widgets/main/main_drawer.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 Future<void> main() async {
-  // Initialize Supabase before Flutter builds and listens for auth changes.
-  await Supabase.initialize(
-    url: 'https://djdwliacvcxwvulgnkxl.supabase.co',
-    publishableKey: 'sb_publishable_r7gSbJX0_fkmdadEa7bcWw_i71Yu11i',
-  );
+  await DatabaseService.instance.initialize();
   runApp(const Nursery());
 }
 
@@ -85,17 +81,16 @@ class _NurseryHomePageState extends State<NurseryHomePage> {
   int _selectedMobileIndex = 0;
   bool _isLoggedIn = false;
   final _contentNavigatorKey = GlobalKey<NavigatorState>();
-  StreamSubscription<AuthState>? _authSubscription;
+  StreamSubscription<bool>? _authSubscription;
 
   @override
   void initState() {
     super.initState();
 
     // Seed login state from the current session and keep it synchronized.
-    final auth = Supabase.instance.client.auth;
-    _isLoggedIn = auth.currentSession != null;
-    _authSubscription = auth.onAuthStateChange.listen((authState) {
-      final isLoggedIn = authState.session != null;
+    final database = DatabaseService.instance;
+    _isLoggedIn = database.hasCurrentSession;
+    _authSubscription = database.authSessionChanges.listen((isLoggedIn) {
       if (_isLoggedIn == isLoggedIn || !mounted) return;
 
       setState(() {

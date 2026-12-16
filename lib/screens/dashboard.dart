@@ -7,7 +7,6 @@ import 'package:nursery/widgets/dashboard/dashboard_quick_actions.dart';
 import 'package:nursery/widgets/dashboard/dashboard_shift_handover.dart';
 import 'package:nursery/widgets/dashboard/dashboard_timeline.dart';
 import 'package:nursery/widgets/dashboard/dashboard_top_bar.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 class Dashboard extends StatefulWidget {
   const Dashboard({super.key});
@@ -17,9 +16,6 @@ class Dashboard extends StatefulWidget {
 }
 
 class _DashboardState extends State<Dashboard> {
-  // Controllers and timers owned by this screen.
-  final supabase = Supabase.instance.client;
-
   @override
   Widget build(BuildContext context) {
     // Outer layout keeps the dashboard scrollable on short or narrow screens.

@@ -1,8 +1,7 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/core/globals.dart';
-import 'package:nursery/core/logout_helper.dart';
 import 'package:nursery/l10n/app_localizations.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 // Displays the signed-in user's account menu and navigation options.
 class UserMenuPage extends StatefulWidget {
@@ -13,19 +12,13 @@ class UserMenuPage extends StatefulWidget {
 }
 
 class _UserMenuPage extends State<UserMenuPage> {
-  // Supabase client used for profile lookup and logout.
-  final supabase = Supabase.instance.client;
   String name = '';
 
   @override
   void initState() {
     super.initState();
-    final metadata = supabase.auth.currentUser?.userMetadata;
-    final displayNameValue =
-        metadata?['displayName'] ?? metadata?['display_name'];
-    final metadataName = displayNameValue is String
-        ? displayNameValue.trim()
-        : '';
+    final metadataName =
+        DatabaseService.instance.currentUser?.displayName ?? '';
     final fullName = Globals().fullName?.trim() ?? '';
     name = metadataName.isNotEmpty ? metadataName : fullName;
     // Load the user's display name when the menu opens.
@@ -38,14 +31,10 @@ class _UserMenuPage extends State<UserMenuPage> {
 
   Future<void> getUserName() async {
     try {
-      final userId = supabase.auth.currentUser?.id;
+      final userId = DatabaseService.instance.currentUser?.id;
       if (userId == null) return;
 
-      final userData = await supabase
-          .from('userData')
-          .select('first_name, last_name')
-          .eq('id', userId)
-          .maybeSingle();
+      final userData = await DatabaseService.instance.getUserProfile(userId);
 
       if (!mounted) return;
       final firstName = userData?['first_name'] as String? ?? '';
@@ -122,7 +111,7 @@ class _UserMenuPage extends State<UserMenuPage> {
                       leading: const Icon(Icons.logout),
                       title: Text(AppLocalizations.of(context)!.logout),
                       onTap: () {
-                        logoutAndNavigate(context);
+                        DatabaseService.instance.logoutAndNavigate(context);
                       },
                     ),
                   ],

@@ -2,9 +2,9 @@ import 'dart:ui';
 
 import 'package:flutter_svg/svg.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nursery/core/database_service.dart';
 import 'package:nursery/l10n/app_localizations.dart';
 import 'package:nursery/screens/login/register_screen.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 // TODO: Show Password Button
 
@@ -22,7 +22,6 @@ class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController _usernameController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
 
-  final supabase = Supabase.instance.client;
   bool _obscureText = true;
 
   void _showErrorSnackBar(String message) {
@@ -33,13 +32,15 @@ class _LoginScreenState extends State<LoginScreen> {
 
   Future<void> signInWithEmail(String email, String password) async {
     try {
-      // Supabase validates credentials and establishes the active session.
-      await supabase.auth.signInWithPassword(email: email, password: password);
+      await DatabaseService.instance.signInWithPassword(
+        email: email,
+        password: password,
+      );
 
       widget.onLoginSuccess();
-    } on AuthException catch (e) {
-      debugPrint('Auth-Exception: ${e.message}');
-      _showErrorSnackBar(e.message);
+    } on DatabaseAuthException catch (error) {
+      debugPrint('Auth-Exception: ${error.message}');
+      _showErrorSnackBar(error.message);
     } catch (e) {
       debugPrint('Unexpected Error: $e');
       _showErrorSnackBar(e.toString());
