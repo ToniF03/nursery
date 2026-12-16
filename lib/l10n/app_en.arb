@@ -125,5 +125,7 @@
     "team": "Team",
     "onCallDuty": "On Call Duty",
     "online": "Online",
-    "offline": "Offline"
+    "offline": "Offline",
+    "showPassword": "Show Password",
+    "hidePassword": "Hide Password"
 }

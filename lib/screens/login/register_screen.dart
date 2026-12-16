@@ -24,6 +24,8 @@ class _LoginScreenState extends State<RegisterPage> {
 
   final supabase = Supabase.instance.client;
 
+  bool _obscureText = true;
+
   void _showErrorSnackBar(String message) {
     ScaffoldMessenger.of(
       context,
@@ -127,8 +129,21 @@ class _LoginScreenState extends State<RegisterPage> {
                   decoration: InputDecoration(
                     labelText: AppLocalizations.of(context)!.password,
                     border: const OutlineInputBorder(),
+                    suffixIcon: IconButton(
+                      icon: Icon(
+                        _obscureText ? Icons.visibility_off : Icons.visibility,
+                      ),
+                      onPressed: () {
+                        setState(() {
+                          _obscureText = !_obscureText;
+                        });
+                      },
+                      tooltip: _obscureText
+                          ? AppLocalizations.of(context)!.showPassword
+                          : AppLocalizations.of(context)!.hidePassword,
+                    ),
                   ),
-                  obscureText: true,
+                  obscureText: _obscureText,
                 ),
               ),
               const SizedBox(height: 20),

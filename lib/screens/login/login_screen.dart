@@ -23,6 +23,7 @@ class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController _passwordController = TextEditingController();
 
   final supabase = Supabase.instance.client;
+  bool _obscureText = true;
 
   void _showErrorSnackBar(String message) {
     ScaffoldMessenger.of(
@@ -99,11 +100,25 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 10),
+              // Password input field with visibility toggle.
               SizedBox(
                 width: textBoxWidth,
                 child: TextField(
                   controller: _passwordController,
                   decoration: InputDecoration(
+                    suffixIcon: IconButton(
+                      icon: Icon(
+                        _obscureText ? Icons.visibility_off : Icons.visibility,
+                      ),
+                      onPressed: () {
+                        setState(() {
+                          _obscureText = !_obscureText;
+                        });
+                      },
+                      tooltip: _obscureText
+                          ? AppLocalizations.of(context)!.showPassword
+                          : AppLocalizations.of(context)!.hidePassword,
+                    ),
                     labelText: AppLocalizations.of(context)!.password,
                     border: const OutlineInputBorder(),
                   ),
@@ -124,7 +139,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                     );
                   },
-                  obscureText: true,
+                  obscureText: _obscureText,
                 ),
               ),
               const SizedBox(height: 20),

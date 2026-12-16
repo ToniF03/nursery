@@ -306,4 +306,10 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get offline => 'Offline';
+
+  @override
+  String get showPassword => 'Passwort anzeigen';
+
+  @override
+  String get hidePassword => 'Passwort ausblenden';
 }
