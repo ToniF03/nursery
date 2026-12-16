@@ -1,25 +1,30 @@
 import 'package:material_ui/material_ui.dart';
 
-class HorizontalFadeList extends StatefulWidget {
+class VerticalFadeScrollViewer extends StatefulWidget {
   final List<Widget> children;
-  final double fadeWidth; // Width ratio of the fade effect (0.15 = 15%)
-  final double fadeRampDistance; // Scroll distance in pixels to smoothly fade in/out
+  final double fadeHeight; // Width ratio of the fade effect (0.15 = 15%)
+  final double
+  fadeRampDistance; // Scroll distance in pixels to smoothly fade in/out
+  final EdgeInsetsGeometry
+  padding; // Optional padding for the scrollable content
 
-  const HorizontalFadeList({
+  const VerticalFadeScrollViewer({
     super.key,
     required this.children,
-    this.fadeWidth = 0.15,
+    this.fadeHeight = 0.15,
     this.fadeRampDistance = 40.0,
+    this.padding = EdgeInsets.zero,
   });
 
   @override
-  State<HorizontalFadeList> createState() => _HorizontalFadeListState();
+  State<VerticalFadeScrollViewer> createState() =>
+      _VerticalFadeScrollViewerState();
 }
 
-class _HorizontalFadeListState extends State<HorizontalFadeList> {
+class _VerticalFadeScrollViewerState extends State<VerticalFadeScrollViewer> {
   final ScrollController _controller = ScrollController();
-  double _leftStop = 0.0;
-  double _rightStop = 1.0;
+  double _topStop = 0.0;
+  double _bottomStop = 1.0;
 
   @override
   void initState() {
@@ -30,21 +35,24 @@ class _HorizontalFadeListState extends State<HorizontalFadeList> {
 
   // Re-evaluate scroll bounds when children change dynamically
   @override
-  void didUpdateWidget(covariant HorizontalFadeList oldWidget) {
+  void didUpdateWidget(covariant VerticalFadeScrollViewer oldWidget) {
     super.didUpdateWidget(oldWidget);
     WidgetsBinding.instance.addPostFrameCallback((_) => _updateScrollState());
   }
 
   void _updateScrollState() {
     if (!_controller.hasClients) return;
-    final maxScroll = _controller.position.maxScrollExtent;
-    final currentScroll = _controller.offset;
+    final position = _controller.position;
+    if (!position.hasContentDimensions) return;
+
+    final maxScroll = position.maxScrollExtent;
+    final currentScroll = position.pixels;
 
     if (maxScroll <= 0) {
-      if (_leftStop != 0.0 || _rightStop != 1.0) {
+      if (_topStop != 0.0 || _bottomStop != 1.0) {
         setState(() {
-          _leftStop = 0.0;
-          _rightStop = 1.0;
+          _topStop = 0.0;
+          _bottomStop = 1.0;
         });
       }
       return;
@@ -54,19 +62,20 @@ class _HorizontalFadeListState extends State<HorizontalFadeList> {
     final clampedScroll = currentScroll.clamp(0.0, maxScroll);
 
     // Smoothly interpolate from 0.0 to 1.0 over the first [fadeRampDistance] pixels
-    final leftFactor = (clampedScroll / widget.fadeRampDistance).clamp(0.0, 1.0);
+    final topFactor = (clampedScroll / widget.fadeRampDistance).clamp(0.0, 1.0);
     // Smoothly interpolate from 0.0 to 1.0 over the last [fadeRampDistance] pixels
-    final rightFactor = ((maxScroll - clampedScroll) / widget.fadeRampDistance).clamp(0.0, 1.0);
+    final bottomFactor = ((maxScroll - clampedScroll) / widget.fadeRampDistance)
+        .clamp(0.0, 1.0);
 
-    final newLeftStop = widget.fadeWidth * leftFactor;
-    final newRightStop = 1.0 - (widget.fadeWidth * rightFactor);
+    final newTopStop = widget.fadeHeight * topFactor;
+    final newBottomStop = 1.0 - (widget.fadeHeight * bottomFactor);
 
     // Only trigger a rebuild if the gradient visibly changes
-    if ((newLeftStop - _leftStop).abs() > 0.005 ||
-        (newRightStop - _rightStop).abs() > 0.005) {
+    if ((newTopStop - _topStop).abs() > 0.005 ||
+        (newBottomStop - _bottomStop).abs() > 0.005) {
       setState(() {
-        _leftStop = newLeftStop;
-        _rightStop = newRightStop;
+        _topStop = newTopStop;
+        _bottomStop = newBottomStop;
       });
     }
   }
@@ -88,25 +97,26 @@ class _HorizontalFadeListState extends State<HorizontalFadeList> {
       child: ShaderMask(
         shaderCallback: (Rect bounds) {
           return LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
             colors: const [
               Colors.transparent,
               Colors.white,
               Colors.white,
               Colors.transparent,
             ],
-            // When _leftStop == 0.0, the transparent region has zero width (no fade)
-            stops: [0.0, _leftStop, _rightStop, 1.0],
+            // When _topStop == 0.0, the transparent region has zero width (no fade)
+            stops: [0.0, _topStop, _bottomStop, 1.0],
           ).createShader(bounds);
         },
         blendMode: BlendMode.dstIn,
         child: SingleChildScrollView(
           controller: _controller,
-          scrollDirection: Axis.horizontal,
           // Enables elastic overscroll bounce across all platforms (including desktop/Android)
           physics: const BouncingScrollPhysics(
             parent: AlwaysScrollableScrollPhysics(),
           ),
-          child: Row(children: widget.children),
+          child: Column(children: widget.children),
         ),
       ),
     );
