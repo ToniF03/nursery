@@ -1,0 +1,59 @@
+{
+  "dataset": "Nursery Synthetic Real-World Document Benchmark v1",
+  "synthetic_only": true,
+  "seed": 481516,
+  "documents": 150,
+  "line_annotations": 3690,
+  "document_types": [
+    "laboratory",
+    "medication",
+    "nursing",
+    "vitals",
+    "short_fields"
+  ],
+  "degradation_profiles": [
+    "clean",
+    "light",
+    "moderate",
+    "strong"
+  ],
+  "profile_weights": {
+    "clean": 0.25,
+    "light": 0.35,
+    "moderate": 0.28,
+    "strong": 0.12
+  },
+  "image_size": [
+    1275,
+    1800
+  ],
+  "annotations": "Line-level text and axis-aligned bounding boxes refer to the pristine rendered layout before geometric/noise degradation. Boxes are approximate after rotation.",
+  "limitations": [
+    "Synthetic layouts and fonts do not fully represent real clinical documents.",
+    "Ground-truth boxes are axis-aligned and are approximate after rotation.",
+    "No perspective warp, handwriting, folds, occlusion, or real scanner sensor pipeline is simulated in v1.",
+    "The footer explicitly marks every page as synthetic."
+  ],
+  "counts_by_type_and_profile": {
+    "laboratory|clean": 10,
+    "laboratory|light": 8,
+    "laboratory|moderate": 8,
+    "laboratory|strong": 4,
+    "medication|clean": 7,
+    "medication|light": 11,
+    "medication|moderate": 10,
+    "medication|strong": 2,
+    "nursing|clean": 5,
+    "nursing|light": 13,
+    "nursing|moderate": 8,
+    "nursing|strong": 4,
+    "short_fields|clean": 7,
+    "short_fields|light": 12,
+    "short_fields|moderate": 7,
+    "short_fields|strong": 4,
+    "vitals|clean": 9,
+    "vitals|light": 9,
+    "vitals|moderate": 9,
+    "vitals|strong": 3
+  }
+}
