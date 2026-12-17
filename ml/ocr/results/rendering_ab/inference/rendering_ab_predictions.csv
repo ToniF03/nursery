@@ -1,0 +1,55 @@
+text,variant,font_size,prediction,exact_match,edit_distance,cer,blank_ratio,input_width,image
+MEDIKATIONSPLAN,synthetic_18px,18,MeDixATroNsPu AN,False,8,0.5333333333333333,0.6521739130434783,186,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_synthetic_18px_input64.png
+MEDIKATIONSPLAN,synthetic_34px,34,MEDlKATlONsPl 4N,False,6,0.4,0.7560975609756098,330,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_synthetic_34px_input64.png
+MEDIKATIONSPLAN,medication_title_34px,34,Ikhl,False,14,0.9333333333333333,0.972972972972973,595,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_title_34px_input64.png
+MEDIKATIONSPLAN,medication_section_24px,24,Hl//%b////hAl4/,False,15,1.0,0.8920863309352518,556,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_section_24px_input64.png
+MEDIKATIONSPLAN,medication_body_19px,19," ///l/,l///fPl4/",False,15,1.0,0.8712121212121212,529,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_body_19px_input64.png
+MEDIKATIONSPLAN,medication_table_16px,16," Mfl//,47///lfPlg 4/l",False,19,1.2666666666666666,0.7983870967741935,496,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_table_16px_input64.png
+MEDIKATIONSPLAN,medication_small_15px,15," /7/)/4,47////SPlg9//",False,19,1.2666666666666666,0.7804878048780488,492,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_small_15px_input64.png
+MEDIKATIONSPLAN,medication_table_bold_14px,14," /7///4,47/1)//9l, 4//",False,22,1.4666666666666666,0.7916666666666666,480,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_table_bold_14px_input64.png
+MEDIKATIONSPLAN,medication_table_compact_13px,13," Mf7)/4, 7l0//SPl, 4/l",False,19,1.2666666666666666,0.7787610619469026,452,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_01_medication_table_compact_13px_input64.png
+Ramipril,synthetic_18px,18,Ramipril,True,0,0.0,0.4782608695652174,92,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_synthetic_18px_input64.png
+Ramipril,synthetic_34px,34,Ramipril,True,0,0.0,0.6756756756756757,148,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_synthetic_34px_input64.png
+Ramipril,medication_title_34px,34,Kaffof)),False,7,0.875,0.8490566037735849,214,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_title_34px_input64.png
+Ramipril,medication_section_24px,24,Hafpfll,False,5,0.625,0.86,202,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_section_24px_input64.png
+Ramipril,medication_body_19px,19,Hafmilprll,False,4,0.5,0.7551020408163265,197,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_body_19px_input64.png
+Ramipril,medication_table_16px,16,Rammipril,False,1,0.125,0.6744186046511628,174,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_table_16px_input64.png
+Ramipril,medication_small_15px,15,RKammipril,False,2,0.25,0.723404255319149,189,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_small_15px_input64.png
+Ramipril,medication_table_bold_14px,14, Ramipril,False,1,0.125,0.6222222222222222,183,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_table_bold_14px_input64.png
+Ramipril,medication_table_compact_13px,13, Kamiprll,False,3,0.375,0.6590909090909091,177,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_02_medication_table_compact_13px_input64.png
+20 mg,synthetic_18px,18,Z0 mg,False,1,0.2,0.6842105263157895,77,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_synthetic_18px_input64.png
+20 mg,synthetic_34px,34,Z0 mg,False,1,0.2,0.6666666666666666,123,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_synthetic_34px_input64.png
+20 mg,medication_title_34px,34,Ül f0,False,4,0.8,0.8372093023255814,174,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_title_34px_input64.png
+20 mg,medication_section_24px,24,Ül 10,False,4,0.8,0.825,163,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_section_24px_input64.png
+20 mg,medication_body_19px,19,0 md,False,2,0.4,0.85,162,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_body_19px_input64.png
+20 mg,medication_table_16px,16, 20 /110,False,5,1.0,0.7105263157894737,152,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_table_16px_input64.png
+20 mg,medication_small_15px,15, 20 mm),False,3,0.6,0.7435897435897436,157,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_small_15px_input64.png
+20 mg,medication_table_bold_14px,14, 20 mg,False,1,0.2,0.631578947368421,155,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_table_bold_14px_input64.png
+20 mg,medication_table_compact_13px,13, 20 mg,False,1,0.2,0.6388888888888888,146,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_03_medication_table_compact_13px_input64.png
+0,synthetic_18px,18,0,True,0,0.0,0.8888888888888888,36,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_synthetic_18px_input64.png
+0,synthetic_34px,34,0,True,0,0.0,0.9090909090909091,46,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_synthetic_34px_input64.png
+0,medication_title_34px,34,I),False,2,2.0,0.8666666666666667,60,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_title_34px_input64.png
+0,medication_section_24px,24,Ö),False,2,2.0,0.8,62,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_section_24px_input64.png
+0,medication_body_19px,19, /),False,3,3.0,0.75,64,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_body_19px_input64.png
+0,medication_table_16px,16, /),False,3,3.0,0.75,64,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_table_16px_input64.png
+0,medication_small_15px,15, /),False,3,3.0,0.6875,67,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_small_15px_input64.png
+0,medication_table_bold_14px,14, /),False,3,3.0,0.8235294117647058,68,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_table_bold_14px_input64.png
+0,medication_table_compact_13px,13, /),False,3,3.0,0.8235294117647058,68,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_04_medication_table_compact_13px_input64.png
+"2,5 mg",synthetic_18px,18,"Z,5 mg",False,1,0.16666666666666666,0.5263157894736842,79,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_synthetic_18px_input64.png
+"2,5 mg",synthetic_34px,34,"Z,5 mg",False,1,0.16666666666666666,0.625,128,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_synthetic_34px_input64.png
+"2,5 mg",medication_title_34px,34,"Ü,b f0",False,4,0.6666666666666666,0.8222222222222222,182,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_title_34px_input64.png
+"2,5 mg",medication_section_24px,24,"Ü,ö f10",False,5,0.8333333333333334,0.7857142857142857,171,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_section_24px_input64.png
+"2,5 mg",medication_body_19px,19,",b md)",False,4,0.6666666666666666,0.8333333333333334,170,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_body_19px_input64.png
+"2,5 mg",medication_table_16px,16,"2,ö 1110",False,5,0.8333333333333334,0.7,160,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_table_16px_input64.png
+"2,5 mg",medication_small_15px,15," 2,3 mm)",False,4,0.6666666666666666,0.725,163,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_small_15px_input64.png
+"2,5 mg",medication_table_bold_14px,14," 2,5 mg",False,1,0.16666666666666666,0.65,162,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_table_bold_14px_input64.png
+"2,5 mg",medication_table_compact_13px,13," 2,5 mg",False,1,0.16666666666666666,0.6052631578947368,152,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_05_medication_table_compact_13px_input64.png
+Pantoprazol,synthetic_18px,18,Pantoprazol,True,0,0.0,0.6129032258064516,125,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_synthetic_18px_input64.png
+Pantoprazol,synthetic_34px,34,Pantoprazol,True,0,0.0,0.6346153846153846,209,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_synthetic_34px_input64.png
+Pantoprazol,medication_title_34px,34,Haftotfazol,False,4,0.36363636363636365,0.8333333333333334,312,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_title_34px_input64.png
+Pantoprazol,medication_section_24px,24,Haftopfazol,False,3,0.2727272727272727,0.8356164383561644,293,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_section_24px_input64.png
+Pantoprazol,medication_body_19px,19,Haftoprazol,False,2,0.18181818181818182,0.7857142857142857,281,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_body_19px_input64.png
+Pantoprazol,medication_table_16px,16,Haf1topfaz0l,False,5,0.45454545454545453,0.7230769230769231,261,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_table_16px_input64.png
+Pantoprazol,medication_small_15px,15,Hantoprazol,False,1,0.09090909090909091,0.7910447761194029,268,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_small_15px_input64.png
+Pantoprazol,medication_table_bold_14px,14, Hantoprazol,False,2,0.18181818181818182,0.734375,259,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_table_bold_14px_input64.png
+Pantoprazol,medication_table_compact_13px,13, Hantoprazol,False,2,0.18181818181818182,0.7049180327868853,247,C:\Users\ToniFey\Documents\Projects\nursery\ml\ocr\results\rendering_ab\images\text_06_medication_table_compact_13px_input64.png
