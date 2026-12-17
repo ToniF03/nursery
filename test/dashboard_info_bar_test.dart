@@ -23,5 +23,6 @@ void main() {
     await tester.pump();
 
     expect(find.textContaining('Toni'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 }
