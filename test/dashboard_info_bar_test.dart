@@ -8,6 +8,11 @@ void main() {
   testWidgets('updates the greeting immediately when the username changes', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(375, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
     Globals().userName = null;
     addTearDown(() => Globals().userName = null);
 
@@ -22,6 +27,7 @@ void main() {
     Globals().userName = 'Toni';
     await tester.pump();
 
+    expect(tester.takeException(), isNull);
     expect(find.textContaining('Toni'), findsOneWidget);
   });
 }
