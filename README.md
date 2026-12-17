@@ -1,6 +1,7 @@
 ![nursery logo title](./assets/images/title.svg)
 
 ![](./assets/images/subtitle.svg)
+![Flutter Tests](https://github.com/<OWNER>/<REPO>/actions/workflows/flutter_tests.yml/badge.svg)
 
 ---
 
