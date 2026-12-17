@@ -188,19 +188,16 @@ class _NurseryHomePageState extends State<NurseryHomePage> {
                         _contentNavigatorKey.currentState!.popUntil(
                           (route) => route.isFirst,
                         );
-                        break;
                       case 1:
                         showDialog(
                           context: context,
                           builder: (context) => const NotImplementedDialog(),
                         );
-                        break;
                       case 2:
                         showDialog(
                           context: context,
                           builder: (context) => const NotImplementedDialog(),
                         );
-                        break;
                       case 3:
                         if (isDesktop) {
                           _contentNavigatorKey.currentState!.push(
@@ -216,7 +213,6 @@ class _NurseryHomePageState extends State<NurseryHomePage> {
                             ),
                           );
                         }
-                        break;
                     }
                   },
                   items: [
