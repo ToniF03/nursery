@@ -9,6 +9,7 @@ void main() {
     tester,
   ) async {
     var selectedIndex = -1;
+    var messagingTapped = false;
     var dashboardTapped = false;
 
     await tester.pumpWidget(
@@ -19,6 +20,7 @@ void main() {
           body: MainDrawer(
             onSelectedMobileIndex: (index) => selectedIndex = index,
             onDashboardTap: () => dashboardTapped = true,
+            onMessagingTap: () => messagingTapped = true,
           ),
         ),
       ),
@@ -31,6 +33,10 @@ void main() {
     await tester.tap(find.text('Dashboard'));
     expect(selectedIndex, 0);
     expect(dashboardTapped, isTrue);
+
+    await tester.tap(find.text('Messaging'));
+    expect(selectedIndex, 3);
+    expect(messagingTapped, isTrue);
 
     await tester.tap(find.byIcon(Icons.chevron_left));
     await tester.pumpAndSettle();
