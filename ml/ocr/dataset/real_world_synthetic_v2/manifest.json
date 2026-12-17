@@ -1,0 +1,76 @@
+{
+  "dataset": "Nursery Synthetic Document Benchmark V2",
+  "version": "2.0.0",
+  "synthetic_only": true,
+  "seed": 481517,
+  "documents": 150,
+  "line_annotations": 4740,
+  "document_types": [
+    "laboratory",
+    "medication",
+    "nursing",
+    "vitals",
+    "short_fields"
+  ],
+  "degradation_profiles": [
+    "clean",
+    "light",
+    "moderate",
+    "strong"
+  ],
+  "profile_weights": {
+    "clean": 0.2,
+    "light": 0.32,
+    "moderate": 0.3,
+    "strong": 0.18
+  },
+  "image_size": [
+    1275,
+    1800
+  ],
+  "split_policy": "Document-level stratified split within each document type; no document appears in more than one split.",
+  "split_counts": {
+    "train": 105,
+    "validation": 20,
+    "test": 25
+  },
+  "annotation_policy": "Every rendered text element is annotated, including page header, title, section headings, table headers, table cells, body text and synthetic footer. Boxes are transformed into rendered-image coordinates after rotation.",
+  "geometry": "Rotation is applied to image and all four bbox corners; resulting boxes are enclosing axis-aligned rectangles in rendered-image coordinates.",
+  "degradations": [
+    "rotation",
+    "contrast variation",
+    "Gaussian blur",
+    "uneven illumination",
+    "edge shadow",
+    "sensor-like noise",
+    "JPEG compression on a subset of strong pages"
+  ],
+  "limitations": [
+    "Synthetic layouts and fonts do not fully represent real clinical documents.",
+    "Bounding boxes are axis-aligned enclosing boxes, not polygon masks.",
+    "No handwriting, folds, occlusion, or perspective warp in this version.",
+    "The footer explicitly marks every page as synthetic."
+  ],
+  "counts_by_type_and_profile": {
+    "laboratory|clean": 5,
+    "laboratory|light": 13,
+    "laboratory|moderate": 10,
+    "laboratory|strong": 2,
+    "medication|clean": 6,
+    "medication|light": 6,
+    "medication|moderate": 11,
+    "medication|strong": 7,
+    "nursing|clean": 5,
+    "nursing|light": 10,
+    "nursing|moderate": 5,
+    "nursing|strong": 10,
+    "short_fields|clean": 3,
+    "short_fields|light": 7,
+    "short_fields|moderate": 16,
+    "short_fields|strong": 4,
+    "vitals|clean": 2,
+    "vitals|light": 11,
+    "vitals|moderate": 12,
+    "vitals|strong": 5
+  }
+}
