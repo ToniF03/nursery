@@ -1,0 +1,30 @@
+{
+  "config": {
+    "seed": 456,
+    "batch_size": 8,
+    "max_epochs": 60,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "scheduler_threshold": 0.0001,
+    "min_learning_rate": 1e-06,
+    "early_stopping_patience": 10,
+    "min_cer_improvement": 5e-05,
+    "num_workers": 0,
+    "expected_targeted_fragments": 1208,
+    "model": "CRNNLayerNorm",
+    "num_classes": 113,
+    "training_dataset": "v3_3_2_original_plus_v3_3_3_targeted_only",
+    "validation_dataset": "v3_3_2_frozen",
+    "created_utc": "2026-12-16T13:58:10.087349+00:00"
+  },
+  "training_data": {
+    "original_v3_3_2_samples": 7139,
+    "new_targeted_source_samples": 1200,
+    "targeted_rendered_fragments": 1208,
+    "combined_samples": 8347
+  },
+  "validation_samples": 1570
+}
