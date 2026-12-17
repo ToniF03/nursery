@@ -1,0 +1,1908 @@
+﻿image,exact_match,edit_distance,font_family,font_weight,degradation_profile,text_type,text_length
+images/validation/v3_4_0_000003_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000038_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000041_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000047_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000056_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000059_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000065_line_000.png,False,1,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000073_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000075_line_000.png,False,1,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000080_line_000.png,False,2,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000081_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000083_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000084_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000086_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000087_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000090_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000092_line_000.png,True,0,Google Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_000098_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000102_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000105_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000107_line_000.png,False,2,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000108_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000120_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000125_line_000.png,False,2,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000127_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000129_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000138_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000164_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000171_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000174_line_000.png,True,0,Noto Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000176_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000189_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000190_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000191_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000198_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000199_line_000.png,False,2,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000207_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000217_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000223_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000226_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000238_line_000.png,True,0,Google Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000243_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000245_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000252_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000255_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000255_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_000263_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000263_line_001.png,True,0,Google Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_000281_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000291_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000295_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000300_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000304_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000306_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000310_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000326_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000330_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000340_line_000.png,False,2,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000341_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000343_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000351_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000353_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000354_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000370_line_000.png,True,0,Quicksand Light,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000383_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000386_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000391_line_000.png,False,1,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000391_line_001.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000400_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000403_line_000.png,True,0,Quicksand Light,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000418_line_000.png,True,0,Google Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000419_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000422_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000426_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000434_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000437_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_000440_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000441_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000448_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000451_line_000.png,False,1,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000458_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000460_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000460_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000466_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000473_line_000.png,False,1,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000473_line_001.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000476_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000485_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000485_line_001.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000486_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000497_line_000.png,True,0,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000498_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000499_line_000.png,False,1,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000507_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000508_line_000.png,True,0,Quicksand Light,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000518_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000523_line_000.png,True,0,Share Tech,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000540_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000542_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000547_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000549_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000552_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000559_line_000.png,False,1,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000598_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000599_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000601_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000610_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000613_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_000621_line_000.png,True,0,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000623_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000634_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000644_line_000.png,False,2,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000645_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000652_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000656_line_000.png,True,0,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000658_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000672_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000681_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000691_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000693_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000696_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000699_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000701_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000703_line_000.png,True,0,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000712_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000713_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000715_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000716_line_000.png,False,2,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000720_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000724_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000733_line_000.png,False,1,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000755_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000756_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000757_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000759_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000762_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000763_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000770_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000778_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000778_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_000800_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000818_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000822_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000826_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000831_line_000.png,True,0,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000841_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_000847_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_000848_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000853_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000859_line_000.png,True,0,Open Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000867_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000877_line_000.png,True,0,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000887_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000889_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000898_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000906_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000908_line_000.png,False,1,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000928_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000930_line_000.png,True,0,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_000932_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000935_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000942_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_000951_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_000958_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000959_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000960_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000969_line_000.png,False,1,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_000974_line_000.png,False,1,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000980_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000987_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_000987_line_001.png,True,0,Ubuntu Light,static,clean,medication,medium_11_30
+images/validation/v3_4_0_000988_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_000991_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_000995_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_000997_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001020_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001023_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001023_line_001.png,True,0,Noto Sans,500,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_001049_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001057_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001057_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_001058_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001059_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001060_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001065_line_000.png,True,0,Quicksand Light,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001084_line_000.png,True,0,Google Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_001099_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001105_line_000.png,False,1,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_001106_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001118_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001120_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001122_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_001131_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001135_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_001153_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001156_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001159_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001160_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_001163_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001173_line_000.png,True,0,Share Tech,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001176_line_000.png,True,0,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001180_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001185_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001186_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001206_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001207_line_000.png,True,0,Share Tech,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001210_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001228_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001231_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001234_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001237_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001241_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001244_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001259_line_000.png,False,1,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001298_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001298_line_001.png,True,0,Ubuntu,static,clean,nursing,medium_11_30
+images/validation/v3_4_0_001302_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001305_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001307_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001322_line_000.png,True,0,Google Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001329_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001335_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001353_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001361_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001375_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001377_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001379_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001379_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_001380_line_000.png,True,0,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001380_line_001.png,True,0,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001386_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001387_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001392_line_000.png,True,0,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001403_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001410_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001415_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001423_line_000.png,False,1,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001427_line_000.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001432_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001440_line_000.png,False,1,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001440_line_001.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001445_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001466_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001466_line_001.png,True,0,Open Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_001473_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001485_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001486_line_000.png,False,2,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001489_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001495_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001500_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001505_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001514_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001515_line_000.png,True,0,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001527_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001528_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001538_line_000.png,False,2,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001544_line_000.png,False,2,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001546_line_000.png,False,2,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001559_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001559_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001560_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001574_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001576_line_000.png,False,1,Roboto Mono,600,clean,medication,long_31_plus
+images/validation/v3_4_0_001579_line_000.png,False,1,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001588_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001597_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001613_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001617_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001627_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001629_line_000.png,False,1,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001634_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001634_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_001643_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001656_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001657_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001663_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001663_line_001.png,True,0,Google Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_001685_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001689_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001692_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001698_line_000.png,True,0,Open Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_001699_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001702_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001711_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001714_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001726_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001729_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001731_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001733_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001743_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001749_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001762_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001765_line_000.png,False,2,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001770_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001772_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001776_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001780_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001789_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001801_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001803_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001805_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001809_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001824_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001834_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001835_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001843_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001847_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001853_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001860_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001862_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001878_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001885_line_000.png,False,1,Roboto Mono,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001891_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001897_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001901_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_001901_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_001907_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_001909_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001912_line_000.png,False,2,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_001921_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001935_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001942_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_001955_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_001956_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_001957_line_000.png,False,1,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001958_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001971_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_001983_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_001984_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_001990_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_001998_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002005_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002006_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002022_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002039_line_000.png,False,1,Quicksand Light,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002046_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002047_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002054_line_000.png,True,0,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002064_line_000.png,False,2,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002070_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002077_line_000.png,False,2,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002080_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002081_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002083_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002121_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002121_line_001.png,True,0,Ubuntu,static,clean,nursing,short_1_10
+images/validation/v3_4_0_002126_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002126_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002136_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002153_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002153_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002159_line_000.png,True,0,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002160_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_002167_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002175_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002196_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002202_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002206_line_000.png,False,1,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002209_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002216_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002248_line_000.png,False,2,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002252_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002253_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_002261_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002266_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002267_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002269_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002295_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002296_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002316_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002316_line_001.png,True,0,Noto Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002318_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002321_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002322_line_000.png,False,1,Noto Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_002360_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002367_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002372_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002377_line_000.png,False,2,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002379_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002383_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002388_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002389_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002392_line_000.png,False,1,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002397_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002400_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002401_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002403_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002405_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002406_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002414_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002419_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002424_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002432_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002435_line_000.png,True,0,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_002440_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002447_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002453_line_000.png,True,0,Quicksand Light,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002468_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002482_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002483_line_000.png,True,0,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002496_line_000.png,False,1,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_002496_line_001.png,True,0,Noto Sans,500,clean,medication,medium_11_30
+images/validation/v3_4_0_002499_line_000.png,False,1,Roboto Mono,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002499_line_001.png,True,0,Roboto Mono,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002501_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002501_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002503_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002511_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002521_line_000.png,True,0,Google Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002521_line_001.png,True,0,Google Sans,600,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002525_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002538_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002549_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002555_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002557_line_000.png,False,2,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002559_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002574_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002578_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002586_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_002594_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002595_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002603_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002611_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002624_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002625_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002625_line_001.png,True,0,Ubuntu Medium,static,clean,medication,medium_11_30
+images/validation/v3_4_0_002630_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002637_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002638_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_002642_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002644_line_000.png,True,0,Quicksand Light,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002656_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002667_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002669_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002677_line_000.png,False,2,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002679_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002718_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002722_line_000.png,False,1,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_002729_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002740_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002741_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002750_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002757_line_000.png,True,0,Google Sans,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002765_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002766_line_000.png,False,2,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002767_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002767_line_001.png,True,0,Open Sans,500,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_002772_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002780_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_002783_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_002790_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_002804_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002804_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002814_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_002821_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_002824_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002827_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002838_line_000.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002838_line_001.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002849_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002856_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002856_line_001.png,True,0,Open Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002857_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002857_line_001.png,True,0,Google Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002858_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002875_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_002877_line_000.png,False,1,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002878_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002878_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_002879_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002906_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002932_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002939_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002947_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002949_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_002970_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_002976_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_002984_line_000.png,False,1,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002992_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_002995_line_000.png,False,2,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_002997_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_002999_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003003_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003009_line_000.png,False,1,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003016_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003016_line_001.png,True,0,Google Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003026_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003038_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003038_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003043_line_000.png,True,0,Open Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003052_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003053_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003053_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003055_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003064_line_000.png,True,0,Open Sans,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003080_line_000.png,False,2,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003086_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003095_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003095_line_001.png,True,0,Google Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003097_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003100_line_000.png,True,0,Google Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_003104_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003106_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003110_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003116_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003117_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003128_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003134_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003135_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003135_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003147_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_003163_line_000.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003167_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003175_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003176_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003179_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003189_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003191_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003195_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003206_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003208_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003228_line_000.png,True,0,Google Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003229_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003237_line_000.png,False,1,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003239_line_000.png,True,0,Noto Sans,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003244_line_000.png,False,1,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003247_line_000.png,False,1,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003247_line_001.png,True,0,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003254_line_000.png,True,0,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003258_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003263_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003269_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003270_line_000.png,True,0,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003273_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003275_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003288_line_000.png,True,0,Quicksand Light,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003288_line_001.png,True,0,Quicksand Light,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003292_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003298_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_003302_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003305_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003310_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003330_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003336_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_003338_line_000.png,False,1,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003341_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003345_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003352_line_000.png,False,1,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_003354_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003355_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003364_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003370_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003371_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003376_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003381_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003387_line_000.png,True,0,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003387_line_001.png,True,0,Open Sans,600,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003394_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003401_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003406_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003419_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003422_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003424_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003426_line_000.png,True,0,Roboto Mono,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_003434_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003437_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003439_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003444_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003446_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003455_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_003459_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003466_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003495_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003498_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003507_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003513_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003521_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003522_line_000.png,False,1,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003530_line_000.png,True,0,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003535_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003536_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003542_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_003545_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003548_line_000.png,False,1,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003557_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003572_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003576_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003580_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003584_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003616_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003617_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003620_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003624_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_003630_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003635_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003642_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_003653_line_000.png,False,1,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003661_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003665_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_003672_line_000.png,False,2,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003672_line_001.png,True,0,Open Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_003685_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003689_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003696_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003708_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003711_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003715_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_003724_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003728_line_000.png,False,1,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003740_line_000.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003745_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_003764_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003770_line_000.png,False,2,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003801_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003802_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003807_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003817_line_000.png,True,0,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_003831_line_000.png,False,2,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003838_line_000.png,True,0,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003845_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_003846_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003851_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003852_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_003854_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003855_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003862_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003863_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003868_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003890_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003891_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003900_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_003901_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003908_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003913_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003915_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_003925_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003932_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003944_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003946_line_000.png,False,1,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003946_line_001.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003949_line_000.png,True,0,Google Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003953_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_003954_line_000.png,True,0,Quicksand Light,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_003966_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_003982_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_003991_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_003993_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004002_line_000.png,False,1,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004021_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004025_line_000.png,True,0,Quicksand Light,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004039_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004051_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004063_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004068_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004070_line_000.png,False,1,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004073_line_000.png,True,0,Open Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_004077_line_000.png,False,1,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004084_line_000.png,False,1,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004091_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004109_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_004125_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004130_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004130_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004134_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004136_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_004139_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004139_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004152_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004152_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_004154_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004162_line_000.png,True,0,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_004174_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004177_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004180_line_000.png,True,0,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004181_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004186_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004198_line_000.png,False,1,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004220_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004226_line_000.png,False,1,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004230_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004231_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004235_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004237_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004241_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004243_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004256_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_004268_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004280_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004280_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004293_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004298_line_000.png,False,2,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004309_line_000.png,False,2,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004320_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004321_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004323_line_000.png,True,0,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004329_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004331_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004358_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004359_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004382_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004394_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_004395_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004399_line_000.png,False,2,Google Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004401_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_004420_line_000.png,False,1,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004422_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_004434_line_000.png,True,0,Share Tech,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004438_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004438_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_004442_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004444_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_004461_line_000.png,False,1,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_004461_line_001.png,True,0,Noto Sans,500,clean,medication,medium_11_30
+images/validation/v3_4_0_004463_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004464_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004469_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004492_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004500_line_000.png,False,1,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004517_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004519_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004519_line_001.png,True,0,Google Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_004522_line_000.png,True,0,Noto Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_004527_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004546_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004551_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004566_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004587_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004589_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004596_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004597_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004603_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004617_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004617_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_004627_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004628_line_000.png,False,1,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004636_line_000.png,False,2,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004646_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004654_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004655_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004662_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004667_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004672_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_004673_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004697_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004701_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_004705_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_004723_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004723_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_004729_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004730_line_000.png,True,0,Quicksand Light,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004733_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004736_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004739_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_004742_line_000.png,True,0,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004744_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004753_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004760_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004766_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004767_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004768_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004774_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_004781_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004782_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004783_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004784_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004795_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004797_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004803_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004819_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004821_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_004824_line_000.png,False,1,Noto Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004825_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004827_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004829_line_000.png,False,1,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_004837_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_004839_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004850_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_004855_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004873_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004875_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_004877_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004901_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004901_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_004909_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004928_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004928_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_004931_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_004933_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_004933_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_004937_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_004938_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_004952_line_000.png,True,0,Google Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_004961_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004963_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_004968_line_000.png,True,0,Roboto Mono,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_004983_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005004_line_000.png,True,0,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005008_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005019_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005020_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005034_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005036_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005053_line_000.png,False,2,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005057_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005058_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005060_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005063_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005079_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005085_line_000.png,True,0,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005096_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005100_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005127_line_000.png,False,1,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005128_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005129_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005132_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005136_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005138_line_000.png,True,0,Quicksand Light,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005139_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005159_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_005167_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005196_line_000.png,False,2,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005206_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005212_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005215_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005216_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005216_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_005223_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005224_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005229_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005230_line_000.png,True,0,Share Tech,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005231_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005235_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005236_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005238_line_000.png,False,1,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005240_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005241_line_000.png,True,0,Quicksand Light,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005243_line_000.png,False,1,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005244_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005255_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005264_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005268_line_000.png,False,1,Quicksand Light,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005268_line_001.png,True,0,Quicksand Light,500,clean,medication,medium_11_30
+images/validation/v3_4_0_005272_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005275_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005276_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005277_line_000.png,False,2,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005290_line_000.png,False,1,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005292_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005299_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005303_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005308_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005315_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005320_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005332_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005342_line_000.png,False,2,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005343_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005351_line_000.png,True,0,Share Tech,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005361_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005365_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005366_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005377_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005380_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005384_line_000.png,False,1,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005385_line_000.png,False,1,Open Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_005391_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005396_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005399_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005413_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005417_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005417_line_001.png,True,0,Noto Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_005419_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005420_line_000.png,False,1,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005429_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005433_line_000.png,False,2,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005442_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005446_line_000.png,False,1,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_005469_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005470_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005494_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005500_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005504_line_000.png,False,2,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005510_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005515_line_000.png,False,2,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005522_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005523_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005536_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005539_line_000.png,False,1,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005545_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005546_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005548_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005550_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005558_line_000.png,True,0,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005575_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005580_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005584_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005586_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005587_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_005588_line_000.png,False,2,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_005598_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005600_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005607_line_000.png,False,1,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005616_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_005628_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005630_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005632_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005635_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005643_line_000.png,False,1,Quicksand Light,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005653_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005654_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005658_line_000.png,True,0,Roboto Mono,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005660_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005664_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005668_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005671_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005676_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005678_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005681_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005685_line_000.png,False,2,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005693_line_000.png,True,0,Google Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_005696_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005698_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_005701_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005702_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005703_line_000.png,False,2,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005703_line_001.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005716_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005717_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005735_line_000.png,False,1,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_005739_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005741_line_000.png,True,0,Roboto Mono,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005744_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005751_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005754_line_000.png,True,0,Noto Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005755_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005758_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005762_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005764_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005766_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005781_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005781_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_005782_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005787_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005794_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005797_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005805_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005806_line_000.png,False,2,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005837_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005862_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005867_line_000.png,False,1,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005868_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005888_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005896_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005902_line_000.png,False,1,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005906_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005907_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005909_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005910_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005918_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005920_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005929_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005933_line_000.png,False,1,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_005934_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005939_line_000.png,False,2,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_005951_line_000.png,True,0,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_005956_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_005960_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_005964_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_005978_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_005980_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_005995_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006001_line_000.png,False,2,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006003_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006003_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_006008_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006011_line_000.png,True,0,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_006022_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006032_line_000.png,False,3,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006037_line_000.png,True,0,Google Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006047_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006051_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006055_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006060_line_000.png,False,1,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006064_line_000.png,False,1,Open Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006067_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006069_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006079_line_000.png,True,0,Quicksand Light,600,clean,medication,long_31_plus
+images/validation/v3_4_0_006084_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006092_line_000.png,False,2,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006095_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006098_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006110_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006114_line_000.png,False,2,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006117_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_006120_line_000.png,True,0,Noto Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_006123_line_000.png,False,1,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006125_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006128_line_000.png,False,1,Share Tech,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006133_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006146_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006146_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_006149_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006149_line_001.png,True,0,Roboto Mono,400,clean,medication,medium_11_30
+images/validation/v3_4_0_006158_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006161_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006165_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006169_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006179_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006188_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006192_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006196_line_000.png,False,2,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006206_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006235_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006240_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006241_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006256_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006258_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006264_line_000.png,False,2,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006275_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006279_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006281_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006285_line_000.png,False,2,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006287_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006287_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_006297_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006301_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006301_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_006303_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006309_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006315_line_000.png,False,1,Open Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_006331_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006338_line_000.png,True,0,Share Tech,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006346_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006359_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006367_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006380_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006385_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006388_line_000.png,True,0,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006395_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006402_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006402_line_001.png,True,0,Open Sans,400,clean,nursing,short_1_10
+images/validation/v3_4_0_006408_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006426_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006429_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006429_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_006438_line_000.png,False,1,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006443_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_006445_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006452_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006456_line_000.png,False,1,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006490_line_000.png,False,1,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006493_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006497_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006501_line_000.png,False,1,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006502_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006505_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006506_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_006521_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006531_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_006532_line_000.png,False,1,Quicksand Light,500,clean,medication,long_31_plus
+images/validation/v3_4_0_006545_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006548_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006564_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006568_line_000.png,False,2,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006571_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006579_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006602_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006606_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006611_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006613_line_000.png,True,0,Noto Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_006614_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006616_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006622_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006641_line_000.png,False,2,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006645_line_000.png,False,1,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_006652_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006670_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006671_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006677_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_006682_line_000.png,True,0,Google Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006696_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006703_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_006733_line_000.png,True,0,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_006740_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006749_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006760_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006766_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006771_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006777_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006788_line_000.png,False,1,Roboto Mono,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006791_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006794_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006807_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006808_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006833_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_006841_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006845_line_000.png,False,1,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006851_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_006854_line_000.png,False,2,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006854_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006857_line_000.png,True,0,Quicksand Light,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006862_line_000.png,False,2,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_006865_line_000.png,True,0,Quicksand Light,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_006869_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006886_line_000.png,True,0,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006904_line_000.png,True,0,Roboto Mono,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006913_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_006927_line_000.png,False,1,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_006929_line_000.png,False,1,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_006942_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006951_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_006957_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_006957_line_001.png,True,0,Google Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_006964_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007003_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007003_line_001.png,True,0,Open Sans,400,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_007007_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_007018_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007024_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007027_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007028_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007033_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007033_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_007038_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007039_line_000.png,True,0,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_007044_line_000.png,False,1,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007048_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007052_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007068_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007080_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007086_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007093_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007096_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007107_line_000.png,True,0,Quicksand Light,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007113_line_000.png,False,2,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007133_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007139_line_000.png,False,2,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007141_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007145_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007151_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007162_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007172_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007177_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007178_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007190_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007197_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007206_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007217_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_007223_line_000.png,True,0,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007224_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007227_line_000.png,False,2,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007229_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007236_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007247_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007260_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007261_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007276_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007284_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007295_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007296_line_000.png,True,0,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_007297_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007301_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007310_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007313_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007318_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007325_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007327_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007329_line_000.png,True,0,Open Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_007331_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007369_line_000.png,False,2,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007384_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007396_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007404_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007417_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007417_line_001.png,True,0,Ubuntu Medium,static,clean,medication,short_1_10
+images/validation/v3_4_0_007418_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007422_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007425_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007428_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007428_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_007433_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007441_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007460_line_000.png,True,0,Quicksand Light,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007463_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007466_line_000.png,True,0,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007477_line_000.png,True,0,Roboto Mono,500,clean,medication,long_31_plus
+images/validation/v3_4_0_007482_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007486_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007490_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007504_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007522_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007526_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007533_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007533_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_007534_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007535_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007538_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007548_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007561_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007563_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007564_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007572_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007576_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007576_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_007584_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007602_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007615_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_007625_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007631_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007642_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007646_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007649_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007654_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007666_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007667_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007671_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007674_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007688_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007696_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007714_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007723_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007724_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007728_line_000.png,False,1,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_007729_line_000.png,False,2,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007732_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007734_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007745_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007751_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007753_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007756_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007760_line_000.png,False,2,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007761_line_000.png,False,2,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007765_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007778_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007779_line_000.png,True,0,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007784_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007796_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007802_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007807_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007809_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007817_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007836_line_000.png,False,1,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_007839_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007852_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007855_line_000.png,False,1,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007858_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007869_line_000.png,True,0,Roboto Mono,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007881_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007883_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007892_line_000.png,False,2,Noto Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007895_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007904_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_007917_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007927_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007943_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_007954_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_007961_line_000.png,True,0,Roboto Mono,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_007975_line_000.png,False,2,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_007979_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_007989_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_007995_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008004_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008007_line_000.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008017_line_000.png,False,1,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008018_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008022_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008027_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008033_line_000.png,True,0,Google Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008035_line_000.png,False,1,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008038_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008042_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008048_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008053_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008054_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008055_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008064_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008088_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008089_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008102_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008105_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008116_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008117_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008121_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008133_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008135_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008139_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008141_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008144_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008148_line_000.png,True,0,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008167_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008170_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008177_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008178_line_000.png,False,1,Noto Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_008188_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008196_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008198_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008199_line_000.png,False,1,Open Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_008201_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008203_line_000.png,True,0,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008211_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008216_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008217_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008230_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008241_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008244_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008280_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008294_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008317_line_000.png,True,0,Google Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008319_line_000.png,False,1,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_008323_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008325_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008334_line_000.png,False,2,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008361_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008380_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008382_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008394_line_000.png,False,1,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008401_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008405_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008453_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008453_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_008473_line_000.png,True,0,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008475_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008478_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008478_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_008479_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008483_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008485_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008487_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008488_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008489_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008491_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008510_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008511_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008512_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008529_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008533_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008542_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008547_line_000.png,True,0,Open Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_008548_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008557_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008561_line_000.png,True,0,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008566_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008573_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008580_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008584_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008584_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008590_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008603_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008606_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_008615_line_000.png,True,0,Google Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008617_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008630_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008633_line_000.png,True,0,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008641_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_008645_line_000.png,True,0,Roboto Mono,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008648_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008657_line_000.png,False,2,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008667_line_000.png,False,1,Noto Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008668_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008669_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008674_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008677_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008681_line_000.png,True,0,Share Tech,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008686_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008691_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008695_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008704_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008705_line_000.png,True,0,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008706_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008725_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008731_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008732_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008738_line_000.png,True,0,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008739_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008745_line_000.png,True,0,Quicksand Light,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008748_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008752_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008765_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_008769_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008780_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_008798_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008806_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008809_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_008813_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008813_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008814_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008820_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_008827_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008835_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_008849_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008859_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_008860_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008860_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_008876_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008897_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008899_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008899_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_008900_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008902_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_008904_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008905_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008912_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008915_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008920_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008928_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008929_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008933_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_008945_line_000.png,True,0,Quicksand Light,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008946_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_008947_line_000.png,False,2,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008972_line_000.png,False,2,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008977_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008982_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008989_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_008991_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_008995_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_008996_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009004_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009015_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009018_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009031_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009034_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009049_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009054_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009059_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009060_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_009061_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009063_line_000.png,True,0,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009067_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009068_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009083_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009094_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009095_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009096_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009111_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009111_line_001.png,True,0,Google Sans,400,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_009117_line_000.png,True,0,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009126_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009136_line_000.png,True,0,Quicksand Light,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009160_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009160_line_001.png,True,0,Open Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009167_line_000.png,False,2,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009170_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009171_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009172_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009177_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009181_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009185_line_000.png,False,2,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009188_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009189_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009189_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009200_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009201_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009202_line_000.png,False,1,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009208_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009211_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009217_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009224_line_000.png,False,2,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009227_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009232_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_009235_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009238_line_000.png,True,0,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009239_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009240_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009250_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009271_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009277_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009283_line_000.png,True,0,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009291_line_000.png,True,0,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009294_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009295_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009296_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009298_line_000.png,True,0,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009313_line_000.png,True,0,Noto Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009322_line_000.png,False,1,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_009322_line_001.png,True,0,Roboto Mono,500,clean,nursing,medium_11_30
+images/validation/v3_4_0_009327_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009336_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009344_line_000.png,False,1,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009346_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009353_line_000.png,True,0,Google Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009366_line_000.png,False,1,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009372_line_000.png,False,1,Open Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009383_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009383_line_001.png,True,0,Google Sans,400,clean,medical_narrative,short_1_10
+images/validation/v3_4_0_009387_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009396_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009402_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009411_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009414_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009426_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009427_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009430_line_000.png,False,1,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_009432_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009437_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009437_line_001.png,True,0,Roboto Mono,400,clean,nursing,short_1_10
+images/validation/v3_4_0_009445_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009448_line_000.png,False,1,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009450_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009452_line_000.png,False,1,Open Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_009452_line_001.png,True,0,Open Sans,600,clean,nursing,short_1_10
+images/validation/v3_4_0_009454_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009464_line_000.png,False,1,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009472_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009488_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009489_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009498_line_000.png,False,2,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009501_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009504_line_000.png,False,1,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009512_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009517_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009520_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009544_line_000.png,False,1,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009545_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009547_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009559_line_000.png,True,0,Share Tech,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009562_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009571_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_009574_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009578_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009580_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009582_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009582_line_001.png,True,0,Open Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009607_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009610_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009653_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009658_line_000.png,False,2,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009666_line_000.png,True,0,Roboto Mono,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009671_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009675_line_000.png,True,0,Quicksand Light,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009679_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009679_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009685_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009693_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009708_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009713_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009715_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009724_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009725_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009732_line_000.png,True,0,Noto Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009738_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009742_line_000.png,True,0,Share Tech,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_009752_line_000.png,False,2,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009761_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009764_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_009792_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009793_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009797_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009813_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009816_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009823_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009831_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009832_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009836_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009846_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009850_line_000.png,False,2,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009866_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009868_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_009883_line_000.png,False,1,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_009884_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009904_line_000.png,True,0,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009909_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009913_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009913_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009917_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009917_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_009919_line_000.png,False,1,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009923_line_000.png,True,0,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009929_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009933_line_000.png,True,0,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_009934_line_000.png,True,0,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009944_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009946_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009954_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009960_line_000.png,True,0,Google Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_009962_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009976_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009982_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_009985_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009989_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_009996_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_009999_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010001_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010002_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010003_line_000.png,True,0,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010016_line_000.png,False,5,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010019_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010026_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010033_line_000.png,True,0,Noto Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010036_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010047_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010073_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010081_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_010087_line_000.png,True,0,Quicksand Light,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010089_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010099_line_000.png,True,0,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010104_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010106_line_000.png,True,0,Noto Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010107_line_000.png,True,0,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_010108_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010111_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010115_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010122_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010123_line_000.png,True,0,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010129_line_000.png,False,1,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010133_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010136_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010144_line_000.png,False,1,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010150_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010152_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010176_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010179_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010184_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010193_line_000.png,False,1,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010201_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010206_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010210_line_000.png,True,0,Google Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010212_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010214_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_010220_line_000.png,False,2,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010222_line_000.png,True,0,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010234_line_000.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010234_line_001.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010255_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010255_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010260_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_010261_line_000.png,False,1,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_010261_line_001.png,True,0,Google Sans,600,clean,medication,medium_11_30
+images/validation/v3_4_0_010267_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010277_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010283_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010289_line_000.png,False,1,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010300_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010305_line_000.png,True,0,Quicksand Light,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010316_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010321_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010325_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010332_line_000.png,True,0,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010340_line_000.png,True,0,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010352_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010353_line_000.png,False,2,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010354_line_000.png,True,0,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010363_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010378_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010381_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010387_line_000.png,True,0,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010392_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010394_line_000.png,False,1,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010395_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_010412_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010413_line_000.png,True,0,Google Sans,600,clean,nursing,long_31_plus
+images/validation/v3_4_0_010426_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010428_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010434_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010436_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010440_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010449_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010454_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010478_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010479_line_000.png,True,0,Quicksand Light,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010488_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010490_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010499_line_000.png,False,2,Open Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010506_line_000.png,False,2,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_010508_line_000.png,True,0,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010540_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010542_line_000.png,False,1,Share Tech,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010546_line_000.png,False,2,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010549_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010553_line_000.png,True,0,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010559_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010581_line_000.png,False,2,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010588_line_000.png,True,0,Google Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010595_line_000.png,False,1,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010600_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010610_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010616_line_000.png,True,0,Noto Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_010617_line_000.png,False,1,Quicksand Light,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010621_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010624_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010628_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010634_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010641_line_000.png,False,2,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010644_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010649_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010650_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010652_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010661_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010666_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010667_line_000.png,False,1,Noto Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010669_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010670_line_000.png,False,1,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010670_line_001.png,True,0,Quicksand Light,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_010681_line_000.png,True,0,Google Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_010687_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010689_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010693_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010704_line_000.png,False,1,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_010711_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010716_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010718_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010734_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010740_line_000.png,True,0,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_010743_line_000.png,False,1,Quicksand Light,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010746_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010747_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_010751_line_000.png,False,1,Open Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010757_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010762_line_000.png,False,2,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010763_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010770_line_000.png,True,0,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010773_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010790_line_000.png,True,0,Roboto Mono,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010792_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010795_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010807_line_000.png,True,0,Roboto Mono,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010811_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_010815_line_000.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010825_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010840_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010845_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010849_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010849_line_001.png,True,0,Google Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_010853_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010859_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010866_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010875_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010875_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_010878_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_010882_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_010884_line_000.png,False,1,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010909_line_000.png,True,0,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010916_line_000.png,True,0,Google Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010934_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_010957_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010962_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_010971_line_000.png,False,1,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_010981_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_010998_line_000.png,True,0,Quicksand Light,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011013_line_000.png,True,0,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011017_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011017_line_001.png,True,0,Open Sans,500,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_011026_line_000.png,False,1,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011026_line_001.png,True,0,Noto Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011028_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011030_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011037_line_000.png,False,1,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011053_line_000.png,False,1,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011062_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011069_line_000.png,False,2,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011071_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011072_line_000.png,True,0,Roboto Mono,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011073_line_000.png,True,0,Roboto Mono,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011078_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011081_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011082_line_000.png,False,1,Roboto Mono,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011085_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011095_line_000.png,True,0,Roboto Mono,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011106_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011114_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011128_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_011129_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011137_line_000.png,True,0,Roboto Mono,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011140_line_000.png,False,1,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_011154_line_000.png,True,0,Quicksand Light,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011158_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011160_line_000.png,False,1,Open Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011164_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011178_line_000.png,False,1,Noto Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011180_line_000.png,False,1,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011185_line_000.png,False,1,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_011186_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011190_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011217_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011222_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011223_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011231_line_000.png,True,0,Google Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011236_line_000.png,False,2,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011237_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011240_line_000.png,False,1,Ubuntu Medium,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011244_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011246_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011256_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011265_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011268_line_000.png,True,0,Noto Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011270_line_000.png,False,1,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011271_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011273_line_000.png,True,0,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011281_line_000.png,True,0,Quicksand Light,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011289_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011293_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011294_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011296_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011301_line_000.png,False,1,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_011307_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011312_line_000.png,False,1,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011319_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011319_line_001.png,True,0,Roboto Mono,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_011325_line_000.png,False,1,Open Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_011333_line_000.png,True,0,Open Sans,600,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011335_line_000.png,False,1,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011345_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011348_line_000.png,False,2,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011350_line_000.png,True,0,Quicksand Light,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011360_line_000.png,True,0,Roboto Mono,400,clean,medication,long_31_plus
+images/validation/v3_4_0_011360_line_001.png,True,0,Roboto Mono,400,clean,medication,short_1_10
+images/validation/v3_4_0_011372_line_000.png,True,0,Roboto Mono,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011389_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011400_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011401_line_000.png,True,0,Google Sans,600,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011414_line_000.png,True,0,Noto Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011426_line_000.png,False,1,Open Sans,400,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011430_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011433_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011446_line_000.png,False,1,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011455_line_000.png,True,0,Open Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011456_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011458_line_000.png,True,0,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011465_line_000.png,True,0,Open Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011467_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011469_line_000.png,True,0,Ubuntu,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011472_line_000.png,True,0,Google Sans,500,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011476_line_000.png,True,0,Open Sans,500,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011483_line_000.png,False,1,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011488_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011491_line_000.png,False,2,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011491_line_001.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011498_line_000.png,False,1,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011500_line_000.png,False,1,Ubuntu Light,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011505_line_000.png,True,0,Open Sans,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011513_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011520_line_000.png,True,0,Open Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011526_line_000.png,True,0,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011545_line_000.png,False,1,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011546_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011559_line_000.png,False,1,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011568_line_000.png,True,0,Google Sans,500,clean,medication,long_31_plus
+images/validation/v3_4_0_011579_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011580_line_000.png,True,0,Share Tech,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011582_line_000.png,False,1,Ubuntu Light,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011586_line_000.png,True,0,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011598_line_000.png,True,0,Open Sans,600,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011608_line_000.png,True,0,Quicksand Light,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011612_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011624_line_000.png,True,0,Roboto Mono,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011627_line_000.png,False,2,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011630_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011630_line_001.png,True,0,Ubuntu Medium,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_011632_line_000.png,False,1,Roboto Mono,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011638_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011644_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011654_line_000.png,True,0,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011660_line_000.png,False,1,Ubuntu Light,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011669_line_000.png,False,2,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011670_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011671_line_000.png,True,0,Ubuntu Light,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011674_line_000.png,True,0,Ubuntu Medium,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011680_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011685_line_000.png,True,0,Google Sans,500,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011688_line_000.png,False,1,Open Sans,600,clean,medication,long_31_plus
+images/validation/v3_4_0_011691_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011694_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011694_line_001.png,True,0,Ubuntu,static,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_011699_line_000.png,True,0,Google Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011715_line_000.png,False,1,Ubuntu Medium,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011718_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011719_line_000.png,True,0,Google Sans,600,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011723_line_000.png,True,0,Noto Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011725_line_000.png,False,1,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011727_line_000.png,True,0,Ubuntu Medium,static,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011732_line_000.png,True,0,Open Sans,400,clean,medication,long_31_plus
+images/validation/v3_4_0_011739_line_000.png,True,0,Roboto Mono,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011743_line_000.png,False,2,Quicksand Light,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011748_line_000.png,True,0,Google Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011750_line_000.png,False,1,Ubuntu Medium,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011755_line_000.png,True,0,Noto Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011764_line_000.png,True,0,Google Sans,400,clean,short_fields,long_31_plus
+images/validation/v3_4_0_011780_line_000.png,False,1,Open Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011786_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011800_line_000.png,True,0,Google Sans,500,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011814_line_000.png,False,1,Ubuntu Light,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011815_line_000.png,False,1,Noto Sans,400,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011815_line_001.png,True,0,Noto Sans,400,clean,medical_narrative,medium_11_30
+images/validation/v3_4_0_011818_line_000.png,True,0,Roboto Mono,600,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011823_line_000.png,True,0,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011832_line_000.png,True,0,Ubuntu,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011837_line_000.png,False,1,Ubuntu,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011842_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011845_line_000.png,False,1,Ubuntu Light,static,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011848_line_000.png,False,2,Noto Sans,500,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011850_line_000.png,False,1,Quicksand Light,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011861_line_000.png,False,1,Ubuntu,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011867_line_000.png,False,1,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011870_line_000.png,False,2,Ubuntu,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011872_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011874_line_000.png,False,1,Open Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011877_line_000.png,False,2,Noto Sans,400,clean,short_fields,medium_11_30
+images/validation/v3_4_0_011878_line_000.png,False,1,Open Sans,400,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011894_line_000.png,False,1,Ubuntu,static,clean,laboratory,long_31_plus
+images/validation/v3_4_0_011898_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011919_line_000.png,True,0,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011938_line_000.png,False,1,Ubuntu Medium,static,clean,nursing,long_31_plus
+images/validation/v3_4_0_011945_line_000.png,True,0,Google Sans,500,clean,nursing,long_31_plus
+images/validation/v3_4_0_011946_line_000.png,True,0,Ubuntu Medium,static,clean,medical_narrative,long_31_plus
+images/validation/v3_4_0_011949_line_000.png,True,0,Share Tech,static,clean,patient_data,long_31_plus
+images/validation/v3_4_0_011982_line_000.png,False,1,Open Sans,400,clean,nursing,long_31_plus
+images/validation/v3_4_0_011992_line_000.png,False,1,Ubuntu,static,clean,medication,long_31_plus
+images/validation/v3_4_0_011998_line_000.png,True,0,Roboto Mono,500,clean,short_fields,medium_11_30
