@@ -1,0 +1,2 @@
+﻿group,samples,CER_percent,WER_percent,exact_match_percent,char_errors,reference_characters,word_errors,reference_words
+clean,1835,0.03860326373047903,0.19499731038192578,97.71117166212534,44,113980,29,14872

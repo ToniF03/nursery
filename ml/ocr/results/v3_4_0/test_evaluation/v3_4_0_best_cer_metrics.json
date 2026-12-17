@@ -1,0 +1,559 @@
+{
+  "model": "v3_4_0_best_cer",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_4_0\\best_model.pt",
+  "checkpoint_epoch": 9,
+  "checkpoint_step": 9720,
+  "samples": 1835,
+  "character_errors": 88,
+  "reference_characters": 113980,
+  "CER": 0.0007720652746095807,
+  "word_errors": 78,
+  "reference_words": 14872,
+  "WER": 0.005244755244755245,
+  "exact_matches": 1756,
+  "exact_match_accuracy": 0.9569482288828338,
+  "first_character_accuracy": 0.9994550408719346,
+  "ctc_blank_ratio": 0.5996917011358239,
+  "character_error_categories": {
+    "deleted_whitespace": 17,
+    "letter": 35,
+    "deleted_letter": 19,
+    "deleted_punctuation_or_operator": 6,
+    "inserted_whitespace": 5,
+    "punctuation_or_operator": 4,
+    "inserted_letter": 2
+  },
+  "top_character_confusions": [
+    {
+      "reference": "c",
+      "prediction": "C",
+      "count": 7
+    },
+    {
+      "reference": "W",
+      "prediction": "M",
+      "count": 4
+    },
+    {
+      "reference": ",",
+      "prediction": ".",
+      "count": 4
+    },
+    {
+      "reference": "ö",
+      "prediction": "ü",
+      "count": 3
+    },
+    {
+      "reference": "ä",
+      "prediction": "d",
+      "count": 3
+    },
+    {
+      "reference": "i",
+      "prediction": "f",
+      "count": 3
+    },
+    {
+      "reference": "x",
+      "prediction": "w",
+      "count": 2
+    },
+    {
+      "reference": "a",
+      "prediction": "o",
+      "count": 1
+    },
+    {
+      "reference": "N",
+      "prediction": "M",
+      "count": 1
+    },
+    {
+      "reference": "v",
+      "prediction": "ü",
+      "count": 1
+    },
+    {
+      "reference": "s",
+      "prediction": "6",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "O",
+      "count": 1
+    },
+    {
+      "reference": "v",
+      "prediction": "y",
+      "count": 1
+    },
+    {
+      "reference": "J",
+      "prediction": "l",
+      "count": 1
+    },
+    {
+      "reference": "ä",
+      "prediction": "ü",
+      "count": 1
+    },
+    {
+      "reference": "ä",
+      "prediction": "w",
+      "count": 1
+    },
+    {
+      "reference": "F",
+      "prediction": "H",
+      "count": 1
+    },
+    {
+      "reference": "m",
+      "prediction": "n",
+      "count": 1
+    },
+    {
+      "reference": "t",
+      "prediction": "i",
+      "count": 1
+    },
+    {
+      "reference": "ß",
+      "prediction": "u",
+      "count": 1
+    }
+  ],
+  "top_numeric_symbol_confusions": [
+    {
+      "reference": ",",
+      "prediction": ".",
+      "count": 4
+    },
+    {
+      "reference": "s",
+      "prediction": "6",
+      "count": 1
+    }
+  ],
+  "predictions_file": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_4_0\\test_evaluation\\v3_4_0_best_cer_test_predictions.jsonl",
+  "errors_file": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\results\\v3_4_0\\test_evaluation\\v3_4_0_best_cer_test_errors.jsonl",
+  "by_text_type": [
+    {
+      "group": "laboratory",
+      "samples": 300,
+      "CER_percent": 0.15599407222525544,
+      "WER_percent": 0.2631578947368421,
+      "exact_match_percent": 93.66666666666667,
+      "char_errors": 20,
+      "reference_characters": 12821,
+      "word_errors": 5,
+      "reference_words": 1900
+    },
+    {
+      "group": "medical_narrative",
+      "samples": 329,
+      "CER_percent": 0.04946351114831444,
+      "WER_percent": 0.5076142131979695,
+      "exact_match_percent": 96.65653495440729,
+      "char_errors": 13,
+      "reference_characters": 26282,
+      "word_errors": 17,
+      "reference_words": 3349
+    },
+    {
+      "group": "medication",
+      "samples": 300,
+      "CER_percent": 0.047897817988291645,
+      "WER_percent": 0.3211561621838619,
+      "exact_match_percent": 97.66666666666667,
+      "char_errors": 9,
+      "reference_characters": 18790,
+      "word_errors": 8,
+      "reference_words": 2491
+    },
+    {
+      "group": "nursing",
+      "samples": 306,
+      "CER_percent": 0.047634169577643694,
+      "WER_percent": 0.44275774826059455,
+      "exact_match_percent": 96.73202614379085,
+      "char_errors": 12,
+      "reference_characters": 25192,
+      "word_errors": 14,
+      "reference_words": 3162
+    },
+    {
+      "group": "patient_data",
+      "samples": 300,
+      "CER_percent": 0.08670520231213873,
+      "WER_percent": 0.6607929515418502,
+      "exact_match_percent": 95.33333333333333,
+      "char_errors": 15,
+      "reference_characters": 17300,
+      "word_errors": 15,
+      "reference_words": 2270
+    },
+    {
+      "group": "short_fields",
+      "samples": 300,
+      "CER_percent": 0.13975726369988967,
+      "WER_percent": 1.1176470588235294,
+      "exact_match_percent": 94.0,
+      "char_errors": 19,
+      "reference_characters": 13595,
+      "word_errors": 19,
+      "reference_words": 1700
+    }
+  ],
+  "by_font_family": [
+    {
+      "group": "Google Sans",
+      "samples": 209,
+      "CER_percent": 0.09740016483104817,
+      "WER_percent": 0.7562536358347877,
+      "exact_match_percent": 94.25837320574162,
+      "char_errors": 13,
+      "reference_characters": 13347,
+      "word_errors": 13,
+      "reference_words": 1719
+    },
+    {
+      "group": "Noto Sans",
+      "samples": 257,
+      "CER_percent": 0.0688360450563204,
+      "WER_percent": 0.5813953488372093,
+      "exact_match_percent": 96.10894941634241,
+      "char_errors": 11,
+      "reference_characters": 15980,
+      "word_errors": 12,
+      "reference_words": 2064
+    },
+    {
+      "group": "Open Sans",
+      "samples": 291,
+      "CER_percent": 0.054614964500273075,
+      "WER_percent": 0.3368421052631579,
+      "exact_match_percent": 96.56357388316151,
+      "char_errors": 10,
+      "reference_characters": 18310,
+      "word_errors": 8,
+      "reference_words": 2375
+    },
+    {
+      "group": "Quicksand Light",
+      "samples": 81,
+      "CER_percent": 0.10968921389396709,
+      "WER_percent": 0.9887005649717514,
+      "exact_match_percent": 93.82716049382717,
+      "char_errors": 6,
+      "reference_characters": 5470,
+      "word_errors": 7,
+      "reference_words": 708
+    },
+    {
+      "group": "Roboto Mono",
+      "samples": 204,
+      "CER_percent": 0.10845082172353383,
+      "WER_percent": 0.648508430609598,
+      "exact_match_percent": 93.62745098039215,
+      "char_errors": 13,
+      "reference_characters": 11987,
+      "word_errors": 10,
+      "reference_words": 1542
+    },
+    {
+      "group": "Share Tech",
+      "samples": 46,
+      "CER_percent": 0.33860045146726864,
+      "WER_percent": 2.5280898876404496,
+      "exact_match_percent": 86.95652173913044,
+      "char_errors": 9,
+      "reference_characters": 2658,
+      "word_errors": 9,
+      "reference_words": 356
+    },
+    {
+      "group": "Ubuntu",
+      "samples": 376,
+      "CER_percent": 0.055962117950925525,
+      "WER_percent": 0.22793878215564964,
+      "exact_match_percent": 96.80851063829788,
+      "char_errors": 13,
+      "reference_characters": 23230,
+      "word_errors": 7,
+      "reference_words": 3071
+    },
+    {
+      "group": "Ubuntu Light",
+      "samples": 175,
+      "CER_percent": 0.08964589870013447,
+      "WER_percent": 0.6064690026954178,
+      "exact_match_percent": 95.42857142857143,
+      "char_errors": 10,
+      "reference_characters": 11155,
+      "word_errors": 9,
+      "reference_words": 1484
+    },
+    {
+      "group": "Ubuntu Medium",
+      "samples": 196,
+      "CER_percent": 0.025331419403867263,
+      "WER_percent": 0.1931745009658725,
+      "exact_match_percent": 98.46938775510205,
+      "char_errors": 3,
+      "reference_characters": 11843,
+      "word_errors": 3,
+      "reference_words": 1553
+    }
+  ],
+  "by_font_weight": [
+    {
+      "group": "400",
+      "samples": 565,
+      "CER_percent": 0.09818773494922291,
+      "WER_percent": 0.6752341537791331,
+      "exact_match_percent": 94.15929203539822,
+      "char_errors": 35,
+      "reference_characters": 35646,
+      "word_errors": 31,
+      "reference_words": 4591
+    },
+    {
+      "group": "500",
+      "samples": 376,
+      "CER_percent": 0.06072435480373021,
+      "WER_percent": 0.5020080321285141,
+      "exact_match_percent": 96.54255319148936,
+      "char_errors": 14,
+      "reference_characters": 23055,
+      "word_errors": 15,
+      "reference_words": 2988
+    },
+    {
+      "group": "600",
+      "samples": 101,
+      "CER_percent": 0.06256843422493352,
+      "WER_percent": 0.4825090470446321,
+      "exact_match_percent": 96.03960396039604,
+      "char_errors": 4,
+      "reference_characters": 6393,
+      "word_errors": 4,
+      "reference_words": 829
+    },
+    {
+      "group": "static",
+      "samples": 793,
+      "CER_percent": 0.07159513971280121,
+      "WER_percent": 0.43316831683168316,
+      "exact_match_percent": 96.34300126103405,
+      "char_errors": 35,
+      "reference_characters": 48886,
+      "word_errors": 28,
+      "reference_words": 6464
+    }
+  ],
+  "by_degradation_profile": [
+    {
+      "group": "clean",
+      "samples": 1835,
+      "CER_percent": 0.07720652746095806,
+      "WER_percent": 0.5244755244755245,
+      "exact_match_percent": 95.69482288828338,
+      "char_errors": 88,
+      "reference_characters": 113980,
+      "word_errors": 78,
+      "reference_words": 14872
+    }
+  ],
+  "by_font_size": [
+    {
+      "group": "18",
+      "samples": 111,
+      "CER_percent": 0.3009164273013268,
+      "WER_percent": 1.9689119170984455,
+      "exact_match_percent": 82.88288288288288,
+      "char_errors": 22,
+      "reference_characters": 7311,
+      "word_errors": 19,
+      "reference_words": 965
+    },
+    {
+      "group": "19",
+      "samples": 106,
+      "CER_percent": 0.24806654020137167,
+      "WER_percent": 1.7997750281214848,
+      "exact_match_percent": 86.79245283018868,
+      "char_errors": 17,
+      "reference_characters": 6853,
+      "word_errors": 16,
+      "reference_words": 889
+    },
+    {
+      "group": "20",
+      "samples": 113,
+      "CER_percent": 0.1315097317201473,
+      "WER_percent": 1.3157894736842106,
+      "exact_match_percent": 93.80530973451327,
+      "char_errors": 10,
+      "reference_characters": 7604,
+      "word_errors": 13,
+      "reference_words": 988
+    },
+    {
+      "group": "21",
+      "samples": 115,
+      "CER_percent": 0.04118616144975288,
+      "WER_percent": 0.4250797024442083,
+      "exact_match_percent": 97.3913043478261,
+      "char_errors": 3,
+      "reference_characters": 7284,
+      "word_errors": 4,
+      "reference_words": 941
+    },
+    {
+      "group": "22",
+      "samples": 90,
+      "CER_percent": 0.03498338289312577,
+      "WER_percent": 0.39421813403416556,
+      "exact_match_percent": 97.77777777777777,
+      "char_errors": 2,
+      "reference_characters": 5717,
+      "word_errors": 3,
+      "reference_words": 761
+    },
+    {
+      "group": "23",
+      "samples": 109,
+      "CER_percent": 0.043258832011535686,
+      "WER_percent": 0.22271714922049,
+      "exact_match_percent": 97.24770642201835,
+      "char_errors": 3,
+      "reference_characters": 6935,
+      "word_errors": 2,
+      "reference_words": 898
+    },
+    {
+      "group": "24",
+      "samples": 107,
+      "CER_percent": 0.061274509803921566,
+      "WER_percent": 0.2364066193853428,
+      "exact_match_percent": 96.26168224299066,
+      "char_errors": 4,
+      "reference_characters": 6528,
+      "word_errors": 2,
+      "reference_words": 846
+    },
+    {
+      "group": "25",
+      "samples": 105,
+      "CER_percent": 0.07978299026647519,
+      "WER_percent": 0.12269938650306748,
+      "exact_match_percent": 95.23809523809524,
+      "char_errors": 5,
+      "reference_characters": 6267,
+      "word_errors": 1,
+      "reference_words": 815
+    },
+    {
+      "group": "26",
+      "samples": 116,
+      "CER_percent": 0.027419797093501508,
+      "WER_percent": 0.0,
+      "exact_match_percent": 98.27586206896552,
+      "char_errors": 2,
+      "reference_characters": 7294,
+      "word_errors": 0,
+      "reference_words": 951
+    },
+    {
+      "group": "27",
+      "samples": 96,
+      "CER_percent": 0.016866250632484397,
+      "WER_percent": 0.12738853503184713,
+      "exact_match_percent": 98.95833333333333,
+      "char_errors": 1,
+      "reference_characters": 5929,
+      "word_errors": 1,
+      "reference_words": 785
+    },
+    {
+      "group": "28",
+      "samples": 103,
+      "CER_percent": 0.030646644192460926,
+      "WER_percent": 0.11933174224343675,
+      "exact_match_percent": 98.05825242718447,
+      "char_errors": 2,
+      "reference_characters": 6526,
+      "word_errors": 1,
+      "reference_words": 838
+    },
+    {
+      "group": "29",
+      "samples": 122,
+      "CER_percent": 0.055248618784530384,
+      "WER_percent": 0.31982942430703626,
+      "exact_match_percent": 96.72131147540983,
+      "char_errors": 4,
+      "reference_characters": 7240,
+      "word_errors": 3,
+      "reference_words": 938
+    },
+    {
+      "group": "30",
+      "samples": 117,
+      "CER_percent": 0.06988120195667366,
+      "WER_percent": 0.5364806866952789,
+      "exact_match_percent": 95.72649572649573,
+      "char_errors": 5,
+      "reference_characters": 7155,
+      "word_errors": 5,
+      "reference_words": 932
+    },
+    {
+      "group": "31",
+      "samples": 98,
+      "CER_percent": 0.016857720836142953,
+      "WER_percent": 0.12987012987012986,
+      "exact_match_percent": 98.9795918367347,
+      "char_errors": 1,
+      "reference_characters": 5932,
+      "word_errors": 1,
+      "reference_words": 770
+    },
+    {
+      "group": "32",
+      "samples": 126,
+      "CER_percent": 0.054779512462339086,
+      "WER_percent": 0.42105263157894735,
+      "exact_match_percent": 96.82539682539682,
+      "char_errors": 4,
+      "reference_characters": 7302,
+      "word_errors": 4,
+      "reference_words": 950
+    },
+    {
+      "group": "33",
+      "samples": 99,
+      "CER_percent": 0.01638806948541462,
+      "WER_percent": 0.12562814070351758,
+      "exact_match_percent": 98.98989898989899,
+      "char_errors": 1,
+      "reference_characters": 6102,
+      "word_errors": 1,
+      "reference_words": 796
+    },
+    {
+      "group": "34",
+      "samples": 102,
+      "CER_percent": 0.03332777870354941,
+      "WER_percent": 0.24721878862793573,
+      "exact_match_percent": 98.03921568627452,
+      "char_errors": 2,
+      "reference_characters": 6001,
+      "word_errors": 2,
+      "reference_words": 809
+    }
+  ]
+}
