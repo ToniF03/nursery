@@ -1,0 +1,206 @@
+{
+  "experiment": "fixed_line_font_ablation",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_3\\final_training\\best_model.pt",
+  "checkpoint_step": 15660,
+  "device": "cpu",
+  "font_size": 24,
+  "target_glyph_height": 32,
+  "image_height": 64,
+  "ink_rgb": [
+    25,
+    25,
+    25
+  ],
+  "background": 255,
+  "text_selection": {
+    "candidate_unique_texts": 60,
+    "common_supported_texts": 60,
+    "dropped_for_font_coverage": 0,
+    "fonts": 18
+  },
+  "text_samples": 60,
+  "fonts_tested": 18,
+  "results": [
+    {
+      "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05726872246696035,
+      "wer": 0.2624113475177305,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333,
+      "mean_edit_distance": 1.0833333333333333
+    },
+    {
+      "font_file": "Ubuntu-Italic.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05726872246696035,
+      "wer": 0.2695035460992908,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333,
+      "mean_edit_distance": 1.0833333333333333
+    },
+    {
+      "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05814977973568282,
+      "wer": 0.24113475177304963,
+      "exact_matches": 40,
+      "exact_match_rate": 0.6666666666666666,
+      "mean_edit_distance": 1.1
+    },
+    {
+      "font_file": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.059030837004405284,
+      "wer": 0.24822695035460993,
+      "exact_matches": 42,
+      "exact_match_rate": 0.7,
+      "mean_edit_distance": 1.1166666666666667
+    },
+    {
+      "font_file": "RobotoMono-Italic-VariableFont_wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06167400881057269,
+      "wer": 0.24822695035460993,
+      "exact_matches": 42,
+      "exact_match_rate": 0.7,
+      "mean_edit_distance": 1.1666666666666667
+    },
+    {
+      "font_file": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06255506607929516,
+      "wer": 0.2553191489361702,
+      "exact_matches": 42,
+      "exact_match_rate": 0.7,
+      "mean_edit_distance": 1.1833333333333333
+    },
+    {
+      "font_file": "Ubuntu-Regular.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06431718061674009,
+      "wer": 0.2765957446808511,
+      "exact_matches": 37,
+      "exact_match_rate": 0.6166666666666667,
+      "mean_edit_distance": 1.2166666666666666
+    },
+    {
+      "font_file": "Ubuntu-BoldItalic.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06696035242290749,
+      "wer": 0.2624113475177305,
+      "exact_matches": 37,
+      "exact_match_rate": 0.6166666666666667,
+      "mean_edit_distance": 1.2666666666666666
+    },
+    {
+      "font_file": "Ubuntu-MediumItalic.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06784140969162995,
+      "wer": 0.2765957446808511,
+      "exact_matches": 36,
+      "exact_match_rate": 0.6,
+      "mean_edit_distance": 1.2833333333333334
+    },
+    {
+      "font_file": "NotoSans-VariableFont_wdth,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06960352422907488,
+      "wer": 0.2695035460992908,
+      "exact_matches": 39,
+      "exact_match_rate": 0.65,
+      "mean_edit_distance": 1.3166666666666667
+    },
+    {
+      "font_file": "RobotoMono-VariableFont_wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.0722466960352423,
+      "wer": 0.23404255319148937,
+      "exact_matches": 42,
+      "exact_match_rate": 0.7,
+      "mean_edit_distance": 1.3666666666666667
+    },
+    {
+      "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.0722466960352423,
+      "wer": 0.2624113475177305,
+      "exact_matches": 43,
+      "exact_match_rate": 0.7166666666666667,
+      "mean_edit_distance": 1.3666666666666667
+    },
+    {
+      "font_file": "Ubuntu-Light.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.07312775330396476,
+      "wer": 0.3262411347517731,
+      "exact_matches": 41,
+      "exact_match_rate": 0.6833333333333333,
+      "mean_edit_distance": 1.3833333333333333
+    },
+    {
+      "font_file": "Ubuntu-Bold.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08370044052863436,
+      "wer": 0.2765957446808511,
+      "exact_matches": 37,
+      "exact_match_rate": 0.6166666666666667,
+      "mean_edit_distance": 1.5833333333333333
+    },
+    {
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08634361233480176,
+      "wer": 0.375886524822695,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333,
+      "mean_edit_distance": 1.6333333333333333
+    },
+    {
+      "font_file": "Ubuntu-LightItalic.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08634361233480176,
+      "wer": 0.425531914893617,
+      "exact_matches": 33,
+      "exact_match_rate": 0.55,
+      "mean_edit_distance": 1.6333333333333333
+    },
+    {
+      "font_file": "Ubuntu-Medium.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08986784140969163,
+      "wer": 0.2907801418439716,
+      "exact_matches": 35,
+      "exact_match_rate": 0.5833333333333334,
+      "mean_edit_distance": 1.7
+    },
+    {
+      "font_file": "ShareTech-Regular.ttf",
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.10308370044052863,
+      "wer": 0.2695035460992908,
+      "exact_matches": 39,
+      "exact_match_rate": 0.65,
+      "mean_edit_distance": 1.95
+    }
+  ],
+  "privacy": "No reference or prediction strings are stored."
+}
