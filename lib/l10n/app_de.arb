@@ -35,6 +35,7 @@
         }
     },
     "searchHeadline": "Suche nach Patienten, Terminen oder Nachrichten",
+    "searchChats": "Suche nach Chats...",
     "roomWithNumber": "Zimmer {roomNumber}",
     "@roomWithNumber": {
         "placeholders": {
@@ -70,6 +71,7 @@
     "patients": "Patienten",
     "schedule": "Zeitplan",
     "messaging": "Nachrichten",
+    "messages": "Nachrichten",
     "collapse": "Einklappen",
     "expand": "Ausklappen",
     "priorityPatients": "Dringende Patienten",
@@ -127,5 +129,7 @@
     "online": "Online",
     "offline": "Offline",
     "showPassword": "Passwort anzeigen",
-    "hidePassword": "Passwort ausblenden"
+    "hidePassword": "Passwort ausblenden",
+    "teamChannels": "Teamchats",
+    "directMessages": "Direktnachrichten"
 }

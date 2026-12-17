@@ -35,6 +35,7 @@
         }
     },
     "searchHeadline": "Search for patients, schedules, or messages",
+    "searchChats": "Search chats...",
     "roomWithNumber": "Room {roomNumber}",
     "@roomWithNumber": {
         "placeholders": {
@@ -70,6 +71,7 @@
     "patients": "Patients",
     "schedule": "Schedule",
     "messaging": "Messaging",
+    "messages": "Messages",
     "collapse": "Collapse",
     "expand": "Expand",
     "priorityPatients": "Priority Patients",
@@ -127,5 +129,7 @@
     "online": "Online",
     "offline": "Offline",
     "showPassword": "Show Password",
-    "hidePassword": "Hide Password"
+    "hidePassword": "Hide Password",
+    "teamChannels": "Team Channels",
+    "directMessages": "Direct Messages"
 }

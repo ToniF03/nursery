@@ -4,12 +4,15 @@ class HorizontalFadeScrollViewer extends StatefulWidget {
   final List<Widget> children;
   final double fadeWidth; // Width ratio of the fade effect (0.15 = 15%)
   final double fadeRampDistance; // Scroll distance in pixels to smoothly fade in/out
+  final EdgeInsetsGeometry
+  padding; // Optional padding for the scrollable content
 
   const HorizontalFadeScrollViewer({
     super.key,
     required this.children,
     this.fadeWidth = 0.15,
     this.fadeRampDistance = 40.0,
+    this.padding = EdgeInsets.zero,
   });
 
   @override
@@ -106,7 +109,7 @@ class _HorizontalFadeScrollViewerState extends State<HorizontalFadeScrollViewer>
           physics: const BouncingScrollPhysics(
             parent: AlwaysScrollableScrollPhysics(),
           ),
-          child: Row(children: widget.children),
+          child: Padding(padding: widget.padding, child: Row(children: widget.children)),
         ),
       ),
     );

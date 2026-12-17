@@ -9,10 +9,12 @@ class MainDrawer extends StatefulWidget {
     super.key,
     required this.onSelectedMobileIndex,
     required this.onDashboardTap,
+    required this.onMessagingTap,
   });
 
   final ValueChanged<int> onSelectedMobileIndex;
   final VoidCallback onDashboardTap;
+  final VoidCallback onMessagingTap;
 
   @override
   State<MainDrawer> createState() => MainDrawerState();
@@ -111,10 +113,7 @@ class MainDrawerState extends State<MainDrawer> {
                       pillText: '0',
                       onTap: () {
                         widget.onSelectedMobileIndex(3);
-                        showDialog(
-                          context: context,
-                          builder: (context) => const NotImplementedDialog(),
-                        );
+                        widget.onMessagingTap();
                       },
                     ),
                   ],

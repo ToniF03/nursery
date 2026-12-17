@@ -54,6 +54,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get searchHeadline => 'Search for patients, schedules, or messages';
 
   @override
+  String get searchChats => 'Search chats...';
+
+  @override
   String roomWithNumber(String roomNumber) {
     return 'Room $roomNumber';
   }
@@ -138,6 +141,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get messaging => 'Messaging';
+
+  @override
+  String get messages => 'Messages';
 
   @override
   String get collapse => 'Collapse';
@@ -312,4 +318,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hidePassword => 'Hide Password';
+
+  @override
+  String get teamChannels => 'Team Channels';
+
+  @override
+  String get directMessages => 'Direct Messages';
 }

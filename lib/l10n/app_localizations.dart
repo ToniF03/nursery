@@ -170,6 +170,12 @@ abstract class AppLocalizations {
   /// **'Search for patients, schedules, or messages'**
   String get searchHeadline;
 
+  /// No description provided for @searchChats.
+  ///
+  /// In en, this message translates to:
+  /// **'Search chats...'**
+  String get searchChats;
+
   /// No description provided for @roomWithNumber.
   ///
   /// In en, this message translates to:
@@ -337,6 +343,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Messaging'**
   String get messaging;
+
+  /// No description provided for @messages.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get messages;
 
   /// No description provided for @collapse.
   ///
@@ -685,6 +697,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hide Password'**
   String get hidePassword;
+
+  /// No description provided for @teamChannels.
+  ///
+  /// In en, this message translates to:
+  /// **'Team Channels'**
+  String get teamChannels;
+
+  /// No description provided for @directMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct Messages'**
+  String get directMessages;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -116,7 +116,7 @@ class _VerticalFadeScrollViewerState extends State<VerticalFadeScrollViewer> {
           physics: const BouncingScrollPhysics(
             parent: AlwaysScrollableScrollPhysics(),
           ),
-          child: Column(children: widget.children),
+          child: Padding(padding: widget.padding, child: Column(children: widget.children)),
         ),
       ),
     );

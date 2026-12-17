@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:nursery/data/demo_data_generator.dart';
-import 'package:nursery/widgets/horizontal_fade_list.dart';
+import 'package:nursery/widgets/horizontal_fade_scroll_viewer.dart';
 import 'package:nursery/widgets/not_implemented_dialog.dart';
 import 'package:nursery/widgets/staff_card.dart';
 
@@ -9,7 +9,7 @@ class DashboardActiveStaffSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return HorizontalFadeList(
+    return HorizontalFadeScrollViewer(
       children: [
         for (final employee in DemoDataGenerator.instance.employees())
           StaffCard(

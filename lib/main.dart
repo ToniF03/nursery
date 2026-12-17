@@ -5,7 +5,10 @@ import 'package:nursery/core/app_locale.dart';
 import 'package:nursery/core/auth_gate.dart';
 import 'package:nursery/core/database_service.dart';
 import 'package:nursery/l10n/app_localizations.dart';
+import 'package:nursery/screens/messaging/messaging_desktop.dart';
+import 'package:nursery/screens/messaging/messaging_sidebar.dart';
 import 'package:nursery/widgets/main/main_drawer.dart';
+import 'package:nursery/widgets/not_implemented_dialog.dart';
 
 Future<void> main() async {
   await DatabaseService.instance.initialize();
@@ -131,6 +134,22 @@ class _NurseryHomePageState extends State<NurseryHomePage> {
                       (route) => route.isFirst,
                     );
                   },
+                  onMessagingTap: () {
+                    if (isDesktop) {
+                      _contentNavigatorKey.currentState!.push(
+                        MaterialPageRoute<void>(
+                          builder: (context) => const MessagingDesktop(),
+                        ),
+                      );
+                    }
+                    else {
+                      _contentNavigatorKey.currentState!.push(
+                        MaterialPageRoute<void>(
+                          builder: (context) => const MessagingSidebar(),
+                        ),
+                      );
+                    }
+                  },
                 ),
 
               Expanded(
@@ -163,6 +182,42 @@ class _NurseryHomePageState extends State<NurseryHomePage> {
                     setState(() {
                       _selectedMobileIndex = index;
                     });
+
+                    switch (index) {
+                      case 0:
+                        _contentNavigatorKey.currentState!.popUntil(
+                          (route) => route.isFirst,
+                        );
+                        break;
+                      case 1:
+                        showDialog(
+                          context: context,
+                          builder: (context) => const NotImplementedDialog(),
+                        );
+                        break;
+                      case 2:
+                        showDialog(
+                          context: context,
+                          builder: (context) => const NotImplementedDialog(),
+                        );
+                        break;
+                      case 3:
+                        if (isDesktop) {
+                          _contentNavigatorKey.currentState!.push(
+                            MaterialPageRoute<void>(
+                              builder: (context) => const MessagingDesktop(),
+                            ),
+                          );
+                        }
+                        else {
+                          _contentNavigatorKey.currentState!.push(
+                            MaterialPageRoute<void>(
+                              builder: (context) => const MessagingSidebar(),
+                            ),
+                          );
+                        }
+                        break;
+                    }
                   },
                   items: [
                     BottomNavigationBarItem(
