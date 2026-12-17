@@ -1,0 +1,664 @@
+{
+  "method": "Re-render source_data with each candidate font and compare to stored page image",
+  "selection": "test split documents",
+  "documents_audited": 4,
+  "fonts_tested": 18,
+  "results": [
+    {
+      "document_id": "6b3c8f234e5345e8811904fd27c146a2",
+      "image": "classic_0002_6b3c8f23.png",
+      "layout": "classic",
+      "source_dimensions": [
+        1240,
+        1754
+      ],
+      "best_font_match": {
+        "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+        "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+        "shape_match": true,
+        "exact_pixel_match": true,
+        "mae": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "font_candidates": [
+        {
+          "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": true,
+          "mae": 0.0,
+          "changed_pixel_fraction": 0.0
+        },
+        {
+          "font_file": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Italic | Open Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 1.0719836993170755,
+          "changed_pixel_fraction": 0.014502335675138853
+        },
+        {
+          "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Regular | Open Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.0965823126249066,
+          "changed_pixel_fraction": 0.01837367123993085
+        },
+        {
+          "font_file": "Quicksand-VariableFont_wght.ttf",
+          "font_metadata": "Quicksand Light | Regular | Quicksand Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.1218525091649196,
+          "changed_pixel_fraction": 0.01773457902674072
+        },
+        {
+          "font_file": "NotoSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Regular | Noto Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.135524331481958,
+          "changed_pixel_fraction": 0.018522639496818333
+        },
+        {
+          "font_file": "Ubuntu-LightItalic.ttf",
+          "font_metadata": "Ubuntu Light | Italic | Ubuntu Light Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.2582818381334215,
+          "changed_pixel_fraction": 0.019141961231470925
+        },
+        {
+          "font_file": "Ubuntu-Light.ttf",
+          "font_metadata": "Ubuntu Light | Regular | Ubuntu Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.267052727406481,
+          "changed_pixel_fraction": 0.019106558281531613
+        },
+        {
+          "font_file": "RobotoMono-Italic-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Italic | Roboto Mono Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.366577622883486,
+          "changed_pixel_fraction": 0.020102438665538677
+        },
+        {
+          "font_file": "Ubuntu-Italic.ttf",
+          "font_metadata": "Ubuntu | Italic | Ubuntu Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.478561291548657,
+          "changed_pixel_fraction": 0.020088185529848826
+        },
+        {
+          "font_file": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Italic | Google Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.494563884699795,
+          "changed_pixel_fraction": 0.020456927943502408
+        },
+        {
+          "font_file": "RobotoMono-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Regular | Roboto Mono Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.506651769840978,
+          "changed_pixel_fraction": 0.020598079964689004
+        },
+        {
+          "font_file": "Ubuntu-Regular.ttf",
+          "font_metadata": "Ubuntu | Regular | Ubuntu Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5073593690611933,
+          "changed_pixel_fraction": 0.020077150844153457
+        },
+        {
+          "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Regular | Google Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5203268106080112,
+          "changed_pixel_fraction": 0.020338764850847832
+        },
+        {
+          "font_file": "ShareTech-Regular.ttf",
+          "font_metadata": "Share Tech | Regular | Share Tech Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5762764985716213,
+          "changed_pixel_fraction": 0.01990381432302203
+        },
+        {
+          "font_file": "Ubuntu-MediumItalic.ttf",
+          "font_metadata": "Ubuntu Medium | Italic | Ubuntu Medium Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.854096627064406,
+          "changed_pixel_fraction": 0.021469360356052524
+        },
+        {
+          "font_file": "Ubuntu-Medium.ttf",
+          "font_metadata": "Ubuntu Medium | Regular | Ubuntu Medium",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.861649562903839,
+          "changed_pixel_fraction": 0.02123165483503145
+        },
+        {
+          "font_file": "Ubuntu-BoldItalic.ttf",
+          "font_metadata": "Ubuntu | Bold Italic | Ubuntu Bold Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.1293441411949336,
+          "changed_pixel_fraction": 0.022751223010997905
+        },
+        {
+          "font_file": "Ubuntu-Bold.ttf",
+          "font_metadata": "Ubuntu | Bold | Ubuntu Bold",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.1414730998884273,
+          "changed_pixel_fraction": 0.022725935189612682
+        }
+      ],
+      "errors": []
+    },
+    {
+      "document_id": "2f1394444e1a474bb2e4493b5a435695",
+      "image": "overview_0003_2f139444.png",
+      "layout": "overview",
+      "source_dimensions": [
+        1240,
+        1754
+      ],
+      "best_font_match": {
+        "font_file": "Ubuntu-Italic.ttf",
+        "font_metadata": "Ubuntu | Italic | Ubuntu Italic",
+        "shape_match": true,
+        "exact_pixel_match": true,
+        "mae": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "font_candidates": [
+        {
+          "font_file": "Ubuntu-Italic.ttf",
+          "font_metadata": "Ubuntu | Italic | Ubuntu Italic",
+          "shape_match": true,
+          "exact_pixel_match": true,
+          "mae": 0.0,
+          "changed_pixel_fraction": 0.0
+        },
+        {
+          "font_file": "Ubuntu-LightItalic.ttf",
+          "font_metadata": "Ubuntu Light | Italic | Ubuntu Light Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.679122681183409,
+          "changed_pixel_fraction": 0.03229254790892706
+        },
+        {
+          "font_file": "Ubuntu-Regular.ttf",
+          "font_metadata": "Ubuntu | Regular | Ubuntu Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.8010820122362405,
+          "changed_pixel_fraction": 0.03267416412255857
+        },
+        {
+          "font_file": "Ubuntu-Light.ttf",
+          "font_metadata": "Ubuntu Light | Regular | Ubuntu Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.8119718676818577,
+          "changed_pixel_fraction": 0.032150476330599184
+        },
+        {
+          "font_file": "Quicksand-VariableFont_wght.ttf",
+          "font_metadata": "Quicksand Light | Regular | Quicksand Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.9296491276467918,
+          "changed_pixel_fraction": 0.03205898039504175
+        },
+        {
+          "font_file": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Italic | Google Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.174705128676696,
+          "changed_pixel_fraction": 0.035760657667267444
+        },
+        {
+          "font_file": "Ubuntu-MediumItalic.ttf",
+          "font_metadata": "Ubuntu Medium | Italic | Ubuntu Medium Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.451524165961673,
+          "changed_pixel_fraction": 0.035570309339022325
+        },
+        {
+          "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Regular | Google Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.526937506896679,
+          "changed_pixel_fraction": 0.036393312980468606
+        },
+        {
+          "font_file": "ShareTech-Regular.ttf",
+          "font_metadata": "Share Tech | Regular | Share Tech Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.549374701143929,
+          "changed_pixel_fraction": 0.035361110089380955
+        },
+        {
+          "font_file": "Ubuntu-Medium.ttf",
+          "font_metadata": "Ubuntu Medium | Regular | Ubuntu Medium",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.5684792670516545,
+          "changed_pixel_fraction": 0.035287085739507854
+        },
+        {
+          "font_file": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Italic | Open Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.983908209806158,
+          "changed_pixel_fraction": 0.03917727222569611
+        },
+        {
+          "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.14114221257709,
+          "changed_pixel_fraction": 0.03995291867436643
+        },
+        {
+          "font_file": "Ubuntu-Bold.ttf",
+          "font_metadata": "Ubuntu | Bold | Ubuntu Bold",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.177110536898763,
+          "changed_pixel_fraction": 0.03890186486188252
+        },
+        {
+          "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Regular | Open Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.202886949645051,
+          "changed_pixel_fraction": 0.040062805752749474
+        },
+        {
+          "font_file": "Ubuntu-BoldItalic.ttf",
+          "font_metadata": "Ubuntu | Bold Italic | Ubuntu Bold Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.202944575225905,
+          "changed_pixel_fraction": 0.039066925368742414
+        },
+        {
+          "font_file": "NotoSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Regular | Noto Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.507635082944054,
+          "changed_pixel_fraction": 0.04064120719461507
+        },
+        {
+          "font_file": "RobotoMono-Italic-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Italic | Roboto Mono Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.533960777822734,
+          "changed_pixel_fraction": 0.04203433626365542
+        },
+        {
+          "font_file": "RobotoMono-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Regular | Roboto Mono Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 5.709004763305992,
+          "changed_pixel_fraction": 0.04174191709272814
+        }
+      ],
+      "errors": []
+    },
+    {
+      "document_id": "06f8edf508f8416f8fccb341213be4aa",
+      "image": "structured_medication_plan_0004_06f8edf5.png",
+      "layout": "structured_medication_plan",
+      "source_dimensions": [
+        1240,
+        1754
+      ],
+      "best_font_match": {
+        "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+        "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+        "shape_match": true,
+        "exact_pixel_match": true,
+        "mae": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "font_candidates": [
+        {
+          "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": true,
+          "mae": 0.0,
+          "changed_pixel_fraction": 0.0
+        },
+        {
+          "font_file": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Italic | Open Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 1.7149070940768258,
+          "changed_pixel_fraction": 0.021083146356714606
+        },
+        {
+          "font_file": "Quicksand-VariableFont_wght.ttf",
+          "font_metadata": "Quicksand Light | Regular | Quicksand Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.752598515221736,
+          "changed_pixel_fraction": 0.024208261301357267
+        },
+        {
+          "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Regular | Open Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.7533384522014197,
+          "changed_pixel_fraction": 0.024857928421672122
+        },
+        {
+          "font_file": "NotoSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Regular | Noto Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.8673354912274247,
+          "changed_pixel_fraction": 0.025185290763968072
+        },
+        {
+          "font_file": "Ubuntu-LightItalic.ttf",
+          "font_metadata": "Ubuntu Light | Italic | Ubuntu Light Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.898895611873322,
+          "changed_pixel_fraction": 0.025455640563504616
+        },
+        {
+          "font_file": "Ubuntu-Light.ttf",
+          "font_metadata": "Ubuntu Light | Regular | Ubuntu Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.0175051495199914,
+          "changed_pixel_fraction": 0.025572424320447273
+        },
+        {
+          "font_file": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Italic | Google Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.227290463579407,
+          "changed_pixel_fraction": 0.027522345238533124
+        },
+        {
+          "font_file": "RobotoMono-Italic-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Italic | Roboto Mono Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.24085531074901,
+          "changed_pixel_fraction": 0.02802488321624306
+        },
+        {
+          "font_file": "Ubuntu-Italic.ttf",
+          "font_metadata": "Ubuntu | Italic | Ubuntu Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.2522630301246918,
+          "changed_pixel_fraction": 0.026983484753742598
+        },
+        {
+          "font_file": "Ubuntu-Regular.ttf",
+          "font_metadata": "Ubuntu | Regular | Ubuntu Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.292607680141244,
+          "changed_pixel_fraction": 0.027054290653621214
+        },
+        {
+          "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Regular | Google Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.3650618861956083,
+          "changed_pixel_fraction": 0.027756372530989077
+        },
+        {
+          "font_file": "RobotoMono-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Regular | Roboto Mono Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.387613258787901,
+          "changed_pixel_fraction": 0.02810074668039872
+        },
+        {
+          "font_file": "ShareTech-Regular.ttf",
+          "font_metadata": "Share Tech | Regular | Share Tech Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.4103307647037187,
+          "changed_pixel_fraction": 0.02750395409570751
+        },
+        {
+          "font_file": "Ubuntu-MediumItalic.ttf",
+          "font_metadata": "Ubuntu Medium | Italic | Ubuntu Medium Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.7039429077622885,
+          "changed_pixel_fraction": 0.028844208629124214
+        },
+        {
+          "font_file": "Ubuntu-Medium.ttf",
+          "font_metadata": "Ubuntu Medium | Regular | Ubuntu Medium",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.7113974509876044,
+          "changed_pixel_fraction": 0.028372016037076543
+        },
+        {
+          "font_file": "Ubuntu-BoldItalic.ttf",
+          "font_metadata": "Ubuntu | Bold Italic | Ubuntu Bold Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.095626126457498,
+          "changed_pixel_fraction": 0.03087505057564277
+        },
+        {
+          "font_file": "Ubuntu-Bold.ttf",
+          "font_metadata": "Ubuntu | Bold | Ubuntu Bold",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 4.101331518740574,
+          "changed_pixel_fraction": 0.030778956854378932
+        }
+      ],
+      "errors": []
+    },
+    {
+      "document_id": "7695bcec03a241ca950711e9bab03890",
+      "image": "structured_medication_plan_0007_7695bcec.png",
+      "layout": "structured_medication_plan",
+      "source_dimensions": [
+        1240,
+        1754
+      ],
+      "best_font_match": {
+        "font_file": "Quicksand-VariableFont_wght.ttf",
+        "font_metadata": "Quicksand Light | Regular | Quicksand Light",
+        "shape_match": true,
+        "exact_pixel_match": true,
+        "mae": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "font_candidates": [
+        {
+          "font_file": "Quicksand-VariableFont_wght.ttf",
+          "font_metadata": "Quicksand Light | Regular | Quicksand Light",
+          "shape_match": true,
+          "exact_pixel_match": true,
+          "mae": 0.0,
+          "changed_pixel_fraction": 0.0
+        },
+        {
+          "font_file": "Ubuntu-Light.ttf",
+          "font_metadata": "Ubuntu Light | Regular | Ubuntu Light",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.0215245337845293,
+          "changed_pixel_fraction": 0.019140122117188362
+        },
+        {
+          "font_file": "Ubuntu-LightItalic.ttf",
+          "font_metadata": "Ubuntu Light | Italic | Ubuntu Light Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.0807371170044506,
+          "changed_pixel_fraction": 0.02003393165851326
+        },
+        {
+          "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Regular | Google Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.236936311472395,
+          "changed_pixel_fraction": 0.02100038621399934
+        },
+        {
+          "font_file": "GoogleSans-Italic-VariableFont_GRAD,opsz,wght.ttf",
+          "font_metadata": "Google Sans | Italic | Google Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.2904151493973837,
+          "changed_pixel_fraction": 0.021502924191709273
+        },
+        {
+          "font_file": "Ubuntu-Regular.ttf",
+          "font_metadata": "Ubuntu | Regular | Ubuntu Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.451604933730582,
+          "changed_pixel_fraction": 0.02124176996358554
+        },
+        {
+          "font_file": "Ubuntu-Italic.ttf",
+          "font_metadata": "Ubuntu | Italic | Ubuntu Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.4857287796863696,
+          "changed_pixel_fraction": 0.021564074741604444
+        },
+        {
+          "font_file": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Italic | Open Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5120750113412047,
+          "changed_pixel_fraction": 0.022416044433001065
+        },
+        {
+          "font_file": "ShareTech-Regular.ttf",
+          "font_metadata": "Share Tech | Regular | Share Tech Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5267672355660182,
+          "changed_pixel_fraction": 0.021455566998933313
+        },
+        {
+          "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Open Sans | Regular | Open Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.5304396402692464,
+          "changed_pixel_fraction": 0.022124085040644427
+        },
+        {
+          "font_file": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Italic | Noto Sans Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.603962218462255,
+          "changed_pixel_fraction": 0.02274754478243278
+        },
+        {
+          "font_file": "NotoSans-VariableFont_wdth,wght.ttf",
+          "font_metadata": "Noto Sans | Regular | Noto Sans Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.6881826179178776,
+          "changed_pixel_fraction": 0.022799959539485784
+        },
+        {
+          "font_file": "RobotoMono-Italic-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Italic | Roboto Mono Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.8230841026961415,
+          "changed_pixel_fraction": 0.024196766837091255
+        },
+        {
+          "font_file": "RobotoMono-VariableFont_wght.ttf",
+          "font_metadata": "Roboto Mono | Regular | Roboto Mono Regular",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.8852486175990975,
+          "changed_pixel_fraction": 0.024108489351528303
+        },
+        {
+          "font_file": "Ubuntu-MediumItalic.ttf",
+          "font_metadata": "Ubuntu Medium | Italic | Ubuntu Medium Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.923565184340555,
+          "changed_pixel_fraction": 0.023200426674513556
+        },
+        {
+          "font_file": "Ubuntu-Medium.ttf",
+          "font_metadata": "Ubuntu Medium | Regular | Ubuntu Medium",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 2.983538241316315,
+          "changed_pixel_fraction": 0.022823408246588444
+        },
+        {
+          "font_file": "Ubuntu-BoldItalic.ttf",
+          "font_metadata": "Ubuntu | Bold Italic | Ubuntu Bold Italic",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.4738689447162248,
+          "changed_pixel_fraction": 0.02576139331298047
+        },
+        {
+          "font_file": "Ubuntu-Bold.ttf",
+          "font_metadata": "Ubuntu | Bold | Ubuntu Bold",
+          "shape_match": true,
+          "exact_pixel_match": false,
+          "mae": 3.520061058594181,
+          "changed_pixel_fraction": 0.02576093353440983
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
