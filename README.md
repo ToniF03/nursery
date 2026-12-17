@@ -1,12 +1,12 @@
 ![nursery logo title](./assets/images/title.svg)
 
 ![](./assets/images/subtitle.svg)
-![Flutter Tests](https://github.com/<OWNER>/<REPO>/actions/workflows/flutter_tests.yml/badge.svg)
 
 ---
 
 # Nursing Professional Management System
 [![style: lint](https://img.shields.io/badge/style-lint-4BC0F5.svg)](https://pub.dev/packages/lint)
+[![Flutter Tests](https://github.com/ToniF03/nursery/actions/workflows/flutter_tests.yml/badge.svg)](https://github.com/ToniF03/nursery/actions/workflows/flutter_tests.yml)
 
 A modern, cross-platform Flutter application designed for healthcare professionals to efficiently manage their daily nursing duties and improve patient care coordination.
 
