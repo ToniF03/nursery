@@ -13,7 +13,9 @@ from ml.ocr.config.charset import (
     BLANK_ID,
     ID_TO_CHAR,
     NUM_CLASSES,
+    CHARACTERS,
 )
+
 from ml.ocr.data_loader import (
     OCRDataset,
     collate_ocr_batch,
@@ -36,16 +38,15 @@ RENDERED_DIR = (
     / "rendered"
 )
 
-LABELS_PATH = RENDERED_DIR / "validation.jsonl"
+LABELS_PATH = RENDERED_DIR / "test.jsonl"
 
 CHECKPOINT_PATH = (
     ROOT_DIR
     / "ml"
     / "ocr"
     / "checkpoints"
-    / "v3_3_2"
-    / "normalization_ab"
-    / "layer_norm"
+    / "v3_3_3"
+    / "final_training"
     / "best_model.pt"
 )
 
@@ -54,8 +55,8 @@ OUTPUT_DIR = (
     / "ml"
     / "ocr"
     / "results"
-    / "v3_3_2"
-    / "test_evaluation_layer_norm"
+    / "v3_3_3"
+    / "synthetic_test"
 )
 
 BATCH_SIZE = 16
@@ -456,6 +457,19 @@ def load_model(device):
         map_location=device,
         weights_only=False,
     )
+    
+    checkpoint_characters = checkpoint.get("characters")
+
+    if checkpoint_characters is not None:
+        if checkpoint_characters != CHARACTERS:
+            raise ValueError(
+                "Checkpoint charset does not match current charset!"
+            )
+
+    if checkpoint.get("num_classes", NUM_CLASSES) != NUM_CLASSES:
+        raise ValueError(
+            "Checkpoint class count does not match current model!"
+        )
 
     if "model_state_dict" not in checkpoint:
         raise KeyError(

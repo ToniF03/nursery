@@ -1,0 +1,33 @@
+{
+  "unknown": {
+    "samples": 1581,
+    "exact_matches": 1558,
+    "exact_match_accuracy": 0.9854522454142948,
+    "reference_characters": 100555,
+    "character_errors": 23,
+    "cer": 0.00022873054547262693,
+    "substitutions": 3,
+    "insertions": 3,
+    "deletions": 17,
+    "blank_steps": 176336,
+    "total_steps": 324661,
+    "blank_ratio": 0.5431388432857658,
+    "confusions": [
+      {
+        "reference": "3",
+        "prediction": "9",
+        "count": 1
+      },
+      {
+        "reference": "/",
+        "prediction": "l",
+        "count": 1
+      },
+      {
+        "reference": "v",
+        "prediction": "x",
+        "count": 1
+      }
+    ]
+  }
+}

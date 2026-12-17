@@ -1,0 +1,509 @@
+{
+  "classic": {
+    "samples": 53,
+    "exact_matches": 0,
+    "exact_match_accuracy": 0.0,
+    "reference_characters": 505,
+    "character_errors": 424,
+    "cer": 0.8396039603960396,
+    "reference_words": 78,
+    "word_errors": 82,
+    "wer": 1.0512820512820513,
+    "substitutions": 290,
+    "insertions": 97,
+    "deletions": 37,
+    "blank_steps": 2676,
+    "total_steps": 3378,
+    "blank_ratio": 0.7921847246891652,
+    "confusions": [
+      {
+        "reference": "0",
+        "prediction": ")",
+        "count": 10
+      },
+      {
+        "reference": "e",
+        "prediction": "p",
+        "count": 6
+      },
+      {
+        "reference": "i",
+        "prediction": "l",
+        "count": 6
+      },
+      {
+        "reference": "e",
+        "prediction": "6",
+        "count": 6
+      },
+      {
+        "reference": "l",
+        "prediction": "/",
+        "count": 5
+      },
+      {
+        "reference": "t",
+        "prediction": "r",
+        "count": 5
+      },
+      {
+        "reference": "0",
+        "prediction": "/",
+        "count": 5
+      },
+      {
+        "reference": "g",
+        "prediction": "0",
+        "count": 5
+      },
+      {
+        "reference": "m",
+        "prediction": "1",
+        "count": 5
+      },
+      {
+        "reference": "N",
+        "prediction": "/",
+        "count": 5
+      },
+      {
+        "reference": "a",
+        "prediction": "r",
+        "count": 4
+      },
+      {
+        "reference": "u",
+        "prediction": "l",
+        "count": 4
+      },
+      {
+        "reference": ".",
+        "prediction": ",",
+        "count": 4
+      },
+      {
+        "reference": "n",
+        "prediction": ")",
+        "count": 4
+      },
+      {
+        "reference": "n",
+        "prediction": "h",
+        "count": 4
+      },
+      {
+        "reference": "c",
+        "prediction": "r",
+        "count": 4
+      },
+      {
+        "reference": "o",
+        "prediction": "0",
+        "count": 4
+      },
+      {
+        "reference": "e",
+        "prediction": "g",
+        "count": 3
+      },
+      {
+        "reference": "I",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "s",
+        "prediction": "g",
+        "count": 3
+      },
+      {
+        "reference": "o",
+        "prediction": "n",
+        "count": 3
+      },
+      {
+        "reference": "m",
+        "prediction": "h",
+        "count": 3
+      },
+      {
+        "reference": "t",
+        "prediction": "l",
+        "count": 3
+      },
+      {
+        "reference": "E",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "T",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "a",
+        "prediction": "/",
+        "count": 2
+      },
+      {
+        "reference": "M",
+        "prediction": "/",
+        "count": 2
+      },
+      {
+        "reference": ":",
+        "prediction": ")",
+        "count": 2
+      },
+      {
+        "reference": "t",
+        "prediction": "n",
+        "count": 2
+      },
+      {
+        "reference": "d",
+        "prediction": "g",
+        "count": 2
+      }
+    ]
+  },
+  "overview": {
+    "samples": 45,
+    "exact_matches": 5,
+    "exact_match_accuracy": 0.1111111111111111,
+    "reference_characters": 985,
+    "character_errors": 284,
+    "cer": 0.2883248730964467,
+    "reference_words": 143,
+    "word_errors": 70,
+    "wer": 0.48951048951048953,
+    "substitutions": 194,
+    "insertions": 50,
+    "deletions": 40,
+    "blank_steps": 3956,
+    "total_steps": 5443,
+    "blank_ratio": 0.7268050707330517,
+    "confusions": [
+      {
+        "reference": "e",
+        "prediction": "f",
+        "count": 8
+      },
+      {
+        "reference": "g",
+        "prediction": "d",
+        "count": 7
+      },
+      {
+        "reference": "S",
+        "prediction": "Ö",
+        "count": 7
+      },
+      {
+        "reference": "i",
+        "prediction": "C",
+        "count": 7
+      },
+      {
+        "reference": "s",
+        "prediction": "/",
+        "count": 7
+      },
+      {
+        "reference": ":",
+        "prediction": "l",
+        "count": 6
+      },
+      {
+        "reference": "t",
+        "prediction": "g",
+        "count": 5
+      },
+      {
+        "reference": "I",
+        "prediction": "/",
+        "count": 5
+      },
+      {
+        "reference": "c",
+        "prediction": "r",
+        "count": 4
+      },
+      {
+        "reference": "N",
+        "prediction": "l",
+        "count": 3
+      },
+      {
+        "reference": ":",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "i",
+        "prediction": "g",
+        "count": 3
+      },
+      {
+        "reference": "t",
+        "prediction": "h",
+        "count": 3
+      },
+      {
+        "reference": "i",
+        "prediction": "f",
+        "count": 3
+      },
+      {
+        "reference": "b",
+        "prediction": "0",
+        "count": 3
+      },
+      {
+        "reference": "N",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "E",
+        "prediction": "/",
+        "count": 3
+      },
+      {
+        "reference": "0",
+        "prediction": ",",
+        "count": 2
+      },
+      {
+        "reference": "u",
+        "prediction": "h",
+        "count": 2
+      },
+      {
+        "reference": "a",
+        "prediction": "g",
+        "count": 2
+      },
+      {
+        "reference": "2",
+        "prediction": "9",
+        "count": 2
+      },
+      {
+        "reference": "e",
+        "prediction": "g",
+        "count": 2
+      },
+      {
+        "reference": "n",
+        "prediction": "h",
+        "count": 2
+      },
+      {
+        "reference": "2",
+        "prediction": "/",
+        "count": 2
+      },
+      {
+        "reference": "l",
+        "prediction": "/",
+        "count": 2
+      },
+      {
+        "reference": "e",
+        "prediction": "r",
+        "count": 2
+      },
+      {
+        "reference": "i",
+        "prediction": "/",
+        "count": 2
+      },
+      {
+        "reference": "r",
+        "prediction": "f",
+        "count": 2
+      },
+      {
+        "reference": "a",
+        "prediction": "o",
+        "count": 2
+      },
+      {
+        "reference": "e",
+        "prediction": "p",
+        "count": 2
+      }
+    ]
+  },
+  "structured_medication_plan": {
+    "samples": 138,
+    "exact_matches": 1,
+    "exact_match_accuracy": 0.007246376811594203,
+    "reference_characters": 1765,
+    "character_errors": 1499,
+    "cer": 0.8492917847025496,
+    "reference_words": 253,
+    "word_errors": 278,
+    "wer": 1.098814229249012,
+    "substitutions": 1036,
+    "insertions": 318,
+    "deletions": 145,
+    "blank_steps": 8221,
+    "total_steps": 10601,
+    "blank_ratio": 0.7754928780303745,
+    "confusions": [
+      {
+        "reference": "a",
+        "prediction": "l",
+        "count": 23
+      },
+      {
+        "reference": "e",
+        "prediction": "i",
+        "count": 22
+      },
+      {
+        "reference": "e",
+        "prediction": ")",
+        "count": 16
+      },
+      {
+        "reference": "r",
+        "prediction": "i",
+        "count": 16
+      },
+      {
+        "reference": "o",
+        "prediction": "i",
+        "count": 16
+      },
+      {
+        "reference": "b",
+        "prediction": ")",
+        "count": 15
+      },
+      {
+        "reference": "n",
+        "prediction": "l",
+        "count": 15
+      },
+      {
+        "reference": "e",
+        "prediction": "l",
+        "count": 14
+      },
+      {
+        "reference": "u",
+        "prediction": "l",
+        "count": 13
+      },
+      {
+        "reference": "h",
+        "prediction": "l",
+        "count": 13
+      },
+      {
+        "reference": "n",
+        "prediction": "i",
+        "count": 13
+      },
+      {
+        "reference": "t",
+        "prediction": "l",
+        "count": 12
+      },
+      {
+        "reference": "t",
+        "prediction": "1",
+        "count": 11
+      },
+      {
+        "reference": "1",
+        "prediction": ")",
+        "count": 11
+      },
+      {
+        "reference": "l",
+        "prediction": ")",
+        "count": 11
+      },
+      {
+        "reference": "g",
+        "prediction": ")",
+        "count": 11
+      },
+      {
+        "reference": "r",
+        "prediction": "l",
+        "count": 10
+      },
+      {
+        "reference": "d",
+        "prediction": "l",
+        "count": 10
+      },
+      {
+        "reference": "m",
+        "prediction": "i",
+        "count": 10
+      },
+      {
+        "reference": "m",
+        "prediction": "l",
+        "count": 9
+      },
+      {
+        "reference": "e",
+        "prediction": "p",
+        "count": 9
+      },
+      {
+        "reference": "a",
+        "prediction": "i",
+        "count": 9
+      },
+      {
+        "reference": "a",
+        "prediction": "r",
+        "count": 8
+      },
+      {
+        "reference": "i",
+        "prediction": "l",
+        "count": 8
+      },
+      {
+        "reference": "b",
+        "prediction": "l",
+        "count": 8
+      },
+      {
+        "reference": "e",
+        "prediction": "t",
+        "count": 8
+      },
+      {
+        "reference": " ",
+        "prediction": "l",
+        "count": 8
+      },
+      {
+        "reference": "n",
+        "prediction": ")",
+        "count": 7
+      },
+      {
+        "reference": "0",
+        "prediction": "/",
+        "count": 7
+      },
+      {
+        "reference": "t",
+        "prediction": "i",
+        "count": 7
+      }
+    ]
+  }
+}
