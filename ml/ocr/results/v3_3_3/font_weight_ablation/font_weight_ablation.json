@@ -1,0 +1,121 @@
+{
+  "experiment": "font_weight_ablation",
+  "checkpoint": "C:\\Users\\ToniFey\\Documents\\Projects\\nursery\\ml\\ocr\\checkpoints\\v3_3_3\\final_training\\best_model.pt",
+  "checkpoint_step": 15660,
+  "device": "cpu",
+  "font_size": 24,
+  "target_height": 32,
+  "image_height": 64,
+  "ink": 25,
+  "background": 255,
+  "text_selection": {
+    "candidate_unique_texts": 60,
+    "common_supported_texts": 60,
+    "dropped_for_font_coverage": 0,
+    "font_files": 3
+  },
+  "text_samples": 60,
+  "variants_tested": 9,
+  "results": [
+    {
+      "variant": "Quicksand-VariableFont_wght__wght_400",
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "weight": 400,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05638766519823789,
+      "wer": 0.23404255319148937,
+      "exact_matches": 42,
+      "exact_match_rate": 0.7
+    },
+    {
+      "variant": "OpenSans-VariableFont_wdth,wght__wght_400",
+      "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+      "weight": 400,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05726872246696035,
+      "wer": 0.2624113475177305,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333
+    },
+    {
+      "variant": "GoogleSans-VariableFont_GRAD,opsz,wght__wght_400",
+      "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "weight": 400,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.05814977973568282,
+      "wer": 0.24113475177304963,
+      "exact_matches": 40,
+      "exact_match_rate": 0.6666666666666666
+    },
+    {
+      "variant": "Quicksand-VariableFont_wght__wght_500",
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "weight": 500,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06343612334801763,
+      "wer": 0.2553191489361702,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333
+    },
+    {
+      "variant": "Quicksand-VariableFont_wght__wght_600",
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "weight": 600,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.06431718061674009,
+      "wer": 0.24113475177304963,
+      "exact_matches": 39,
+      "exact_match_rate": 0.65
+    },
+    {
+      "variant": "GoogleSans-VariableFont_GRAD,opsz,wght__wght_700",
+      "font_file": "GoogleSans-VariableFont_GRAD,opsz,wght.ttf",
+      "weight": 700,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08193832599118943,
+      "wer": 0.2553191489361702,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333
+    },
+    {
+      "variant": "OpenSans-VariableFont_wdth,wght__wght_700",
+      "font_file": "OpenSans-VariableFont_wdth,wght.ttf",
+      "weight": 700,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08546255506607929,
+      "wer": 0.2978723404255319,
+      "exact_matches": 36,
+      "exact_match_rate": 0.6
+    },
+    {
+      "variant": "Quicksand-VariableFont_wght__wght_300",
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "weight": 300,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08634361233480176,
+      "wer": 0.375886524822695,
+      "exact_matches": 38,
+      "exact_match_rate": 0.6333333333333333
+    },
+    {
+      "variant": "Quicksand-VariableFont_wght__wght_700",
+      "font_file": "Quicksand-VariableFont_wght.ttf",
+      "weight": 700,
+      "font_size": 24,
+      "samples": 60,
+      "cer": 0.08722466960352424,
+      "wer": 0.24822695035460993,
+      "exact_matches": 39,
+      "exact_match_rate": 0.65
+    }
+  ],
+  "privacy": "No reference or prediction strings are stored."
+}

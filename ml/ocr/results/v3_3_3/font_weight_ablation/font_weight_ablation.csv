@@ -1,0 +1,10 @@
+variant,font_file,weight,font_size,samples,cer,wer,exact_matches,exact_match_rate
+Quicksand-VariableFont_wght__wght_400,Quicksand-VariableFont_wght.ttf,400,24,60,0.05638766519823789,0.23404255319148937,42,0.7
+"OpenSans-VariableFont_wdth,wght__wght_400","OpenSans-VariableFont_wdth,wght.ttf",400,24,60,0.05726872246696035,0.2624113475177305,38,0.6333333333333333
+"GoogleSans-VariableFont_GRAD,opsz,wght__wght_400","GoogleSans-VariableFont_GRAD,opsz,wght.ttf",400,24,60,0.05814977973568282,0.24113475177304963,40,0.6666666666666666
+Quicksand-VariableFont_wght__wght_500,Quicksand-VariableFont_wght.ttf,500,24,60,0.06343612334801763,0.2553191489361702,38,0.6333333333333333
+Quicksand-VariableFont_wght__wght_600,Quicksand-VariableFont_wght.ttf,600,24,60,0.06431718061674009,0.24113475177304963,39,0.65
+"GoogleSans-VariableFont_GRAD,opsz,wght__wght_700","GoogleSans-VariableFont_GRAD,opsz,wght.ttf",700,24,60,0.08193832599118943,0.2553191489361702,38,0.6333333333333333
+"OpenSans-VariableFont_wdth,wght__wght_700","OpenSans-VariableFont_wdth,wght.ttf",700,24,60,0.08546255506607929,0.2978723404255319,36,0.6
+Quicksand-VariableFont_wght__wght_300,Quicksand-VariableFont_wght.ttf,300,24,60,0.08634361233480176,0.375886524822695,38,0.6333333333333333
+Quicksand-VariableFont_wght__wght_700,Quicksand-VariableFont_wght.ttf,700,24,60,0.08722466960352424,0.24822695035460993,39,0.65
