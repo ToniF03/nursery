@@ -1,0 +1,108 @@
+{
+  "config": {
+    "seed": 34017,
+    "batch_size": 8,
+    "max_epochs": 60,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "scheduler_threshold": 0.0001,
+    "min_learning_rate": 1e-06,
+    "early_stopping_patience": 10,
+    "early_stopping_min_cer_improvement": 5e-05,
+    "num_workers": 0,
+    "image_height": 64,
+    "model": "CRNNLayerNorm",
+    "num_classes": 113,
+    "training_dataset": "v3_4_0",
+    "validation_dataset": "v3_4_0",
+    "created_utc": "2026-12-17T11:19:42.071063+00:00"
+  },
+  "training_data": {
+    "samples": 8637,
+    "font_family": {
+      "Google Sans": 1053,
+      "Noto Sans": 1080,
+      "Open Sans": 1325,
+      "Quicksand Light": 432,
+      "Roboto Mono": 959,
+      "Share Tech": 285,
+      "Ubuntu": 1706,
+      "Ubuntu Light": 916,
+      "Ubuntu Medium": 881
+    },
+    "font_weight": {
+      "400": 2694,
+      "500": 1675,
+      "600": 480,
+      "static": 3788
+    },
+    "degradation_profile": {
+      "clean": 3916,
+      "light": 2583,
+      "moderate": 1675,
+      "strong": 463
+    },
+    "text_type": {
+      "laboratory": 1400,
+      "medical_narrative": 1536,
+      "medication": 1406,
+      "nursing": 1495,
+      "patient_data": 1400,
+      "short_fields": 1400
+    }
+  },
+  "validation_data": {
+    "samples": 1907,
+    "font_family": {
+      "Google Sans": 262,
+      "Noto Sans": 221,
+      "Open Sans": 294,
+      "Quicksand Light": 100,
+      "Roboto Mono": 183,
+      "Share Tech": 51,
+      "Ubuntu": 397,
+      "Ubuntu Light": 204,
+      "Ubuntu Medium": 195
+    },
+    "font_weight": {
+      "400": 576,
+      "500": 369,
+      "600": 115,
+      "static": 847
+    },
+    "degradation_profile": {
+      "clean": 1907
+    },
+    "text_type": {
+      "laboratory": 300,
+      "medical_narrative": 391,
+      "medication": 310,
+      "nursing": 306,
+      "patient_data": 300,
+      "short_fields": 300
+    }
+  },
+  "model_summary": {
+    "architecture": "CRNNLayerNorm",
+    "input_shape": "[B, 1, 64, W]",
+    "example_input_shape": [
+      1,
+      1,
+      64,
+      256
+    ],
+    "example_output_shape": [
+      64,
+      1,
+      113
+    ],
+    "num_classes": 113,
+    "total_parameters": 1437297,
+    "trainable_parameters": 1437297,
+    "non_trainable_parameters": 0
+  },
+  "test_split_loaded": false
+}
