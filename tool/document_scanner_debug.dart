@@ -61,6 +61,8 @@ Future<void> main(List<String> args) async {
       detectionImage.height,
     );
 
+    final transform = doc['transform'] as Map<String, dynamic>?;
+
     final docOut = Directory('${output.path}${Platform.pathSeparator}$id');
     await docOut.create(recursive: true);
 
@@ -79,7 +81,6 @@ Future<void> main(List<String> args) async {
           .writeAsBytes(img.encodePng(stageImage));
     }
 
-    final transform = doc['transform'] as Map<String, dynamic>?;
     final report = {
       'document_id': id,
       'document_type': doc['document_type'],
@@ -98,6 +99,8 @@ Future<void> main(List<String> args) async {
       'fallback_threshold': result.fallbackThreshold,
       'fallback_contour_count': result.fallbackContourCount,
       'fallback_contours': result.fallbackContours.map((c) => c.toJson()).toList(),
+      'edge_quadrilateral_debug': result.edgeQuadrilateralDebug?.toJson(),
+      'fallback_quadrilateral_debug': result.fallbackQuadrilateralDebug?.toJson(),
       'stages': result.stages.keys.toList(),
     };
     await File('${docOut.path}${Platform.pathSeparator}diagnostics.json')

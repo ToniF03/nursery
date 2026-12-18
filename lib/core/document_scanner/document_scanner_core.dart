@@ -28,10 +28,8 @@ class DocumentScannerCore {
     ).corners;
   }
 
-  /// Diagnostic entry point. Returns intermediate images and contour metadata
-  /// without changing detector thresholds or candidate selection.
-  ///
-  /// The byte buffers are row-major grayscale images of [width] x [height].
+  /// Diagnostic entry point. Returns intermediate images, contour metadata,
+  /// and quadrilateral candidate diagnostics.
   DocumentScannerDebugResult detectWithDebug(
     Uint8List grayscale,
     int width,
@@ -66,14 +64,19 @@ class DocumentScannerCore {
       kernelSize: closingKernelSize,
     );
 
-    final contours = findContours(
+    final edgeContours = findContours(
       closed,
       width,
       height,
       minArea: minimumComponentArea,
     );
 
-    final edgeCorners = findDocumentCorners(contours, width, height);
+    final edgeQuadrilateralDebug = includeDebug
+        ? findDocumentCornersWithDebug(edgeContours, width, height)
+        : null;
+    final edgeCorners = edgeQuadrilateralDebug?.corners ??
+        (includeDebug ? null : findDocumentCorners(edgeContours, width, height));
+
     if (edgeCorners != null) {
       return DocumentScannerDebugResult(
         width: width,
@@ -89,12 +92,15 @@ class DocumentScannerCore {
                 'morphological_closing': closed,
               }
             : const {},
-        edgeContours: includeDebug ? _summarizeContours(contours, width, height) : const [],
-        edgeContourCount: contours.length,
+        edgeContours: includeDebug
+            ? _summarizeContours(edgeContours, width, height)
+            : const [],
+        edgeContourCount: edgeContours.length,
+        edgeQuadrilateralDebug: edgeQuadrilateralDebug,
       );
     }
 
-    final fallback = _findBrightRegionCorners(
+    final fallback = _findBrightRegionResult(
       grayscale,
       width,
       height,
@@ -116,17 +122,21 @@ class DocumentScannerCore {
               'bright_region_threshold': fallback.binary!,
             }
           : const {},
-      edgeContours: includeDebug ? _summarizeContours(contours, width, height) : const [],
-      edgeContourCount: contours.length,
+      edgeContours: includeDebug
+          ? _summarizeContours(edgeContours, width, height)
+          : const [],
+      edgeContourCount: edgeContours.length,
+      edgeQuadrilateralDebug: edgeQuadrilateralDebug,
       fallbackThreshold: fallback.threshold,
       fallbackContourCount: fallback.contourCount,
       fallbackContours: includeDebug
           ? _summarizeContours(fallback.contours!, width, height)
           : const [],
+      fallbackQuadrilateralDebug: fallback.quadrilateralDebug,
     );
   }
 
-  _BrightRegionResult _findBrightRegionCorners(
+  _BrightRegionResult _findBrightRegionResult(
     Uint8List grayscale,
     int width,
     int height, {
@@ -180,12 +190,24 @@ class DocumentScannerCore {
       height,
       minArea: minimumComponentArea,
     );
-    final corners = findDocumentCorners(
-      brightContours,
-      width,
-      height,
-      minAreaRatio: 0.12,
-    );
+
+    final quadrilateralDebug = includeDebug
+        ? findDocumentCornersWithDebug(
+            brightContours,
+            width,
+            height,
+            minAreaRatio: 0.12,
+          )
+        : null;
+    final corners = quadrilateralDebug?.corners ??
+        (includeDebug
+            ? null
+            : findDocumentCorners(
+                brightContours,
+                width,
+                height,
+                minAreaRatio: 0.12,
+              ));
 
     return _BrightRegionResult(
       corners: corners,
@@ -193,6 +215,7 @@ class DocumentScannerCore {
       binary: includeDebug ? brightPixels : null,
       contours: includeDebug ? brightContours : null,
       contourCount: brightContours.length,
+      quadrilateralDebug: quadrilateralDebug,
     );
   }
 
@@ -228,7 +251,9 @@ class DocumentScannerCore {
     }
     if (maxValue == 0) return Uint8List(values.length);
     return Uint8List.fromList(
-      values.map((value) => (value * 255 / maxValue).round().clamp(0, 255)).toList(),
+      values
+          .map((value) => (value * 255 / maxValue).round().clamp(0, 255))
+          .toList(),
     );
   }
 
@@ -249,6 +274,7 @@ class _BrightRegionResult {
     required this.binary,
     required this.contours,
     required this.contourCount,
+    required this.quadrilateralDebug,
   });
 
   final DocumentCorners? corners;
@@ -256,6 +282,7 @@ class _BrightRegionResult {
   final Uint8List? binary;
   final List<Contour>? contours;
   final int contourCount;
+  final DocumentCornersDebugResult? quadrilateralDebug;
 }
 
 class DocumentScannerDebugResult {
@@ -267,9 +294,11 @@ class DocumentScannerDebugResult {
     required this.stages,
     required this.edgeContours,
     required this.edgeContourCount,
+    this.edgeQuadrilateralDebug,
     this.fallbackThreshold,
     this.fallbackContourCount = 0,
     this.fallbackContours = const [],
+    this.fallbackQuadrilateralDebug,
   });
 
   final int width;
@@ -284,9 +313,12 @@ class DocumentScannerDebugResult {
 
   final int edgeContourCount;
   final List<DocumentContourDebugInfo> edgeContours;
+  final DocumentCornersDebugResult? edgeQuadrilateralDebug;
+
   final int? fallbackThreshold;
   final int fallbackContourCount;
   final List<DocumentContourDebugInfo> fallbackContours;
+  final DocumentCornersDebugResult? fallbackQuadrilateralDebug;
 }
 
 class DocumentContourDebugInfo {
