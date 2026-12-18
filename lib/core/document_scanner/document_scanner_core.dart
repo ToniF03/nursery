@@ -19,12 +19,14 @@ class DocumentScannerCore {
     int width,
     int height, {
     int closingKernelSize = 5,
+    int brightRegionClosingKernelSize = 1,
   }) {
     return _run(
       grayscale,
       width,
       height,
       closingKernelSize: closingKernelSize,
+      brightRegionClosingKernelSize: brightRegionClosingKernelSize,
     ).corners;
   }
 
@@ -35,12 +37,14 @@ class DocumentScannerCore {
     int width,
     int height, {
     int closingKernelSize = 5,
+    int brightRegionClosingKernelSize = 1,
   }) {
     return _run(
       grayscale,
       width,
       height,
       closingKernelSize: closingKernelSize,
+      brightRegionClosingKernelSize: brightRegionClosingKernelSize,
       includeDebug: true,
     );
   }
@@ -50,6 +54,7 @@ class DocumentScannerCore {
     int width,
     int height, {
     required int closingKernelSize,
+    required int brightRegionClosingKernelSize,
     bool includeDebug = false,
   }) {
     _validatePixelBuffer(grayscale, width, height);
@@ -104,6 +109,7 @@ class DocumentScannerCore {
       grayscale,
       width,
       height,
+      brightRegionClosingKernelSize: brightRegionClosingKernelSize,
       includeDebug: includeDebug,
     );
 
@@ -120,6 +126,7 @@ class DocumentScannerCore {
               'canny_edges': edges,
               'morphological_closing': closed,
               'bright_region_threshold': fallback.binary!,
+              'bright_region_closing': fallback.closedBinary!,
             }
           : const {},
       edgeContours: includeDebug
@@ -140,8 +147,18 @@ class DocumentScannerCore {
     Uint8List grayscale,
     int width,
     int height, {
+    required int brightRegionClosingKernelSize,
     required bool includeDebug,
   }) {
+    if (brightRegionClosingKernelSize < 1 ||
+        brightRegionClosingKernelSize.isEven) {
+      throw ArgumentError.value(
+        brightRegionClosingKernelSize,
+        'brightRegionClosingKernelSize',
+        'Must be a positive odd number.',
+      );
+    }
+
     final histogram = Int32List(256);
     for (final value in grayscale) {
       histogram[value]++;
@@ -184,8 +201,15 @@ class DocumentScannerCore {
       brightPixels[i] = grayscale[i] > threshold ? 255 : 0;
     }
 
-    final brightContours = findContours(
+    final closedBrightPixels = morphologicalClosing(
       brightPixels,
+      width,
+      height,
+      kernelSize: brightRegionClosingKernelSize,
+    );
+
+    final brightContours = findContours(
+      closedBrightPixels,
       width,
       height,
       minArea: minimumComponentArea,
@@ -213,6 +237,7 @@ class DocumentScannerCore {
       corners: corners,
       threshold: threshold,
       binary: includeDebug ? brightPixels : null,
+      closedBinary: includeDebug ? closedBrightPixels : null,
       contours: includeDebug ? brightContours : null,
       contourCount: brightContours.length,
       quadrilateralDebug: quadrilateralDebug,
@@ -272,6 +297,7 @@ class _BrightRegionResult {
     required this.corners,
     required this.threshold,
     required this.binary,
+    required this.closedBinary,
     required this.contours,
     required this.contourCount,
     required this.quadrilateralDebug,
@@ -280,6 +306,7 @@ class _BrightRegionResult {
   final DocumentCorners? corners;
   final int threshold;
   final Uint8List? binary;
+  final Uint8List? closedBinary;
   final List<Contour>? contours;
   final int contourCount;
   final DocumentCornersDebugResult? quadrilateralDebug;

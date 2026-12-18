@@ -132,6 +132,7 @@ Future<void> main(List<String> args) async {
           grayscale,
           detectionImage.width,
           detectionImage.height,
+          brightRegionClosingKernelSize: 5,
         );
 
         final scaledCorners = corners == null
