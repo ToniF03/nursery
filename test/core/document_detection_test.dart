@@ -21,7 +21,7 @@ void main() {
       }
     }
 
-    final corners = const DocumentScannerPipeline().detect(
+    final corners = DocumentScannerPipeline().detect(
       grayscale,
       width,
       height,

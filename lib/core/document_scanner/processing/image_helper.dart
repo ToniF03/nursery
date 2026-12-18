@@ -4,6 +4,9 @@ import 'dart:typed_data';
 
 import 'package:camera/camera.dart';
 import 'package:image/image.dart' as img;
+import 'package:nursery/core/document_scanner/processing/pixel_buffer.dart';
+
+export 'package:nursery/core/document_scanner/processing/pixel_buffer.dart' show validatePixelBuffer;
 
 /// Converts a camera frame into tightly packed, row-major grayscale pixels.
 Uint8List cameraImageToGrayscalePixels(CameraImage frame) {
@@ -179,12 +182,5 @@ Future<void> saveGrayscaleImage(
 void _validateDimensions(int width, int height) {
   if (width <= 0 || height <= 0) {
     throw ArgumentError('Image dimensions must be positive.');
-  }
-}
-
-void validatePixelBuffer(Uint8List pixels, int width, int height) {
-  _validateDimensions(width, height);
-  if (pixels.length != width * height) {
-    throw ArgumentError('Image dimensions do not match the pixel data.');
   }
 }

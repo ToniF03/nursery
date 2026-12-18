@@ -1,8 +1,9 @@
 import 'dart:typed_data';
-import 'package:nursery/core/document_scanner/processing/image_helper.dart';
 
 Uint8List applyGaussianBlur(Uint8List pixels, int width, int height) {
-  validatePixelBuffer(pixels, width, height);
+  if (width <= 0 || height <= 0 || pixels.length != width * height) {
+    throw ArgumentError('Invalid pixel buffer dimensions.');
+  }
 
   const kernel = [1, 4, 6, 4, 1];
   const divisor = 16;

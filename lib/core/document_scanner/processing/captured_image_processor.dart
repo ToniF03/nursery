@@ -30,7 +30,7 @@ Uint8List processCapturedDocument(Map<String, Object?> request) {
         )
       : oriented;
   final grayscale = _toGrayscale(detectionImage);
-  final detectedCorners = const DocumentScannerPipeline().detect(
+  final detectedCorners = DocumentScannerPipeline().detect(
     grayscale,
     detectionImage.width,
     detectionImage.height,
