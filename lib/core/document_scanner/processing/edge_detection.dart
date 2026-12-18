@@ -1,7 +1,7 @@
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:nursery/core/document_scanner/processing/image_helper.dart';
+import 'package:nursery/core/document_scanner/processing/pixel_buffer.dart';
 import 'package:nursery/models/sobel_result.dart';
 
 const _sobelX = [-1, 0, 1, -2, 0, 2, -1, 0, 1];

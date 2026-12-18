@@ -1,0 +1,69 @@
+{
+  "benchmark": "nursery_synthetic_document_scanner",
+  "version": 1,
+  "split": "validation",
+  "documents_file": "ml/ocr/dataset/real_world_synthetic_v2\\documents_validation.jsonl",
+  "results_file": "ml/ocr/dataset/real_world_synthetic_v2\\scanner_results\\scanner_validation.jsonl",
+  "documents_processed": 20,
+  "documents_detected": 19,
+  "documents_failed_or_not_detected": 1,
+  "detection_rate": 0.95,
+  "mean_elapsed_ms": 165.30719999999997,
+  "by_document_type": {
+    "laboratory": {
+      "total": 4,
+      "detected": 4,
+      "failed": 0
+    },
+    "medication": {
+      "total": 4,
+      "detected": 3,
+      "failed": 1
+    },
+    "nursing": {
+      "total": 4,
+      "detected": 4,
+      "failed": 0
+    },
+    "vitals": {
+      "total": 4,
+      "detected": 4,
+      "failed": 0
+    },
+    "short_fields": {
+      "total": 4,
+      "detected": 4,
+      "failed": 0
+    }
+  },
+  "by_degradation_profile": {
+    "light": {
+      "total": 9,
+      "detected": 9,
+      "failed": 0
+    },
+    "strong": {
+      "total": 2,
+      "detected": 1,
+      "failed": 1
+    },
+    "moderate": {
+      "total": 6,
+      "detected": 6,
+      "failed": 0
+    },
+    "clean": {
+      "total": 3,
+      "detected": 3,
+      "failed": 0
+    }
+  },
+  "ground_truth_assumption": "Synthetic page occupies the full image; page corners are the image corners. No perspective distortion or camera background is present.",
+  "limitations": [
+    "This split measures detection behavior on flat page images.",
+    "It does not measure perspective recovery from photographed pages.",
+    "A null detection is counted as a failure.",
+    "Corner error and IoU should only be interpreted if the page boundary ",
+    "is a valid target for this detector."
+  ]
+}

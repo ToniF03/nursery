@@ -1,7 +1,7 @@
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:nursery/core/document_scanner/processing/image_helper.dart';
+import 'package:nursery/core/document_scanner/processing/pixel_buffer.dart';
 
 Uint8List sauvolaThreshold(
   Uint8List pixels,
