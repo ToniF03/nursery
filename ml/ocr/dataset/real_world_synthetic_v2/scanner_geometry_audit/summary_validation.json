@@ -1,0 +1,10 @@
+{
+  "split": "validation",
+  "documents": 20,
+  "detected": 19,
+  "mean_visible_page_iou": 0.989134463799963,
+  "median_visible_page_iou": 0.9981967299598755,
+  "note": "IoU compares detector quadrilaterals with the rotated page rectangle clipped to the visible image. Corner error is not reported because clipping can produce polygons with more than four vertices.",
+  "metrics_file": "ml\\ocr\\dataset\\real_world_synthetic_v2\\scanner_geometry_audit\\geometry_validation.jsonl",
+  "contact_sheet": "ml\\ocr\\dataset\\real_world_synthetic_v2\\scanner_geometry_audit\\contact_sheet_validation.jpg"
+}
