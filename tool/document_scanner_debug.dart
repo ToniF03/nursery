@@ -4,7 +4,7 @@ import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:image/image.dart' as img;
-import 'package:nursery/tool/document_scanner_core_debug.dart';
+import 'package:nursery/core/document_scanner/document_scanner_core.dart';
 
 Future<void> main(List<String> args) async {
   final options = _parseArgs(args);
@@ -22,7 +22,7 @@ Future<void> main(List<String> args) async {
       '${dataset.path}${Platform.pathSeparator}scanner_debug');
   await output.create(recursive: true);
   final documents = await manifest.readAsLines();
-  final scanner = const DocumentScannerCore();
+  const scanner = DocumentScannerCore();
 
   var processed = 0;
   for (final line in documents) {
@@ -68,7 +68,6 @@ Future<void> main(List<String> args) async {
       final stageImage = img.Image(
         width: result.width,
         height: result.height,
-        numChannels: 3,
       );
       for (var y = 0; y < result.height; y++) {
         for (var x = 0; x < result.width; x++) {
