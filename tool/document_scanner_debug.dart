@@ -79,11 +79,12 @@ Future<void> main(List<String> args) async {
           .writeAsBytes(img.encodePng(stageImage));
     }
 
+    final transform = doc['transform'] as Map<String, dynamic>?;
     final report = {
       'document_id': id,
       'document_type': doc['document_type'],
       'degradation_profile': doc['degradation_profile'],
-      'rotation_deg': doc['transform']?['rotation_deg'],
+      'rotation_deg': transform?['rotation_deg'],
       'source_image': doc['image'],
       'source_width': oriented.width,
       'source_height': oriented.height,
@@ -91,9 +92,7 @@ Future<void> main(List<String> args) async {
       'detection_height': result.height,
       'detection_path': result.detectionPath,
       'detected': result.corners != null,
-      'detected_corners': result.corners == null
-          ? null
-          : result.corners!.points.map((p) => [p.x, p.y]).toList(),
+      'detected_corners': result.corners?.points.map((p) => [p.x, p.y]).toList(),
       'edge_contour_count': result.edgeContourCount,
       'edge_contours': result.edgeContours.map((c) => c.toJson()).toList(),
       'fallback_threshold': result.fallbackThreshold,

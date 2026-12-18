@@ -1,4 +1,3 @@
-import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:nursery/core/document_scanner/document_scanner.dart';
