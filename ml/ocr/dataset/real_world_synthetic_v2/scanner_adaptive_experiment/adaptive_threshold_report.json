@@ -1,0 +1,461 @@
+{
+  "method": "Integral-image local mean threshold: pixel > localMean - offset",
+  "window_sizes": [
+    31,
+    51,
+    71,
+    101
+  ],
+  "offsets": [
+    5,
+    10,
+    15
+  ],
+  "closing_kernel_size": 5,
+  "results": [
+    {
+      "document_id": "laboratory_0009",
+      "variant": "global_otsu",
+      "otsu_threshold": 202,
+      "foreground_pixels": 627834,
+      "foreground_ratio": 0.886771186440678,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 627768,
+        "bbox": [
+          27,
+          9,
+          704,
+          976
+        ],
+        "bbox_fill_ratio": 0.9565201491991516
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w31_c5",
+      "foreground_pixels": 686500,
+      "foreground_ratio": 0.969632768361582,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 686499,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9696313559322034
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w31_c10",
+      "foreground_pixels": 704219,
+      "foreground_ratio": 0.994659604519774,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 704219,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.994659604519774
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w31_c15",
+      "foreground_pixels": 707985,
+      "foreground_ratio": 0.999978813559322,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 707985,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.999978813559322
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w51_c5",
+      "foreground_pixels": 670597,
+      "foreground_ratio": 0.9471709039548023,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 670595,
+        "bbox": [
+          5,
+          0,
+          702,
+          999
+        ],
+        "bbox_fill_ratio": 0.9607378223495702
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w51_c10",
+      "foreground_pixels": 689541,
+      "foreground_ratio": 0.973927966101695,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 689541,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.973927966101695
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w51_c15",
+      "foreground_pixels": 703284,
+      "foreground_ratio": 0.9933389830508474,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 703284,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9933389830508474
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w71_c5",
+      "foreground_pixels": 662264,
+      "foreground_ratio": 0.9354011299435028,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 662260,
+        "bbox": [
+          7,
+          0,
+          699,
+          995
+        ],
+        "bbox_fill_ratio": 0.959480055865598
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w71_c10",
+      "foreground_pixels": 681421,
+      "foreground_ratio": 0.9624590395480226,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 681421,
+        "bbox": [
+          3,
+          0,
+          704,
+          999
+        ],
+        "bbox_fill_ratio": 0.9706851851851852
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w71_c15",
+      "foreground_pixels": 694127,
+      "foreground_ratio": 0.9804053672316384,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 694127,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9804053672316384
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w101_c5",
+      "foreground_pixels": 646784,
+      "foreground_ratio": 0.9135367231638418,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 646780,
+        "bbox": [
+          11,
+          8,
+          695,
+          991
+        ],
+        "bbox_fill_ratio": 0.95955729630289
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w101_c10",
+      "foreground_pixels": 669780,
+      "foreground_ratio": 0.9460169491525424,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 669779,
+        "bbox": [
+          5,
+          3,
+          700,
+          995
+        ],
+        "bbox_fill_ratio": 0.9691099188572884
+      }
+    },
+    {
+      "document_id": "laboratory_0009",
+      "variant": "adaptive_w101_c15",
+      "foreground_pixels": 686376,
+      "foreground_ratio": 0.969457627118644,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 686376,
+        "bbox": [
+          0,
+          0,
+          704,
+          999
+        ],
+        "bbox_fill_ratio": 0.9735829787234043
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "global_otsu",
+      "otsu_threshold": 206,
+      "foreground_pixels": 534980,
+      "foreground_ratio": 0.7556214689265537,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 534662,
+        "bbox": [
+          10,
+          18,
+          657,
+          964
+        ],
+        "bbox_fill_ratio": 0.8712731562960355
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w31_c5",
+      "foreground_pixels": 687001,
+      "foreground_ratio": 0.970340395480226,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 687001,
+        "bbox": [
+          0,
+          3,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9732601760082508
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w31_c10",
+      "foreground_pixels": 706088,
+      "foreground_ratio": 0.9972994350282486,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 706088,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9972994350282486
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w31_c15",
+      "foreground_pixels": 707747,
+      "foreground_ratio": 0.9996426553672316,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 707747,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9996426553672316
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w51_c5",
+      "foreground_pixels": 669152,
+      "foreground_ratio": 0.9451299435028249,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 669152,
+        "bbox": [
+          5,
+          0,
+          703,
+          993
+        ],
+        "bbox_fill_ratio": 0.9630774633494817
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w51_c10",
+      "foreground_pixels": 690175,
+      "foreground_ratio": 0.9748234463276836,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 690175,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9748234463276836
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w51_c15",
+      "foreground_pixels": 705712,
+      "foreground_ratio": 0.996768361581921,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 705712,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.996768361581921
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w71_c5",
+      "foreground_pixels": 657280,
+      "foreground_ratio": 0.9283615819209039,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 657280,
+        "bbox": [
+          8,
+          5,
+          699,
+          992
+        ],
+        "bbox_fill_ratio": 0.9613629449345908
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w71_c10",
+      "foreground_pixels": 679989,
+      "foreground_ratio": 0.9604364406779661,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 679989,
+        "bbox": [
+          4,
+          0,
+          704,
+          999
+        ],
+        "bbox_fill_ratio": 0.9700271041369473
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w71_c15",
+      "foreground_pixels": 694667,
+      "foreground_ratio": 0.9811680790960452,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 694667,
+        "bbox": [
+          0,
+          0,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9811680790960452
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w101_c5",
+      "foreground_pixels": 640759,
+      "foreground_ratio": 0.9050268361581921,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 640759,
+        "bbox": [
+          12,
+          11,
+          697,
+          989
+        ],
+        "bbox_fill_ratio": 0.9540868441349982
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w101_c10",
+      "foreground_pixels": 666889,
+      "foreground_ratio": 0.9419336158192091,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 666889,
+        "bbox": [
+          7,
+          7,
+          701,
+          995
+        ],
+        "bbox_fill_ratio": 0.970224992907595
+      }
+    },
+    {
+      "document_id": "medication_0028",
+      "variant": "adaptive_w101_c15",
+      "foreground_pixels": 684841,
+      "foreground_ratio": 0.9672895480225989,
+      "contour_count": 1,
+      "largest_component": {
+        "area_pixels": 684841,
+        "bbox": [
+          3,
+          3,
+          707,
+          999
+        ],
+        "bbox_fill_ratio": 0.9743286597380795
+      }
+    }
+  ]
+}
