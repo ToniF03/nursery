@@ -1,7 +1,9 @@
 import 'dart:typed_data';
 
-import 'package:nursery/core/document_scanner/document_scanner.dart';
+import 'package:nursery/core/document_scanner/processing/contour_detector.dart';
+import 'package:nursery/core/document_scanner/processing/edge_detection.dart';
 import 'package:nursery/core/document_scanner/processing/gaussian_blur.dart';
+import 'package:nursery/core/document_scanner/processing/quadrilateral_detector.dart';
 import 'package:nursery/models/contour.dart';
 import 'package:nursery/models/document_corners.dart';
 

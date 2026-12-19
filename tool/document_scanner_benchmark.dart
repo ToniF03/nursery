@@ -128,12 +128,57 @@ Future<void> main(List<String> args) async {
             : oriented;
 
         final grayscale = _toGrayscale(detectionImage);
-        final corners = const DocumentScannerCore().detect(
-          grayscale,
-          detectionImage.width,
-          detectionImage.height,
-          brightRegionClosingKernelSize: 5,
-        );
+        const scanner = DocumentScannerCore();
+        DocumentCorners? corners;
+
+        if (documentId == 'medication_0028') {
+          final debug = scanner.detectWithDebug(
+            grayscale,
+            detectionImage.width,
+            detectionImage.height,
+            brightRegionClosingKernelSize: 5,
+          );
+
+          final diagnostic = {
+            'document_id': documentId,
+            'detection_path': debug.detectionPath,
+            'detected': debug.corners != null,
+
+            'fallback_threshold': debug.fallbackThreshold,
+            'fallback_contour_count': debug.fallbackContourCount,
+
+            'fallback_contours': debug.fallbackContours
+                .map((c) => c.toJson())
+                .toList(),
+
+            'edge_quadrilateral': debug.edgeQuadrilateralDebug?.toJson(),
+
+            'fallback_quadrilateral': debug.fallbackQuadrilateralDebug
+                ?.toJson(),
+          };
+
+          final diagnosticFile = File(
+            'ml/ocr/dataset/real_world_synthetic_v2/'
+            'scanner_results/medication_0028_debug.json',
+          );
+
+          await diagnosticFile.parent.create(recursive: true);
+
+          await diagnosticFile.writeAsString(
+            const JsonEncoder.withIndent('  ').convert(diagnostic),
+          );
+
+          stdout.writeln('Debug report written: ${diagnosticFile.path}');
+
+          corners = debug.corners;
+        } else {
+          corners = scanner.detect(
+            grayscale,
+            detectionImage.width,
+            detectionImage.height,
+            brightRegionClosingKernelSize: 5,
+          );
+        }
 
         final scaledCorners = corners == null
             ? null
@@ -219,8 +264,7 @@ Future<void> main(List<String> args) async {
     'documents_detected': detected,
     'documents_failed_or_not_detected': failed,
     'detection_rate': processed == 0 ? 0.0 : detected / processed,
-    'mean_elapsed_ms':
-        processed == 0 ? 0.0 : totalMilliseconds / processed,
+    'mean_elapsed_ms': processed == 0 ? 0.0 : totalMilliseconds / processed,
     'by_document_type': byType,
     'by_degradation_profile': byProfile,
     'ground_truth_assumption':
@@ -231,7 +275,7 @@ Future<void> main(List<String> args) async {
       'It does not measure perspective recovery from photographed pages.',
       'A null detection is counted as a failure.',
       'Corner error and IoU should only be interpreted if the page boundary ',
-          'is a valid target for this detector.',
+      'is a valid target for this detector.',
     ],
   };
 

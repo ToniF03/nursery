@@ -1,7 +1,9 @@
 import 'dart:typed_data';
 
-import 'package:nursery/core/document_scanner/document_scanner.dart';
+import 'package:nursery/core/document_scanner/processing/contour_detector.dart';
+import 'package:nursery/core/document_scanner/processing/edge_detection.dart';
 import 'package:nursery/core/document_scanner/processing/gaussian_blur.dart';
+import 'package:nursery/core/document_scanner/processing/quadrilateral_detector.dart';
 import 'package:nursery/models/contour.dart';
 import 'package:nursery/models/document_corners.dart';
 
@@ -79,8 +81,11 @@ class DocumentScannerCore {
     final edgeQuadrilateralDebug = includeDebug
         ? findDocumentCornersWithDebug(edgeContours, width, height)
         : null;
-    final edgeCorners = edgeQuadrilateralDebug?.corners ??
-        (includeDebug ? null : findDocumentCorners(edgeContours, width, height));
+    final edgeCorners =
+        edgeQuadrilateralDebug?.corners ??
+        (includeDebug
+            ? null
+            : findDocumentCorners(edgeContours, width, height));
 
     if (edgeCorners != null) {
       return DocumentScannerDebugResult(
@@ -140,6 +145,10 @@ class DocumentScannerCore {
           ? _summarizeContours(fallback.contours!, width, height)
           : const [],
       fallbackQuadrilateralDebug: fallback.quadrilateralDebug,
+      fallbackConvexHullQuadrilateralDebug:
+          fallback.convexHullQuadrilateralDebug,
+      fallbackLineFittingQuadrilateralDebug:
+          fallback.lineFittingQuadrilateralDebug,
     );
   }
 
@@ -223,7 +232,26 @@ class DocumentScannerCore {
             minAreaRatio: 0.12,
           )
         : null;
-    final corners = quadrilateralDebug?.corners ??
+    // Experimental only: hull-based approximation is diagnostic and does
+    // not influence the production detection result.
+    final convexHullQuadrilateralDebug = includeDebug
+        ? findDocumentCornersFromConvexHullWithDebug(
+            brightContours,
+            width,
+            height,
+            minAreaRatio: 0.12,
+          )
+        : null;
+    final lineFittingQuadrilateralDebug = includeDebug
+        ? findDocumentCornersFromLineFittingWithDebug(
+            brightContours,
+            width,
+            height,
+            minAreaRatio: 0.12,
+          )
+        : null;
+    final corners =
+        quadrilateralDebug?.corners ??
         (includeDebug
             ? null
             : findDocumentCorners(
@@ -241,6 +269,8 @@ class DocumentScannerCore {
       contours: includeDebug ? brightContours : null,
       contourCount: brightContours.length,
       quadrilateralDebug: quadrilateralDebug,
+      convexHullQuadrilateralDebug: convexHullQuadrilateralDebug,
+      lineFittingQuadrilateralDebug: lineFittingQuadrilateralDebug,
     );
   }
 
@@ -260,13 +290,13 @@ class DocumentScannerCore {
         width: contour.width,
         height: contour.height,
         boundingBoxArea: contour.width * contour.height,
-        touchesImageBorder: contour.minX == 0 ||
+        touchesImageBorder:
+            contour.minX == 0 ||
             contour.minY == 0 ||
             contour.maxX == imageWidth - 1 ||
             contour.maxY == imageHeight - 1,
       );
-    }).toList()
-      ..sort((a, b) => b.areaPixels.compareTo(a.areaPixels));
+    }).toList()..sort((a, b) => b.areaPixels.compareTo(a.areaPixels));
   }
 
   Uint8List _scaleToByte(List<int> values) {
@@ -301,6 +331,8 @@ class _BrightRegionResult {
     required this.contours,
     required this.contourCount,
     required this.quadrilateralDebug,
+    required this.convexHullQuadrilateralDebug,
+    required this.lineFittingQuadrilateralDebug,
   });
 
   final DocumentCorners? corners;
@@ -310,6 +342,8 @@ class _BrightRegionResult {
   final List<Contour>? contours;
   final int contourCount;
   final DocumentCornersDebugResult? quadrilateralDebug;
+  final DocumentCornersDebugResult? convexHullQuadrilateralDebug;
+  final LineFittingDebugResult? lineFittingQuadrilateralDebug;
 }
 
 class DocumentScannerDebugResult {
@@ -326,6 +360,8 @@ class DocumentScannerDebugResult {
     this.fallbackContourCount = 0,
     this.fallbackContours = const [],
     this.fallbackQuadrilateralDebug,
+    this.fallbackConvexHullQuadrilateralDebug,
+    this.fallbackLineFittingQuadrilateralDebug,
   });
 
   final int width;
@@ -346,6 +382,10 @@ class DocumentScannerDebugResult {
   final int fallbackContourCount;
   final List<DocumentContourDebugInfo> fallbackContours;
   final DocumentCornersDebugResult? fallbackQuadrilateralDebug;
+
+  /// Experimental convex-hull result. Never used by production detection.
+  final DocumentCornersDebugResult? fallbackConvexHullQuadrilateralDebug;
+  final LineFittingDebugResult? fallbackLineFittingQuadrilateralDebug;
 }
 
 class DocumentContourDebugInfo {
@@ -377,13 +417,13 @@ class DocumentContourDebugInfo {
       boundingBoxArea == 0 ? 0 : areaPixels / boundingBoxArea;
 
   Map<String, Object> toJson() => {
-        'area_pixels': areaPixels,
-        'point_count': pointCount,
-        'bbox': [minX, minY, maxX, maxY],
-        'bbox_width': width,
-        'bbox_height': height,
-        'bbox_area': boundingBoxArea,
-        'fill_ratio': fillRatio,
-        'touches_image_border': touchesImageBorder,
-      };
+    'area_pixels': areaPixels,
+    'point_count': pointCount,
+    'bbox': [minX, minY, maxX, maxY],
+    'bbox_width': width,
+    'bbox_height': height,
+    'bbox_area': boundingBoxArea,
+    'fill_ratio': fillRatio,
+    'touches_image_border': touchesImageBorder,
+  };
 }

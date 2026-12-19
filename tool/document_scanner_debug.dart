@@ -10,16 +10,24 @@ Future<void> main(List<String> args) async {
   final options = _parseArgs(args);
   final dataset = Directory(options['dataset']!);
   final split = options['split']!;
-  final ids = options['ids']!.split(',').map((e) => e.trim()).where((e) => e.isNotEmpty).toSet();
-  final manifest = File('${dataset.path}${Platform.pathSeparator}documents_$split.jsonl');
+  final ids = options['ids']!
+      .split(',')
+      .map((e) => e.trim())
+      .where((e) => e.isNotEmpty)
+      .toSet();
+  final manifest = File(
+    '${dataset.path}${Platform.pathSeparator}documents_$split.jsonl',
+  );
   if (!await manifest.exists()) {
     stderr.writeln('Manifest not found: ${manifest.path}');
     exitCode = 2;
     return;
   }
 
-  final output = Directory(options['output'] ??
-      '${dataset.path}${Platform.pathSeparator}scanner_debug');
+  final output = Directory(
+    options['output'] ??
+        '${dataset.path}${Platform.pathSeparator}scanner_debug',
+  );
   await output.create(recursive: true);
   final documents = await manifest.readAsLines();
   const scanner = DocumentScannerCore();
@@ -31,7 +39,10 @@ Future<void> main(List<String> args) async {
     final id = doc['document_id'] as String;
     if (!ids.contains(id)) continue;
 
-    final relative = (doc['image'] as String).replaceAll('/', Platform.pathSeparator);
+    final relative = (doc['image'] as String).replaceAll(
+      '/',
+      Platform.pathSeparator,
+    );
     final imageFile = File('${dataset.path}${Platform.pathSeparator}$relative');
     if (!await imageFile.exists()) {
       stderr.writeln('Missing image for $id: ${imageFile.path}');
@@ -67,18 +78,16 @@ Future<void> main(List<String> args) async {
     await docOut.create(recursive: true);
 
     for (final entry in result.stages.entries) {
-      final stageImage = img.Image(
-        width: result.width,
-        height: result.height,
-      );
+      final stageImage = img.Image(width: result.width, height: result.height);
       for (var y = 0; y < result.height; y++) {
         for (var x = 0; x < result.width; x++) {
           final value = entry.value[y * result.width + x];
           stageImage.setPixelRgb(x, y, value, value, value);
         }
       }
-      await File('${docOut.path}${Platform.pathSeparator}${entry.key}.png')
-          .writeAsBytes(img.encodePng(stageImage));
+      await File(
+        '${docOut.path}${Platform.pathSeparator}${entry.key}.png',
+      ).writeAsBytes(img.encodePng(stageImage));
     }
 
     final report = {
@@ -93,20 +102,34 @@ Future<void> main(List<String> args) async {
       'detection_height': result.height,
       'detection_path': result.detectionPath,
       'detected': result.corners != null,
-      'detected_corners': result.corners?.points.map((p) => [p.x, p.y]).toList(),
+      'detected_corners': result.corners?.points
+          .map((p) => [p.x, p.y])
+          .toList(),
       'edge_contour_count': result.edgeContourCount,
       'edge_contours': result.edgeContours.map((c) => c.toJson()).toList(),
       'fallback_threshold': result.fallbackThreshold,
       'fallback_contour_count': result.fallbackContourCount,
-      'fallback_contours': result.fallbackContours.map((c) => c.toJson()).toList(),
+      'fallback_contours': result.fallbackContours
+          .map((c) => c.toJson())
+          .toList(),
       'edge_quadrilateral_debug': result.edgeQuadrilateralDebug?.toJson(),
-      'fallback_quadrilateral_debug': result.fallbackQuadrilateralDebug?.toJson(),
+      'fallback_quadrilateral_debug': result.fallbackQuadrilateralDebug
+          ?.toJson(),
+      'fallback_convex_hull_quadrilateral': result
+          .fallbackConvexHullQuadrilateralDebug
+          ?.toJson(),
+      'fallback_line_fitting_quadrilateral': result
+          .fallbackLineFittingQuadrilateralDebug
+          ?.toJson(),
       'stages': result.stages.keys.toList(),
     };
-    await File('${docOut.path}${Platform.pathSeparator}diagnostics.json')
-        .writeAsString(const JsonEncoder.withIndent('  ').convert(report));
-    stdout.writeln('$id: detected=${result.corners != null}, path=${result.detectionPath}, '
-        'edgeContours=${result.edgeContourCount}, fallbackContours=${result.fallbackContourCount}');
+    await File(
+      '${docOut.path}${Platform.pathSeparator}diagnostics.json',
+    ).writeAsString(const JsonEncoder.withIndent('  ').convert(report));
+    stdout.writeln(
+      '$id: detected=${result.corners != null}, path=${result.detectionPath}, '
+      'edgeContours=${result.edgeContourCount}, fallbackContours=${result.fallbackContourCount}',
+    );
     processed++;
   }
 
@@ -133,8 +156,10 @@ Map<String, String> _parseArgs(List<String> args) {
   for (var i = 0; i < args.length; i++) {
     final arg = args[i];
     if (arg == '--help' || arg == '-h') {
-      stdout.writeln('Usage: dart run tool/document_scanner_debug.dart '
-          '[--dataset PATH] [--split validation] [--ids id1,id2] [--output PATH]');
+      stdout.writeln(
+        'Usage: dart run tool/document_scanner_debug.dart '
+        '[--dataset PATH] [--split validation] [--ids id1,id2] [--output PATH]',
+      );
       exit(0);
     }
     if (!arg.startsWith('--') || i + 1 >= args.length) {
