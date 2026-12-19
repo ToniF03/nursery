@@ -470,16 +470,20 @@ _FittedLine? _fitTlsLine(List<Point<int>> points) {
   if (points.length < 2) return null;
   final mx = points.fold<double>(0, (v, p) => v + p.x) / points.length;
   final my = points.fold<double>(0, (v, p) => v + p.y) / points.length;
-  var xx = 0.0, yy = 0.0, xy = 0.0;
+  var xx = 0.0;
+  var yy = 0.0;
+  var xy = 0.0;
   for (final p in points) {
-    final dx = p.x - mx, dy = p.y - my;
+    final dx = p.x - mx;
+    final dy = p.y - my;
     xx += dx * dx;
     yy += dy * dy;
     xy += dx * dy;
   }
   final theta = 0.5 * atan2(2 * xy, xx - yy);
   // Direction=(cos(theta), sin(theta)); normal=(-sin, cos).
-  final a = -sin(theta), b = cos(theta);
+  final a = -sin(theta);
+  final b = cos(theta);
   final c = -(a * mx + b * my);
   var squared = 0.0;
   for (final p in points) {
@@ -584,7 +588,6 @@ LineFittingDebugResult findDocumentCornersFromLineFittingWithDebug(
 
             final sideMetrics = <Map<String, Object?>>[];
             var normalizedRmsSum = 0.0;
-            var inlierRatioSum = 0.0;
             var coverageSum = 0.0;
             var minInlierRatio = 1.0;
             var maxNormalizedRms = 0.0;
@@ -620,12 +623,9 @@ LineFittingDebugResult findDocumentCornersFromLineFittingWithDebug(
                   .toList();
               projections.sort();
               final projectedSpan = projections.last - projections.first;
-              final coverage = (projectedSpan / sideLength)
-                  .clamp(0.0, 1.5)
-                  .toDouble();
+              final coverage = (projectedSpan / sideLength).clamp(0.0, 1.5);
 
               normalizedRmsSum += normalizedRms;
-              inlierRatioSum += inlierRatio;
               coverageSum += coverage;
               minInlierRatio = min(minInlierRatio, inlierRatio);
               maxNormalizedRms = max(maxNormalizedRms, normalizedRms);
@@ -644,7 +644,6 @@ LineFittingDebugResult findDocumentCornersFromLineFittingWithDebug(
             if (!validMetrics) continue;
 
             final meanNormalizedRms = normalizedRmsSum / 4;
-            final meanInlierRatio = inlierRatioSum / 4;
             final meanCoverage = coverageSum / 4;
             // Deliberately transparent heuristic, not yet calibrated against a dataset.
             // A weak single side is penalized separately from the mean quality.
@@ -653,9 +652,10 @@ LineFittingDebugResult findDocumentCornersFromLineFittingWithDebug(
                 maxNormalizedRms * 0.5 +
                 (1 - minInlierRatio) * 0.05 +
                 (1 - meanCoverage.clamp(0.0, 1.0)) * 0.05;
-            final qualityScore = (100 / (1 + qualityCost * 100))
-                .clamp(0.0, 100.0)
-                .toDouble();
+            final qualityScore = (100 / (1 + qualityCost * 100)).clamp(
+              0.0,
+              100.0,
+            );
             final rms = fitted.fold<double>(0, (v, line) => v + line.rms) / 4;
 
             if (qualityCost < bestQualityCost) {

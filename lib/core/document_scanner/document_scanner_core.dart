@@ -247,7 +247,6 @@ class DocumentScannerCore {
             brightContours,
             width,
             height,
-            minAreaRatio: 0.12,
           )
         : null;
     final corners =
