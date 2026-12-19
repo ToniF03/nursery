@@ -92,6 +92,7 @@ DocumentCornersDebugResult findDocumentCornersWithDebug(
   int imageHeight, {
   double minAreaRatio = 0.05,
   double minSideRatio = 0.02,
+  List<double>? simplificationFactors,
 }) {
   if (imageWidth <= 0 || imageHeight <= 0) {
     throw ArgumentError('Image dimensions must be positive.');
@@ -99,7 +100,9 @@ DocumentCornersDebugResult findDocumentCornersWithDebug(
 
   final minArea = imageWidth * imageHeight * minAreaRatio;
   final minSide = min(imageWidth, imageHeight) * minSideRatio;
-  const factors = [0.005, 0.01, 0.015, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07];
+  final factors =
+      simplificationFactors ??
+      const [0.005, 0.01, 0.015, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07];
 
   DocumentCorners? best;
   var bestArea = 0.0;
@@ -370,6 +373,11 @@ DocumentCornersDebugResult findDocumentCornersFromConvexHullWithDebug(
     imageHeight,
     minAreaRatio: minAreaRatio,
     minSideRatio: minSideRatio,
+    // Dense bounded sweep for the experimental hull path only.
+    simplificationFactors: List<double>.generate(
+      130,
+      (index) => (71 + index) / 1000,
+    ),
   );
 }
 

@@ -8,6 +8,7 @@
   "source_height": 1800,
   "detection_width": 708,
   "detection_height": 1000,
+  "bright_region_closing_kernel_size": 5,
   "detection_path": "none",
   "detected": false,
   "detected_corners": null,
@@ -630,51 +631,21 @@
     }
   ],
   "fallback_threshold": 206,
-  "fallback_contour_count": 3,
+  "fallback_contour_count": 1,
   "fallback_contours": [
     {
-      "area_pixels": 510844,
-      "point_count": 7070,
+      "area_pixels": 534662,
+      "point_count": 3579,
       "bbox": [
         10,
         18,
-        653,
-        935
+        657,
+        964
       ],
-      "bbox_width": 644,
-      "bbox_height": 918,
-      "bbox_area": 591192,
-      "fill_ratio": 0.8640915303319395,
-      "touches_image_border": false
-    },
-    {
-      "area_pixels": 2046,
-      "point_count": 587,
-      "bbox": [
-        58,
-        938,
-        315,
-        948
-      ],
-      "bbox_width": 258,
-      "bbox_height": 11,
-      "bbox_area": 2838,
-      "fill_ratio": 0.7209302325581395,
-      "touches_image_border": false
-    },
-    {
-      "area_pixels": 769,
-      "point_count": 421,
-      "bbox": [
-        497,
-        205,
-        573,
-        229
-      ],
-      "bbox_width": 77,
-      "bbox_height": 25,
-      "bbox_area": 1925,
-      "fill_ratio": 0.3994805194805195,
+      "bbox_width": 648,
+      "bbox_height": 947,
+      "bbox_area": 613656,
+      "fill_ratio": 0.8712731562960355,
       "touches_image_border": false
     }
   ],
@@ -5839,16 +5810,16 @@
     "detected": false,
     "minimum_area": 84960.0,
     "minimum_side_length": 14.16,
-    "candidate_count": 27,
+    "candidate_count": 9,
     "accepted_candidate_count": 0,
     "corners": null,
     "candidates": [
       {
         "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 5.606826196699877,
+        "original_point_count": 3579,
+        "epsilon": 5.737405772646728,
         "simplification_factor": 0.005,
-        "simplified_point_count": 116,
+        "simplified_point_count": 77,
         "area": null,
         "corners": [],
         "accepted": false,
@@ -5856,152 +5827,9 @@
       },
       {
         "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 11.213652393399753,
+        "original_point_count": 3579,
+        "epsilon": 11.474811545293456,
         "simplification_factor": 0.01,
-        "simplified_point_count": 44,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 16.82047859009963,
-        "simplification_factor": 0.015,
-        "simplified_point_count": 38,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 22.427304786799507,
-        "simplification_factor": 0.02,
-        "simplified_point_count": 34,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 33.64095718019926,
-        "simplification_factor": 0.03,
-        "simplified_point_count": 25,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 44.854609573599014,
-        "simplification_factor": 0.04,
-        "simplified_point_count": 25,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 56.06826196699876,
-        "simplification_factor": 0.05,
-        "simplified_point_count": 16,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 67.28191436039852,
-        "simplification_factor": 0.06,
-        "simplified_point_count": 14,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 7070,
-        "epsilon": 78.49556675379827,
-        "simplification_factor": 0.07,
-        "simplified_point_count": 13,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 0.4047838929601819,
-        "simplification_factor": 0.005,
-        "simplified_point_count": 115,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 0.8095677859203638,
-        "simplification_factor": 0.01,
-        "simplified_point_count": 72,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 1.2143516788805457,
-        "simplification_factor": 0.015,
-        "simplified_point_count": 47,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 1.6191355718407276,
-        "simplification_factor": 0.02,
-        "simplified_point_count": 40,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 2.4287033577610915,
-        "simplification_factor": 0.03,
-        "simplified_point_count": 29,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 3.2382711436814553,
-        "simplification_factor": 0.04,
         "simplified_point_count": 21,
         "area": null,
         "corners": [],
@@ -6009,64 +5837,9 @@
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 4.047838929601819,
-        "simplification_factor": 0.05,
-        "simplified_point_count": 17,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 4.857406715522183,
-        "simplification_factor": 0.06,
-        "simplified_point_count": 11,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 421,
-        "epsilon": 5.666974501442548,
-        "simplification_factor": 0.07,
-        "simplified_point_count": 9,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 1.2911719482702526,
-        "simplification_factor": 0.005,
-        "simplified_point_count": 64,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 2.5823438965405052,
-        "simplification_factor": 0.01,
-        "simplified_point_count": 28,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 3.8735158448107576,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 17.212217317940183,
         "simplification_factor": 0.015,
         "simplified_point_count": 12,
         "area": null,
@@ -6075,66 +5848,66 @@
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 5.1646877930810104,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 22.94962309058691,
         "simplification_factor": 0.02,
-        "simplified_point_count": 9,
+        "simplified_point_count": 10,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 7.747031689621515,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 34.42443463588037,
         "simplification_factor": 0.03,
-        "simplified_point_count": 3,
+        "simplified_point_count": 6,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 10.329375586162021,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 45.89924618117382,
         "simplification_factor": 0.04,
-        "simplified_point_count": 2,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 12.911719482702527,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 57.37405772646728,
         "simplification_factor": 0.05,
-        "simplified_point_count": 2,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 15.49406337924303,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 68.84886927176073,
         "simplification_factor": 0.06,
-        "simplified_point_count": 2,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 587,
-        "epsilon": 18.076407275783538,
+        "contour_index": 0,
+        "original_point_count": 3579,
+        "epsilon": 80.3236808170542,
         "simplification_factor": 0.07,
-        "simplified_point_count": 2,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
@@ -6146,70 +5919,15 @@
     "detected": false,
     "minimum_area": 84960.0,
     "minimum_side_length": 14.16,
-    "candidate_count": 27,
+    "candidate_count": 130,
     "accepted_candidate_count": 0,
     "corners": null,
     "candidates": [
       {
         "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 5.606826196699877,
-        "simplification_factor": 0.005,
-        "simplified_point_count": 17,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 11.213652393399753,
-        "simplification_factor": 0.01,
-        "simplified_point_count": 11,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 16.82047859009963,
-        "simplification_factor": 0.015,
-        "simplified_point_count": 9,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 22.427304786799507,
-        "simplification_factor": 0.02,
-        "simplified_point_count": 7,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 33.64095718019926,
-        "simplification_factor": 0.03,
-        "simplified_point_count": 6,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 44.854609573599014,
-        "simplification_factor": 0.04,
+        "original_point_count": 42,
+        "epsilon": 81.47116197158353,
+        "simplification_factor": 0.071,
         "simplified_point_count": 5,
         "area": null,
         "corners": [],
@@ -6218,9 +5936,9 @@
       },
       {
         "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 56.06826196699876,
-        "simplification_factor": 0.05,
+        "original_point_count": 42,
+        "epsilon": 82.61864312611287,
+        "simplification_factor": 0.072,
         "simplified_point_count": 5,
         "area": null,
         "corners": [],
@@ -6229,9 +5947,9 @@
       },
       {
         "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 67.28191436039852,
-        "simplification_factor": 0.06,
+        "original_point_count": 42,
+        "epsilon": 83.76612428064222,
+        "simplification_factor": 0.073,
         "simplified_point_count": 5,
         "area": null,
         "corners": [],
@@ -6240,9 +5958,9 @@
       },
       {
         "contour_index": 0,
-        "original_point_count": 43,
-        "epsilon": 78.49556675379827,
-        "simplification_factor": 0.07,
+        "original_point_count": 42,
+        "epsilon": 84.91360543517156,
+        "simplification_factor": 0.074,
         "simplified_point_count": 5,
         "area": null,
         "corners": [],
@@ -6250,284 +5968,10 @@
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 0.4047838929601819,
-        "simplification_factor": 0.005,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 0.8095677859203638,
-        "simplification_factor": 0.01,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 1.2143516788805457,
-        "simplification_factor": 0.015,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 1.6191355718407276,
-        "simplification_factor": 0.02,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 2.4287033577610915,
-        "simplification_factor": 0.03,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 3.2382711436814553,
-        "simplification_factor": 0.04,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 4.047838929601819,
-        "simplification_factor": 0.05,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 4.857406715522183,
-        "simplification_factor": 0.06,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 1,
-        "original_point_count": 5,
-        "epsilon": 5.666974501442548,
-        "simplification_factor": 0.07,
-        "simplified_point_count": 4,
-        "area": 1678.0,
-        "corners": [
-          {
-            "x": 497.0,
-            "y": 205.0
-          },
-          {
-            "x": 564.0,
-            "y": 206.0
-          },
-          {
-            "x": 573.0,
-            "y": 229.0
-          },
-          {
-            "x": 497.0,
-            "y": 229.0
-          }
-        ],
-        "accepted": false,
-        "reason": "area_below_minimum"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 1.2911719482702526,
-        "simplification_factor": 0.005,
-        "simplified_point_count": 7,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 2.5823438965405052,
-        "simplification_factor": 0.01,
-        "simplified_point_count": 6,
-        "area": null,
-        "corners": [],
-        "accepted": false,
-        "reason": "not_four_points_after_simplification"
-      },
-      {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 3.8735158448107576,
-        "simplification_factor": 0.015,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 86.0610865897009,
+        "simplification_factor": 0.075,
         "simplified_point_count": 5,
         "area": null,
         "corners": [],
@@ -6535,168 +5979,2973 @@
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 5.1646877930810104,
-        "simplification_factor": 0.02,
-        "simplified_point_count": 3,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 87.20856774423025,
+        "simplification_factor": 0.076,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 7.747031689621515,
-        "simplification_factor": 0.03,
-        "simplified_point_count": 3,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 88.35604889875961,
+        "simplification_factor": 0.077,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 10.329375586162021,
-        "simplification_factor": 0.04,
-        "simplified_point_count": 2,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 89.50353005328896,
+        "simplification_factor": 0.078,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 12.911719482702527,
-        "simplification_factor": 0.05,
-        "simplified_point_count": 2,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 90.6510112078183,
+        "simplification_factor": 0.079,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 15.49406337924303,
-        "simplification_factor": 0.06,
-        "simplified_point_count": 2,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 91.79849236234764,
+        "simplification_factor": 0.08,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
       },
       {
-        "contour_index": 2,
-        "original_point_count": 7,
-        "epsilon": 18.076407275783538,
-        "simplification_factor": 0.07,
-        "simplified_point_count": 2,
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 92.94597351687699,
+        "simplification_factor": 0.081,
+        "simplified_point_count": 5,
         "area": null,
         "corners": [],
         "accepted": false,
         "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 94.09345467140633,
+        "simplification_factor": 0.082,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 95.24093582593568,
+        "simplification_factor": 0.083,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 96.38841698046502,
+        "simplification_factor": 0.084,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 97.53589813499438,
+        "simplification_factor": 0.085,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 98.68337928952371,
+        "simplification_factor": 0.086,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 99.83086044405306,
+        "simplification_factor": 0.087,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 100.9783415985824,
+        "simplification_factor": 0.088,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 102.12582275311175,
+        "simplification_factor": 0.089,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 103.2733039076411,
+        "simplification_factor": 0.09,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 104.42078506217044,
+        "simplification_factor": 0.091,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 105.56826621669978,
+        "simplification_factor": 0.092,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 106.71574737122913,
+        "simplification_factor": 0.093,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 107.86322852575849,
+        "simplification_factor": 0.094,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 109.01070968028783,
+        "simplification_factor": 0.095,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 110.15819083481718,
+        "simplification_factor": 0.096,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 111.30567198934652,
+        "simplification_factor": 0.097,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 112.45315314387587,
+        "simplification_factor": 0.098,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 113.60063429840521,
+        "simplification_factor": 0.099,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 114.74811545293456,
+        "simplification_factor": 0.1,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 115.8955966074639,
+        "simplification_factor": 0.101,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 117.04307776199323,
+        "simplification_factor": 0.102,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 118.19055891652258,
+        "simplification_factor": 0.103,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 119.33804007105194,
+        "simplification_factor": 0.104,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 120.48552122558128,
+        "simplification_factor": 0.105,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 121.63300238011063,
+        "simplification_factor": 0.106,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 122.78048353463997,
+        "simplification_factor": 0.107,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 123.92796468916931,
+        "simplification_factor": 0.108,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 125.07544584369866,
+        "simplification_factor": 0.109,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 126.222926998228,
+        "simplification_factor": 0.11,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 127.37040815275735,
+        "simplification_factor": 0.111,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 128.5178893072867,
+        "simplification_factor": 0.112,
+        "simplified_point_count": 5,
+        "area": null,
+        "corners": [],
+        "accepted": false,
+        "reason": "not_four_points_after_simplification"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 129.66537046181605,
+        "simplification_factor": 0.113,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 130.8128516163454,
+        "simplification_factor": 0.114,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 131.96033277087474,
+        "simplification_factor": 0.115,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 133.1078139254041,
+        "simplification_factor": 0.116,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 134.25529507993343,
+        "simplification_factor": 0.117,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 135.40277623446278,
+        "simplification_factor": 0.118,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 136.55025738899212,
+        "simplification_factor": 0.119,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 137.69773854352147,
+        "simplification_factor": 0.12,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 138.8452196980508,
+        "simplification_factor": 0.121,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 139.99270085258016,
+        "simplification_factor": 0.122,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 141.1401820071095,
+        "simplification_factor": 0.123,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 142.28766316163885,
+        "simplification_factor": 0.124,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 143.4351443161682,
+        "simplification_factor": 0.125,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 144.58262547069754,
+        "simplification_factor": 0.126,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 145.73010662522688,
+        "simplification_factor": 0.127,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 146.87758777975623,
+        "simplification_factor": 0.128,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 148.02506893428557,
+        "simplification_factor": 0.129,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 149.17255008881492,
+        "simplification_factor": 0.13,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 150.32003124334426,
+        "simplification_factor": 0.131,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 151.4675123978736,
+        "simplification_factor": 0.132,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 152.61499355240295,
+        "simplification_factor": 0.133,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 153.76247470693232,
+        "simplification_factor": 0.134,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 154.90995586146167,
+        "simplification_factor": 0.135,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 156.057437015991,
+        "simplification_factor": 0.136,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 157.20491817052036,
+        "simplification_factor": 0.137,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 158.3523993250497,
+        "simplification_factor": 0.138,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 159.49988047957905,
+        "simplification_factor": 0.139,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 160.6473616341084,
+        "simplification_factor": 0.14,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 161.7948427886377,
+        "simplification_factor": 0.141,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 162.94232394316705,
+        "simplification_factor": 0.142,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 164.0898050976964,
+        "simplification_factor": 0.143,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 165.23728625222574,
+        "simplification_factor": 0.144,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 166.3847674067551,
+        "simplification_factor": 0.145,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 167.53224856128443,
+        "simplification_factor": 0.146,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 168.67972971581378,
+        "simplification_factor": 0.147,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 169.82721087034312,
+        "simplification_factor": 0.148,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 170.97469202487247,
+        "simplification_factor": 0.149,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 172.1221731794018,
+        "simplification_factor": 0.15,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 173.26965433393116,
+        "simplification_factor": 0.151,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 174.4171354884605,
+        "simplification_factor": 0.152,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 175.56461664298988,
+        "simplification_factor": 0.153,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 176.71209779751922,
+        "simplification_factor": 0.154,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 177.85957895204857,
+        "simplification_factor": 0.155,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 179.0070601065779,
+        "simplification_factor": 0.156,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 180.15454126110725,
+        "simplification_factor": 0.157,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 181.3020224156366,
+        "simplification_factor": 0.158,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 182.44950357016594,
+        "simplification_factor": 0.159,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 183.5969847246953,
+        "simplification_factor": 0.16,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 184.74446587922463,
+        "simplification_factor": 0.161,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 185.89194703375398,
+        "simplification_factor": 0.162,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 187.03942818828332,
+        "simplification_factor": 0.163,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 188.18690934281267,
+        "simplification_factor": 0.164,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 189.334390497342,
+        "simplification_factor": 0.165,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 190.48187165187136,
+        "simplification_factor": 0.166,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 191.6293528064007,
+        "simplification_factor": 0.167,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 192.77683396093005,
+        "simplification_factor": 0.168,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 193.92431511545942,
+        "simplification_factor": 0.169,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 195.07179626998877,
+        "simplification_factor": 0.17,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 196.2192774245181,
+        "simplification_factor": 0.171,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 197.36675857904743,
+        "simplification_factor": 0.172,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 198.51423973357677,
+        "simplification_factor": 0.173,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 199.66172088810612,
+        "simplification_factor": 0.174,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 200.80920204263546,
+        "simplification_factor": 0.175,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 201.9566831971648,
+        "simplification_factor": 0.176,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 203.10416435169415,
+        "simplification_factor": 0.177,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 204.2516455062235,
+        "simplification_factor": 0.178,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 205.39912666075284,
+        "simplification_factor": 0.179,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 206.5466078152822,
+        "simplification_factor": 0.18,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 207.69408896981153,
+        "simplification_factor": 0.181,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 208.84157012434088,
+        "simplification_factor": 0.182,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 209.98905127887022,
+        "simplification_factor": 0.183,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 211.13653243339957,
+        "simplification_factor": 0.184,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 212.2840135879289,
+        "simplification_factor": 0.185,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 213.43149474245826,
+        "simplification_factor": 0.186,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 214.5789758969876,
+        "simplification_factor": 0.187,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 215.72645705151697,
+        "simplification_factor": 0.188,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 216.87393820604632,
+        "simplification_factor": 0.189,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 218.02141936057566,
+        "simplification_factor": 0.19,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 219.168900515105,
+        "simplification_factor": 0.191,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 220.31638166963435,
+        "simplification_factor": 0.192,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 221.4638628241637,
+        "simplification_factor": 0.193,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 222.61134397869304,
+        "simplification_factor": 0.194,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 223.7588251332224,
+        "simplification_factor": 0.195,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 224.90630628775173,
+        "simplification_factor": 0.196,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 226.05378744228108,
+        "simplification_factor": 0.197,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 227.20126859681042,
+        "simplification_factor": 0.198,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 228.34874975133977,
+        "simplification_factor": 0.199,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
+      },
+      {
+        "contour_index": 0,
+        "original_point_count": 42,
+        "epsilon": 229.4962309058691,
+        "simplification_factor": 0.2,
+        "simplified_point_count": 4,
+        "area": 441443.0,
+        "corners": [
+          {
+            "x": 25.0,
+            "y": 23.0
+          },
+          {
+            "x": 648.0,
+            "y": 64.0
+          },
+          {
+            "x": 426.0,
+            "y": 919.0
+          },
+          {
+            "x": 52.0,
+            "y": 934.0
+          }
+        ],
+        "accepted": false,
+        "reason": "angle_out_of_range"
       }
     ]
   },
   "fallback_line_fitting_quadrilateral": {
     "detected": true,
-    "hull_point_count": 43,
-    "candidate_count": 123450,
-    "rms_error": 15.805037432779201,
-    "quality_score": 10.240612074480518,
+    "hull_point_count": 42,
+    "candidate_count": 111930,
+    "rms_error": 18.898078500902116,
+    "quality_score": 10.177418621108252,
     "rejection_reason": null,
     "lines": [
       {
-        "a": -0.05742561479355882,
-        "b": 0.9983497877826096,
-        "c": -10.825480814028065,
-        "rms": 7.7934793722240325
+        "a": -0.06899806259203026,
+        "b": 0.9976167938434809,
+        "c": -23.10049757135708,
+        "rms": 25.11408985606947
       },
       {
-        "a": 0.9867375754134058,
-        "b": 0.162323618944605,
-        "c": -689.6822133350986,
-        "rms": 29.813075414099796
+        "a": 0.9814101457670734,
+        "b": 0.1919221867983263,
+        "c": -705.1691370501118,
+        "rms": 26.489005818178242
       },
       {
-        "a": 0.0767463787817347,
-        "b": 0.9970506473313633,
-        "c": -940.6489759782116,
-        "rms": 16.253656223861515
+        "a": 0.1828080122775168,
+        "b": 0.98314863100507,
+        "c": -969.4103709217343,
+        "rms": 15.534684109645571
       },
       {
-        "a": -0.9995657971215725,
-        "b": 0.029465526038327933,
-        "c": 9.9414631437829,
-        "rms": 9.359938720931465
+        "a": -0.9990726225484359,
+        "b": 0.04305687952221509,
+        "c": -0.0029515700725646354,
+        "rms": 8.454534219715178
       }
     ],
     "side_metrics": [
       {
         "side": 0,
-        "point_count": 10,
-        "rms_px": 7.7934793722240325,
-        "normalized_rms": 0.011436194937257407,
+        "point_count": 9,
+        "rms_px": 25.11408985606947,
+        "normalized_rms": 0.03561511601925059,
         "inlier_count": 2,
-        "inlier_ratio": 0.2,
+        "inlier_ratio": 0.2222222222222222,
         "inlier_distance_px": 3.54,
-        "hull_coverage": 0.9161399816247107,
-        "side_length_px": 681.4748624854274
+        "hull_coverage": 0.9070156916911252,
+        "side_length_px": 705.1525493415455
       },
       {
         "side": 1,
         "point_count": 10,
-        "rms_px": 29.813075414099796,
-        "normalized_rms": 0.03458985964292908,
-        "inlier_count": 1,
-        "inlier_ratio": 0.1,
+        "rms_px": 26.489005818178242,
+        "normalized_rms": 0.031987553126422305,
+        "inlier_count": 3,
+        "inlier_ratio": 0.3,
         "inlier_distance_px": 3.54,
-        "hull_coverage": 0.9506266450612753,
-        "side_length_px": 861.9021794786103
+        "hull_coverage": 0.9335823716166822,
+        "side_length_px": 828.1035349433414
       },
       {
         "side": 2,
-        "point_count": 10,
-        "rms_px": 16.253656223861515,
-        "normalized_rms": 0.031586709174599645,
-        "inlier_count": 1,
-        "inlier_ratio": 0.1,
+        "point_count": 13,
+        "rms_px": 15.534684109645571,
+        "normalized_rms": 0.030340422045031023,
+        "inlier_count": 3,
+        "inlier_ratio": 0.23076923076923078,
         "inlier_distance_px": 3.54,
-        "hull_coverage": 0.8843094322399764,
-        "side_length_px": 514.5726366750432
+        "hull_coverage": 0.8855832614625249,
+        "side_length_px": 512.0127889648045
       },
       {
         "side": 3,
-        "point_count": 17,
-        "rms_px": 9.359938720931465,
-        "normalized_rms": 0.010069858097094677,
-        "inlier_count": 4,
-        "inlier_ratio": 0.23529411764705882,
+        "point_count": 14,
+        "rms_px": 8.454534219715178,
+        "normalized_rms": 0.008845044301198392,
+        "inlier_count": 3,
+        "inlier_ratio": 0.21428571428571427,
         "inlier_distance_px": 3.54,
-        "hull_coverage": 0.9741377116874278,
-        "side_length_px": 929.500558069628
+        "hull_coverage": 0.9165037747391536,
+        "side_length_px": 955.8498444795459
       }
     ],
     "corners": [
       {
-        "x": 10.282861874473792,
-        "y": 11.434850408855695
+        "x": 0.9979571924781584,
+        "y": 23.22470394160482
       },
       {
-        "x": 690.6331462159834,
-        "y": 50.56896335343732
+        "x": 704.4699826371477,
+        "y": 71.87886367800249
       },
       {
-        "x": 550.7260652667729,
-        "y": 901.0402301756912
+        "x": 545.5385413153974,
+        "y": 884.588074616976
       },
       {
-        "x": 37.671084770914774,
-        "y": 940.53181666067
+        "x": 42.153868787562004,
+        "y": 978.1881148282994
       }
     ]
   },

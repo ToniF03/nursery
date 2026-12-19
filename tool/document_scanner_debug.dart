@@ -70,6 +70,7 @@ Future<void> main(List<String> args) async {
       gray,
       detectionImage.width,
       detectionImage.height,
+      brightRegionClosingKernelSize: int.parse(options['bright-kernel']!),
     );
 
     final transform = doc['transform'] as Map<String, dynamic>?;
@@ -100,6 +101,7 @@ Future<void> main(List<String> args) async {
       'source_height': oriented.height,
       'detection_width': result.width,
       'detection_height': result.height,
+      'bright_region_closing_kernel_size': int.parse(options['bright-kernel']!),
       'detection_path': result.detectionPath,
       'detected': result.corners != null,
       'detected_corners': result.corners?.points
@@ -152,13 +154,15 @@ Map<String, String> _parseArgs(List<String> args) {
     'dataset': 'ml/ocr/dataset/real_world_synthetic_v2',
     'split': 'validation',
     'ids': 'laboratory_0009,medication_0028',
+    'bright-kernel': '5',
   };
   for (var i = 0; i < args.length; i++) {
     final arg = args[i];
     if (arg == '--help' || arg == '-h') {
       stdout.writeln(
         'Usage: dart run tool/document_scanner_debug.dart '
-        '[--dataset PATH] [--split validation] [--ids id1,id2] [--output PATH]',
+        '[--dataset PATH] [--split validation] [--ids id1,id2] '
+        '[--output PATH] [--bright-kernel ODD_INTEGER]',
       );
       exit(0);
     }
@@ -166,13 +170,21 @@ Map<String, String> _parseArgs(List<String> args) {
       throw ArgumentError('Invalid argument: $arg');
     }
     final key = arg.substring(2);
-    if (!{'dataset', 'split', 'ids', 'output'}.contains(key)) {
+    if (!{'dataset', 'split', 'ids', 'output', 'bright-kernel'}.contains(key)) {
       throw ArgumentError('Unknown option: $arg');
     }
     result[key] = args[++i];
   }
   if (!{'train', 'validation', 'test'}.contains(result['split'])) {
     throw ArgumentError.value(result['split'], 'split');
+  }
+  final brightKernel = int.tryParse(result['bright-kernel']!);
+  if (brightKernel == null || brightKernel < 1 || brightKernel.isEven) {
+    throw ArgumentError.value(
+      result['bright-kernel'],
+      'bright-kernel',
+      'Must be a positive odd integer.',
+    );
   }
   return result;
 }
