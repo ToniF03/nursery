@@ -48,13 +48,17 @@ def polygon_points(value: Any) -> list[tuple[float, float]]:
         keys = ("topLeft", "topRight", "bottomRight", "bottomLeft")
         if all(k in value for k in keys):
             return [point_xy(value[k]) for k in keys]
+        snake_keys = ("top_left", "top_right", "bottom_right", "bottom_left")
+        if all(k in value for k in snake_keys):
+            return [point_xy(value[k]) for k in snake_keys]
     if isinstance(value, list):
         return [point_xy(p) for p in value]
     raise ValueError(f"Unsupported polygon format: {value!r}")
 
 
 def extract_gt(record: dict[str, Any]) -> list[tuple[float, float]]:
-    for key in ("corners", "points", "polygon", "vertices", "ground_truth"):
+    for key in ("corners", "points", "polygon", "vertices", "ground_truth",
+                "visible_ground_truth_polygon"):
         if key in record:
             try:
                 return polygon_points(record[key])
