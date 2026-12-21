@@ -50,4 +50,4 @@ app.*.map.json
 /ml/ocr/dataset/v2/
 /ml/ocr/dataset/v2.backup/
 /ml/ocr/dataset/**/*.png
-/ml/ocr/dataset/**/*.jsonl
+/ml/ocr/dataset/**/*.*
