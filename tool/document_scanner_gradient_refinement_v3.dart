@@ -120,7 +120,6 @@ Future<void> main(List<String> args) async {
     ).writeAsBytes(img.encodePng(heat));
 
     final initialJson = _cornersJson(initial);
-    final refinedJson = refined['corners'];
     report.add({
       'document_id': id,
       'image_width': image.width,
@@ -206,7 +205,7 @@ Map<String, Object?> _refine(
             continue;
           }
           final index = y * width + x;
-          final projected = (gx[index] * nx + gy[index] * ny).abs().toDouble();
+          final projected = (gx[index] * nx + gy[index] * ny).abs();
           scores.add(projected);
           points.add(Point<double>(x.toDouble(), y.toDouble()));
           strengths.add(magnitude[index].toDouble());
@@ -426,14 +425,14 @@ _Fit? _robustFit(List<Point<double>> points) {
     line = _tls(active);
     if (line == null) return null;
     final residuals = points
-        .map((p) => (line!.a * p.x + line!.b * p.y + line!.c).abs())
+        .map((p) => (line!.a * p.x + line.b * p.y + line.c).abs())
         .toList()
       ..sort();
     final median = residuals[residuals.length ~/ 2];
     final cutoff = max(3.0, min(10.0, median * 2.5));
     active = points
         .where(
-          (p) => (line!.a * p.x + line!.b * p.y + line!.c).abs() <= cutoff,
+          (p) => (line!.a * p.x + line.b * p.y + line.c).abs() <= cutoff,
         )
         .toList();
     if (active.length < 8) return null;
@@ -442,7 +441,7 @@ _Fit? _robustFit(List<Point<double>> points) {
   line = _tls(active);
   if (line == null) return null;
   final residuals = points
-      .map((p) => (line!.a * p.x + line!.b * p.y + line!.c).abs())
+      .map((p) => (line!.a * p.x + line.b * p.y + line.c).abs())
       .toList()
     ..sort();
   final rms = sqrt(
@@ -458,15 +457,19 @@ _Line? _tls(List<Point<double>> points) {
   if (points.length < 2) return null;
   final mx = points.fold<double>(0, (s, p) => s + p.x) / points.length;
   final my = points.fold<double>(0, (s, p) => s + p.y) / points.length;
-  var xx = 0.0, yy = 0.0, xy = 0.0;
+  var xx = 0.0;
+  var yy = 0.0;
+  var xy = 0.0;
   for (final p in points) {
-    final dx = p.x - mx, dy = p.y - my;
+    final dx = p.x - mx;
+    final dy = p.y - my;
     xx += dx * dx;
     yy += dy * dy;
     xy += dx * dy;
   }
   final theta = 0.5 * atan2(2 * xy, xx - yy);
-  final a = -sin(theta), b = cos(theta);
+  final a = -sin(theta);
+  final b = cos(theta);
   return _Line(a, b, -(a * mx + b * my));
 }
 
@@ -483,7 +486,9 @@ String? _validateQuad(List<Point<double>> p, int width, int height) {
   if (p.length != 4) return 'rejected_corner_count';
   var sign = 0;
   for (var i = 0; i < 4; i++) {
-    final a = p[i], b = p[(i + 1) % 4], c = p[(i + 2) % 4];
+    final a = p[i];
+    final b = p[(i + 1) % 4];
+    final c = p[(i + 2) % 4];
     if (a.x < -width * 0.05 || a.x > width * 1.05 ||
         a.y < -height * 0.05 || a.y > height * 1.05) {
       return 'rejected_corner_outside_image';
@@ -508,7 +513,8 @@ String? _validateQuad(List<Point<double>> p, int width, int height) {
 double _polygonArea(List<Point<double>> points) {
   var sum = 0.0;
   for (var i = 0; i < points.length; i++) {
-    final a = points[i], b = points[(i + 1) % points.length];
+    final a = points[i];
+    final b = points[(i + 1) % points.length];
     sum += a.x * b.y - b.x * a.y;
   }
   return sum.abs() / 2;
