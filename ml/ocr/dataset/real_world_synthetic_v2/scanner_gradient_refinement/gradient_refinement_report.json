@@ -1,5 +1,5 @@
 {
-  "method": "V4: continuous Sobel path, geometry-first robust TLS, baseline comparison, per-side fallback",
+  "method": "V5: global quadrilateral selection over baseline/refined side-line combinations",
   "search_radius_px": 35,
   "samples_per_side": 160,
   "results": [
@@ -126,11 +126,11 @@
       },
       "ground_truth_available": true,
       "initial_ground_truth_iou": 0.8935846220468054,
-      "refined_ground_truth_iou": 0.894503358502092,
-      "ground_truth_iou_delta": 0.0009187364552865063,
+      "refined_ground_truth_iou": 0.8946613588988956,
+      "ground_truth_iou_delta": 0.0010767368520901988,
       "corner_displacement_px": [
-        1.844351336777471,
-        2.089796780024853,
+        3.552713678800501e-15,
+        1.481199573780973,
         2.2689887727228784,
         0.0
       ],
@@ -139,12 +139,12 @@
         "valid": true,
         "corners": [
           {
-            "x": 31.439155478624308,
-            "y": 37.68797474472238
+            "x": 31.422515539537336,
+            "y": 35.843698473145906
           },
           {
-            "x": 702.3600526690639,
-            "y": 2.780854933665629
+            "x": 702.3436952270492,
+            "y": 4.342390101449782
           },
           {
             "x": 692.227116777803,
@@ -155,8 +155,8 @@
             "y": 965.1885482038294
           }
         ],
-        "refined_side_count": 2,
-        "fallback_side_count": 2,
+        "refined_side_count": 1,
+        "fallback_side_count": 3,
         "total_selected_points": 640,
         "side_reports": [
           {
@@ -3473,7 +3473,55 @@
               3.9998371997796762
             ]
           }
-        ]
+        ],
+        "global_selection": {
+          "status": "selected",
+          "selected_mask": 2,
+          "selected_sides": [
+            1
+          ],
+          "valid_combination_count": 4,
+          "joint_score": 36.173457220046494,
+          "objective": "sum_of_selected_side_rms_plus_0.05_times_total_corner_displacement_px",
+          "combinations": [
+            {
+              "mask": 0,
+              "valid": true,
+              "selected_refinement_count": 0,
+              "local_fit_cost_px": 36.17635521737475,
+              "corner_displacement_sum_px": 1.652183598677192e-13,
+              "displacement_penalty": 8.260917993385961e-15,
+              "joint_score": 36.176355217374756
+            },
+            {
+              "mask": 1,
+              "valid": true,
+              "selected_refinement_count": 1,
+              "local_fit_cost_px": 36.15989643151768,
+              "corner_displacement_sum_px": 3.4138801428738326,
+              "displacement_penalty": 0.17069400714369165,
+              "joint_score": 36.330590438661375
+            },
+            {
+              "mask": 2,
+              "valid": true,
+              "selected_refinement_count": 1,
+              "local_fit_cost_px": 35.9859478027213,
+              "corner_displacement_sum_px": 3.7501883465038546,
+              "displacement_penalty": 0.18750941732519275,
+              "joint_score": 36.173457220046494
+            },
+            {
+              "mask": 3,
+              "valid": true,
+              "selected_refinement_count": 2,
+              "local_fit_cost_px": 35.96948901686423,
+              "corner_displacement_sum_px": 6.203136889525203,
+              "displacement_penalty": 0.31015684447626013,
+              "joint_score": 36.27964586134049
+            }
+          ]
+        }
       }
     },
     {
@@ -3599,12 +3647,12 @@
       },
       "ground_truth_available": true,
       "initial_ground_truth_iou": 0.751816446299226,
-      "refined_ground_truth_iou": 0.752942025106751,
-      "ground_truth_iou_delta": 0.0011255788075250628,
+      "refined_ground_truth_iou": 0.752767267698717,
+      "ground_truth_iou_delta": 0.0009508213994910975,
       "corner_displacement_px": [
         3.155406636888628,
-        0.2999988999288768,
-        0.0010797842042391086,
+        0.0,
+        1.1368683772161603e-13,
         1.4848122199380525
       ],
       "refinement": {
@@ -3616,20 +3664,20 @@
             "y": 23.00698699696947
           },
           {
-            "x": 704.7692665778513,
-            "y": 71.89956302087732
+            "x": 704.4699826371477,
+            "y": 71.87886367800249
           },
           {
-            "x": 545.5396029037596,
-            "y": 884.5878772237719
+            "x": 545.5385413153973,
+            "y": 884.588074616976
           },
           {
             "x": 43.61365988889369,
             "y": 977.9166792577671
           }
         ],
-        "refined_side_count": 2,
-        "fallback_side_count": 2,
+        "refined_side_count": 1,
+        "fallback_side_count": 3,
         "total_selected_points": 640,
         "side_reports": [
           {
@@ -6948,7 +6996,55 @@
               15.985161960774974
             ]
           }
-        ]
+        ],
+        "global_selection": {
+          "status": "selected",
+          "selected_mask": 8,
+          "selected_sides": [
+            3
+          ],
+          "valid_combination_count": 4,
+          "joint_score": 40.30149200796443,
+          "objective": "sum_of_selected_side_rms_plus_0.05_times_total_corner_displacement_px",
+          "combinations": [
+            {
+              "mask": 0,
+              "valid": true,
+              "selected_refinement_count": 0,
+              "local_fit_cost_px": 40.430121133571255,
+              "corner_displacement_sum_px": 2.324653220008668e-13,
+              "displacement_penalty": 1.162326610004334e-14,
+              "joint_score": 40.43012113357127
+            },
+            {
+              "mask": 2,
+              "valid": true,
+              "selected_refinement_count": 1,
+              "local_fit_cost_px": 40.492215179734124,
+              "corner_displacement_sum_px": 0.3010786841332347,
+              "displacement_penalty": 0.015053934206661734,
+              "joint_score": 40.50726911394079
+            },
+            {
+              "mask": 8,
+              "valid": true,
+              "selected_refinement_count": 1,
+              "local_fit_cost_px": 40.069481065123085,
+              "corner_displacement_sum_px": 4.640218856826794,
+              "displacement_penalty": 0.23201094284133972,
+              "joint_score": 40.30149200796443
+            },
+            {
+              "mask": 10,
+              "valid": true,
+              "selected_refinement_count": 2,
+              "local_fit_cost_px": 40.131575111285954,
+              "corner_displacement_sum_px": 4.941297540959797,
+              "displacement_penalty": 0.24706487704798985,
+              "joint_score": 40.378639988333944
+            }
+          ]
+        }
       }
     }
   ]
