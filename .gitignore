@@ -45,9 +45,6 @@ app.*.map.json
 /android/app/release
 
 # Generated images and fonts
-/ml/ocr/dataset/generated/
-/ml/ocr/dataset/fonts/
-/ml/ocr/dataset/v2/
-/ml/ocr/dataset/v2.backup/
-/ml/ocr/dataset/**/*.png
 /ml/ocr/dataset/**/*.*
+/ml/ocr/report/**/*.*
+/ml/ocr/results/**/*.*
