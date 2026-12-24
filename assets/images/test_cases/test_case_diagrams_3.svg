@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="247mm" viewBox="0 0 1660 2470">
+  <style>
+    .background { fill: #f7f9fc; }
+    .root-node { fill: #4a9b9b; }
+    .root-title { fill: #ffffff; font: 700 26px Arial, sans-serif; }
+    .root-subtitle { fill: #ffffff; font: 19px Arial, sans-serif; }
+    .case-node { fill: #ffffff; stroke: #4a9b9b; stroke-width: 3; }
+    .case-kind { fill: #66757a; font: 16px Arial, sans-serif; }
+    .case-title { fill: #1f2328; font: 21px Arial, sans-serif; }
+    .connection { fill: none; stroke: #66757a; stroke-width: 3; }
+  </style>
+
+  <rect class="background" x="0" y="0" width="1660" height="2470"/>
+  <path class="connection" d="M756 150 H776 V360"/>
+  <path class="connection" d="M776 360 H756"/>
+    <rect class="root-node" x="96" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="138">chat_tile_test.dart</text>
+    <text class="root-subtitle" x="136" y="180">1 test case</text>
+    <rect class="case-node" x="96" y="296" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="330">Test case 1 - testWidgets</text>
+    <text class="case-title" x="124" y="372">shows the status indicator on the avatar</text>
+  <path class="connection" d="M756 530 H776 V743"/>
+  <path class="connection" d="M776 743 H756"/>
+    <rect class="root-node" x="96" y="460" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="518">dashboard_timeline_test.dart</text>
+    <text class="root-subtitle" x="136" y="560">1 test case</text>
+    <rect class="case-node" x="96" y="676" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="710">Test case 1 - testWidgets</text>
+    <text class="case-title" x="124" y="752">scrolls horizontally on narrow screens</text>
+    <text class="case-title" x="124" y="782">without overflowing</text>
+  <path class="connection" d="M756 916 H776 V1129"/>
+  <path class="connection" d="M776 1129 H756"/>
+    <rect class="root-node" x="96" y="846" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="904">demo_chat_generator_test.dart</text>
+    <text class="root-subtitle" x="136" y="946">1 test case</text>
+    <rect class="case-node" x="96" y="1062" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1096">Test case 1 - test</text>
+    <text class="case-title" x="124" y="1138">caches complete, chronological</text>
+    <text class="case-title" x="124" y="1168">conversations in English</text>
+  <path class="connection" d="M756 1302 H776 V1515"/>
+  <path class="connection" d="M776 1515 H756"/>
+    <rect class="root-node" x="96" y="1232" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="1290">main_drawer_test.dart</text>
+    <text class="root-subtitle" x="136" y="1332">1 test case</text>
+    <rect class="case-node" x="96" y="1448" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1482">Test case 1 - testWidgets</text>
+    <text class="case-title" x="124" y="1524">navigates to dashboard and hides pills</text>
+    <text class="case-title" x="124" y="1554">when collapsed</text>
+  <path class="connection" d="M756 1688 H776 V1901"/>
+  <path class="connection" d="M776 1901 H756"/>
+    <rect class="root-node" x="96" y="1618" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="1676">messaging_desktop_test.dart</text>
+    <text class="root-subtitle" x="136" y="1718">1 test case</text>
+    <rect class="case-node" x="96" y="1834" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1868">Test case 1 - testWidgets</text>
+    <text class="case-title" x="124" y="1910">shows the content beside the sidebar in</text>
+    <text class="case-title" x="124" y="1940">desktop mode</text>
+  <path class="connection" d="M756 2074 H776 V2287"/>
+  <path class="connection" d="M776 2287 H756"/>
+    <rect class="root-node" x="96" y="2004" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="2062">pill_test.dart</text>
+    <text class="root-subtitle" x="136" y="2104">1 test case</text>
+    <rect class="case-node" x="96" y="2220" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="2254">Test case 1 - testWidgets</text>
+    <text class="case-title" x="124" y="2296">background wraps the label inside a wide</text>
+    <text class="case-title" x="124" y="2326">parent</text>
+  <path class="connection" d="M1524 150 H1544 V360"/>
+  <path class="connection" d="M1544 360 H1524"/>
+    <rect class="root-node" x="864" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="138">edge_closing_test.dart</text>
+    <text class="root-subtitle" x="904" y="180">1 test case</text>
+    <rect class="case-node" x="864" y="296" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="892" y="330">Test case 1 - test</text>
+    <text class="case-title" x="892" y="372">closes a short break in a document border</text>
+</svg>

@@ -839,6 +839,15 @@ Unit testing is a software testing technique that focuses on verifying the funct
 == Manual Testcases
 Manual test cases are a set of predefined steps and expected outcomes that testers follow to verify the functionality of the Nursery application. These test cases are executed manually by testers to ensure that the application meets its requirements and behaves as intended. Each test case includes a description of the test scenario, the steps to perform, the expected results, and any necessary preconditions or data.
 
+== Automated Test Case Tree
+The generator creates one tree for each Dart test file and packs multiple trees onto each page to minimize the number of graphics. The test file name is the root node, and every `test()` or `testWidgets()` declaration appears as a leaf connected to the root. Each SVG fits the printable area of an A4 page. The generator writes the SVG filenames to a JSON manifest, which is used to include every generated page below.
+
+#let testCaseDiagramFiles = json("images/test_cases/test_case_diagrams.json")
+#for fileName in testCaseDiagramFiles [
+  #image("images/test_cases/" + fileName, width: 100%)
+]
+
+
 = Challenges and their solutions
 == Challenge 1: Ensuring Data Security and Privacy
 == Challenge 2: Handling Offline Functionality

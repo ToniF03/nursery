@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="247mm" viewBox="0 0 1660 2470">
+  <style>
+    .background { fill: #f7f9fc; }
+    .root-node { fill: #4a9b9b; }
+    .root-title { fill: #ffffff; font: 700 26px Arial, sans-serif; }
+    .root-subtitle { fill: #ffffff; font: 19px Arial, sans-serif; }
+    .case-node { fill: #ffffff; stroke: #4a9b9b; stroke-width: 3; }
+    .case-kind { fill: #66757a; font: 16px Arial, sans-serif; }
+    .case-title { fill: #1f2328; font: 21px Arial, sans-serif; }
+    .connection { fill: none; stroke: #66757a; stroke-width: 3; }
+  </style>
+
+  <rect class="background" x="0" y="0" width="1660" height="2470"/>
+  <path class="connection" d="M756 150 H776 V840"/>
+  <path class="connection" d="M776 363 H756"/>
+  <path class="connection" d="M776 523 H756"/>
+  <path class="connection" d="M776 683 H756"/>
+  <path class="connection" d="M776 840 H756"/>
+    <rect class="root-node" x="96" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="138">camera_screen_test.dart</text>
+    <text class="root-subtitle" x="136" y="180">4 test cases</text>
+    <rect class="case-node" x="96" y="296" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="330">Test case 1 - test</text>
+    <text class="case-title" x="124" y="372">transforms images with clockwise and</text>
+    <text class="case-title" x="124" y="402">counterclockwise rotations</text>
+    <rect class="case-node" x="96" y="456" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="490">Test case 2 - testWidgets</text>
+    <text class="case-title" x="124" y="532">keeps original bytes while repeatedly</text>
+    <text class="case-title" x="124" y="562">flipping the preview</text>
+    <rect class="case-node" x="96" y="616" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="650">Test case 3 - testWidgets</text>
+    <text class="case-title" x="124" y="692">shows a clear message on an unsupported</text>
+    <text class="case-title" x="124" y="722">platform</text>
+    <rect class="case-node" x="96" y="776" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="810">Test case 4 - testWidgets</text>
+    <text class="case-title" x="124" y="852">attempts camera initialization on Windows</text>
+  <path class="connection" d="M756 1010 H776 V2171"/>
+  <path class="connection" d="M776 1223 H756"/>
+  <path class="connection" d="M776 1383 H756"/>
+  <path class="connection" d="M776 1543 H756"/>
+  <path class="connection" d="M776 1700 H756"/>
+  <path class="connection" d="M776 1854 H756"/>
+  <path class="connection" d="M776 2011 H756"/>
+  <path class="connection" d="M776 2171 H756"/>
+    <rect class="root-node" x="96" y="940" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="998">image_helper_test.dart</text>
+    <text class="root-subtitle" x="136" y="1040">7 test cases</text>
+    <rect class="case-node" x="96" y="1156" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1190">Test case 1 - test</text>
+    <text class="case-title" x="124" y="1232">copies YUV luminance while respecting row</text>
+    <text class="case-title" x="124" y="1262">padding</text>
+    <rect class="case-node" x="96" y="1316" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1350">Test case 2 - test</text>
+    <text class="case-title" x="124" y="1392">copies NV21 luminance while respecting</text>
+    <text class="case-title" x="124" y="1422">pixel stride</text>
+    <rect class="case-node" x="96" y="1476" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1510">Test case 3 - test</text>
+    <text class="case-title" x="124" y="1552">samples directly into a smaller grayscale</text>
+    <text class="case-title" x="124" y="1582">buffer</text>
+    <rect class="case-node" x="96" y="1636" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="1670">Test case 4 - test</text>
+    <text class="case-title" x="124" y="1712">converts BGRA pixels to grayscale</text>
+    <rect class="case-node" x="96" y="1790" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="1824">Test case 5 - test</text>
+    <text class="case-title" x="124" y="1866">rejects unsupported image formats</text>
+    <rect class="case-node" x="96" y="1944" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1978">Test case 6 - test</text>
+    <text class="case-title" x="124" y="2020">blur preserves a constant image and</text>
+    <text class="case-title" x="124" y="2050">validates dimensions</text>
+    <rect class="case-node" x="96" y="2104" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="2138">Test case 7 - test</text>
+    <text class="case-title" x="124" y="2180">saves grayscale PNG data at the requested</text>
+    <text class="case-title" x="124" y="2210">path</text>
+  <path class="connection" d="M1524 150 H1544 V1154"/>
+  <path class="connection" d="M1544 363 H1524"/>
+  <path class="connection" d="M1544 523 H1524"/>
+  <path class="connection" d="M1544 680 H1524"/>
+  <path class="connection" d="M1544 837 H1524"/>
+  <path class="connection" d="M1544 997 H1524"/>
+  <path class="connection" d="M1544 1154 H1524"/>
+    <rect class="root-node" x="864" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="138">demo_employee_data_generator_test.dart</text>
+    <text class="root-subtitle" x="904" y="180">6 test cases</text>
+    <rect class="case-node" x="864" y="296" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="330">Test case 1 - test</text>
+    <text class="case-title" x="892" y="372">randomly generates first names from both</text>
+    <text class="case-title" x="892" y="402">gender groups</text>
+    <rect class="case-node" x="864" y="456" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="490">Test case 2 - test</text>
+    <text class="case-title" x="892" y="532">generates the requested number of complete</text>
+    <text class="case-title" x="892" y="562">employee profiles</text>
+    <rect class="case-node" x="864" y="616" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="892" y="650">Test case 3 - test</text>
+    <text class="case-title" x="892" y="692">seed produces repeatable employee profiles</text>
+    <rect class="case-node" x="864" y="770" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="804">Test case 4 - test</text>
+    <text class="case-title" x="892" y="846">uses the sum of name indices as the</text>
+    <text class="case-title" x="892" y="876">gender-matched photo ID</text>
+    <rect class="case-node" x="864" y="930" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="964">Test case 5 - test</text>
+    <text class="case-title" x="892" y="1006">does not generate avatar URLs unless</text>
+    <text class="case-title" x="892" y="1036">requested</text>
+    <rect class="case-node" x="864" y="1090" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="892" y="1124">Test case 6 - test</text>
+    <text class="case-title" x="892" y="1166">rejects a negative employee count</text>
+  <path class="connection" d="M1524 1324 H1544 V2171"/>
+  <path class="connection" d="M1544 1537 H1524"/>
+  <path class="connection" d="M1544 1697 H1524"/>
+  <path class="connection" d="M1544 1854 H1524"/>
+  <path class="connection" d="M1544 2011 H1524"/>
+  <path class="connection" d="M1544 2171 H1524"/>
+    <rect class="root-node" x="864" y="1254" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="1312">generate_test_case_diagrams_test.dart</text>
+    <text class="root-subtitle" x="904" y="1354">5 test cases</text>
+    <rect class="case-node" x="864" y="1470" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="1504">Test case 1 - test</text>
+    <text class="case-title" x="892" y="1546">extracts test and widget-test titles while</text>
+    <text class="case-title" x="892" y="1576">ignoring comments</text>
+    <rect class="case-node" x="864" y="1630" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="1664">Test case 2 - test</text>
+    <text class="case-title" x="892" y="1706">reports non-literal test names with their</text>
+    <text class="case-title" x="892" y="1736">source line</text>
+    <rect class="case-node" x="864" y="1790" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="892" y="1824">Test case 3 - test</text>
+    <text class="case-title" x="892" y="1866">lists generated diagram filenames in JSON</text>
+    <rect class="case-node" x="864" y="1944" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="1978">Test case 4 - test</text>
+    <text class="case-title" x="892" y="2020">builds a page with a filename root and</text>
+    <text class="case-title" x="892" y="2050">complete tree paths</text>
+    <rect class="case-node" x="864" y="2104" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="2138">Test case 5 - test</text>
+    <text class="case-title" x="892" y="2180">packs trees from multiple files onto the</text>
+    <text class="case-title" x="892" y="2210">minimum number of pages</text>
+</svg>

@@ -320,6 +320,29 @@ The generated files are:
 - [`assets/images/diagrams/class_diagram_widgets.svg`](assets/images/diagrams/class_diagram_widgets.svg)
 - [`assets/images/diagrams/class_diagram_services.svg`](assets/images/diagrams/class_diagram_services.svg)
 
+## Test Case Diagram
+
+The generator reads the literal descriptions of `test()` and `testWidgets()`
+from Dart test files. Each file becomes a hierarchical tree: the test file name
+is the root and each test case is a connected leaf. The generator packs trees
+from multiple files onto each page to minimize the number of A4 SVGs while
+keeping them within the printable area (166 × 247 mm).
+
+```bash
+dart run tool/generate_test_case_diagrams.dart
+```
+
+The default output directory is
+[`assets/images/test_cases`](assets/images/test_cases). Generated pages are
+named `test_case_diagrams_1.svg`, `test_case_diagrams_2.svg`, and so on. You can
+pass a test directory and output directory as positional arguments. The
+generator also writes `test_case_diagrams.json`, which the Typst documentation
+uses to include every generated page automatically.
+
+```bash
+dart run tool/generate_test_case_diagrams.dart test assets/images/test_cases
+```
+
 Compile the documentation locally with:
 
 ```bash

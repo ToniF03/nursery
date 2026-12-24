@@ -46,6 +46,9 @@ jobs:
       - name: Generate UML SVG diagrams
         run: dart run tool/generate_uml_diagrams.dart
 
+      - name: Generate test case diagrams
+        run: dart run tool/generate_test_case_diagrams.dart
+
       - name: Typst
         uses: lvignoli/typst-action@main
         env:

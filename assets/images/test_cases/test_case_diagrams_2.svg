@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="247mm" viewBox="0 0 1660 2470">
+  <style>
+    .background { fill: #f7f9fc; }
+    .root-node { fill: #4a9b9b; }
+    .root-title { fill: #ffffff; font: 700 26px Arial, sans-serif; }
+    .root-subtitle { fill: #ffffff; font: 19px Arial, sans-serif; }
+    .case-node { fill: #ffffff; stroke: #4a9b9b; stroke-width: 3; }
+    .case-kind { fill: #66757a; font: 16px Arial, sans-serif; }
+    .case-title { fill: #1f2328; font: 21px Arial, sans-serif; }
+    .connection { fill: none; stroke: #66757a; stroke-width: 3; }
+  </style>
+
+  <rect class="background" x="0" y="0" width="1660" height="2470"/>
+  <path class="connection" d="M756 150 H776 V523"/>
+  <path class="connection" d="M776 363 H756"/>
+  <path class="connection" d="M776 523 H756"/>
+    <rect class="root-node" x="96" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="138">captured_image_processor_test.dart</text>
+    <text class="root-subtitle" x="136" y="180">2 test cases</text>
+    <rect class="case-node" x="96" y="296" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="330">Test case 1 - test</text>
+    <text class="case-title" x="124" y="372">unmirrors desktop captures before</text>
+    <text class="case-title" x="124" y="402">returning the image</text>
+    <rect class="case-node" x="96" y="456" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="490">Test case 2 - test</text>
+    <text class="case-title" x="124" y="532">uses the last live border when still-image</text>
+    <text class="case-title" x="124" y="562">detection misses</text>
+  <path class="connection" d="M756 696 H776 V1229"/>
+  <path class="connection" d="M776 909 H756"/>
+  <path class="connection" d="M776 1069 H756"/>
+  <path class="connection" d="M776 1229 H756"/>
+    <rect class="root-node" x="96" y="626" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="684">document_scanner_test.dart</text>
+    <text class="root-subtitle" x="136" y="726">3 test cases</text>
+    <rect class="case-node" x="96" y="842" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="876">Test case 1 - test</text>
+    <text class="case-title" x="124" y="918">Sobel gradients detect a vertical edge</text>
+    <text class="case-title" x="124" y="948">with signed kernels</text>
+    <rect class="case-node" x="96" y="1002" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1036">Test case 2 - test</text>
+    <text class="case-title" x="124" y="1078">Sauvola threshold keeps text dark over</text>
+    <text class="case-title" x="124" y="1108">changing paper brightness</text>
+    <rect class="case-node" x="96" y="1162" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1196">Test case 3 - test</text>
+    <text class="case-title" x="124" y="1238">Sauvola threshold handles tiny images and</text>
+    <text class="case-title" x="124" y="1268">rejects invalid settings</text>
+  <path class="connection" d="M756 1402 H776 V2246"/>
+  <path class="connection" d="M776 1615 H756"/>
+  <path class="connection" d="M776 1772 H756"/>
+  <path class="connection" d="M776 1929 H756"/>
+  <path class="connection" d="M776 2089 H756"/>
+  <path class="connection" d="M776 2246 H756"/>
+    <rect class="root-node" x="96" y="1332" width="660" height="140" rx="18"/>
+    <text class="root-title" x="136" y="1390">demo_patient_data_generator_test.dart</text>
+    <text class="root-subtitle" x="136" y="1432">5 test cases</text>
+    <rect class="case-node" x="96" y="1548" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1582">Test case 1 - test</text>
+    <text class="case-title" x="124" y="1624">generates the requested number of varied</text>
+    <text class="case-title" x="124" y="1654">patients</text>
+    <rect class="case-node" x="96" y="1708" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="1742">Test case 2 - test</text>
+    <text class="case-title" x="124" y="1784">seed produces repeatable demo data</text>
+    <rect class="case-node" x="96" y="1862" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="1896">Test case 3 - test</text>
+    <text class="case-title" x="124" y="1938">generates complete, repeatable English</text>
+    <text class="case-title" x="124" y="1968">shift handover notes</text>
+    <rect class="case-node" x="96" y="2022" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="124" y="2056">Test case 4 - test</text>
+    <text class="case-title" x="124" y="2098">generates more than the original nine</text>
+    <text class="case-title" x="124" y="2128">handover note variations</text>
+    <rect class="case-node" x="96" y="2182" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="124" y="2216">Test case 5 - test</text>
+    <text class="case-title" x="124" y="2258">rejects a negative patient count</text>
+  <path class="connection" d="M1524 150 H1544 V363"/>
+  <path class="connection" d="M1544 363 H1524"/>
+    <rect class="root-node" x="864" y="80" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="138">app_localizations_test.dart</text>
+    <text class="root-subtitle" x="904" y="180">1 test case</text>
+    <rect class="case-node" x="864" y="296" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="330">Test case 1 - testWidgets</text>
+    <text class="case-title" x="892" y="372">provides MaterialLocalizations for the</text>
+    <text class="case-title" x="892" y="402">German locale</text>
+  <path class="connection" d="M1524 536 H1544 V749"/>
+  <path class="connection" d="M1544 749 H1524"/>
+    <rect class="root-node" x="864" y="466" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="524">document_detection_test.dart</text>
+    <text class="root-subtitle" x="904" y="566">1 test case</text>
+    <rect class="case-node" x="864" y="682" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="716">Test case 1 - test</text>
+    <text class="case-title" x="892" y="758">finds a page when a fingertip interrupts</text>
+    <text class="case-title" x="892" y="788">one border</text>
+  <path class="connection" d="M1524 922 H1544 V1135"/>
+  <path class="connection" d="M1544 1135 H1524"/>
+    <rect class="root-node" x="864" y="852" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="910">dashboard_info_bar_test.dart</text>
+    <text class="root-subtitle" x="904" y="952">1 test case</text>
+    <rect class="case-node" x="864" y="1068" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="1102">Test case 1 - testWidgets</text>
+    <text class="case-title" x="892" y="1144">updates the greeting immediately when the</text>
+    <text class="case-title" x="892" y="1174">username changes</text>
+  <path class="connection" d="M1524 1308 H1544 V1678"/>
+  <path class="connection" d="M1544 1521 H1524"/>
+  <path class="connection" d="M1544 1678 H1524"/>
+    <rect class="root-node" x="864" y="1238" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="1296">demo_data_generator_test.dart</text>
+    <text class="root-subtitle" x="904" y="1338">2 test cases</text>
+    <rect class="case-node" x="864" y="1454" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="1488">Test case 1 - test</text>
+    <text class="case-title" x="892" y="1530">reuses generated demo data for each</text>
+    <text class="case-title" x="892" y="1560">requested count</text>
+    <rect class="case-node" x="864" y="1614" width="660" height="128" rx="14"/>
+    <text class="case-kind" x="892" y="1648">Test case 2 - test</text>
+    <text class="case-title" x="892" y="1690">returns immutable cached collections</text>
+  <path class="connection" d="M1524 1848 H1544 V2221"/>
+  <path class="connection" d="M1544 2061 H1524"/>
+  <path class="connection" d="M1544 2221 H1524"/>
+    <rect class="root-node" x="864" y="1778" width="660" height="140" rx="18"/>
+    <text class="root-title" x="904" y="1836">table_view_test.dart</text>
+    <text class="root-subtitle" x="904" y="1878">2 test cases</text>
+    <rect class="case-node" x="864" y="1994" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="2028">Test case 1 - testWidgets</text>
+    <text class="case-title" x="892" y="2070">sorts the externally supplied rows by</text>
+    <text class="case-title" x="892" y="2100">every column</text>
+    <rect class="case-node" x="864" y="2154" width="660" height="134" rx="14"/>
+    <text class="case-kind" x="892" y="2188">Test case 2 - testWidgets</text>
+    <text class="case-title" x="892" y="2230">priority patients table displays and sorts</text>
+    <text class="case-title" x="892" y="2260">its rows</text>
+</svg>
